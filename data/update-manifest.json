@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-04T15:46:07.060Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 30,
-          "usage": {
-            "input_tokens": 22865,
-            "input_tokens_details": {
-              "cache_write_tokens": 5374,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1784,
-            "output_tokens_details": {
-              "reasoning_tokens": 321
-            },
-            "total_tokens": 24649
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 1,
-          "rejected": [
-            "Tanker struck during outbound transit in the Strait of Hormuz: homepage or invalid URL"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 7
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 43
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-06T17:08:34.484Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2692,6 +2639,62 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": 129
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T19:12:12.093Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 3,
+          "uniqueUrls": 55,
+          "usage": {
+            "input_tokens": 30609,
+            "input_tokens_details": {
+              "cache_write_tokens": 5620,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5620
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1672,
+            "output_tokens_details": {
+              "reasoning_tokens": 407
+            },
+            "total_tokens": 32281
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 2,
+          "rejected": [],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -18
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": 121
         }
       ]
     }
