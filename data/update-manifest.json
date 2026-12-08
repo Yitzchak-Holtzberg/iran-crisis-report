@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-07T17:46:16.108Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 61,
-          "usage": {
-            "input_tokens": 22105,
-            "input_tokens_details": {
-              "cache_write_tokens": 5393,
-              "cached_tokens": 0
-            },
-            "output_tokens": 2009,
-            "output_tokens_details": {
-              "reasoning_tokens": 345
-            },
-            "total_tokens": 24114
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 3,
-          "rejected": [
-            "Tanker struck and set on fire inside the Strait of Hormuz: homepage or invalid URL"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": -4
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 23
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-08T17:50:10.998Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2700,6 +2647,64 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": -28
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T22:18:43.594Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 63,
+          "usage": {
+            "input_tokens": 22678,
+            "input_tokens_details": {
+              "cache_write_tokens": 5663,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5663
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1775,
+            "output_tokens_details": {
+              "reasoning_tokens": 380
+            },
+            "total_tokens": 24453
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 4,
+          "rejected": [
+            "Iran reaffirmed nuclear red lines and has not authorized nuclear talks: source tier 5 cannot anchor the public latest feed"
+          ],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": 9
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -523
         }
       ]
     }
