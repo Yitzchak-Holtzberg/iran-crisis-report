@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-06T17:08:34.484Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 52,
-          "usage": {
-            "input_tokens": 22110,
-            "input_tokens_details": {
-              "cache_write_tokens": 5387,
-              "cached_tokens": 0
-            },
-            "output_tokens": 2462,
-            "output_tokens_details": {
-              "reasoning_tokens": 306
-            },
-            "total_tokens": 24572
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 1,
-          "rejected": [
-            "Tanker struck and caught fire in Strait of Hormuz: homepage or invalid URL"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": -17
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 57
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-07T17:46:16.108Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2695,6 +2642,64 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": 121
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T00:27:32.777Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 77,
+          "usage": {
+            "input_tokens": 22551,
+            "input_tokens_details": {
+              "cache_write_tokens": 5667,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5667
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1718,
+            "output_tokens_details": {
+              "reasoning_tokens": 371
+            },
+            "total_tokens": 24269
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 2,
+          "rejected": [
+            "Two more tankers attacked near Strait of Hormuz, including LNG-carrier fire: URL not copied from search results"
+          ],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -15
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -28
         }
       ]
     }
