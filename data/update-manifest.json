@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-08T17:50:10.998Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 56,
-          "usage": {
-            "input_tokens": 22303,
-            "input_tokens_details": {
-              "cache_write_tokens": 5467,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1387,
-            "output_tokens_details": {
-              "reasoning_tokens": 327
-            },
-            "total_tokens": 23690
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 1,
-          "rejected": [
-            "Tanker struck north of Qatar, with casualties reported: why-it-matters length"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": -16
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 23
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-09T17:24:50.813Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2705,6 +2652,64 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": -523
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T01:25:38.533Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 3,
+          "uniqueUrls": 74,
+          "usage": {
+            "input_tokens": 30837,
+            "input_tokens_details": {
+              "cache_write_tokens": 5542,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5542
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1657,
+            "output_tokens_details": {
+              "reasoning_tokens": 488
+            },
+            "total_tokens": 32494
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 1,
+          "rejected": [
+            "Iraq proposes regional mediation channel between Washington and Tehran: duplicate source URL"
+          ],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": 18
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": 35
         }
       ]
     }
