@@ -1,57 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-14T15:47:37.094Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 53,
-          "usage": {
-            "input_tokens": 22278,
-            "input_tokens_details": {
-              "cache_write_tokens": 5484,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1968,
-            "output_tokens_details": {
-              "reasoning_tokens": 259
-            },
-            "total_tokens": 24246
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 3,
-          "rejected": []
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 36
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 216
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-15T15:33:49.700Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2729,6 +2678,65 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": -51
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-15T08:31:52.468Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 34,
+          "usage": {
+            "input_tokens": 22384,
+            "input_tokens_details": {
+              "cache_write_tokens": 5595,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5595
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 2497,
+            "output_tokens_details": {
+              "reasoning_tokens": 297
+            },
+            "total_tokens": 24881
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 3,
+          "rejected": [
+            "LNG tanker damaged by projectile in Strait of Hormuz: duplicate source URL",
+            "Houthi authorities report deadly strike in Taiz: duplicate source URL"
+          ],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -14
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -238
         }
       ]
     }
