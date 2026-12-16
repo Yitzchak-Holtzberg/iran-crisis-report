@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-16T15:20:43.630Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 61,
-          "usage": {
-            "input_tokens": 22624,
-            "input_tokens_details": {
-              "cache_write_tokens": 5527,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1679,
-            "output_tokens_details": {
-              "reasoning_tokens": 320
-            },
-            "total_tokens": 24303
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 1,
-          "rejected": [
-            "Two vessels sank near Hormuz after projectile strikes, Reuters reports: why-it-matters length"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 16
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 20
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-17T14:10:05.487Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2742,6 +2689,62 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": 20
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T20:13:59.977Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 58,
+          "usage": {
+            "input_tokens": 22269,
+            "input_tokens_details": {
+              "cache_write_tokens": 5510,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5510
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1485,
+            "output_tokens_details": {
+              "reasoning_tokens": 337
+            },
+            "total_tokens": 23754
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 1,
+          "rejected": [],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -23
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": 0
         }
       ]
     }
