@@ -1,59 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-25T14:56:26.604Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 65,
-          "usage": {
-            "input_tokens": 22463,
-            "input_tokens_details": {
-              "cache_write_tokens": 5512,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1282,
-            "output_tokens_details": {
-              "reasoning_tokens": 295
-            },
-            "total_tokens": 23745
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 2,
-          "rejected": [
-            "Forty Iranian sailors repatriated from Sri Lanka after months stranded: why-it-matters length"
-          ]
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 17
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": 3
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-26T17:17:23.915Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2772,6 +2719,62 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": 32
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T17:51:41.996Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 39,
+          "usage": {
+            "input_tokens": 22100,
+            "input_tokens_details": {
+              "cache_write_tokens": 5765,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5765
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1593,
+            "output_tokens_details": {
+              "reasoning_tokens": 293
+            },
+            "total_tokens": 23693
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 3,
+          "rejected": [],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -9
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -317
         }
       ]
     }
