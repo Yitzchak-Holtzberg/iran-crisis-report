@@ -27,7 +27,7 @@
   </div>
 </header>
 <main id="main">{% block main %}{% endblock %}</main>
-{% block foot %}<footer class="end"><div class="wrap"><p class="who">Iran Crisis Report</p><p>Reported to {{ today.iso | day({ year: 'numeric' }) }}, day {{ today.warDay }} of the war.</p><ul><li><a href="sources.html">How we know: sources and methods</a></li><li><a href="sources.html#pictures-and-maps">Picture and map credits</a></li></ul></div></footer>{% endblock %}
+{% block foot %}<footer class="end"><div class="wrap"><p class="who">Iran Crisis Report</p><p>Written to {{ today.iso | day({ year: 'numeric' }) }}, day {{ today.warDay }} of the war.{% if today.fresh != today.iso %} Headlines checked {{ today.fresh | day }}.{% endif %}</p><ul><li><a href="sources.html">How we know: sources and methods</a></li><li><a href="sources.html#pictures-and-maps">Picture and map credits</a></li></ul></div></footer>{% endblock %}
 <script type="module" src="{{ 'assets/js/common.js' | v }}"></script>
 {% block scripts %}{% endblock %}
 </body>

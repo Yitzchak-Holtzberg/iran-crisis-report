@@ -10,8 +10,9 @@ const hashes = {}; env.addFilter('v', f => { hashes[f] ||= crypto.createHash('sh
 env.addFilter('day', (s, o) => new Date(s + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', ...(o || {}) }));
 
 const DATA = json('data.json'), feedHtml = read('sections/last-24h.html'), stamp = new Date(`${DATA.date} 12:00:00 GMT`), WAR = '2026-02-28';
-const iso = stamp.toISOString().slice(0, 10), warDay = Math.round((Date.parse(iso) - Date.parse(WAR)) / 864e5) + 1;
-const today = { iso, warDay, long: stamp.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' }), updated: DATA.lastUpdated };
+// `iso` is the day the standing pages were written to. The daily robot only moves `fresh`, the date of the headlines.
+const EDITION = json('site/content/edition.json'), iso = EDITION.reviewed, written = new Date(iso + 'T12:00:00Z'), fresh = stamp.toISOString().slice(0, 10) > iso ? stamp.toISOString().slice(0, 10) : iso, warDay = Math.round((Date.parse(iso) - Date.parse(WAR)) / 864e5) + 1;
+const today = { iso, fresh, warDay, long: written.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' }), updated: DATA.lastUpdated };
 const feed = readRows(feedHtml, DATA.ticker);
 const series = json('site/content/series.json'), now = json('site/content/now.json'), events = json('site/content/events.json'), nav = json('site/content/nav.json');
 const embed = o => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -62,7 +63,7 @@ const straitCtx = () => {
 };
 
 // Pages go to preview/ until SITE_LIVE=1 puts them at the root. Both share the same assets folder.
-const LIVE = !!process.env.SITE_LIVE, OUT = path.join(ROOT, LIVE ? '' : 'preview'), file = (name, live) => `${live || name}.html`; fs.mkdirSync(OUT, { recursive: true });
+const LIVE = !!process.env.SITE_LIVE || EDITION.live, OUT = path.join(ROOT, LIVE ? '' : 'preview'), file = (name, live) => `${live || name}.html`; fs.mkdirSync(OUT, { recursive: true });
 const PAGES = [{ slug: 'now', out: file('now', 'index'), tpl: 'now.njk', title: 'Iran Crisis Report', description: now.standfirst.replace(/<[^>]+>/g, ''), ctx: { now, nowData, feed } },
   { slug: 'forces', out: file('forces'), tpl: 'forces.njk', title: 'The machines of the Iran war, in 3D', description: 'Turn 43 aircraft, ships, missiles and launchers by hand, and see each next to a person.', ctx: { p: json('site/content/forces.json'), groups: arsenal, first: machines.find(m => m.slug === 'b2'), arsenalData } },
   { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() },
@@ -96,4 +97,9 @@ for (const p of PAGES) {
 for (const e of events) search.push(['event', e.title, e.what, `${file('war')}#${e.id}`, env.getFilter('day')(e.date), e.date]);
 for (const m of machines) search.push(['machine', m.name, `${m.what} ${m.did}`, `${file('forces')}#${m.slug}`, m.side]);
 fs.writeFileSync(path.join(ROOT, 'assets/data/search.json'), JSON.stringify(search));
+if (LIVE) {
+  const all = PAGES.map(p => p.out === 'index.html' ? '' : p.out);
+  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${all.map(o => `<url><loc>${EDITION.url}${o}</loc><lastmod>${o ? iso : fresh}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${EDITION.url}sitemap.xml\n`);
+}
 console.log(`Built ${PAGES.length} pages for ${iso} (day ${warDay}), ${search.length} search entries.`);

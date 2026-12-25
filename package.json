@@ -8,7 +8,8 @@
     "site:share": "node site/tools/share.js",
     "validate": "node scripts/validate-build.js",
     "validate:update": "node scripts/ai-update.js --validate-config",
-    "test": "node --test scripts/tests/*.test.js"
+    "test": "node --test scripts/tests/*.test.js",
+    "site:check": "node site/validate.js"
   },
   "private": true,
   "dependencies": {
