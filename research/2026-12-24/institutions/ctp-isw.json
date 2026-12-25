@@ -11,7 +11,7 @@
     "https://www.aei.org author pages for Nicholas Carl and Brian Carter (403: refused; search extracts only)",
     "https://storymaps.arcgis.com and https://experience.arcgis.com (public title and date records of ISW interactive maps)"
    ],
-   "houseView": "CTP-ISW is the joint Iran team of AEI's Critical Threats Project and the Institute for the Study of War. It treats the war as a contest over who controls the Strait of Hormuz and judges every strike and every deal by that test. In January, before the war, it said the Islamic Republic could not last in its present form. In April and May Brian Carter and Nicholas Carl credited the air campaign with cutting missile fire by about 90 percent and setting rebuilding back by years, but said final success would rest on the political agreement. One policy line has not moved: no settlement should leave Iran in control of the strait. What moved was the reading of the fight at sea. In late July limited strikes were not changing Tehran's mind. In early September escorts and strikes seemed to be working. By mid-October Iran could hit ships again, and in November only U.S. military superiority kept tankers moving. Since late November the authors have argued that the blockade is becoming unbearable for Iran, but that the Revolutionary Guards circle in charge may use force rather than give way. On Yemen the tone darkened from a September warning about the Bab al Mandeb to a government in retreat in November and a city under siege in December. In late August the team saw no order to build a nuclear weapon. Its nuclear coverage has been thin since, and it says almost nothing about the cost to U.S. readiness.",
+   "houseView": "CTP-ISW is the joint Iran team of AEI's Critical Threats Project and the Institute for the Study of War. It treats the war as a contest over who controls the Strait of Hormuz and judges every strike and every deal by that test. In January, before the war, it said the Islamic Republic could not last in its present form. In April and May Brian Carter and Nicholas Carl credited the air campaign with sharply cutting missile fire and setting rebuilding back by years, but said final success would rest on the political agreement. One policy line has not moved: no settlement should leave Iran in control of the strait. What moved was the reading of the fight at sea. In late July limited strikes were not changing Tehran's mind. In early September escorts and strikes seemed to be working. By mid-October Iran could hit ships again, and in November only U.S. military superiority kept tankers moving. Since late November the authors have argued that the blockade is becoming untenable for Iran, but that the Revolutionary Guards circle in charge may use force rather than give way. On Yemen the tone darkened from a September warning about the Bab al Mandeb to a government in retreat in November and a city under siege in December. In late August the team saw no order to build a nuclear weapon. Its nuclear coverage has been thin since, and it says almost nothing about the cost to U.S. readiness.",
    "publications": [
     {
      "title": "The Days of the Iranian Regime are Numbered | Special Report",
@@ -45,7 +45,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "The protest activity suggests that Iran has entered a proto-revolutionary period, in fact."
+     "quote": "The protest activity suggests that Iran has entered a proto-revolutionary period, in fact.",
+     "verified": true
     },
     {
      "title": "Iran War's Impact on the Red Sea and Horn of Africa: Africa File Special Edition",
@@ -70,7 +71,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "The Houthis would likely directly target Israel, and possibly the UAE if it joined the campaign."
+     "quote": "The Houthis would likely directly target Israel, and possibly the UAE if it joined the campaign.",
+     "verified": true
     },
     {
      "title": "Russian Offensive Campaign Assessment, March 7, 2026",
@@ -103,7 +105,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "Russia is likely trying to exploit Ukraine’s shortage of Patriot interceptors and take advantage of the ongoing conflict in the Middle East."
+     "quote": "Russia is likely trying to exploit Ukraine’s shortage of Patriot interceptors and take advantage of the ongoing conflict in the Middle East.",
+     "verified": true
     },
     {
      "title": "Applying US Air Warfare Theory and Doctrine to Evaluate the Campaign against Iran, Part 1",
@@ -117,7 +120,7 @@
      "thesis": "An air campaign should be judged by the political result it serves, not by targets hit. On that test the spring campaign met a key military aim, cutting Iran's ability to project force, but its value depends on a settlement that secures the Strait of Hormuz.",
      "keyEvidence": [
       "Stated by the authors: U.S. and Israeli forces gained air superiority over Iran within 72 hours.",
-      "Observed: strikes across air defenses, missile units, the navy and command posts, mapped by CTP-ISW from open sources.",
+      "Stated by the authors: the campaign destroyed a significant portion of Iran's missile, drone and naval capabilities and of the industry behind them.",
       "Inference: a ceasefire alone does not secure U.S. interests."
      ],
      "data": [
@@ -127,8 +130,8 @@
        "trueFor": "opening days of the campaign that began 2026-02-28"
       }
      ],
-     "assumptions": "Iran's stated and assessed war aims, above all control of the strait, are the right yardstick for success.",
-     "caveats": "An early judgment made days after the April ceasefire, from open sources.",
+     "assumptions": "A campaign should be judged by whether it met its political objectives, not by how many targets it destroyed.",
+     "caveats": "An early judgment made days after the April ceasefire. The authors call a definitive verdict premature and say open sources cannot measure the campaign's military effect in numbers.",
      "policyPreference": "No agreement should leave Iran in control of the strait.",
      "class": "assessment",
      "pages": [
@@ -138,7 +141,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "Any future agreement between the United States and Iran that does not secure the strait would severely undermine what the campaign has achieved so far."
+     "quote": "Any future agreement between the United States and Iran that does not secure the strait would severely undermine what the campaign has achieved so far.",
+     "verified": true
     },
     {
      "title": "Applying US Air Warfare Theory and Doctrine to Evaluate the Campaign against Iran, Part II: Iranian Missile Forces",
@@ -151,14 +155,14 @@
      "type": "report",
      "thesis": "The campaign cut Iran's missile fire sharply and damaged the factories needed to rebuild, so recovery should take years. It did not end the threat, and Iran would probably shoot better in a second round than it did at the end of the first.",
      "keyEvidence": [
-      "Reported: Iran's missile launch rate fell by about 90 percent during the campaign.",
+      "Claimed by the United States: Iran's missile launch rate fell by 90 percent. The authors repeat the figure from U.S. Central Command.",
       "Counted from open sources: strikes on guidance, fuel, explosives, warhead and other missile plants, which the authors call only a fraction of the total.",
       "Inference: hitting the whole supply chain matters more than counting destroyed launchers."
      ],
      "data": [
       {
-       "label": "Fall in Iran's rate of missile fire",
-       "value": "about 90 percent",
+       "label": "Fall in Iran's rate of missile fire, per U.S. Central Command",
+       "value": "90 percent",
        "trueFor": "during the spring campaign, as stated 2026-05-04"
       },
       {
@@ -172,9 +176,9 @@
        "trueFor": "pre-war plan, cited 2026-05-04"
       }
      ],
-     "assumptions": "Iran cannot quickly replace machine tools, fuel mixers and trained people through imports.",
-     "caveats": "The authors give no timeline for recovery and say the final judgment must rest on the political agreement.",
-     "policyPreference": "Tie any deal to limits that stop Iran from rebuilding.",
+     "assumptions": "Because nearly every link in the supply chain was hit, unlike in June 2025, Iran must repair the whole chain before it can build missiles at the old rate.",
+     "caveats": "The authors say it is impossible to forecast how long recovery will take, only that it will probably take much longer than after June 2025. They rest the final judgment on the political agreement.",
+     "policyPreference": "None stated. The authors say it is unclear whether the gains can be kept without fresh strikes on the missile program.",
      "class": "assessment",
      "pages": [
       "iran-military",
@@ -182,7 +186,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "The combined force has also degraded the Iranian ability to reconstitute and improve its missile capabilities without years of rebuilding."
+     "quote": "The combined force has also degraded the Iranian ability to reconstitute and improve its missile capabilities without years of rebuilding.",
+     "verified": true
     },
     {
      "title": "Nicholas Carl: US and Iran are now in the 'Battle of Hormuz' (Lazar Focus podcast, The Times of Israel)",
@@ -196,7 +201,7 @@
      "thesis": "Carl calls the summer fighting a new stage of the war, a battle for Hormuz. Battlefield success had not produced a political result, and Iran would win if it came away with money and formal control of the strait.",
      "keyEvidence": [
       "Judgment: Iran was trying to lock in its gains by unsettling energy markets until Washington accepted a better deal for Tehran.",
-      "Judgment: the regime could fall, turn more repressive or break up, and none of these is certain."
+      "Judgment: the regime could fall, turn more repressive or break up."
      ],
      "data": [],
      "assumptions": "Control of the strait, not damage done, decides who won.",
@@ -209,7 +214,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "We haven't compelled the Iranians to accept a positive political outcome for us yet"
+     "quote": "We haven't compelled the Iranians to accept a positive political outcome for us yet",
+     "verified": true
     },
     {
      "title": "Houthi Blockade in the Red Sea; The Federal Government of Somalia and Puntland Clash: Africa File, July 23, 2026",
@@ -244,7 +250,7 @@
       }
      ],
      "assumptions": "The Houthis weigh retaliation at home more heavily than Iranian requests.",
-     "caveats": "Written three days into the blockade.",
+     "caveats": "Written three days into the blockade. The $100 oil price fits the U.S. government's Brent spot series ($105.32 that day), but not CTP-ISW's September 4 statement that oil had stayed below $100 since May.",
      "policyPreference": "None stated.",
      "class": "assessment",
      "pages": [
@@ -253,7 +259,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "the Houthis and the United States both face constraints that disincentivize an extended conflict with each other"
+     "quote": "the Houthis and the United States both face constraints that disincentivize an extended conflict with each other",
+     "verified": true
     },
     {
      "title": "Iran Update Evening Special Report, July 24, 2026",
@@ -290,7 +297,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Iran reportedly rejected a US ceasefire proposal on July 23, which suggests that Iran believes that it has the advantage over the United States"
+     "quote": "Iran reportedly rejected a US ceasefire proposal on July 23, which suggests that Iran believes that it has the advantage over the United States",
+     "verified": true
     },
     {
      "title": "Iran Update Evening Special Report, July 26, 2026",
@@ -331,7 +339,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "The current level and type of US strikes have likely failed to meaningfully affect the Iranian regime’s willingness to pursue and secure its strategic objectives"
+     "quote": "The current level and type of US strikes have likely failed to meaningfully affect the Iranian regime’s willingness to pursue and secure its strategic objectives",
+     "verified": true
     },
     {
      "title": "Iran Update Special Report, July 28, 2026",
@@ -361,7 +370,8 @@
       "opposition"
      ],
      "opened": true,
-     "quote": "There are three competing groups within the regime that are attempting to influence negotiations policy."
+     "quote": "There are three competing groups within the regime that are attempting to influence negotiations policy.",
+     "verified": true
     },
     {
      "title": "Iran Update Evening Special Report, August 2, 2026",
@@ -390,7 +400,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "would still enable Iran to control which vessels can enter the Persian Gulf"
+     "quote": "would still enable Iran to control which vessels can enter the Persian Gulf",
+     "verified": true
     },
     {
      "title": "Iran Update Special Report, August 10, 2026",
@@ -418,7 +429,8 @@
       "inside-iran"
      ],
      "opened": true,
-     "quote": "The Iranian armed forces are undergoing an extensive reorganization that reflects lessons that the regime learned from the June 2025 and Spring 2026 wars."
+     "quote": "The Iranian armed forces are undergoing an extensive reorganization that reflects lessons that the regime learned from the June 2025 and Spring 2026 wars.",
+     "verified": true
     },
     {
      "title": "Iran Update Special Report, August 17, 2026",
@@ -449,7 +461,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "The Iranian regime is signaling that it would prefer to continue or even escalate fighting with the United States and its regional partners"
+     "quote": "The Iranian regime is signaling that it would prefer to continue or even escalate fighting with the United States and its regional partners",
+     "verified": true
     },
     {
      "title": "Iran Update, August 19, 2026",
@@ -491,7 +504,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "Iran will likely respond to the UAE’s decision with greater military and economic pressure against the UAE rather than abandon its efforts"
+     "quote": "Iran will likely respond to the UAE’s decision with greater military and economic pressure against the UAE rather than abandon its efforts",
+     "verified": true
     },
     {
      "title": "Iran Update: August 21, 2026",
@@ -520,7 +534,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "Economic pressure could therefore become severe enough to threaten regime stability before the officials who currently dominate decisionmaking conclude that Iran must make meaningful concessions."
+     "quote": "Economic pressure could therefore become severe enough to threaten regime stability before the officials who currently dominate decisionmaking conclude that Iran must make meaningful concessions.",
+     "verified": true
     },
     {
      "title": "Iran Update, August 26, 2026",
@@ -549,7 +564,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "A senior Iranian military official outlined the main principles of Iran’s new targeting logic"
+     "quote": "A senior Iranian military official outlined the main principles of Iran’s new targeting logic",
+     "verified": true
     },
     {
      "title": "Iran Update: August 27, 2026",
@@ -584,7 +600,8 @@
       "inside-iran"
      ],
      "opened": true,
-     "quote": "the available evidence does not indicate that senior leaders have authorized weapons production or that Iran currently has a feasible path to build a weapon"
+     "quote": "the available evidence does not indicate that senior leaders have authorized weapons production or that Iran currently has a feasible path to build a weapon",
+     "verified": true
     },
     {
      "title": "Iran Update, August 31, 2026",
@@ -617,7 +634,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Iranian forces are adapting under military constraints that are limiting Iran’s ability to threaten vessels"
+     "quote": "Iranian forces are adapting under military constraints that are limiting Iran’s ability to threaten vessels",
+     "verified": true
     },
     {
      "title": "The Militant Republic of Iran",
@@ -628,16 +646,16 @@
      "date": "2026-09-01",
      "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran",
      "type": "report",
-     "thesis": "The war removed Iran's old leaders and left a small circle of Revolutionary Guards veterans around Mojtaba Khamenei. They are at least as hard-line as the men they replaced, so waiting for moderates to win the argument is a poor plan.",
+     "thesis": "The war removed Iran's old leaders and left a small circle of Revolutionary Guards veterans around Mojtaba Khamenei. They are at least as hard-line as the men they replaced, and their rise will change the shape and character of the threat from Iran.",
      "keyEvidence": [
       "Observed: senior posts now held by Ahmad Vahidi, Hossein Taeb, Mohsen Rezaei and Ali Abdollahi.",
-      "Reported: this group is said to have arranged Mojtaba Khamenei's selection as Supreme Leader in March.",
-      "On record: Rezaei spoke in 2005 of a \"holy Islamic bomb\", and has signaled support for nuclear weapons."
+      "Reported: Vahidi, Taeb, Mohammad Ali Jafari and Mohammad Bagher Ghalibaf pressed, and in some cases threatened, members of the Assembly of Experts to pick Mojtaba Khamenei in March.",
+      "Reported by Israeli media: Rezaei spoke of the need for a \"holy Islamic bomb\" in 2005. The authors add that he recently asked why Iran should refrain from getting a nuclear weapon."
      ],
      "data": [],
      "assumptions": "Career records and past statements predict how these men will decide now.",
      "caveats": "Much of the inner circle's working is reported second-hand; the authors use \"reportedly\" for the succession story.",
-     "policyPreference": "U.S. policy should be built for a harder regime, not for one about to moderate.",
+     "policyPreference": "None stated. The authors say they want to help inform analysis of how Iran behaves.",
      "class": "assessment",
      "pages": [
       "inside-iran",
@@ -645,7 +663,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "The newly ascendent figures are just as aggressive and uncompromising—if not more so—than their predecessors."
+     "quote": "The newly ascendent figures are just as aggressive and uncompromising—if not more so—than their predecessors.",
+     "verified": true
     },
     {
      "title": "Iran Update, September 2, 2026",
@@ -683,7 +702,7 @@
       }
      ],
      "assumptions": "A record day signals a trend.",
-     "caveats": "The volume is one day's figure from a belligerent government; CTP-ISW writes \"some success\".",
+     "caveats": "The volume is one day's figure from a belligerent government; CTP-ISW writes \"some success\". Two days later it put the pre-war level at around 20 million barrels a day, not 21.6 million.",
      "policyPreference": "None stated.",
      "class": "assessment",
      "pages": [
@@ -692,7 +711,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "US efforts to restore freedom of navigation appear to be having some success in challenging Iran's ability to enforce control over the Strait of Hormuz."
+     "quote": "US efforts to restore freedom of navigation appear to be having some success in challenging Iran's ability to enforce control over the Strait of Hormuz.",
+     "verified": true
     },
     {
      "title": "Iran Update, September 4, 2026",
@@ -714,13 +734,13 @@
      ],
      "data": [
       {
-       "label": "Oil price ceiling since May, against Iran's stated $200 goal",
+       "label": "Oil price ceiling since May, as stated by CTP-ISW, against Iran's stated $200 goal",
        "value": "below $100 a barrel",
        "trueFor": "May to 2026-09-04"
       }
      ],
      "assumptions": "Iran would attack more ships if it could.",
-     "caveats": "CTP-ISW infers the targeting problem from the lack of attacks, not from direct evidence.",
+     "caveats": "CTP-ISW infers the targeting problem from the lack of attacks, not from direct evidence. Its price statement does not match the U.S. government's Brent spot series, which stood at $100 or more on 21 of 88 trading days from May 1 to September 4, five of them after May.",
      "policyPreference": "None stated.",
      "class": "forecast",
      "pages": [
@@ -729,7 +749,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "The operational constraints imposed by US strikes are temporary and Iran will likely try to reconstitute its degraded capabilities and develop new capabilities"
+     "quote": "The operational constraints imposed by US strikes are temporary and Iran will likely try to reconstitute its degraded capabilities and develop new capabilities",
+     "verified": true
     },
     {
      "title": "Iran Update, September 9, 2026",
@@ -744,9 +765,9 @@
      "type": "brief",
      "thesis": "Iran turned its missiles on the U.S. Navy itself to make the blockade too costly to keep. It also hit ships at anchor, which are easier targets than ships under way.",
      "keyEvidence": [
-      "Claimed by both sides, with different results: ballistic missiles fired at a U.S. carrier, destroyers and a Marine vessel from September 4; Washington reported no hits, and U.S. officials called some \"close calls\".",
+      "Reported: U.S. officials told the Wall Street Journal that Iran had fired ballistic missiles at a U.S. carrier, destroyers and a Marine vessel since September 4, and called some attacks \"close calls\".",
       "Claimed by the United States: ten Iranian tankers destroyed from September 5 to 8.",
-      "Observed: three tankers attacked on September 9 off Dubai, at Khor Fakkan and in Iraqi waters."
+      "Reported: three tankers were attacked on September 9, off Dubai, at Khor Fakkan and in Iraqi waters. CTP-ISW says Iran was the likely attacker."
      ],
      "data": [
       {
@@ -766,7 +787,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "Iran has launched a concerted effort to more aggressively target US naval forces in recent days"
+     "quote": "Iran has launched a concerted effort to more aggressively target US naval forces in recent days",
+     "verified": true
     },
     {
      "title": "Iran Update: September 10, 2026",
@@ -797,7 +819,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "the Houthis will independently determine their level of involvement in supporting other Iranian objectives"
+     "quote": "the Houthis will independently determine their level of involvement in supporting other Iranian objectives",
+     "verified": true
     },
     {
      "title": "Iran Update, September 11, 2026",
@@ -812,8 +835,8 @@
      "type": "brief",
      "thesis": "With the coast down to the Bab al Mandeb in Houthi hands, the danger lies in letting the group dig in. The strait is too narrow for a protected side lane like the one off Oman.",
      "keyEvidence": [
-      "Reported: Yemeni officials said the Houthis took Dhubab, Perim Island and the Hanish islands; CTP-ISW placed them in al Aradi, about 16 kilometers from mid-channel.",
-      "Observed: Houthi artillery can reach up to 17 kilometers.",
+      "Reported: Yemeni officials said the Houthis took Dhubab, Perim Island and the Hanish islands. Reports also put them in al Aradi, about 16 kilometers from mid-channel.",
+      "Stated by CTP-ISW: Houthi artillery can reach up to 17 kilometers.",
       "Claimed by the Houthis: shipping is safe, except for Saudi vessels."
      ],
      "data": [
@@ -838,7 +861,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "Allowing the Houthis to consolidate control over the Bab al Mandeb would be unacceptable for US national security and economic interests."
+     "quote": "Allowing the Houthis to consolidate control over the Bab al Mandeb would be unacceptable for US national security and economic interests.",
+     "verified": true
     },
     {
      "title": "Iran Update, September 14, 2026",
@@ -876,7 +900,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "Iranian regime media notably acknowledged that Iran’s control over the strait may be waning on September 14"
+     "quote": "Iranian regime media notably acknowledged that Iran’s control over the strait may be waning on September 14",
+     "verified": true
     },
     {
      "title": "Houthis Threaten the Bab al Mandeb; Sahel-Sahara Rivalries Fuel Rebel Groups: Africa File, September 17, 2026",
@@ -915,7 +940,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "demonstrating the limits of emerging regional coalitions and partnerships"
+     "quote": "demonstrating the limits of emerging regional coalitions and partnerships",
+     "verified": true
     },
     {
      "title": "Iran Update, September 17, 2026",
@@ -945,7 +971,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "US and international unwillingness to challenge current Houthi political and military activities"
+     "quote": "US and international unwillingness to challenge current Houthi political and military activities",
+     "verified": true
     },
     {
      "title": "Iran Update, September 18, 2026",
@@ -975,7 +1002,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "Addressing these concerns will not, however, satiate or moderate the Houthis."
+     "quote": "Addressing these concerns will not, however, satiate or moderate the Houthis.",
+     "verified": true
     },
     {
      "title": "Iran Update, September 23, 2026",
@@ -1012,7 +1040,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "Iran’s renewed engagement with the United States does not indicate that the regime has softened its negotiating position or is willing to make meaningful concessions."
+     "quote": "Iran’s renewed engagement with the United States does not indicate that the regime has softened its negotiating position or is willing to make meaningful concessions.",
+     "verified": true
     },
     {
      "title": "Iran Update, October 5, 2026",
@@ -1053,7 +1082,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "The government will likely succeed in capturing Mokha in the coming days."
+     "quote": "The government will likely succeed in capturing Mokha in the coming days.",
+     "verified": true
     },
     {
      "title": "Iran Update, October 6, 2026",
@@ -1084,7 +1114,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "CTP-ISW is adjusting its previous assessment that Houthi forces on the coastal plain are collapsing"
+     "quote": "CTP-ISW is adjusting its previous assessment that Houthi forces on the coastal plain are collapsing",
+     "verified": true
     },
     {
      "title": "Iran Update: October 12, 2026",
@@ -1099,7 +1130,7 @@
      "type": "brief",
      "thesis": "The Houthis closed the ring around Taiz City. The government must now choose between saving the city and holding the coast near the Bab al Mandeb.",
      "keyEvidence": [
-      "Observed: geolocated footage showed the Houthis in al Misrakh, about 13 kilometers south of the city.",
+      "Reported: the Houthis captured al Misrakh district, about 13 kilometers south of the city. Geolocated footage showed them in neighboring eastern Jabal Habashi.",
       "Observed: Riyadh's main airport closed after an October 10 attack that killed at least 12 people.",
       "Reported: Saudi Arabia moved air defenses to guard palaces and energy sites."
      ],
@@ -1111,7 +1142,7 @@
       }
      ],
      "assumptions": "Losing Taiz would free Houthi forces for the coast or Aden.",
-     "caveats": "Some ground around the city was contested rather than held.",
+     "caveats": "Some ground around the city was contested rather than held. The airport toll is the first official Saudi count; CNBC reported at least 13 dead by October 13.",
      "policyPreference": "None stated.",
      "class": "assessment",
      "pages": [
@@ -1120,7 +1151,8 @@
       "human-cost"
      ],
      "opened": true,
-     "quote": "The Houthis fully encircled Taiz City on October 12, which will impose multiple dilemmas on Yemeni government-aligned forces."
+     "quote": "The Houthis fully encircled Taiz City on October 12, which will impose multiple dilemmas on Yemeni government-aligned forces.",
+     "verified": true
     },
     {
      "title": "Iran Update, October 14, 2026",
@@ -1161,7 +1193,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "Iran retains the ability to effectively target vessels in the strait"
+     "quote": "Iran retains the ability to effectively target vessels in the strait",
+     "verified": true
     },
     {
      "title": "Iran Update, October 21, 2026",
@@ -1196,7 +1229,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "Iran may have used more accurate systems to attack commercial shipping in the Strait of Hormuz over the past two weeks"
+     "quote": "Iran may have used more accurate systems to attack commercial shipping in the Strait of Hormuz over the past two weeks",
+     "verified": true
     },
     {
      "title": "Iran Update: October 28, 2026",
@@ -1231,7 +1265,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Russia is actively supporting Houthi operations to disrupt global energy markets by providing the Houthis with satellite imagery of Saudi oil and military infrastructure."
+     "quote": "Russia is actively supporting Houthi operations to disrupt global energy markets by providing the Houthis with satellite imagery of Saudi oil and military infrastructure.",
+     "verified": true
     },
     {
      "title": "Iranian-Backed Iraqi Militias Seek to Undermine Baghdad's Disarmament Efforts",
@@ -1255,7 +1290,7 @@
       }
      ],
      "assumptions": "The militias' beliefs and purpose do not change with their legal status.",
-     "caveats": "ISW's own page refused the automated reader. This record rests on a republished copy at eurasia.ro dated 2026-10-30, and shows no byline. CTP-ISW's October 29 update gives the October 28 date.",
+     "caveats": "ISW's own page refused the automated reader. This record rests on a republished copy dated October 30 (https://eurasia.ro/2026/10/30/iranian-backed-iraqi-militias-seek-to-undermine-baghdads-disarmament-efforts/), which shows no byline. CTP-ISW's October 29 update dates the report to October 28.",
      "policyPreference": "Washington should reject the plan as drafted and give Prime Minister Zaydi real political support.",
      "class": "forecast",
      "pages": [
@@ -1263,7 +1298,8 @@
       "iran-military"
      ],
      "opened": false,
-     "quote": "Most Iraqi militias are highly unlikely to disarm because doing so would be antithetical to their strategic objectives and core beliefs."
+     "quote": "Most Iraqi militias are highly unlikely to disarm because doing so would be antithetical to their strategic objectives and core beliefs.",
+     "verified": true
     },
     {
      "title": "Iran Update: October 29, 2026",
@@ -1292,7 +1328,8 @@
       "inside-iran"
      ],
      "opened": true,
-     "quote": "Iran is unlikely to respond positively to a recent US letter proposing comprehensive direct negotiations."
+     "quote": "Iran is unlikely to respond positively to a recent US letter proposing comprehensive direct negotiations.",
+     "verified": true
     },
     {
      "title": "Iran Update: November 04, 2026",
@@ -1306,7 +1343,7 @@
      "date": "2026-11-04",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-04-2026",
      "type": "brief",
-     "thesis": "The U.S. military is the reason ships still move through the strait. Iran has been pushed back to limpet mines, rocket-propelled grenades and lookouts in small boats, but it would recover if U.S. aircraft left.",
+     "thesis": "The U.S. military is the reason ships still move through the strait. Iran has been pushed back to underwater drones, rocket-propelled grenades, limpet mines and lookouts in small boats, but only for as long as U.S. forces stay.",
      "keyEvidence": [
       "Reported: the Wall Street Journal described underwater drones, rocket-propelled grenades and limpet mines in recent attacks.",
       "Claimed by the United States: over 3,000 commercial vessels escorted and about 1.5 billion barrels moved since summer.",
@@ -1326,7 +1363,7 @@
      ],
      "assumptions": "Use of cruder weapons means the better ones are suppressed, not saved.",
      "caveats": "Attacks had still risen over the previous month; the escort figures come from a belligerent.",
-     "policyPreference": "None stated outright; the text implies that a U.S. departure would hand the strait back.",
+     "policyPreference": "None stated. The text says Iran's reliance on weak weapons will last only as long as the U.S. military is present.",
      "class": "assessment",
      "pages": [
       "now",
@@ -1335,7 +1372,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "US military overmatch is currently preventing Iran from significantly decreasing the transit of civilian tankers through the Strait"
+     "quote": "US military overmatch is currently preventing Iran from significantly decreasing the transit of civilian tankers through the Strait",
+     "verified": true
     },
     {
      "title": "Iran Update, November 6, 2026",
@@ -1368,7 +1406,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "Allowing state and non-state actors to control transit through global chokepoints risks causing economic disruption for the United States and its partners"
+     "quote": "Allowing state and non-state actors to control transit through global chokepoints risks causing economic disruption for the United States and its partners",
+     "verified": true
     },
     {
      "title": "Iran Update: November 09, 2026",
@@ -1405,7 +1444,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "Iran is unlikely to accept the proposal given that it contradicts Iran’s current position that the United States must first meet Iran’s seven conditions"
+     "quote": "Iran is unlikely to accept the proposal given that it contradicts Iran’s current position that the United States must first meet Iran’s seven conditions",
+     "verified": true
     },
     {
      "title": "Iran Update, November 10, 2026",
@@ -1415,7 +1455,7 @@
      "date": "2026-11-10",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-10-2026",
      "type": "brief",
-     "thesis": "Iran's attacks on shipping work mostly through fear. A few strikes a day with poor weapons, joined to claims about mines, move insurers and oil prices more than they stop ships.",
+     "thesis": "Iran's attacks on shipping work mostly through fear. A limited number of daily strikes with poor weapons, joined to claims about mines, magnify the threat to shipping firms and energy markets far beyond the damage done.",
      "keyEvidence": [
       "Observed: Iran claimed its November 8 attack on Didamar Island had halted the southern route; ships kept using it.",
       "Observed: oil fell below $90 a barrel after Trump said on November 9 that new strikes on Iran were unlikely.",
@@ -1438,7 +1478,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "the informational effect that these attacks generate far outweighs the physical effect of any individual strike"
+     "quote": "the informational effect that these attacks generate far outweighs the physical effect of any individual strike",
+     "verified": true
     },
     {
      "title": "Iranian Direct Action in the United States and Europe Must Be Understood Through a Framework of War, Not Terrorism",
@@ -1467,7 +1508,7 @@
       }
      ],
      "assumptions": "Tehran directs or approves these acts and chooses targets for military effect.",
-     "caveats": "Attribution rests on officials and press reports; several cases are still before courts or under inquiry.",
+     "caveats": "Attribution rests on officials and press reports; several cases are still before courts or under inquiry. Axios and Al Jazeera also reported the bombers' move, and Iran denied the plot. The tanker move rests on the Wall Street Journal.",
      "policyPreference": "Answer with every tool of state power, not only police work.",
      "class": "assessment",
      "pages": [
@@ -1476,7 +1517,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Iran’s direct action campaign is a military campaign designed to achieve discrete operational and strategic objectives in its war with the United States."
+     "quote": "Iran’s direct action campaign is a military campaign designed to achieve discrete operational and strategic objectives in its war with the United States.",
+     "verified": true
     },
     {
      "title": "Iran Update, November 16, 2026",
@@ -1517,7 +1559,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "These Houthi advances are increasingly posing an existential threat to the Yemeni government by threatening its capital in Aden"
+     "quote": "These Houthi advances are increasingly posing an existential threat to the Yemeni government by threatening its capital in Aden",
+     "verified": true
     },
     {
      "title": "Iran Update, November 20, 2026",
@@ -1550,7 +1593,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Iran will likely attempt to run the US naval blockade in the coming days in an attempt to break the blockade."
+     "quote": "Iran will likely attempt to run the US naval blockade in the coming days in an attempt to break the blockade.",
+     "verified": true
     },
     {
      "title": "Iran Update, November 24, 2026",
@@ -1563,7 +1607,7 @@
      "date": "2026-11-24",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-24-2026",
      "type": "brief",
-     "thesis": "Iran appears to be pairing its strongest solid-fuel booster with warheads that can turn in flight, which leaves defenses less time. The parts are shared, so production should be simple, but nobody outside knows how many missiles Iran can now make.",
+     "thesis": "Iran appears to be pairing the stronger propulsion of its Haj Qassem missile with warheads that can turn before impact, which makes them harder to stop. The parts are shared, so production should be simple, but nobody outside knows how many missiles Iran can now make.",
      "keyEvidence": [
       "Shown by Iran: recent videos of underground missile sites display the hybrid types.",
       "Claimed by Iranian media: cluster warheads could be added.",
@@ -1579,7 +1623,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "The status of Iran’s missile production capabilities and stockpiles remains unclear following extensive US and Israeli strikes"
+     "quote": "The status of Iran’s missile production capabilities and stockpiles remains unclear following extensive US and Israeli strikes",
+     "verified": true
     },
     {
      "title": "Iran Update, November 30, 2026",
@@ -1595,7 +1640,7 @@
      "keyEvidence": [
       "Observed: Houthi political chief Mahdi al Mashat described the offer on November 30: a ceasefire with Saudi Arabia and inside Yemen, open ports and airports, and oil exports to pay salaries.",
       "Observed: the offer drops the 2023 plan's Yemeni-led political talks.",
-      "Inference: without Saudi air support the government could not hold."
+      "Inference: a Saudi exit would weaken the government's ability to resist a Houthi push for the rest of the country."
      ],
      "data": [],
      "assumptions": "The Houthis still mean to rule all of Yemen.",
@@ -1608,7 +1653,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "Saudi Arabia’s exit from the conflict would set conditions for the Houthis to advance their grand strategic objective of controlling all of Yemen."
+     "quote": "Saudi Arabia’s exit from the conflict would set conditions for the Houthis to advance their grand strategic objective of controlling all of Yemen.",
+     "verified": true
     },
     {
      "title": "Iran Update, December 2, 2026",
@@ -1650,7 +1696,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "The current war has invalidated all of these Iranian theories."
+     "quote": "The current war has invalidated all of these Iranian theories.",
+     "verified": true
     },
     {
      "title": "Iran Update: December 03, 2026",
@@ -1685,7 +1732,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "Hezbollah is unlikely to succeed in using broader protests to compel the Lebanese government to cease its criminal investigations against the group"
+     "quote": "Hezbollah is unlikely to succeed in using broader protests to compel the Lebanese government to cease its criminal investigations against the group",
+     "verified": true
     },
     {
      "title": "Iran Update, December 4, 2026",
@@ -1726,7 +1774,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "vessels transiting the US-protected southern route in Omani territorial waters at a much more frequent rate since the start of October 2026"
+     "quote": "vessels transiting the US-protected southern route in Omani territorial waters at a much more frequent rate since the start of October 2026",
+     "verified": true
     },
     {
      "title": "Iran Update, December 8, 2026",
@@ -1760,7 +1809,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "The PRC has benefited from the war depleting US munitions stockpiles, damaging the United States’ international reputation"
+     "quote": "The PRC has benefited from the war depleting US munitions stockpiles, damaging the United States’ international reputation",
+     "verified": true
     },
     {
      "title": "Iran Update, December 10, 2026",
@@ -1802,7 +1852,8 @@
       "human-cost"
      ],
      "opened": true,
-     "quote": "The geographic scale of the current closures is broadly consistent with previous winters"
+     "quote": "The geographic scale of the current closures is broadly consistent with previous winters",
+     "verified": true
     },
     {
      "title": "Iran Update, December 15, 2026",
@@ -1833,7 +1884,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "The economic measures that Rezaei outlined are unlikely to substantially mitigate the economic consequences of the US naval blockade"
+     "quote": "The economic measures that Rezaei outlined are unlikely to substantially mitigate the economic consequences of the US naval blockade",
+     "verified": true
     },
     {
      "title": "Iran Update, December 16, 2026",
@@ -1846,9 +1898,9 @@
      "date": "2026-12-16",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b",
      "type": "brief",
-     "thesis": "Iraq's prime minister moved to break up units of Kataib Hezbollah, Iran's strongest Iraqi ally, and Iran probably answered by hitting two ships in Iraqi waters.",
+     "thesis": "Iraq's prime minister moved to break up units of Kataib Hezbollah, a militia backed by Iran, and Iran probably answered by hitting two ships in Iraqi waters.",
      "keyEvidence": [
-      "Observed: on December 15 Ali al Zaydi ordered three brigades and a command dissolved after the militia refused to leave Jurf al Sakhr.",
+      "Observed: on December 15 Ali al Zaydi ordered the militia's 45th, 46th and 47th brigades and the Jazeera Operations Command dissolved after it refused to leave Jurf al Sakhr.",
       "Observed: drones hit two vessels seven to eight nautical miles west of the port of Basra the same day; one carried Iraqi crude.",
       "Inference: earlier attacks in Iraqi waters also followed moves against the militias."
      ],
@@ -1860,7 +1912,7 @@
       }
      ],
      "assumptions": "Timing links the attack to Iraqi politics.",
-     "caveats": "Who fired the drones was not established.",
+     "caveats": "Who fired the drones was not established. A withdrawal deal followed on December 17, and CTP-ISW said on December 23 that most of the militia's fighters had been made to leave.",
      "policyPreference": "None stated.",
      "class": "assessment",
      "pages": [
@@ -1869,7 +1921,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "This pattern suggests that events in Iraq—likely Zaydi's efforts to counter Kataib Hezbollah—motivated Iran's attack on December 15."
+     "quote": "This pattern suggests that events in Iraq—likely Zaydi's efforts to counter Kataib Hezbollah—motivated Iran's attack on December 15.",
+     "verified": true
     },
     {
      "title": "Iran’s Africa Tour Headlines Diplomatic Flurry in Northwest Africa: Africa File, December 17, 2026",
@@ -1903,7 +1956,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "The diplomatic mission likely sought to demonstrate that Iran is not isolated politically and lessen Iran’s economic isolation"
+     "quote": "The diplomatic mission likely sought to demonstrate that Iran is not isolated politically and lessen Iran’s economic isolation",
+     "verified": true
     },
     {
      "title": "Iranian Efforts to Lift the Naval Blockade Could Restart Major Fighting in the Persian Gulf",
@@ -1913,15 +1967,15 @@
      "date": "2026-12-18",
      "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
      "type": "report",
-     "thesis": "The blockade hurts Iran enough that its leaders are openly debating force to break it: hitting the U.S. ships and bases that enforce it, sending a tanker convoy, striking Gulf energy exports, or cutting undersea cables. Any of these could restart the war, though so far it is mostly talk.",
+     "thesis": "The blockade hurts Iran enough that its leaders are openly debating force to break it: hitting the U.S. ships and aircraft that enforce it, sending a tanker convoy, striking Gulf energy exports, or cutting undersea cables. Any of these could restart the war, though so far it is mostly talk.",
      "keyEvidence": [
-      "Observed: more Iranian attacks in October and November than in any other two-month period of the war, while commodity prices still fell.",
-      "Reported: Iranian seaborne oil exports to China have fallen to zero.",
+      "Reported: Iran attacked more commercial vessels in October and November than in any other two months of the war (the Washington Post is cited), yet oil, gas and fuel prices still fell.",
+      "Reported: Iranian seaborne oil exports to China have fallen to zero. The source cited is an International Monetary Fund statement about all of Iran's seaborne oil exports.",
       "Inference: Iran probably cannot tolerate the present state of affairs for long, yet it is unclear whether it can step up attacks on shipping much further."
      ],
      "data": [
       {
-       "label": "Iranian seaborne oil exports to China",
+       "label": "Iranian seaborne oil exports to China, as stated in the report (its source, the IMF, speaks of all seaborne exports)",
        "value": "zero",
        "trueFor": "as stated 2026-12-18"
       },
@@ -1932,7 +1986,7 @@
       }
      ],
      "assumptions": "Public argument among officials and state-linked media reflects real choices before the leadership.",
-     "caveats": "No byline is shown. The report says the debate has been confined largely to rhetoric and that Tehran may pursue none of the options.",
+     "caveats": "No byline is shown. The report says the debate has been confined largely to rhetoric and that Tehran may pursue none of the options. A Kpler analyst told Rudaw that Iran still moved about 11 million barrels of refined fuel by ship-to-ship transfer in five months.",
      "policyPreference": "Washington must be prepared to confront Iran if Tehran uses force against the blockade.",
      "class": "forecast",
      "pages": [
@@ -1942,7 +1996,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "Any Iranian decision to use force to lift the blockade would risk resuming major combat operations"
+     "quote": "Any Iranian decision to use force to lift the blockade would risk resuming major combat operations",
+     "verified": true
     },
     {
      "title": "Iran Update, December 21, 2026",
@@ -1984,7 +2039,8 @@
       "now"
      ],
      "opened": true,
-     "quote": "The situation in Taiz City is dire and is unlikely to improve unless the Houthis willingly decide to halt their siege on the city"
+     "quote": "The situation in Taiz City is dire and is unlikely to improve unless the Houthis willingly decide to halt their siege on the city",
+     "verified": true
     },
     {
      "title": "Iran Update, December 23, 2026",
@@ -2014,7 +2070,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "Recent Iranian and Iranian-backed coercive measures have thus far apparently failed to deter Zaydi"
+     "quote": "Recent Iranian and Iranian-backed coercive measures have thus far apparently failed to deter Zaydi",
+     "verified": true
     },
     {
      "title": "Iran Update, December 24, 2026",
@@ -2050,7 +2107,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "The Houthis likely captured Jabal Arous, the highest point in Taiz Governorate and a significant position overlooking Taiz City, on December 24."
+     "quote": "The Houthis likely captured Jabal Arous, the highest point in Taiz Governorate and a significant position overlooking Taiz City, on December 24.",
+     "verified": true
     },
     {
      "title": "Interactive Map: U.S. and Israeli Strikes in Iran (2026)",
@@ -2093,7 +2151,8 @@
       "sources"
      ],
      "opened": true,
-     "quote": "This denotes an airstrike that has been visually confirmed and corroborated by sources with accompanying photos or other verifiable information."
+     "quote": "This denotes an airstrike that has been visually confirmed and corroborated by sources with accompanying photos or other verifiable information.",
+     "verified": true
     }
    ],
    "positions": [
@@ -2102,189 +2161,216 @@
      "position": "Partly. The spring campaign cut Iran's ability to project force, but a deal that fails to secure the strait would undo much of what it gained.",
      "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-1",
      "author": "Brian Carter, Nicholas Carl",
-     "date": "2026-04-10"
+     "date": "2026-04-10",
+     "verified": true
     },
     {
      "q": "Q1",
      "position": "Rebuilding Iran's missile force will take years, yet Iran could shoot better when fighting resumed than at the end of the first round.",
      "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-ii-iranian-missile-forces",
      "author": "Brian Carter, Nicholas Carl",
-     "date": "2026-05-04"
+     "date": "2026-05-04",
+     "verified": true
     },
     {
      "q": "Q1",
-     "position": "Iran recovers quickly at unit level, but that does not cancel the lasting damage to its missile factories.",
+     "position": "Iran can recover quickly at unit level, but that does not necessarily offset the damage done to its missile factories.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-may-13-2026",
-     "author": "William Doran, Parker Hempel, Carolyn Moorman, Brian Carter",
-     "date": "2026-05-13"
+     "author": "Ben Rezaei, Ria Reddy, William Doran, Parker Hempel, Carolyn Moorman, Brian Carter",
+     "date": "2026-05-13",
+     "verified": true
     },
     {
      "q": "Q1",
      "position": "Limited strikes were not enough. About 1,000 targets hit in July had not changed what Tehran was willing to fight for.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-26-2026",
      "author": "William Doran, Parker Hempel, Ria Reddy, Brian Carter",
-     "date": "2026-07-26"
+     "date": "2026-07-26",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "Recognition is the prize. Without it Iran must keep attacking ships to enforce its claim, so no deal should grant it.",
      "url": "https://www.criticalthreats.org/analysis/iran-must-not-rule-the-strait-of-hormuz",
      "author": "Nicholas Carl, Brian Carter",
-     "date": "2026-05-07"
+     "date": "2026-05-07",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "U.S. escorts and strikes were having some success against Iran's hold on the strait.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-2-2026",
      "author": "Ben Rezaei, Adham Fattah, William Doran, Parker Hempel, Annika Ganzeveld",
-     "date": "2026-09-02"
+     "date": "2026-09-02",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "Iran can again hit ships in the strait. It has overcome, or worked around, the limits that U.S. strikes imposed in early September.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026",
      "author": "Adham Fattah, Parker Hempel, Katherine Wells, Kelly Campa",
-     "date": "2026-10-14"
+     "date": "2026-10-14",
+     "verified": true
     },
     {
      "q": "Q2",
-     "position": "U.S. forces keep tankers moving, but only while they stay. Iran would recover its reach if U.S. aircraft left.",
+     "position": "U.S. forces keep tankers moving. Iran's reliance on weaker weapons and lookouts will last only as long as the U.S. military is present.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-04-2026",
      "author": "William Doran, Adham Fattah, Ben Rezaei, Parker Hempel, Brian Carter",
-     "date": "2026-11-04"
+     "date": "2026-11-04",
+     "verified": true
     },
     {
      "q": "Q3",
      "position": "Does not say closer or further. No sign of an order to build or of a workable path, though figures on the edge of power call for one more openly.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-august-27-2026",
      "author": "Katherine Wells, Ben Rezaei, Parker Hempel, Annika Ganzeveld",
-     "date": "2026-08-27"
+     "date": "2026-08-27",
+     "verified": true
     },
     {
      "q": "Q3",
-     "position": "The men now in charge, among them Mohsen Rezaei, have signaled support for nuclear weapons.",
+     "position": "Mohsen Rezaei, one of the men now in charge, has indicated support for acquiring nuclear weapons.",
      "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran",
      "author": "Annika Ganzeveld, Nicholas Carl",
-     "date": "2026-09-01"
+     "date": "2026-09-01",
+     "verified": true
     },
     {
      "q": "Q3",
-     "position": "Iran keeps rebuilding and hardening sites tied to past weapons work, such as Taleghan 2 at Parchin, citing the Institute for Science and International Security.",
+     "position": "Iran is quickly rebuilding Taleghan 2 at Parchin, a site tied to past weapons work, according to the Institute for Science and International Security.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-17-2026",
      "author": "William Doran, Ben Rezaei, Carolyn Moorman, Annika Ganzeveld",
-     "date": "2026-09-17"
+     "date": "2026-09-17",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "By endurance: it goes on until one side outlasts the other. If Iran ends it with money and formal control of Hormuz, Iran has won.",
      "url": "https://www.timesofisrael.com/nicholas-carl-us-and-iran-are-now-in-the-battle-of-hormuz/",
      "author": "Nicholas Carl",
-     "date": "2026-07-17"
+     "date": "2026-07-17",
+     "verified": true
     },
     {
      "q": "Q4",
-     "position": "Sequence is the obstacle. Tehran wants relief from the blockade before it eases the strait or gives anything on the nuclear program.",
+     "position": "Sequence is the obstacle. Tehran wants some economic relief before it eases the strait or gives anything on the nuclear program.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-30-2026",
      "author": "Carolyn Moorman, Ben Rezaei, William Doran, Kelly Campa",
-     "date": "2026-09-30"
+     "date": "2026-09-30",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "No early deal. Tehran wants its seven conditions met first and would probably reject a plan that starts with the nuclear program.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026",
      "author": "Adham Fattah, Ria Reddy, Kinser Rafert, Parker Hempel, Annika Ganzeveld",
-     "date": "2026-11-09"
+     "date": "2026-11-09",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "Not settled, and it could widen. Using force to lift the blockade could restart major fighting, though so far it is mostly talk.",
      "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
      "author": "CTP-ISW (no byline shown)",
-     "date": "2026-12-18"
+     "date": "2026-12-18",
+     "verified": true
     },
     {
      "q": "Q5",
      "position": "Before the war: the Islamic Republic cannot last in its present form, though when and how it changes cannot be known.",
      "url": "https://www.criticalthreats.org/analysis/the-days-of-the-iranian-regime-are-numbered-special-report",
      "author": "Brian Carter, Nicholas Carl",
-     "date": "2026-01-30"
+     "date": "2026-01-30",
+     "verified": true
     },
     {
      "q": "Q5",
      "position": "Exposed. Economic pressure could threaten the regime's stability before its dominant faction decides to make concessions.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-august-21-2026",
      "author": "Ben Rezaei, Parker Hempel, Brian Carter",
-     "date": "2026-08-21"
+     "date": "2026-08-21",
+     "verified": true
     },
     {
      "q": "Q5",
      "position": "Harder, not softer. A small circle of Revolutionary Guards veterans now rules, at least as uncompromising as the men it replaced.",
      "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran",
      "author": "Annika Ganzeveld, Nicholas Carl",
-     "date": "2026-09-01"
+     "date": "2026-09-01",
+     "verified": true
     },
     {
      "q": "Q6",
      "position": "It hurts but has won no major concession. Iran's September offer largely repeated the June memorandum.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-28-2026",
      "author": "Ben Rezaei, Katherine Wells, Kelly Campa",
-     "date": "2026-09-28"
+     "date": "2026-09-28",
+     "verified": true
     },
     {
      "q": "Q6",
      "position": "Increasingly untenable for Iran. Other export routes do not replace the crude income lost to the blockade.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026",
      "author": "Carolyn Moorman, Parker Hempel, Ria Reddy, Ben Rezaei, Adham Fattah",
-     "date": "2026-12-02"
+     "date": "2026-12-02",
+     "verified": true
     },
     {
      "q": "Q6",
      "position": "It works well enough to be dangerous. The economic damage is severe, and Tehran is debating force to break it.",
      "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
      "author": "CTP-ISW (no byline shown)",
-     "date": "2026-12-18"
+     "date": "2026-12-18",
+     "verified": true
     },
     {
      "q": "Q7",
      "position": "It hands Iran's partner a second chokepoint. Washington should not let the Houthis consolidate control of the Bab al Mandeb.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-11-2026",
      "author": "Parker Hempel, Carolyn Moorman, Adham Fattah, Annika Ganzeveld",
-     "date": "2026-09-11"
+     "date": "2026-09-11",
+     "verified": true
     },
     {
      "q": "Q7",
      "position": "Concessions will not buy lasting quiet. The Houthis want money and open ports as steps toward ruling all of Yemen.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-18-2026",
      "author": "William Doran, Katherine Wells, Ben Rezaei, Parker Hempel, Brian Carter",
-     "date": "2026-09-18"
+     "date": "2026-09-18",
+     "verified": true
     },
     {
      "q": "Q7",
-     "position": "A Saudi exit would leave the Yemeni government unable to hold and open the way to Houthi rule over all of Yemen.",
+     "position": "A Saudi exit would weaken the Yemeni government's ability to resist and help the Houthis toward ruling all of Yemen.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be",
      "author": "Adham Fattah, Ria Reddy, Annika Ganzeveld",
-     "date": "2026-11-30"
+     "date": "2026-11-30",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "In the war's first week, heavy use of Patriot interceptors in the Gulf gave Russia an opening against Ukraine's thin supply.",
      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-march-7-2026",
      "author": "Justin Young, Christina Harward, George Barros",
-     "date": "2026-03-07"
+     "date": "2026-03-07",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "Touched only in passing. Iranian threats and attacks pushed U.S. bombers and tankers off British bases; overall readiness is not measured.",
      "url": "https://www.criticalthreats.org/analysis/Iranian-direct-action-in-the-US-and-Europe-Must-Be-Understood",
      "author": "Brian Carter",
-     "date": "2026-11-13"
+     "date": "2026-11-13",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "Barely addressed. One line says China gains as the war drains U.S. munitions stocks; no estimate is given.",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-8-2026",
      "author": "CTP-ISW (no byline shown)",
-     "date": "2026-12-08"
+     "date": "2026-12-08",
+     "verified": true
     }
    ],
    "forecastAudit": [
@@ -2293,40 +2379,67 @@
      "author": "Brian Carter, Nicholas Carl",
      "date": "2026-01-30",
      "url": "https://www.criticalthreats.org/analysis/the-days-of-the-iranian-regime-are-numbered-special-report",
-     "whatHappened": "War, not protest, removed Ali Khamenei. The system survived under a harder circle of Revolutionary Guards veterans, by the same institution's September account. No fixed date was given, so the forecast is still running.",
-     "verdict": "open"
+     "whatHappened": "War, not protest, removed Ali Khamenei, whose death the authors had named as one route to change. The system survived under a harder circle of Revolutionary Guards veterans, by the same institution's September account. No date was given, so the forecast is still running.",
+     "verdict": "open",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran"
+     ],
+     "verified": true
     },
     {
      "forecast": "If the Houthis joined the war, they would probably strike Israel directly.",
      "author": "Liam Karr",
      "date": "2026-03-03",
      "url": "https://www.criticalthreats.org/analysis/iran-houthi-israel-us-saudi-uae-red-sea-horn-africa-file",
-     "whatHappened": "The Houthis fired ballistic missiles at Israel on March 27 and April 1 and a drone on March 28. All were intercepted.",
-     "verdict": "held"
+     "whatHappened": "By CTP's count the Houthis fired missiles at Israel on March 27 and April 1 and a drone on March 28. News reports date the first missile to March 28, local time. All were intercepted.",
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/houthi-escalation-calculus-following-cautious-entry-into-the-iran-war",
+      "https://www.aljazeera.com/news/2026/3/28/yemens-houthis-claim-responsibility-for-a-missile-attack-on-israel-2"
+     ],
+     "verified": true
     },
     {
      "forecast": "The Houthis were unlikely to attack Gulf energy sites or Red Sea shipping unless their red lines were crossed.",
      "author": "Liam Karr, Brian Carter",
      "date": "2026-04-03",
      "url": "https://www.criticalthreats.org/analysis/houthi-escalation-calculus-following-cautious-entry-into-the-iran-war",
-     "whatHappened": "True for more than three months. After Saudi Arabia bombed Sanaa airport on July 13, the Houthis blockaded Saudi ports from July 20 and later struck Saudi oil sites.",
-     "verdict": "partly"
+     "whatHappened": "True for more than three months. The break then came from the Houthis' own quarrel with Riyadh, not from a red line the authors had named. After Saudi Arabia bombed Sanaa airport on July 13, they blockaded Saudi ports from July 20 and later struck Saudi oil sites.",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b",
+      "https://www.criticalthreats.org/analysis/red-sea-houthi-somalia-fgs-puntland"
+     ],
+     "verified": true
     },
     {
      "forecast": "If fighting resumed, Iran could fire relatively more missiles, and more effectively, in the first days.",
      "author": "Brian Carter, Nicholas Carl",
      "date": "2026-05-04",
      "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-ii-iranian-missile-forces",
-     "whatHappened": "Fighting resumed in July. A July 17 attack killed three U.S. soldiers in Jordan, and U.S. officials told the Wall Street Journal that some newer missiles got past defenses. No public count shows whether more missiles were fired.",
-     "verdict": "partly"
+     "whatHappened": "Fighting resumed in July. A July 17 missile attack killed three U.S. soldiers at Muwaffaq Salti Air Base in Jordan, and U.S. officials told the Wall Street Journal that newer missiles had evaded defenses. No public count shows whether more missiles were fired.",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-24-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
+      "https://www.npr.org/2026/07/18/nx-s1-5899039/us-troops-killed-missing-iran-jordan"
+     ],
+     "verified": true
     },
     {
      "forecast": "Without recognition of its control, Iran would have to keep attacking ships to enforce its claim.",
      "author": "Nicholas Carl, Brian Carter",
      "date": "2026-05-07",
      "url": "https://www.criticalthreats.org/analysis/iran-must-not-rule-the-strait-of-hormuz",
-     "whatHappened": "It did. At least 24 vessels were struck from September 28 to October 11, and maritime sources counted 21 attacks off the Musandam Peninsula from October 11 to December 4.",
-     "verdict": "held"
+     "whatHappened": "It did. At least 24 vessels were struck from September 28 to October 11. Maritime security sources told Reuters of 21 attacks off the Musandam Peninsula from October 11 to December 4.",
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-october-14-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+      "https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/",
+      "https://aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+     ],
+     "verified": true
     },
     {
      "forecast": "Tehran would sooner continue or widen the fighting than give up its main demands.",
@@ -2334,7 +2447,13 @@
      "date": "2026-08-17",
      "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-17-2026",
      "whatHappened": "Iran fired on U.S. bases in Kuwait and the Emirates on September 3, fired on U.S. warships from September 4 and stepped up attacks on ships in October. No deal had been reached by December 24.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-september-3-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "Iran would answer the Emirates' trade halt with more military and economic pressure.",
@@ -2342,7 +2461,13 @@
      "date": "2026-08-19",
      "url": "https://www.criticalthreats.org/analysis/iran-update-august-19-2026",
      "whatHappened": "Iran fired on a U.S. base in the Emirates on September 3, tankers were attacked off Dubai and Khor Fakkan on September 9, and two Emirati cargo vessels were sunk on October 14.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-september-3-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "Economic pressure could threaten the regime's stability before its leaders decide to make concessions.",
@@ -2350,7 +2475,11 @@
      "date": "2026-08-21",
      "url": "https://www.criticalthreats.org/analysis/iran-update-august-21-2026",
      "whatHappened": "Neither had happened by December 24. Students protested at seven or more universities on December 10 and 11, with no concession on the strait.",
-     "verdict": "open"
+     "verdict": "open",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-december-11-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "The limits that U.S. strikes put on Iran at sea were temporary, and Iran would rebuild or adapt.",
@@ -2358,7 +2487,11 @@
      "date": "2026-09-04",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-4-2026",
      "whatHappened": "By October 14 the team said Iran could again hit ships effectively, after at least 24 vessels were struck in two weeks.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "Mediation, or talking to Iran, would probably fail to restrain the Houthis.",
@@ -2366,15 +2499,26 @@
      "date": "2026-09-17",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-17-2026",
      "whatHappened": "Saudi, Pakistani and Turkish officials went to Tehran on October 26. The Houthis then took more of the coast in November and were still attacking Taiz on December 24.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-october-26-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-november-15-2026-6afa2b8bbe2ed",
+      "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "If outside powers gave Saudi Arabia more military help, the Houthis would most likely extend their ship blockade to U.S.-linked and other partners' vessels.",
      "author": "Parker Hempel, Carolyn Moorman, Adham Fattah, Ben Rezaei, Kelly Campa",
      "date": "2026-09-23",
      "url": "https://www.criticalthreats.org/analysis/iran-update-september-23-2026",
-     "whatHappened": "Only partly tested. U.S. intelligence reportedly supported the October offensive, but the updates read here record no U.S. strikes on the Houthis and no Houthi attack on a U.S.-linked ship.",
-     "verdict": "open"
+     "whatHappened": "The condition was met in part. On October 10 the team said the United States and others had expanded intelligence, targeting and air defense help to Saudi Arabia, though no U.S. strikes followed. By December 24 the updates record no attack on a U.S.-linked ship. The one probable Houthi ship attack since the forecast hit a Saudi-linked tanker off Djibouti on December 16.",
+     "verdict": "failed",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-october-10-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b"
+     ],
+     "verified": true
     },
     {
      "forecast": "Yemeni government forces would probably take Mokha within days.",
@@ -2382,15 +2526,27 @@
      "date": "2026-10-05",
      "url": "https://www.criticalthreats.org/analysis/iran-update-october-5-2026",
      "whatHappened": "The team withdrew the call the next day. The offensive retook ground at the Bab al Mandeb but stalled north of Dhubab airport, and the government gave up that coast on November 15.",
-     "verdict": "failed"
+     "verdict": "failed",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-october-6-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-november-16-2026-6afb96125161a",
+      "https://english.alarabiya.net/News/middle-east/2026/10/09/yemeni-forces-complete-control-over-bab-almandeb-perim-island"
+     ],
+     "verified": true
     },
     {
      "forecast": "Iran was unlikely to answer Vice President Vance's letter positively.",
      "author": "Ben Rezaei, Carolyn Moorman, Brian Carter",
      "date": "2026-10-29",
      "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026",
-     "whatHappened": "No positive reply is reported in the updates through December 24. A Turkish claim of a coming Rezaei-Vance meeting was denied by an Iranian outlet on November 9.",
-     "verdict": "held"
+     "whatHappened": "Iran had not answered by December 14, when Rezaei told state television he had held back because Washington changed its position (TASS). No reply is reported by December 24. On November 9 an Iranian outlet denied a Turkish claim that he and Vance would meet.",
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-november-09-2026",
+      "https://www.kurdistan24.net/en/story/949830",
+      "https://tass.com/world/2235015"
+     ],
+     "verified": true
     },
     {
      "forecast": "Iran was unlikely to accept the reported Qatari plan that began with the nuclear program.",
@@ -2398,31 +2554,52 @@
      "date": "2026-11-09",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026",
      "whatHappened": "No deal had been reached by December 24. On December 17 Foreign Minister Araghchi repeated that Iran would not end the war unless Washington met its conditions.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+     ],
+     "verified": true
     },
     {
      "forecast": "Houthi advances were a growing threat to Aden, the government's capital.",
      "author": "William Doran, Katherine Wells, Kinser Rafert, Annika Ganzeveld",
      "date": "2026-11-16",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-16-2026-6afb96125161a",
-     "whatHappened": "The Houthis paused on the southwestern fronts and massed on Taiz instead. No ground attack on Aden is reported by December 24, though the Houthis struck the coast guard's headquarters in the city around December 12.",
-     "verdict": "open"
+     "whatHappened": "By December 21 the Houthis had largely paused on the southwestern fronts and turned on Taiz instead. No ground attack on Aden is reported by December 24, though drones hit the coast guard's headquarters in the city around December 12.",
+     "verdict": "open",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+     ],
+     "verified": true
     },
     {
-     "forecast": "Kataib Hezbollah would most likely coerce Iraq's prime minister into dropping his plan to send forces into Jurf al Sakhr.",
+     "forecast": "Kataib Hezbollah would most likely try to coerce Iraq's prime minister into dropping his plan to send forces into Jurf al Sakhr.",
      "author": "Katherine Wells, Adham Fattah, Kelly Campa, Ria Reddy",
      "date": "2026-11-19",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-19-2026",
-     "whatHappened": "Iraqi forces entered some areas the next day under a deal brokered by Iran's Guards, closer to the outcome rated less likely. The militia stayed, and three of its brigades were ordered dissolved on December 15.",
-     "verdict": "partly"
+     "whatHappened": "It tried. It stalled, threatened Baghdad's Green Zone and called out protesters. But federal forces entered parts of the area by November 20 under a deal brokered by Iran's Guards, and by December 23 most of the militia's fighters had been made to leave.",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-november-20-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+      "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar"
+     ],
+     "verified": true
     },
     {
      "forecast": "Iran would probably try to run the U.S. blockade \"in the coming days\".",
      "author": "CTP-ISW (no byline shown)",
      "date": "2026-11-20",
      "url": "https://www.criticalthreats.org/analysis/iran-update-november-20-2026",
-     "whatHappened": "No tanker convoy is reported in the updates through December 24. U.S. forces disabled one cargo ship on November 26, and on December 18 the Critical Threats Project said the debate had mostly stayed rhetoric.",
-     "verdict": "failed"
+     "whatHappened": "No tanker convoy came. One cargo ship left Bandar Abbas, ignored warnings and was disabled by U.S. forces on November 26. On December 18 the Critical Threats Project said the debate over breaking the blockade had mostly stayed rhetoric.",
+     "verdict": "failed",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
+      "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
+      "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
+     ],
+     "verified": true
     },
     {
      "forecast": "Hezbollah's protests would probably not force Lebanon to drop its criminal cases.",
@@ -2430,7 +2607,13 @@
      "date": "2026-12-03",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
      "whatHappened": "The prosecution was still going on December 21, after a rally of 150,000 to 200,000 people. Hezbollah suspended protests for December 24 and 25.",
-     "verdict": "held"
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
+      "https://www.reuters.com/world/middle-east/hezbollah-suspends-lebanon-protests-christmas-holiday-2026-12-24/"
+     ],
+     "verified": true
     }
    ],
    "monthly": [
@@ -2443,8 +2626,10 @@
       "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
       "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-26-2026",
       "https://www.criticalthreats.org/analysis/iran-update-special-report-july-28-2026",
-      "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-29-2026"
-     ]
+      "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-29-2026",
+      "https://www.criticalthreats.org/analysis/red-sea-houthi-somalia-fgs-puntland"
+     ],
+     "verified": true
     },
     {
      "month": "2026-08",
@@ -2458,7 +2643,8 @@
       "https://www.criticalthreats.org/analysis/iran-update-august-24-2026",
       "https://www.criticalthreats.org/analysis/iran-update-august-27-2026",
       "https://www.criticalthreats.org/analysis/iran-update-august-31-20266-6a9622f2e0757"
-     ]
+     ],
+     "verified": true
     },
     {
      "month": "2026-09",
@@ -2467,11 +2653,13 @@
      "urls": [
       "https://www.criticalthreats.org/analysis/iran-update-september-2-2026",
       "https://www.criticalthreats.org/analysis/iran-update-september-4-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
       "https://www.criticalthreats.org/analysis/iran-update-september-11-2026",
       "https://www.criticalthreats.org/analysis/iran-update-september-14-2026",
       "https://www.criticalthreats.org/analysis/iran-update-september-23-2026",
       "https://www.criticalthreats.org/analysis/iran-update-september-28-2026"
-     ]
+     ],
+     "verified": true
     },
     {
      "month": "2026-10",
@@ -2485,34 +2673,39 @@
       "https://www.criticalthreats.org/analysis/iran-update-october-21-2026",
       "https://www.criticalthreats.org/analysis/iran-update-october-26-2026",
       "https://www.criticalthreats.org/analysis/iran-update-october-29-2026"
-     ]
+     ],
+     "verified": true
     },
     {
      "month": "2026-11",
-     "whatChanged": "Iran's leaders called the November 3 U.S. midterm results proof that their strategy worked, and dropped the 2,000-kilometer missile limit on November 7. Yemeni government forces left the Red Sea coast on November 15 to protect Aden. Iranian officials and media argued over breaking the blockade by convoy or by force. A U.S. aircraft disabled a cargo ship that ignored warnings on November 26. The Houthis offered Saudi Arabia a separate peace on November 30.",
+     "whatChanged": "Iran's leaders called the November 3 U.S. midterm results proof that their strategy worked. On November 7 the Revolutionary Guards said the 2,000-kilometer missile limit had been lifted. Yemeni government forces left the Red Sea coast on November 15 to protect Aden. Iranian officials and media argued over breaking the blockade by convoy or by force. A U.S. aircraft disabled a cargo ship that ignored warnings on November 26. The Houthis offered Saudi Arabia a separate peace on November 30.",
      "judgment": "U.S. forces kept oil moving, but the blockade was pushing Tehran toward a gamble rather than a concession.",
      "urls": [
       "https://www.criticalthreats.org/analysis/iran-update-november-04-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-november-10-2026",
       "https://www.criticalthreats.org/analysis/iran-update-november-16-2026-6afb96125161a",
       "https://www.criticalthreats.org/analysis/iran-update-november-20-2026",
       "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
       "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be",
       "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
-     ]
+     ],
+     "verified": true
     },
     {
      "month": "2026-12",
-     "whatChanged": "Maritime sources counted 21 attacks off Oman's Musandam Peninsula between October 11 and December 4. Iran suspended classes in at least 25 provinces on December 10, and students protested. Iraq's prime minister ordered three Kataib Hezbollah brigades dissolved on December 15, and two ships were hit in Iraqi waters. A December 18 report warned that efforts to break the blockade could restart major fighting. The Houthis probably took the highest mountain over Taiz on December 24.",
-     "judgment": "The present balance is unlikely to last. Iran cannot bear the blockade for long, and no relief for Taiz is in sight.",
+     "whatChanged": "Maritime sources counted 21 attacks off Oman's Musandam Peninsula between October 11 and December 4. Iran suspended classes in at least 25 provinces on December 10, and students protested. Iraq's prime minister ordered three Kataib Hezbollah brigades dissolved on December 15, and two ships were hit in Iraqi waters. By December 23 most of the militia's fighters had been made to leave Jurf al Sakhr. A December 18 report warned that efforts to break the blockade could restart major fighting. The Houthis probably took the highest mountain over Taiz on December 24.",
+     "judgment": "Iran is unlikely to tolerate the present balance for long, and no relief for Taiz is in sight.",
      "urls": [
       "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
       "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
       "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
       "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b",
       "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+      "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
       "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
       "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
-     ]
+     ],
+     "verified": true
     }
    ]
   }
@@ -2521,11 +2714,12 @@
   {
    "question": "Is the stalemate over the strait stable?",
    "sideA": "No. CTP-ISW (December 18, no byline) says Iran is unlikely to accept the present state of affairs for long and may use force to lift the blockade.",
-   "sideB": "It can be lived with. James Jeffrey of the Washington Institute (September 3) called the mutual blockade the least bad position, one that favors Washington because Tehran weakens faster, provided Iran does not widen the war.",
+   "sideB": "It can be lived with. James Jeffrey of the Washington Institute (September 3) calls the mutual blockade the least bad option, one that works to Washington's advantage over time, if Tehran does not answer with another region-wide war.",
    "urls": [
     "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
     "https://www.washingtoninstitute.org/policy-analysis/case-stalemate-iran"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "Can pressure win the strait back, or should Washington settle?",
@@ -2536,27 +2730,31 @@
     "https://www.timesofisrael.com/nicholas-carl-us-and-iran-are-now-in-the-battle-of-hormuz/",
     "https://www.defensepriorities.org/qa/washingtons-foreign-policy-scramble-to-lower-fuel-prices/",
     "https://www.defensepriorities.org/opinion/iran-wont-surrender-to-trumps-new-maximum-pressure-strategy/"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "What should be done about Houthi control of the Bab al Mandeb?",
    "sideA": "CTP-ISW (September 11) says letting the Houthis consolidate control would be unacceptable for U.S. security and economic interests.",
-   "sideB": "Daniel DePetris of Defense Priorities (September 22) says the United States should stay out. Allison Minor of CSIS (December 1) says Riyadh should contain the Houthis and accept that they dominate much of Yemen.",
+   "sideB": "Daniel DePetris of Defense Priorities (September 22) says Trump is right to avoid a war with the Houthis. Allison Minor of CSIS (December 1) says Riyadh should contain the Houthis and accept that they dominate much of Yemen.",
    "urls": [
     "https://www.criticalthreats.org/analysis/iran-update-september-11-2026",
     "https://www.defensepriorities.org/opinion/trump-is-right-to-avoid-a-war-with-the-houthis/",
     "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy"
-   ]
+   ],
+   "verified": true
   },
   {
-   "question": "How long will Iran need to rebuild its missile force?",
-   "sideA": "Brian Carter and Nicholas Carl (May 4) say years, because factories, tools and fuel plants were hit across the whole supply chain.",
-   "sideB": "U.S. intelligence, as sources described it to CNN (May 21), says months, not years. CTP-ISW answered the same day that the estimate cannot be judged without knowing which plants are meant. On November 24 it called production status unclear.",
+   "question": "How long will Iran need to rebuild its missile industry?",
+   "sideA": "Brian Carter and Nicholas Carl (May 4) say years, because nearly every link in the supply chain was hit, though they say no one can forecast how long.",
+   "sideB": "Sources familiar with U.S. intelligence told CNN (May 21) that Iran could restore its whole defense industrial base in months, not years. CTP-ISW answered the same day that such timelines cannot be judged without more detail, and on November 24 called the status of missile production unclear.",
    "urls": [
     "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-ii-iranian-missile-forces",
     "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-may-21-2026",
-    "https://www.criticalthreats.org/analysis/iran-update-november-24-2026"
-   ]
+    "https://www.criticalthreats.org/analysis/iran-update-november-24-2026",
+    "https://www.yahoo.com/news/articles/iran-rebuilding-military-industrial-faster-070936171.html"
+   ],
+   "verified": true
   },
   {
    "question": "Was Iran losing its grip on the strait? CTP-ISW against itself",
@@ -2567,26 +2765,30 @@
     "https://www.criticalthreats.org/analysis/iran-update-september-4-2026",
     "https://www.criticalthreats.org/analysis/iran-update-october-14-2026",
     "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "Does pressure break the regime or harden it? CTP-ISW against itself",
-   "sideA": "January 30 and August 21: the system cannot last in its present form, and economic pressure could threaten its stability.",
-   "sideB": "September 1: the war brought a harder circle to power that accepts the pain. Becca Wasser of CNAS (November 13) also says the war hardened Iran's leadership.",
+   "sideA": "January 30: the system cannot last in its present form. August 21: economic pressure could threaten its stability before its leaders decide to concede.",
+   "sideB": "The same August 21 update says Ahmad Vahidi's faction may tolerate heavy economic costs and unrest. September 1: the war put a harder circle in power. Becca Wasser and Dina Esfandiary of Bloomberg Economics (New York Times, November 13) also write that the war \"entrenched the Islamic republic's leadership\".",
    "urls": [
     "https://www.criticalthreats.org/analysis/the-days-of-the-iranian-regime-are-numbered-special-report",
     "https://www.criticalthreats.org/analysis/iran-update-august-21-2026",
     "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran",
-    "https://www.cnas.org/publications/commentary/the-upside-of-an-american-pullback-in-the-middle-east"
-   ]
+    "https://www.nytimes.com/2026/11/13/opinion/america-iran-war-middle-east.html",
+    "https://www.almendron.com/tribuna/the-upside-of-an-american-pullback-in-the-middle-east/"
+   ],
+   "verified": true
   }
  ],
  "gaps": [
   "Readiness (Q8) is hardly addressed: one line on U.S. munitions stocks (December 8), one report on bases in Britain (November 13), and passages by ISW's Russia team on Patriot supply to Ukraine.",
-  "The nuclear program is thinly covered. It figures in the key takeaways of 3 of the 126 daily updates whose takeaways were saved from July 21 to December 24 (August 27, September 30 and November 9).",
+  "The nuclear program is thinly covered. It figures in the key takeaways of 3 of the 126 daily updates whose takeaways were saved from July 21 to December 24 (August 27, September 30 and November 9). Fourteen more updates, read separately, add one passing mention (August 2).",
   "ISW's own website refused the automated reader. Its October 22 special report on how Hezbollah avoids disarmament is known only from references in the daily updates, and is not recorded as a publication. The October 28 report on Iraqi militias was read in a republished copy.",
   "No byline is shown on the December 18 blockade report, on the copy of the October 28 report, or on the updates of August 31, November 10, November 20 and December 8, so those judgments cannot be tied to a person.",
   "Counts of ships and barrels in these updates are second-hand, mostly from U.S. Central Command, U.S. officials speaking to Axios, Bloomberg and Reuters. CTP-ISW publishes no count of its own for crossings or oil flow.",
-  "No autumn essay or interview on Iran by Frederick or Kimberly Kagan was found. Search summaries confuse them with Robert Kagan of Brookings, who is not part of either institution."
+  "No autumn essay or interview on Iran by Frederick or Kimberly Kagan was found. Search summaries confuse them with Robert Kagan of Brookings, who is not part of either institution.",
+  "These checks show what CTP-ISW wrote, not that every event happened as it says. Outside sources used to test the forecasts are listed under outcomeUrls. Those from the Washington Post, Reuters, NPR, Al Arabiya and Al Jazeera (March 28) were seen as search extracts or footnotes, not opened in full. The New York Times essay was read in a republished copy."
  ]
 }

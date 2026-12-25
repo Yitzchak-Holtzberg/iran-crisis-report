@@ -11,7 +11,7 @@
     "https://www.iea.org/reports/world-energy-outlook-2026",
     "https://www.iea.org/data-and-statistics/data-tools/2026-energy-crisis-policy-response-tracker"
    ],
-   "houseView": "The IEA has moved from alarm to a wary accounting of recovery. In March it called the closure of Hormuz the largest supply disruption in oil history and led a record 400-million-barrel release of emergency stocks. In June it assumed a US-Iran deal would reopen the strait. When the truce failed in July it said again that only full, unconditional reopening would fix the market. Since September its own data show another route: ship-to-ship transfers off Oman lifted Hormuz flows to 10.9 million barrels a day in September and 11.8 in November, with no settlement. In November it saw stocks rising and a surplus; by December attacks on tankers had cut the 2027 surplus from 3.8 to 2.5 million barrels a day. On gas it stays gloomier. Why the totals differ: the IEA averages a whole month and counts all oil from the Gulf producers except Oman, against about 24.5 million barrels a day before the war, so it reads 17.8 (down 28%). Kpler counts crude, often without Iranian cargoes, over days or weeks, against about 17, so it reads 68% through Hormuz, or nearly 100% once bypass routes are added. Goldman estimates total Gulf exports including dark ships, against the 2025 daily average, so it reads 88% for November. All three can be right.",
+   "houseView": "The IEA has moved from alarm to a wary accounting of recovery. In March it called the closure of Hormuz the largest supply disruption in oil history and led a record 400-million-barrel release of emergency stocks. In June it assumed a US-Iran deal would reopen the strait. When the truce failed in July it said again that only full, unconditional reopening would fix the market. Since September its own data show another route: ship-to-ship transfers off Oman lifted Hormuz flows to 10.9 million barrels a day in September and 11.8 in November, with no settlement. In November it saw stocks rising and a surplus; by December attacks on tankers had cut the 2027 surplus from 3.8 to 2.5 million barrels a day. On gas it stays gloomier. Its totals are calendar-month averages of crude, gas liquids and fuels from every Gulf producer except Oman, Iran included. Against about 24.5 million barrels a day before the war, November's 17.8 by all routes was down 28%. Against about 20 through Hormuz, 11.8 was a little over half. Other trackers count different oil over different weeks; the Kpler entry sets out why.",
    "publications": [
     {
      "title": "Oil Market Report, March 2026",
@@ -19,16 +19,24 @@
       "International Energy Agency"
      ],
      "date": "2026-03-12",
-     "url": "https://www.iea.org/reports/oil-market-report-march-2026",
+     "url": "https://www.iea.org/files/a25ddf53-cd6c-4910-ac90-16bfd28399e7/-12MAR2026_OilMarketReport.pdf",
      "type": "report",
      "thesis": "Two weeks in, the IEA called the closure of Hormuz the largest supply disruption in the history of the oil market.",
      "keyEvidence": [
       "Hormuz flow of about 20 mb/d of oil fell to a trickle.",
-      "Gulf producers had already cut at least 10 mb/d."
+      "Gulf producers had already cut at least 10 mb/d.",
+      "Growth in 2026 world demand cut by 210,000 b/d to 640,000 b/d; it would turn negative in the next report.",
+      "World oil stocks stood at 8.21 billion barrels in January, the highest since February 2021: the cushion the war then drew on."
      ],
-     "data": [],
+     "data": [
+      {
+       "label": "Forecast change in world oil demand for 2026, million barrels a day (IEA)",
+       "value": "+0.64",
+       "trueFor": "forecast made 2026-03-12"
+      }
+     ],
      "assumptions": "None stated in the extract.",
-     "caveats": "Search extract only; the IEA site refuses automated readers.",
+     "caveats": "Read in full in the IEA's own free PDF. The report's web page refuses automated readers.",
      "policyPreference": "Coordinated release of emergency stocks.",
      "class": "assessment",
      "pages": [
@@ -36,8 +44,8 @@
       "timeline",
       "background"
      ],
-     "opened": false,
-     "quote": "the largest supply disruption in the history"
+     "opened": true,
+     "quote": "The war in the Middle East is creating the largest supply disruption in the history of the global oil market."
     },
     {
      "title": "IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict",
@@ -91,13 +99,14 @@
       "International Energy Agency"
      ],
      "date": "2026-04-14",
-     "url": "https://www.iea.org/reports/oil-market-report-april-2026",
+     "url": "https://www.iea.org/files/515f3128-df1a-4d6c-beb4-fd91d2434bef/-14APR2026_OilMarketReport_Free_version1.pdf",
      "type": "report",
      "thesis": "March was the worst month: world supply fell by 10.1 mb/d and Hormuz crude collapsed.",
      "keyEvidence": [
       "World supply fell to 97 mb/d in March.",
       "Hormuz crude and condensate fell 14.2 mb/d in the month to 1.9 mb/d.",
-      "Early-April loadings inside the strait were about 3.8 mb/d against more than 20 in February."
+      "Early-April loadings inside the strait were about 3.8 mb/d against more than 20 in February.",
+      "Hormuz carried 2.3 mb/d of all oil in March, 10% of normal, and Iran supplied over 70% of it. The IEA's Hormuz total therefore includes Iranian oil."
      ],
      "data": [
       {
@@ -109,18 +118,23 @@
        "label": "Hormuz crude and condensate only, million barrels a day",
        "value": "1.9",
        "trueFor": "2026-03"
+      },
+      {
+       "label": "Iran's share of the oil crossing Hormuz",
+       "value": "more than 70%",
+       "trueFor": "2026-03"
       }
      ],
      "assumptions": "None stated in the extract.",
-     "caveats": "Search extract only.",
+     "caveats": "Read in full in the IEA's own free PDF. The report's web page refuses automated readers.",
      "policyPreference": "None stated in the extract.",
      "class": "assessment",
      "pages": [
       "hormuz",
       "background"
      ],
-     "opened": false,
-     "quote": "the largest disruption in history"
+     "opened": true,
+     "quote": "Global oil supply plummeted by 10.1 mb/d to 97 mb/d in March"
     },
     {
      "title": "Oil Market Report, May 2026",
@@ -128,13 +142,14 @@
       "International Energy Agency"
      ],
      "date": "2026-05-13",
-     "url": "https://www.iea.org/reports/oil-market-report-may-2026",
+     "url": "https://www.iea.org/files/db7a9af0-7a97-49a5-af56-6732b08d6225/-13MAY2026__OilMarketReport.pdf",
      "type": "report",
      "thesis": "Pipelines were already carrying three barrels for every one that crossed the strait: of 10.5 mb/d of Gulf exports in April, 7.8 went around Hormuz.",
      "keyEvidence": [
       "World supply 95.1 mb/d in April, 12.8 mb/d of losses since February.",
       "Stocks fell 129 million barrels in March and 117 million in April (first estimate).",
-      "2026 demand forecast cut to a fall of 0.42 mb/d."
+      "2026 demand forecast cut to a fall of 0.42 mb/d.",
+      "April's 10.5 mb/d was 8.4 of crude and condensate, 1.6 of refined products and 0.46 of LPG, which shows what the IEA counts as oil."
      ],
      "data": [
       {
@@ -151,17 +166,22 @@
        "label": "Bypass flows, million barrels a day, monthly average (IEA: Saudi Red Sea ports, Fujairah, Iraq via Turkey and Syria, Iran's Jask)",
        "value": "7.8",
        "trueFor": "2026-04"
+      },
+      {
+       "label": "Forecast change in world oil demand for 2026, million barrels a day (IEA)",
+       "value": "-0.42",
+       "trueFor": "forecast made 2026-05-13"
       }
      ],
      "assumptions": "None stated in the extract.",
-     "caveats": "Search extract only.",
+     "caveats": "Read in full in the IEA's own free PDF. The report's web page refuses automated readers.",
      "policyPreference": "None stated in the extract.",
      "class": "assessment",
      "pages": [
       "hormuz"
      ],
-     "opened": false,
-     "quote": ""
+     "opened": true,
+     "quote": "World oil demand is forecast to contract by 420 kb/d y-o-y in 2026"
     },
     {
      "title": "Oil Market Report, June 2026",
@@ -169,13 +189,14 @@
       "International Energy Agency"
      ],
      "date": "2026-06-17",
-     "url": "https://www.iea.org/reports/oil-market-report-june-2026",
+     "url": "https://www.iea.org/files/51c76f0c-a266-4918-9e67-b0705fef95d6/-17JUN2026__OilMarketReport.pdf",
      "type": "report",
      "thesis": "The low point: Gulf exports fell to 9.6 mb/d in May and world stocks fell by a record 143 million barrels. Written as a US-Iran deal was being signed, it assumed the strait would reopen.",
      "keyEvidence": [
       "Exports were 14.8 mb/d below February and had recovered to about 12 mb/d by early June.",
       "World supply 94.5 mb/d in May.",
-      "2026 demand seen falling 1.1 mb/d."
+      "2026 demand seen falling 1.1 mb/d.",
+      "Its own warning: a full recovery would not be immediate, because mines had to be cleared and supply chains rebuilt."
      ],
      "data": [
       {
@@ -197,18 +218,23 @@
        "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted): revised from -117",
        "value": "-74",
        "trueFor": "2026-04"
+      },
+      {
+       "label": "Forecast change in world oil demand for 2026, million barrels a day (IEA)",
+       "value": "-1.1",
+       "trueFor": "forecast made 2026-06-17"
       }
      ],
      "assumptions": "An interim US-Iran deal reopens Hormuz.",
-     "caveats": "Search extract only. The IEA postponed its medium-term report, Oil 2026, because of the uncertainty.",
+     "caveats": "Read in full in the IEA's own free PDF. The report's web page refuses automated readers.",
      "policyPreference": "None stated in the extract.",
      "class": "forecast",
      "pages": [
       "hormuz",
       "timeline"
      ],
-     "opened": false,
-     "quote": ""
+     "opened": true,
+     "quote": "Global oil demand is forecast to decline by 1.1 mb/d y-o-y in 2026."
     },
     {
      "title": "How global oil supplies have readjusted to help fill the huge gap left by the Strait of Hormuz shock",
@@ -253,12 +279,13 @@
       "International Energy Agency"
      ],
      "date": "2026-07-10",
-     "url": "https://www.iea.org/reports/oil-market-report-july-2026",
+     "url": "https://www.iea.org/files/b63ffd2e-418a-44be-8bfd-936c2e0cc48c/-10JULY2026_OilMarketReport.pdf",
      "type": "report",
      "thesis": "The summer truce showed how fast barrels can return: Gulf exports jumped by 6.5 mb/d in June, three-quarters of it through Hormuz.",
      "keyEvidence": [
       "June exports 16.1 mb/d against about 24 before the war.",
-      "Hormuz 8.2 mb/d (up 5.5) and bypass 7.9 mb/d (up 1.0)."
+      "Hormuz 8.2 mb/d (up 5.5) and bypass 7.9 mb/d (up 1.0).",
+      "The total covers Gulf countries excluding Oman. Bypass means Saudi Red Sea ports, Habshan-Fujairah, Iraq through Turkey and Syria, and Iran's Jask terminal."
      ],
      "data": [
       {
@@ -280,18 +307,23 @@
        "label": "Gulf exports before the war, million barrels a day",
        "value": "24 (pre-war average); 24.5 (February)",
        "trueFor": "2026-02"
+      },
+      {
+       "label": "World oil supply, million barrels a day",
+       "value": "98.8",
+       "trueFor": "2026-06"
       }
      ],
      "assumptions": "None stated in the extract.",
-     "caveats": "Search extract only.",
+     "caveats": "Read in full in the IEA's own free PDF. The report's web page refuses automated readers.",
      "policyPreference": "None stated in the extract.",
      "class": "assessment",
      "pages": [
       "hormuz",
       "timeline"
      ],
-     "opened": false,
-     "quote": ""
+     "opened": true,
+     "quote": "Global oil supply rebounded by a sharp 4.1 mb/d to 98.8 mb/d in June"
     },
     {
      "title": "Oil Market Report, August 2026",
@@ -792,6 +824,11 @@
      "data": [
       {
        "label": "Gulf oil exports, all routes, million barrels a day, monthly average (crude, condensate, NGL/LPG and products loaded by Saudi Arabia, Iraq, UAE, Iran, Kuwait, Qatar and Bahrain; IEA definition, Oman excluded)",
+       "value": "not published in this series",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Gulf oil exports, all routes, million barrels a day, monthly average (crude, condensate, NGL/LPG and products loaded by Saudi Arabia, Iraq, UAE, Iran, Kuwait, Qatar and Bahrain; IEA definition, Oman excluded)",
        "value": "24.5",
        "trueFor": "2026-02"
       },
@@ -841,13 +878,23 @@
        "trueFor": "2026-11"
       },
       {
+       "label": "Gulf oil exports, all routes, million barrels a day, monthly average (crude, condensate, NGL/LPG and products loaded by Saudi Arabia, Iraq, UAE, Iran, Kuwait, Qatar and Bahrain; IEA definition, Oman excluded)",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Oil through or loaded inside Hormuz, million barrels a day, monthly average (IEA, all oil)",
+       "value": "not published in this series",
+       "trueFor": "2026-01"
+      },
+      {
        "label": "Oil through or loaded inside Hormuz, million barrels a day, monthly average (IEA, all oil)",
        "value": "about 20 (20.7 implied)",
        "trueFor": "2026-02"
       },
       {
        "label": "Oil through or loaded inside Hormuz, million barrels a day, monthly average (IEA, all oil)",
-       "value": "2.3 (derived)",
+       "value": "2.3 (Iran supplied over 70% of it)",
        "trueFor": "2026-03"
       },
       {
@@ -889,6 +936,16 @@
        "label": "Oil through or loaded inside Hormuz, million barrels a day, monthly average (IEA, all oil)",
        "value": "11.8",
        "trueFor": "2026-11"
+      },
+      {
+       "label": "Oil through or loaded inside Hormuz, million barrels a day, monthly average (IEA, all oil)",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Bypass flows, million barrels a day, monthly average (IEA: Saudi Red Sea ports, Fujairah, Iraq via Turkey and Syria, Iran's Jask)",
+       "value": "not published in this series",
+       "trueFor": "2026-01"
       },
       {
        "label": "Bypass flows, million barrels a day, monthly average (IEA: Saudi Red Sea ports, Fujairah, Iraq via Turkey and Syria, Iran's Jask)",
@@ -941,6 +998,21 @@
        "trueFor": "2026-11"
       },
       {
+       "label": "Bypass flows, million barrels a day, monthly average (IEA: Saudi Red Sea ports, Fujairah, Iraq via Turkey and Syria, Iran's Jask)",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted)",
+       "value": "not published in this series",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted)",
+       "value": "not found",
+       "trueFor": "2026-02"
+      },
+      {
        "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted)",
        "value": "-129",
        "trueFor": "2026-03"
@@ -984,6 +1056,11 @@
        "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted)",
        "value": "-38",
        "trueFor": "2026-11"
+      },
+      {
+       "label": "Change in world observed oil stocks during the month, million barrels (IEA, first or latest estimate as noted)",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
       }
      ],
      "assumptions": "Definitions held constant across reports.",
@@ -2298,9 +2375,11 @@
    "hubsChecked": [
     "https://publications.opec.org/momr",
     "https://www.opec.org/monthly-oil-market-report.html",
-    "https://www.ief.org/news/comparative-analysis-of-monthly-reports-on-the-oil-market-81"
+    "https://www.ief.org/news/comparative-analysis-of-monthly-reports-on-the-oil-market-81",
+    "https://www.aa.com.tr/en/energy/oil",
+    "https://www.zawya.com/en/business"
    ],
-   "houseView": "",
+   "houseView": "OPEC has spent the war insisting that the trouble is supply, not demand. In June its secretary general, Haitham Al Ghais, said he saw no sign of falling demand and attacked the IEA for predicting a glut. The group's own figures have since drifted the other way. It cut its forecast of 2026 demand growth seven times between May and December, from 1.38 to 0.12 million barrels a day. It is still the only one of the big three forecasters to show any growth: the IEA has a fall of 2.7 million and the U.S. EIA a fall of 2.3 million. Its production tables show the physical war more plainly. Members pumped 28.6 million barrels a day in February, 18.8 in May and 27.7 in November. By November Iraq and the United Arab Emirates were above their pre-war rate and Saudi Arabia was about 6% below its own. Kuwait was still a fifth short. Iran, under blockade, was at 1.87 million, its lowest of the year. The UAE left the group on 1 May, but the published total still only adds up with the UAE inside it, so before-and-after comparisons hold. The wider OPEC+ alliance has rolled its quotas over unchanged, which matters less than it sounds: in September its quota-bound members were 4.21 million barrels a day below target. OPEC has taken no public position on who controls Hormuz or on how the war should end.",
    "publications": [
     {
      "title": "Monthly Oil Market Report, December 2026",
@@ -2310,11 +2389,12 @@
      "date": "2026-12-14",
      "url": "https://www.opec.org/assets/assetdb/momr-december-2026.pdf",
      "type": "report",
-     "thesis": "OPEC still says the world used slightly more oil in 2026 than in 2025, war or no war. It is the only one of the three big forecasters to say so, and it has now cut the figure seven times.",
+     "thesis": "OPEC still says the world used slightly more oil in 2026 than in 2025, war or no war. It is the only one of the three big official forecasters to say so, and it has now cut the figure seven times.",
      "keyEvidence": [
       "2026 demand growth of just over 0.1 mb/d, to 105.64 mb/d; 2027 growth of 2.55 mb/d.",
       "OPEC output 27.7 mb/d in November (secondary sources): Saudi Arabia 9.50, Iraq 4.64, UAE 4.03, Kuwait 2.06, Iran 1.87.",
-      "Rich-country commercial stocks fell 38.7 million barrels in October to 2,740 million, 47 million below the five-year average."
+      "Rich-country commercial stocks fell 38.7 million barrels in October to 2,740 million, 47 million below the five-year average.",
+      "The cuts came in the reports of May, June, July, August, September, October and December; November was left alone."
      ],
      "data": [
       {
@@ -2323,29 +2403,109 @@
        "trueFor": "forecast made 2026-12-14"
       },
       {
-       "label": "Saudi crude production, thousand barrels a day (OPEC secondary sources)",
-       "value": "9,194 (October), 9,502 (November)",
-       "trueFor": "2026-10 to 2026-11"
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "not checked",
+       "trueFor": "2026-01"
       },
       {
-       "label": "Iraq crude production, thousand barrels a day (OPEC secondary sources)",
-       "value": "4,548 (October), 4,638 (November)",
-       "trueFor": "2026-10 to 2026-11"
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.38",
+       "trueFor": "2026-02"
       },
       {
-       "label": "UAE crude production, thousand barrels a day (OPEC secondary sources; the UAE left OPEC on 1 May)",
-       "value": "4,008 (October), 4,029 (November)",
-       "trueFor": "2026-10 to 2026-11"
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.38",
+       "trueFor": "2026-03"
       },
       {
-       "label": "Kuwait crude production, thousand barrels a day (OPEC secondary sources)",
-       "value": "2,000 (October), 2,061 (November)",
-       "trueFor": "2026-10 to 2026-11"
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.38",
+       "trueFor": "2026-04"
       },
       {
-       "label": "Iran crude production, thousand barrels a day (OPEC secondary sources)",
-       "value": "1,907 (October), 1,869 (November)",
-       "trueFor": "2026-10 to 2026-11"
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.17",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.0",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.78",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.58",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.38",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.18",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.18",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "OPEC forecast of 2026 world demand growth, by month of the report, million barrels a day",
+       "value": "+0.12",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.34",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.54",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.7",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+1.94",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+2.2",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+2.4",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+2.5",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+2.55",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "OPEC forecast of 2027 world demand growth, by month of the report, million barrels a day",
+       "value": "+2.55",
+       "trueFor": "2026-12"
       }
      ],
      "assumptions": "World growth of 3.1% in 2026 and 3.2% in 2027.",
@@ -2357,6 +2517,457 @@
       "background"
      ],
      "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "OPEC crude output month by month, January to November 2026 (Anadolu Agency reports of each Monthly Oil Market Report, tabulated by this desk)",
+     "authors": [
+      "Anadolu Agency (Ebru Sengul Cevrioglu, Firdevs Yuksel, Humeyra Ayaz, Handan Kazanci, Duygu Alhan)"
+     ],
+     "date": "2026-11-11",
+     "url": "https://www.aa.com.tr/en/energy/oil/opec-crude-production-rises-by-nearly-2-million-bpd-in-october/60890",
+     "type": "data",
+     "thesis": "The one series that shows who was hurt and who recovered. Iraq and Kuwait nearly stopped in April, Saudi Arabia lost a third, and Iran, which kept pumping through the spring, is the only one still falling.",
+     "keyEvidence": [
+      "Lowest month for the group: May, 18.83 mb/d, a third below February.",
+      "Kuwait fell to 0.6 mb/d in April, from about 2.6. Iraq fell from about 4.2 to 1.4.",
+      "Iran held above 2.8 mb/d until April and has fallen in most months since the naval blockade: 1.87 in November.",
+      "Reports used: February data https://www.aa.com.tr/en/energy/oil/opec-crude-production-up-164-000-barrels-per-day-in-february/55410 ; April https://www.aa.com.tr/en/energy/oil/opec-crude-production-drops-17-million-bpd-in-april/56998 ; May https://www.aa.com.tr/en/energy/oil/opec-crude-production-drops-177-000-bpd-in-may/57613 ; June https://www.aa.com.tr/en/energy/oil/opec-crude-production-jumps-305m-bpd-in-june/58308",
+      "Also: July https://www.aa.com.tr/en/energy/oil/opec-crude-production-jumps-17m-bpd-in-july/58980 ; August https://www.aa.com.tr/en/energy/oil/opec-crude-production-jumps-346-000-bpd-in-august/59527 ; September https://www.aa.com.tr/en/energy/oil/opec-crude-production-jumps-920-000-bpd-in-september/60222 ; March https://www.aa.com.tr/en/economy/opec-crude-production-drops-79-million-bpd-in-march-amid-middle-east-disruptions/3904091"
+     ],
+     "data": [
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "28.47 (derived)",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "28.63",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "20.79",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "18.98",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "18.83",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "22.0",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "23.6",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "24.08",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "25.1",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "27.16",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "27.66",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC total (still including the UAE)",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "42.28 (derived)",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "42.72",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "35.06",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "33.19",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "not found",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "36.28",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "37.66",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "38.06",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "39.07",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "41.23",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "41.45",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): OPEC+ total",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "10.09",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "about 10.1 (derived)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "7.8",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "6.77",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "6.91",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "6.85",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "7.35",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "7.28",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "8.0",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "9.19",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "9.50",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Saudi Arabia",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "4.16",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "about 4.19 (derived)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "1.63",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "1.39",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "1.48",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "1.97",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "2.62",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "3.38",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "3.9",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "4.49",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "4.64",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iraq",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "not found",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "about 3.42 (derived)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "1.89",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "2.02",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "2.11",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "3.81",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "3.78",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "3.84",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "3.9",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "4.01",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "4.03",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): United Arab Emirates",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "not found",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "about 2.57 (derived)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "1.2",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "0.60",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "about 0.57 (derived)",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "1.45",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "1.85",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "1.89",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "1.8",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "2.0",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "2.06",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Kuwait",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "3.13",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "about 3.24 (derived)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "3.06",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "2.85",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "2.33",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "2.44",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "about 2.47 (derived)",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "2.09",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "2.0",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "1.91",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "1.87",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude production, million barrels a day, monthly average (OPEC secondary sources): Iran",
+       "value": "not yet published (due January 2027)",
+       "trueFor": "2026-12"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Secondary-source estimates, not what governments report: Saudi Arabia told OPEC it pumped 10.56 mb/d in October against the 9.19 shown here. Values marked derived are this desk's arithmetic from the month-on-month changes. The November column comes from an industry summary of the December report (https://edgeconsultancykw.com/opec-momr-december-2026/). Later reports revise earlier months.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "iran-military",
+      "background",
+      "sources"
+     ],
+     "opened": true,
      "quote": ""
     },
     {
@@ -2498,6 +3109,94 @@
      ],
      "opened": true,
      "quote": "Expectations for global oil demand in 2026 shift considerably over the year"
+    },
+    {
+     "title": "OPEC+ oil output in October nears pre-Iran war rate, led by Saudi Arabia (Reuters)",
+     "authors": [
+      "Alex Lawler",
+      "Olesya Astakhova"
+     ],
+     "date": "2026-11-11",
+     "url": "https://www.zawya.com/en/business/opec-oil-output-in-october-nears-pre-iran-war-rate-led-by-saudi-arabia-2225873",
+     "type": "commentary",
+     "thesis": "By October the wider alliance was pumping almost as much as before the war, because Saudi Arabia found ways to ship oil again.",
+     "keyEvidence": [
+      "OPEC+ produced 41.23 mb/d in October, 97% of February's 42.72.",
+      "Saudi Arabia reported 10.563 mb/d for October, up from 8.372 in September and close to 10.882 in February."
+     ],
+     "data": [
+      {
+       "label": "OPEC+ crude output as a share of February",
+       "value": "97%",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Saudi crude output as reported by Saudi Arabia, million barrels a day",
+       "value": "10.882",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Saudi crude output as reported by Saudi Arabia, million barrels a day",
+       "value": "8.372",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Saudi crude output as reported by Saudi Arabia, million barrels a day",
+       "value": "10.563",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Saudi crude output as reported by Saudi Arabia, million barrels a day",
+       "value": "9.300",
+       "trueFor": "2026-11"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The page shows no date; the report it covers came out on Wednesday 11 November. The November figure is from the December report's summary, not this article. Production is not export: oil can go into storage.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "Gulf oil producers are recovering exports by using workarounds such as ship-to-ship transfers"
+    },
+    {
+     "title": "Opec+ to keep output targets steady in Dec (Argus Crude, issue 26-216)",
+     "authors": [
+      "Argus Media"
+     ],
+     "date": "2026-11-02",
+     "url": "https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Crude%20(2026-11-02).pdf",
+     "type": "commentary",
+     "thesis": "The alliance rolled its quotas over again, with several members unable to pump up to them.",
+     "keyEvidence": [
+      "Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman kept November quotas for December.",
+      "Members with targets raised output by 2.47 mb/d in September and were still 4.21 mb/d below target and 3.16 below February."
+     ],
+     "data": [
+      {
+       "label": "OPEC+ members with quotas: output below target, million barrels a day (Argus)",
+       "value": "4.21",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "OPEC+ members with quotas: output below February, million barrels a day (Argus)",
+       "value": "3.16",
+       "trueFor": "2026-09"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Argus estimates of output, which differ from OPEC's secondary-source average.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": ""
     }
    ],
    "positions": [],
@@ -2519,10 +3218,53 @@
     "https://www.kpler.com/hormuz",
     "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
    ],
-   "houseView": "",
+   "houseView": "In early March Kpler expected the strait to reopen within days. By 1 October it had dropped the idea that recovery needs a deal: shuttle tankers and transfers off Oman had rebuilt exports. Its base case is now stalemate through 2027. It says the blockade has stopped Iran's crude exports, and warns that falling prices make Iranian escalation more likely. Why the totals differ. The IEA averages a calendar month and counts crude, gas liquids and fuels from every Gulf producer but Oman, Iran included. Kpler usually quotes seven days of confirmed cargoes, and the newest week typically settles 1.5 to 2 times higher. It leaves out Iranian oil and gas liquids, and adds oil found off Oman that it cannot yet trace. Vortexa counts crude and fuels it has seen cross; first figures are preliminary, and its treatment of Iran varies. Goldman estimates everything leaving the Gulf by any route, dark ships included, so its 20.4 million barrels a day for November is not a Hormuz number. For the same month the counts nearly agree: the IEA and Kpler both had 11.8 for November, and Kpler and Vortexa both had about 8.5 of crude for October. The yardsticks differ more. Normal is 17.1 to Kpler and about 20 to the IEA, so the same 11.8 is 69% or just under 60%. Iran now ships almost nothing, so leaving it out barely changes today's count, but it shrinks normal: Kpler's September crude total was 100% of pre-war without Iran and 91% with it.",
    "publications": [
     {
-     "title": "Hormuz normalisation no longer needs to wait for a deal",
+     "title": "Hormuz ship attacks reach weekly record (BBC Verify, with Kpler data and Homayoun Falakshahi)",
+     "authors": [
+      "BBC Verify"
+     ],
+     "date": "2026-12-21",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "type": "commentary",
+     "thesis": "Attacks hit a weekly record and the oil still moved. Kpler's head of crude analysis expects neither war nor peace to win in 2027.",
+     "keyEvidence": [
+      "About 11.7 mb/d crossed Hormuz over the latest month, about 68% of a pre-war 17 mb/d; Iranian cargoes excluded.",
+      "13 vessels were attacked in the week of 14-20 December, a record.",
+      "About 33 vessels a day were crossing with U.S. help."
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz excluding Iranian cargo, million barrels a day (Kpler)",
+       "value": "11.7 (68% of about 17)",
+       "trueFor": "month to 2026-12-20"
+      },
+      {
+       "label": "Vessels attacked in the week",
+       "value": "13",
+       "trueFor": "2026-12-14 to 2026-12-20"
+      },
+      {
+       "label": "Vessels a day crossing with U.S. facilitation",
+       "value": "about 33",
+       "trueFor": "December 2026"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "BBC Verify calls this crude. The 68% only works against Kpler's yardstick for all oil (17.1 mb/d, crude and fuels), so this desk reads it as crude and refined products together.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "hormuz",
+      "forces"
+     ],
+     "opened": true,
+     "quote": "We think the stalemate, no war no peace, will stay for all of 2027."
+    },
+    {
+     "title": "Hormuz: Normalisation no longer needs to wait for a deal",
      "authors": [
       "Matt Wright"
      ],
@@ -2619,49 +3361,6 @@
      "quote": ""
     },
     {
-     "title": "Hormuz ship attacks reach weekly record (BBC Verify, with Kpler data and Homayoun Falakshahi)",
-     "authors": [
-      "BBC Verify"
-     ],
-     "date": "2026-12-21",
-     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
-     "type": "commentary",
-     "thesis": "Attacks hit a weekly record and the oil still moved. Kpler's head of crude analysis expects neither war nor peace to win in 2027.",
-     "keyEvidence": [
-      "About 11.7 mb/d of crude crossed Hormuz over the latest month, about 68% of a pre-war 17 mb/d; Iranian cargoes excluded.",
-      "13 vessels were attacked in the week of 14-20 December, a record.",
-      "About 33 vessels a day were crossing with U.S. help."
-     ],
-     "data": [
-      {
-       "label": "Crude through Hormuz excluding Iranian cargo, million barrels a day (Kpler)",
-       "value": "11.7 (68% of about 17)",
-       "trueFor": "month to 2026-12-20"
-      },
-      {
-       "label": "Vessels attacked in the week",
-       "value": "13",
-       "trueFor": "2026-12-14 to 2026-12-20"
-      },
-      {
-       "label": "Vessels a day crossing with U.S. facilitation",
-       "value": "about 33",
-       "trueFor": "December 2026"
-      }
-     ],
-     "assumptions": "",
-     "caveats": "Counts crude, not products or gas.",
-     "policyPreference": "None.",
-     "class": "assessment",
-     "pages": [
-      "now",
-      "hormuz",
-      "forces"
-     ],
-     "opened": true,
-     "quote": "We think the stalemate, no war no peace, will stay for all of 2027."
-    },
-    {
      "title": "Oil prices edge lower as rising US supply offsets Hormuz disruption (The National, with Kpler data)",
      "authors": [
       "The National"
@@ -2669,7 +3368,7 @@
      "date": "2026-12-04",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
      "type": "data",
-     "thesis": "In a weak week at the start of December, Hormuz crude ran at only 52% of normal by Kpler's count, which shows how much a seven-day window swings.",
+     "thesis": "In a weak week at the start of December, Hormuz oil ran at only 52% of normal by Kpler's count, which shows how much a seven-day window swings.",
      "keyEvidence": [
       "About 9 mb/d in the seven days to 2 December, 52% of 17.1."
      ],
@@ -2708,6 +3407,16 @@
        "label": "Commercial vessel crossings of Hormuz per day, all types and directions, monthly average (Kpler)",
        "value": "about 100",
        "trueFor": "pre-war"
+      },
+      {
+       "label": "Commercial vessel crossings of Hormuz per day, all types and directions, monthly average (Kpler)",
+       "value": "not published in this series (about 100 pre-war)",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Commercial vessel crossings of Hormuz per day, all types and directions, monthly average (Kpler)",
+       "value": "not published in this series (the war began on 28 February)",
+       "trueFor": "2026-02"
       },
       {
        "label": "Commercial vessel crossings of Hormuz per day, all types and directions, monthly average (Kpler)",
@@ -2875,6 +3584,914 @@
      ],
      "opened": true,
      "quote": ""
+    },
+    {
+     "title": "Explainer: The nuances of reading Hormuz oil flows data",
+     "authors": [
+      "Emmanuel Belostrino"
+     ],
+     "date": "2026-08-27",
+     "url": "https://www.kpler.com/blog/explainer-the-nuances-of-reading-hormuz-oil-flows-data",
+     "type": "report",
+     "thesis": "The best single account of why Hormuz numbers disagree. Kpler publishes three widening counts and says most public arguments come from people quoting different ones.",
+     "keyEvidence": [
+      "Three lines: confirmed strait crossings; crossings plus untraced oil off Oman; and both plus Fujairah and Omani terminals.",
+      "On 11 August the U.S. energy secretary said almost 9 mb/d. Kpler had 7.2 through the strait and 11.2 on its widest line for the week before. Neither was wrong.",
+      "For 1 May to 21 August Kpler counted 689 million barrels, excluding 93 million from Iran; U.S. Central Command said more than 660 million.",
+      "For the second quarter EIA had 4.9 mb/d and Kpler 4.6.",
+      "Table rows from other pages: June pair https://profit.pakistantoday.com.pk/2026/07/03/gulf-oil-exports-rebound-above-10m-bpd-in-june-as-hormuz-shipping-recovers ; October pair https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Crude%20(2026-11-02).pdf"
+     ],
+     "data": [
+      {
+       "label": "How each source counts oil leaving the Gulf: IEA",
+       "value": "Calendar-month average. Crude, condensate, gas liquids including LPG, and refined products. Iran in, Oman out. Normal: about 20 through Hormuz, about 24.5 by all routes.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "How each source counts oil leaving the Gulf: EIA",
+       "value": "Quarterly average. All liquids through Hormuz; Vortexa tracking plus EIA adjustments for dark ships. Iran not separately excluded. Normal: 21.6.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "How each source counts oil leaving the Gulf: Kpler (Total Hormuz Clearance)",
+       "value": "Seven-day average, or calendar month in reviews. Crude, condensate, refined products, chemicals and biofuels. No gas liquids, LNG or Iranian-origin cargo. Strait crossings plus oil found off Oman not yet traced to a terminal. Normal: 17.1, or 13.5 for crude alone.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "How each source counts oil leaving the Gulf: Vortexa",
+       "value": "Week or calendar month, first figure preliminary. Crude and refined products seen to cross. Iran in some reports, out of others. Normal: about 14.5 crude plus 4.75 products.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "How each source counts oil leaving the Gulf: Goldman Sachs",
+       "value": "Estimate for a week, half-month or month. All oil leaving the Gulf by any route, dark ships included. Iran: not stated in any report found. Normal: about 23.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "How each source counts oil leaving the Gulf: TankerTrackers",
+       "value": "Week. Crude, from satellite images as well as transponders; one series counts oil leaving the U.S. blockade line rather than the strait.",
+       "trueFor": "method, 2026"
+      },
+      {
+       "label": "Same month, different counters: crude exports of Saudi Arabia, UAE, Kuwait, Iraq and Iran, all routes, million barrels a day",
+       "value": "Kpler 10.07, Vortexa 10.2",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Same month, different counters: crude through Hormuz, million barrels a day",
+       "value": "Kpler 8.45, Vortexa 8.5 (preliminary)",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Same month, different counters: all oil through Hormuz, million barrels a day",
+       "value": "IEA 11.8, Kpler 11.8",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Same month, different counters: oil reported through Hormuz, million barrels a day",
+       "value": "Kpler 10.5 (month to date), Goldman about 10 (latest week)",
+       "trueFor": "to 2026-12-14"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "17.1",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "8.6",
+       "trueFor": "average, 2026-06-17 to 2026-08-27"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "7.2",
+       "trueFor": "7 days to 2026-08-10"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "12.65",
+       "trueFor": "7 days to about 2026-09-29"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "about 14",
+       "trueFor": "week to 2026-10-18"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "9.4",
+       "trueFor": "7 days to 2026-11-18"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "11.8",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "about 9",
+       "trueFor": "7 days to 2026-12-02"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "10.5",
+       "trueFor": "2026-12-01 to 2026-12-14"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "9.9 (58%)",
+       "trueFor": "7 days to 2026-12-16"
+      },
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, crude and refined products, million barrels a day (Kpler, windows differ by row)",
+       "value": "11.7",
+       "trueFor": "month to 2026-12-20"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The page shows no publication day; its latest figures are for 27 August 2026, used here as the date. The comparison table is this desk's own, built from this page and the sources listed under each institution. Kpler's November 11.8 reached this desk through extracts of Reuters reporting of 14 December, not a Kpler page.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "now",
+      "hormuz",
+      "sources"
+     ],
+     "opened": true,
+     "quote": "Hormuz oil numbers vary across sources mainly because definitions do."
+    },
+    {
+     "title": "Explainer: Higher-risk tankers lift a growing share of Mideast Gulf crude",
+     "authors": [
+      "Emmanuel Belostrino",
+      "Yui Torikata"
+     ],
+     "date": "2026-11-03",
+     "url": "https://www.kpler.com/blog/explainer-higher-risk-tankers-lift-a-growing-share-of-mideast-gulf-crude",
+     "type": "data",
+     "thesis": "Kpler's month-by-month record of the collapse and rebuild. It adds a cost: a fifth of the crude now moves on tankers with a history of carrying sanctioned oil.",
+     "keyEvidence": [
+      "Crude through the strait fell from about 420 million barrels a month to 6 million in March, then climbed to 313 million in September.",
+      "Higher-risk tankers carried 66 million barrels in October, 21% of the total, against 5% before the war."
+     ],
+     "data": [
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not published separately (about 420 in a pre-war month)",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not published separately (about 420 in a pre-war month)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "6",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "40",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "71",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "176",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not stated",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not stated",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "313",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "307",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not found (Kpler gave about 9.3 mb/d, roughly 279 in the month)",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Crude cleared from the Gulf through Hormuz excluding Iran, million barrels in the month (Kpler)",
+       "value": "not yet published",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Share of Gulf crude carried on higher-risk tankers (Kpler)",
+       "value": "5%",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Share of Gulf crude carried on higher-risk tankers (Kpler)",
+       "value": "21%",
+       "trueFor": "2026-10"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Crude only, Iranian cargo left out. Divide by the days in the month for a daily rate: March 0.2 mb/d, June 5.9, September 10.4, October 9.9.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "timeline",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "The label describes cargo history and is not a finding that anyone has breached sanctions"
+    },
+    {
+     "title": "Explainer: How Mideast Gulf crude exports returned to pre-war levels",
+     "authors": [
+      "Emmanuel Belostrino"
+     ],
+     "date": "2026-09-29",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "type": "report",
+     "thesis": "By September as much non-Iranian crude left the region as before the war, but by a different system: more pipeline, more transfers at sea, less Hormuz.",
+     "keyEvidence": [
+      "At least 16.5 mb/d of crude left between 1 and 28 September, matching the pre-war average without Iran.",
+      "60% went through Hormuz, against 83% before the war; 17% left by the Red Sea and 23% from the Gulf of Oman coast.",
+      "A Houthi embargo from 20 July cut Saudi crude through Bab el-Mandeb from above 3.5 mb/d to a few hundred thousand in August. Saudi crude through Hormuz then rose from 0.7 mb/d in August to 2.8 in September.",
+      "In March 1.6 of the 1.8 mb/d of crude still crossing the strait was Iranian."
+     ],
+     "data": [
+      {
+       "label": "Middle East crude exports excluding Iran, all routes, million barrels a day (Kpler)",
+       "value": "16.5 (100% of pre-war)",
+       "trueFor": "2026-09-01 to 2026-09-28"
+      },
+      {
+       "label": "Same measure with Iran counted, share of pre-war (Kpler)",
+       "value": "91%",
+       "trueFor": "2026-09-01 to 2026-09-28"
+      },
+      {
+       "label": "Share of the region's non-Iranian crude that avoided Hormuz (Kpler)",
+       "value": "17%",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Share of the region's non-Iranian crude that avoided Hormuz (Kpler)",
+       "value": "97%",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Share of the region's non-Iranian crude that avoided Hormuz (Kpler)",
+       "value": "40%",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Saudi crude through Hormuz, million barrels a day (Kpler)",
+       "value": "0.7",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Saudi crude through Hormuz, million barrels a day (Kpler)",
+       "value": "2.8",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Iranian crude exports, million barrels a day (Kpler)",
+       "value": "1.7",
+       "trueFor": "pre-war"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The page shows no publication day; its data run to 28 September 2026. Crude only. Fuels were still about half of normal.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "yemen",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "The volume recovered. The route did not."
+    },
+    {
+     "title": "Risk premium unwinds as politics shift in Israel and the US, fundamentals still point lower",
+     "authors": [
+      "Homayoun Falakshahi"
+     ],
+     "date": "2026-12-11",
+     "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+     "type": "commentary",
+     "thesis": "The blockade is working and cheap, so Washington will keep it into 2027. The catch is that every fall in the oil price takes away Iran's leverage and makes it likelier to hit back.",
+     "keyEvidence": [
+      "Iranian crude exports have stopped and payment for the last cargoes falls due in December.",
+      "The blockade costs about $1 billion a month, against $50 billion for the direct military campaign.",
+      "A surplus of about 1.4 mb/d this quarter and 1.7 in 2027."
+     ],
+     "data": [
+      {
+       "label": "Cost of the U.S. blockade, billion dollars a month (Kpler)",
+       "value": "about 1",
+       "trueFor": "December 2026"
+      },
+      {
+       "label": "Kpler forecast of the 2027 oil surplus, million barrels a day",
+       "value": "about 1.7",
+       "trueFor": "forecast made 2026-12-11"
+      }
+     ],
+     "assumptions": "No settlement; U.S. policy unchanged after the midterms.",
+     "caveats": "A market analyst's judgement of Iranian intentions. If tension eased, Kpler sees oil near $70.",
+     "policyPreference": "None stated; written for traders.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "scenarios",
+      "iran-military",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "every dollar off Brent erodes the leverage Tehran gains from threatening Persian Gulf supply"
+    },
+    {
+     "title": "Iran's oil on water outside the blockade zone hits zero as Tehran's trilemma sharpens",
+     "authors": [
+      "Homayoun Falakshahi"
+     ],
+     "date": "2026-10-22",
+     "url": "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens",
+     "type": "commentary",
+     "thesis": "Iran's last floating stock beyond the blockade has been sold. With income drying up, Kpler thought escalation was the least bad choice left to Tehran in the short term.",
+     "keyEvidence": [
+      "Iranian oil afloat outside the blockade fell from 88.8 million barrels on 14 July to zero in mid-October. About 43 million sit trapped inside.",
+      "No Iranian crude cargo has loaded since 25 August.",
+      "The dollar reached about 272,000 tomans on 22 October, from 157,000 in mid-June."
+     ],
+     "data": [
+      {
+       "label": "Iranian oil afloat outside the blockade zone, million barrels (Kpler)",
+       "value": "88.8 (peak)",
+       "trueFor": "2026-07-14"
+      },
+      {
+       "label": "Iranian oil afloat outside the blockade zone, million barrels (Kpler)",
+       "value": "0",
+       "trueFor": "mid 2026-10"
+      },
+      {
+       "label": "Iranian oil trapped inside the blockade zone, million barrels (Kpler)",
+       "value": "about 43",
+       "trueFor": "2026-10-22"
+      },
+      {
+       "label": "Open-market price of a dollar, tomans",
+       "value": "about 272,000",
+       "trueFor": "2026-10-22"
+      }
+     ],
+     "assumptions": "Payment follows delivery by about two months.",
+     "caveats": "Whether the money has really stopped cannot be checked from outside. Kpler reported on 20 November that some oil was beginning to slip through.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "inside-iran",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "escalation remains its least bad option in the short term"
+    },
+    {
+     "title": "60 days of a broken US-Iran MoU: The market stopped waiting for Hormuz",
+     "authors": [
+      "Emmanuel Belostrino"
+     ],
+     "date": "2026-08-19",
+     "url": "https://www.kpler.com/blog/60-days-of-a-broken-us-iran-mou-the-market-stopped-waiting-for-hormuz",
+     "type": "report",
+     "thesis": "A ledger of the failed truce. The memorandum let trapped oil out and then lapsed; the lasting change was that exporters stopped planning around the strait.",
+     "keyEvidence": [
+      "About 374 million barrels of crude left the Gulf in the 60 days; the trapped backlog cleared in three weeks.",
+      "The lifting of the blockade lasted 27 days.",
+      "In the third week 95% of barrels could be traced to a terminal. In the last week 66% could not.",
+      "Iran's crude loadings fell from 893,000 b/d in July to 156,000 through 17 August."
+     ],
+     "data": [
+      {
+       "label": "Iranian crude loadings, barrels a day (Kpler)",
+       "value": "893,000",
+       "trueFor": "2026-07"
+      },
+      {
+       "label": "Iranian crude loadings, barrels a day (Kpler)",
+       "value": "156,000",
+       "trueFor": "2026-08-01 to 2026-08-17"
+      },
+      {
+       "label": "Oil confirmed clear of Hormuz, million barrels a day (Kpler)",
+       "value": "2.3, against loadings of 4.9",
+       "trueFor": "final week, to 2026-08-17"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The last week's figure is a floor and would be revised up.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "timeline",
+      "diplomatic",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "The MoU moved oil; it did not restore the strait."
+    },
+    {
+     "title": "Middle East Flow and Disruption Tracker, 1 October 2026",
+     "authors": [
+      "Alex Booth"
+     ],
+     "date": "2026-10-01",
+     "url": "https://www.kpler.com/blog/middle-east-flow-and-disruption-tracker-1-oct-2026",
+     "type": "data",
+     "thesis": "A dated weekly snapshot at the autumn high: Hormuz at 74% of normal and the whole region at 87%.",
+     "keyEvidence": [
+      "Daily figures over four days ran from 7.6 to 14.9 mb/d, which is why a single day proves nothing.",
+      "Saudi crude loadings of about 8.8 mb/d were the highest weekly level since April 2020."
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, million barrels a day (Kpler)",
+       "value": "12.65 (74% of 17.13)",
+       "trueFor": "7 days to about 2026-09-29"
+      },
+      {
+       "label": "Oil leaving the region by Hormuz, the Gulf of Oman coast and the Red Sea, million barrels a day (Kpler)",
+       "value": "20.3 (13% below 23.3)",
+       "trueFor": "7 days to about 2026-09-29"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Preliminary for the latest days.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "timeline"
+     ],
+     "opened": true,
+     "quote": "Figures are oil only, covering Crude/Co, CPP, DPP and Chem/Bio and excluding NGLs and LNG."
+    },
+    {
+     "title": "No peace, no war limbo: An unsustainable status quo for crude market",
+     "authors": [
+      "Naveen Das"
+     ],
+     "date": "2026-11-20",
+     "url": "https://www.kpler.com/blog/no-peace-no-war-limbo-an-unsustainable-status-quo-for-crude-market",
+     "type": "commentary",
+     "thesis": "Futures were pricing out a war that had not ended. Kpler thought the calm could not last.",
+     "keyEvidence": [
+      "Hormuz at 9.4 mb/d in the week to 18 November, 55% of normal.",
+      "The blockade is effective so far, but reports of Iranian oil slipping past it are emerging."
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, million barrels a day (Kpler)",
+       "value": "9.4 (55% of 17.1)",
+       "trueFor": "7 days to 2026-11-18"
+      },
+      {
+       "label": "Crude exports of the wider region, million barrels a day (Kpler)",
+       "value": "19.1, of which about 3.4 cannot be attributed to a country",
+       "trueFor": "2026-10"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The regional total is on a wider footing than Kpler's other export counts, so do not set it beside them.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "Paper crude markets are unwinding geopolitical risk that physical vessel flows have not resolved."
+    },
+    {
+     "title": "Attrition does the pricing",
+     "authors": [
+      "Andon Pavlov"
+     ],
+     "date": "2026-12-04",
+     "url": "https://www.kpler.com/blog/attrition-does-the-pricing",
+     "type": "commentary",
+     "thesis": "Oil fell by a fifth in November because supply came back, not because the war eased.",
+     "keyEvidence": [
+      "About 9.3 mb/d of crude went through Hormuz in November.",
+      "Gulf output outside Iran was 23.3 mb/d, about 97% of pre-war.",
+      "Kpler cut its December oil price view to $97 from $105, and sees $83 on average in 2027."
+     ],
+     "data": [
+      {
+       "label": "Crude through Hormuz, million barrels a day (Kpler)",
+       "value": "about 9.3",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Gulf crude output outside Iran, million barrels a day (Kpler)",
+       "value": "23.3 (about 97% of pre-war)",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Kpler forecast of average Brent for 2027, dollars a barrel",
+       "value": "83",
+       "trueFor": "forecast made 2026-12-04"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Price view is for dated Brent.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "Brent shed a fifth of its value in November without the war moving an inch closer to resolution"
+    },
+    {
+     "title": "A smaller surplus meets the restocking cycle: around 1 Mbd of 2027 length could be absorbed",
+     "authors": [
+      "Andon Pavlov"
+     ],
+     "date": "2026-12-18",
+     "url": "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+     "type": "commentary",
+     "thesis": "A month after assuming the Middle East would settle in 2027, Kpler dropped that and planned for no war and no peace all year. The expected glut shrank by a third.",
+     "keyEvidence": [
+      "2027 surplus cut to 2.13 mb/d from 3.33; this quarter's to 1.36 from 2.44.",
+      "Saudi November output put at 9.69 mb/d.",
+      "If hot war returns, Kpler thinks Tehran is likelier than Washington to start it."
+     ],
+     "data": [
+      {
+       "label": "Kpler forecast of the 2027 oil surplus, million barrels a day",
+       "value": "2.13 (was 3.33)",
+       "trueFor": "forecast made about 2026-12-18"
+      },
+      {
+       "label": "Saudi crude output, million barrels a day (Kpler)",
+       "value": "9.69",
+       "trueFor": "2026-11"
+      }
+     ],
+     "assumptions": "No war and no peace through 2027.",
+     "caveats": "The page shows no publication day; it was last modified on 18 December 2026. Kpler notes of 4 and 11 December gave a 2027 surplus of about 1.7, on another basis.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "now",
+      "scenarios",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "With prices below $100/bbl, Washington has little incentive to lift its blockade"
+    },
+    {
+     "title": "MEG VLCCs slide to pre-Petroline-attack levels as USG MRs hit fresh peaks",
+     "authors": [
+      "Matt Wright",
+      "Panagiotis Krontiras"
+     ],
+     "date": "2026-12-18",
+     "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks",
+     "type": "commentary",
+     "thesis": "Freight is falling because Saudi Arabia is loading less inside the Gulf, not because the strait is safer.",
+     "keyEvidence": [
+      "Hormuz at 9.9 mb/d for 10 to 16 December, 58% of normal.",
+      "Shuttle supertankers rose from about 30 in June to more than 100.",
+      "Loadings at Ras Tanura fell to between 1.8 and 2.5 mb/d from above 4."
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz excluding Iranian-origin cargo, million barrels a day (Kpler)",
+       "value": "9.9 (58% of 17.1)",
+       "trueFor": "2026-12-10 to 2026-12-16"
+      },
+      {
+       "label": "Supertankers working the Hormuz shuttle (Kpler)",
+       "value": "about 30",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Supertankers working the Hormuz shuttle (Kpler)",
+       "value": "more than 100",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Freight, Gulf to China, dollars a barrel (Kpler)",
+       "value": "20.00, down 8.44 in a week",
+       "trueFor": "2026-12-18"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Seven-day figure, likely to be revised up.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "now",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Mideast Gulf freight: A correction, not a collapse",
+     "authors": [
+      "Matt Wright",
+      "Panagiotis Krontiras"
+     ],
+     "date": "2026-12-14",
+     "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+     "type": "commentary",
+     "thesis": "The price of moving Gulf oil has come off its peak while the danger has not.",
+     "keyEvidence": [
+      "Crude through Hormuz was 7.5 mb/d in the week to 12 December, against 13.5 before the war."
+     ],
+     "data": [
+      {
+       "label": "Crude through Hormuz, million barrels a day (Kpler)",
+       "value": "7.5 (13.5 pre-war)",
+       "trueFor": "week to 2026-12-12"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Crude only, one week, preliminary.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "The risk inside the Gulf and Gulf of Oman is unchanged, and it limits how far rates can fall"
+    },
+    {
+     "title": "Midterms strip out the war premium, but the next two months make shorts a risky bet",
+     "authors": [
+      "Homayoun Falakshahi",
+      "Naveen Das"
+     ],
+     "date": "2026-11-06",
+     "url": "https://www.kpler.com/blog/midterms-strip-out-the-war-premium-but-the-next-two-months-make-shorts-a-risky-bet",
+     "type": "commentary",
+     "thesis": "The U.S. midterm result knocked a sixth off the oil price in four trading days. Kpler warned that nothing in the Gulf had changed.",
+     "keyEvidence": [
+      "Brent fell 16.6% between 30 October and 4 November.",
+      "35 attacks on ships in October.",
+      "Crude leaving the region outside Iran: 16.6 mb/d in October, 17.1 in September."
+     ],
+     "data": [
+      {
+       "label": "Middle East crude exports excluding Iran, all routes, million barrels a day (Kpler)",
+       "value": "17.1",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Middle East crude exports excluding Iran, all routes, million barrels a day (Kpler)",
+       "value": "16.6",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Attacks on ships in the month (Kpler)",
+       "value": "35",
+       "trueFor": "2026-10"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Kpler's September figure rose from at least 16.5, published in late September, to 17.1 here: a normal upward revision.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "timeline",
+      "analysis",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Global supply outlook and balances: unpacking the assumptions behind the assumed 3 Mbd surplus in 2027",
+     "authors": [
+      "Johannes Rauball"
+     ],
+     "date": "2026-11-18",
+     "url": "https://www.kpler.com/blog/global-supply-outlook-and-balances-unpacking-the-assumptions-and-downside-risks-behind-the-assumed-3-mbd-surplus-in-2027",
+     "type": "commentary",
+     "thesis": "Kpler's big 2027 glut rested on a peace it said it was least sure of. A month later it withdrew the assumption.",
+     "keyEvidence": [
+      "Assumed a Middle East resolution in the second half of 2027 and about 1.7 mb/d of Iranian supply returning.",
+      "Without it, the second-half surplus halves."
+     ],
+     "data": [
+      {
+       "label": "Kpler forecast of the 2027 oil surplus, million barrels a day",
+       "value": "about 3",
+       "trueFor": "forecast made 2026-11-18"
+      }
+     ],
+     "assumptions": "A settlement in the second half of 2027.",
+     "caveats": "Superseded by the December note, which assumes no war and no peace through 2027.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Seven months on: 2 bn bbl lost, 5 Mbd still offline, and no deal in sight",
+     "authors": [
+      "Johannes Rauball"
+     ],
+     "date": "2026-10-07",
+     "url": "https://www.kpler.com/blog/seven-months-on-2-bn-bbl-lost-5-mbd-still-offline-and-no-deal-in-sight-1",
+     "type": "data",
+     "thesis": "The running bill for lost production, counted at the wellhead rather than at the port.",
+     "keyEvidence": [
+      "About 2 billion barrels lost since the war began; about 5 mb/d still offline.",
+      "Saudi output expected near 9 mb/d in October."
+     ],
+     "data": [
+      {
+       "label": "Middle East crude production lost since the start of the war, billion barrels (Kpler)",
+       "value": "2",
+       "trueFor": "2026-10-07"
+      },
+      {
+       "label": "Middle East crude production still offline, million barrels a day (Kpler)",
+       "value": "about 5",
+       "trueFor": "2026-10-07"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Lost production, not lost exports.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "timeline",
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Iran-US deal logic is building, but the political math doesn't work yet",
+     "authors": [
+      "Homayoun Falakshahi"
+     ],
+     "date": "2026-09-25",
+     "url": "https://www.kpler.com/blog/iran-us-deal-logic-is-building-but-the-political-math-doesn-t-work-yet",
+     "type": "commentary",
+     "thesis": "Both sides had growing reasons to settle in September and neither leader could afford to. Kpler told clients to bet against the headlines.",
+     "keyEvidence": [
+      "Talks had resumed on 22 September; Washington rejected Iran's offer to reopen the strait within seven days in return for ending the blockade.",
+      "Iranian oil afloat outside the blockade was down to about 15 million barrels."
+     ],
+     "data": [
+      {
+       "label": "Iranian oil afloat outside the blockade zone, million barrels (Kpler)",
+       "value": "about 15",
+       "trueFor": "2026-09-25"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "A trading view.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "diplomatic",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "Fade the deal-headline spikes"
+    },
+    {
+     "title": "Saudi export rerouting amid Gulf of Oman STS bottlenecks amplify VLCC intensity of MEG flows",
+     "authors": [
+      "Panagiotis Krontiras"
+     ],
+     "date": "2026-09-21",
+     "url": "https://www.kpler.com/blog/saudi-export-rerouting-amid-gulf-of-oman-sts-bottlenecks-amplify-vlcc-intensity-of-meg-flows",
+     "type": "commentary",
+     "thesis": "Transfers between ships off Oman are what made the recovery possible, and in September they looked close to full.",
+     "keyEvidence": [
+      "Transfers rose from 0.16 mb/d in 2025 to a record 7.2 in September."
+     ],
+     "data": [
+      {
+       "label": "Oil transferred ship to ship in the Gulf of Oman, million barrels a day (Kpler)",
+       "value": "0.16",
+       "trueFor": "2025"
+      },
+      {
+       "label": "Oil transferred ship to ship in the Gulf of Oman, million barrels a day (Kpler)",
+       "value": "7.2 (month to date)",
+       "trueFor": "2026-09-21"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Capacity limits were reported to Kpler, not measured by it.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Iran war and the Strait of Hormuz: oil market implications six weeks in",
+     "authors": [
+      "Kpler (no byline)"
+     ],
+     "date": "2026-04-07",
+     "url": "https://www.kpler.com/blog/iran-war-and-the-strait-of-hormuz-oil-market-implications-six-weeks-in",
+     "type": "commentary",
+     "thesis": "Six weeks in, Kpler called it the biggest supply disruption in the modern oil market and gave even odds or better to a long deadlock with airstrikes.",
+     "keyEvidence": [
+      "About 11 mb/d of crude output offline; Gulf exports down from 15 to 7 mb/d; the world drawing 6 mb/d from stocks.",
+      "Kpler put a long deadlock with airstrikes at 50-60%, full escalation at 20-35% and diplomacy at about 15%."
+     ],
+     "data": [
+      {
+       "label": "Crude output taken offline, million barrels a day (Kpler)",
+       "value": "about 11",
+       "trueFor": "2026-04-07"
+      },
+      {
+       "label": "Kpler's own odds: pressure without a breakthrough, full escalation, diplomacy",
+       "value": "50-60%, 20-35%, about 15%",
+       "trueFor": "2026-04-07"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The odds are Kpler's, from April, and are long out of date. Do not reuse them for today.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "timeline",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Hormuz shock reprices crude, but storage constraints force a fast resolution",
+     "authors": [
+      "Homayoun Falakshahi"
+     ],
+     "date": "2026-03-04",
+     "url": "https://www.kpler.com/blog/hormuz-shock-reprices-crude-but-storage-constraints-force-a-fast-resolution",
+     "type": "commentary",
+     "thesis": "In the first week Kpler reasoned that Gulf storage would fill so fast that the strait had to reopen. It did not.",
+     "keyEvidence": [
+      "Reopening judged more likely within days than weeks; the war expected to end by late March or mid-April at the latest.",
+      "Oil at $150 only if the strait stayed blocked for more than four weeks."
+     ],
+     "data": [
+      {
+       "label": "Kpler extreme-case oil price if the strait stayed shut more than four weeks, dollars a barrel",
+       "value": "150",
+       "trueFor": "forecast made 2026-03-04"
+      }
+     ],
+     "assumptions": "The conflict stays contained and short.",
+     "caveats": "Useful as a record of what the best-informed trackers believed at the start.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "timeline",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Our base case assumes the conflict remains contained and relatively short-lived"
     }
    ],
    "positions": [
@@ -2898,6 +4515,20 @@
      "url": "https://www.kpler.com/blog/hormuz-normalisation-no-longer-needs-to-wait-for-a-deal-08156",
      "author": "Matt Wright",
      "date": "2026-10-01"
+    },
+    {
+     "q": "Q6",
+     "position": "Yes for now: Iranian crude exports have stopped. But falling oil prices erode Iran's leverage and make escalation more likely.",
+     "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+     "author": "Homayoun Falakshahi",
+     "date": "2026-12-11"
+    },
+    {
+     "q": "Q7",
+     "position": "The Houthi embargo pushed Saudi crude off the Red Sea and back through Hormuz, making exporters more dependent on the strait again.",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "author": "Emmanuel Belostrino",
+     "date": "2026-09-29"
     }
    ],
    "forecastAudit": [
@@ -2914,7 +4545,63 @@
      "author": "Matt Wright",
      "date": "2026-10-01",
      "url": "https://www.kpler.com/blog/hormuz-normalisation-no-longer-needs-to-wait-for-a-deal-08156",
-     "whatHappened": "Not yet established by an independent year-end export figure.",
+     "whatHappened": "Kpler and Vortexa both report that Iranian crude exports stopped in the autumn, and Kpler expected the last payments in December. No outside source has confirmed that income reached zero, and Kpler itself reported some leakage in November.",
+     "verdict": "partly"
+    },
+    {
+     "forecast": "The strait reopens within days rather than weeks, and the war ends by late March or mid-April at the latest.",
+     "author": "Homayoun Falakshahi",
+     "date": "2026-03-04",
+     "url": "https://www.kpler.com/blog/hormuz-shock-reprices-crude-but-storage-constraints-force-a-fast-resolution",
+     "whatHappened": "The strait has not returned to normal in 300 days. The war is still going.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "Oil would have to reach $160-170 a barrel to destroy enough demand to close the gap.",
+     "author": "Kpler (no byline)",
+     "date": "2026-04-07",
+     "url": "https://www.kpler.com/blog/iran-war-and-the-strait-of-hormuz-oil-market-implications-six-weeks-in",
+     "whatHappened": "Brent spot peaked at $138.21 that same day and averaged $117 in April and $107 in May. Stocks, stock releases and lower demand closed the gap at a lower price.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "Transfers off Oman are close to their practical limit, so Gulf exports may struggle to grow further.",
+     "author": "Panagiotis Krontiras",
+     "date": "2026-09-21",
+     "url": "https://www.kpler.com/blog/saudi-export-rerouting-amid-gulf-of-oman-sts-bottlenecks-amplify-vlcc-intensity-of-meg-flows",
+     "whatHappened": "Hormuz flow rose to about 14 mb/d in mid-October and the shuttle fleet passed 100 ships. Attacks, not capacity, then pulled it back to about 10.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "No U.S.-Iran deal is close; sell the headlines.",
+     "author": "Homayoun Falakshahi",
+     "date": "2026-09-25",
+     "url": "https://www.kpler.com/blog/iran-us-deal-logic-is-building-but-the-political-math-doesn-t-work-yet",
+     "whatHappened": "No deal had been signed by 24 December.",
+     "verdict": "held"
+    },
+    {
+     "forecast": "Saudi output reaches about 9 mb/d in October.",
+     "author": "Johannes Rauball",
+     "date": "2026-10-07",
+     "url": "https://www.kpler.com/blog/seven-months-on-2-bn-bbl-lost-5-mbd-still-offline-and-no-deal-in-sight-1",
+     "whatHappened": "OPEC's outside sources put October at 9.19 mb/d. Saudi Arabia itself reported 10.56.",
+     "verdict": "held"
+    },
+    {
+     "forecast": "Dated Brent averages $105 in November.",
+     "author": "Homayoun Falakshahi and Naveen Das",
+     "date": "2026-11-06",
+     "url": "https://www.kpler.com/blog/midterms-strip-out-the-war-premium-but-the-next-two-months-make-shorts-a-risky-bet",
+     "whatHappened": "EIA's Brent spot average for November was $95.66.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "A Middle East settlement in the second half of 2027 brings Iranian oil back and leaves a surplus of about 3 mb/d.",
+     "author": "Johannes Rauball",
+     "date": "2026-11-18",
+     "url": "https://www.kpler.com/blog/global-supply-outlook-and-balances-unpacking-the-assumptions-and-downside-risks-behind-the-assumed-3-mbd-surplus-in-2027",
+     "whatHappened": "Kpler withdrew the assumption within weeks and cut the surplus to 2.13 mb/d. The date itself has not arrived.",
      "verdict": "open"
     }
    ]
@@ -2923,12 +4610,122 @@
    "name": "Vortexa",
    "hubsChecked": [
     "https://www.vortexa.com/insights",
-    "https://www.vortexa.com/feature/energy/dark-activity-tracking"
+    "https://www.vortexa.com/feature/energy/dark-activity-tracking",
+    "https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Crude%20(2026-11-02).pdf",
+    "https://www.iranintl.com/en/202612201465"
    ],
-   "houseView": "",
+   "houseView": "Vortexa's analysts argue that the strait has been worked around, not reopened. In spring they showed how much had gone dark: more than half of the tanker crossings they recorded from March to May were made with transponders off, most of them by operators with no link to Iran. After the June memorandum Claire Jungman warned that \"reopened does not mean normalized\". The truce failed within weeks. In September she wrote that the naval blockade had done what sanctions could not, cutting Iran's crude loadings to about 210,000 barrels a day. By October the tone had turned: Xavier Tang said Gulf crude loadings outside Iran had fully recovered and that oil prices could fall fast, which they did in November. The later pieces set out the limits. Transfers at sea cap crude exports, Iran has blacklisted over half the shuttle fleet, and refined fuels are only three-quarters recovered. Vortexa's Hormuz totals usually run below Kpler's: 11.85 million barrels a day of crude and fuels in September and 10.3 in October, against about 19 before the war. The gap comes from scope and timing. Its first monthly figures are preliminary, and it credits oil to the strait only when a crossing is seen, while Kpler adds untraced oil found off Oman. For October crude alone the two firms agree, at about 8.5 million. Some Vortexa series include Iran and others leave it out, so check each one.",
    "publications": [
     {
-     "title": "Mideast Gulf clean product exports: a slow road back",
+     "title": "Hormuz Oct oil flows down on the month (Argus Crude, Vortexa data), with other published Vortexa totals tabulated by this desk",
+     "authors": [
+      "Charlotte Bawol (Argus)"
+     ],
+     "date": "2026-11-02",
+     "url": "https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Crude%20(2026-11-02).pdf",
+     "type": "data",
+     "thesis": "Vortexa's own count of the strait peaked in September and slipped in October as attacks rose, but it stayed far above August.",
+     "keyEvidence": [
+      "October: about 8.5 mb/d of crude and 1.8 of refined products, preliminary. September: 11.85 together.",
+      "Normal, on Vortexa's count, is about 14.5 mb/d of crude plus 4.75 of products.",
+      "Row sources: March https://www.bnnbloomberg.ca/business/2026/03/16/middle-east-oil-exports-drop-at-least-60-as-strait-of-hormuz-stays-mostly-closed-data-shows/ ; June https://profit.pakistantoday.com.pk/2026/07/03/gulf-oil-exports-rebound-above-10m-bpd-in-june-as-hormuz-shipping-recovers ; July https://www.khaleejtimes.com/business/gulf-crude-exports-jump-in-july-but-shipments-slowing-on-renewed-hostilities-data-shows-2",
+      "Row sources, continued: September and October totals https://politifact.com/factchecks/2026/nov/11/byron-donalds/florida-byron-donalds-iran-war-strait-hormuz-oil/ ; December https://www.iranintl.com/en/202612201465 and https://enterpriseam.com/infrastructure/2026/12/22/gulf-oil-exports-slip-as-irans-attacks-reach-the-routes-around-hormuz"
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "about 19.25 (14.5 crude, 4.75 products)",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "about 8.05 (derived from a 28% rise to October)",
+       "trueFor": "2026-08"
+      },
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "11.85",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "10.3 (preliminary)",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "not found",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Oil through Hormuz, crude and refined products, million barrels a day (Vortexa, as reported by Argus)",
+       "value": "not found",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Crude alone through Hormuz, million barrels a day (Vortexa, as reported)",
+       "value": "15.14",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Crude alone through Hormuz, million barrels a day (Vortexa, as reported)",
+       "value": "8.5 (preliminary)",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Crude alone through Hormuz, million barrels a day (Vortexa, as reported)",
+       "value": "8.6 (about 60% of normal)",
+       "trueFor": "2026-12-01 to 2026-12-07"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "26.1 (eight countries including Iran; crude and fuels)",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "7.5 (same scope)",
+       "trueFor": "week to 2026-03-15"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "10.2 (five producers including Iran; crude only)",
+       "trueFor": "2026-06"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "13.06 (same five; crude only)",
+       "trueFor": "2026-07-01 to 2026-07-15"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "18.9 (Middle East)",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "17.1 (Middle East)",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Gulf or Middle East exports by all routes, million barrels a day (Vortexa, as reported; scope changes from row to row)",
+       "value": "14, down 2.7 (seven Arab producers; the report does not credit Vortexa clearly)",
+       "trueFor": "2026-12-01 to 2026-12-16"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The last table mixes scopes and is not one series: do not chart it as a line. CNN, citing Vortexa, later put October crude at nearly 85% of normal; the preliminary 8.5 here is about 59%. Either the month was revised up sharply or CNN's figure covers more than the strait. This desk could not settle which.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "sources"
+     ],
+     "opened": true,
+     "quote": "Flows through the strait remain below their pre-war average"
+    },
+    {
+     "title": "Mideast Gulf clean product export recovery and path forward",
      "authors": [
       "Varaleka Pant"
      ],
@@ -2974,7 +4771,7 @@
      "quote": "A full return to pre-war export levels in 2027 therefore looks challenging"
     },
     {
-     "title": "Iran's Hormuz blacklist reshapes flows",
+     "title": "Iran's Hormuz blacklist reshapes flows, but exports hold",
      "authors": [
       "Claire Jungman"
      ],
@@ -3010,7 +4807,7 @@
      "quote": "the market is absorbing the restrictions through changes in vessel deployment and cargo transfer patterns."
     },
     {
-     "title": "Crude freight: past the peak, but the pre-war market is not back",
+     "title": "Crude Freight: Past the Peak, But the Floor Should Hold",
      "authors": [
       "Ioannis Papadimitriou"
      ],
@@ -3047,7 +4844,7 @@
      "quote": "A return to pre-war levels is also still unlikely."
     },
     {
-     "title": "Iran's export floor disappears",
+     "title": "Iran's export floor disappears as crude falls to 210kbd",
      "authors": [
       "Claire Jungman"
      ],
@@ -3075,6 +4872,209 @@
      ],
      "opened": true,
      "quote": "Sanctions constrain the trade. A blockade constrains the route."
+    },
+    {
+     "title": "Bearish signs on oil markets emerge",
+     "authors": [
+      "Xavier Tang"
+     ],
+     "date": "2026-10-06",
+     "url": "https://www.vortexa.com/insights/bearish-signs-on-oil-markets-emerge",
+     "type": "commentary",
+     "thesis": "The supply side of the crisis was over sooner than prices admitted. Gulf crude loadings outside Iran were back to normal by 1 October, so a price fall was only waiting for stock figures to show it.",
+     "keyEvidence": [
+      "World seaborne crude loadings rose 3.3 mb/d in September; the Gulf added 3.8 while the Red Sea lost 0.74.",
+      "Loadings excluding Iran had fully recovered by 1 October. Iran's had come to a complete halt.",
+      "Iraqi heavy grades were offered at record discounts of $34 to $37.5 a barrel."
+     ],
+     "data": [
+      {
+       "label": "Change in Gulf crude loadings on the month, million barrels a day (Vortexa)",
+       "value": "+3.8",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Change in Red Sea crude loadings on the month, million barrels a day (Vortexa)",
+       "value": "-0.74",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Iranian crude loadings (Vortexa)",
+       "value": "complete halt",
+       "trueFor": "2026-10-01"
+      }
+     ],
+     "assumptions": "Assumes loadings stay near the pace of late September.",
+     "caveats": "Counts oil loaded onto ships, not oil that has crossed the strait or arrived.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "analysis",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": "Oil markets could rapidly turn bearish once inventories reflect a reversal in trend"
+    },
+    {
+     "title": "Is an Atlantic Basin crude glut on the cards?",
+     "authors": [
+      "George Morris"
+     ],
+     "date": "2026-10-26",
+     "url": "https://www.vortexa.com/insights/is-an-atlantic-basin-crude-glut-on-the",
+     "type": "commentary",
+     "thesis": "The Gulf's recovery was starting to hurt rival exporters: record freight out of the Atlantic left that oil stranded near home.",
+     "keyEvidence": [
+      "Mainstream Middle East crude exports were back at pre-war levels by 1 October and at a seasonal high on 14 October, despite a weekly record of attacks in the week of 28 September.",
+      "Moving crude from inside the strait costs about $12 a barrel more than from Fujairah."
+     ],
+     "data": [
+      {
+       "label": "Extra cost of shipping crude to China from inside the strait rather than from Fujairah, dollars a barrel (Vortexa)",
+       "value": "about 12",
+       "trueFor": "four weeks to 2026-10-25"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Mainstream means it leaves out sanctioned Iranian trade.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Gulf producers stand to gain as China replaces Iranian loss",
+     "authors": [
+      "Emma Li"
+     ],
+     "date": "2026-10-20",
+     "url": "https://www.vortexa.com/insights/gulf-producers-stand-to-gain-as-china",
+     "type": "commentary",
+     "thesis": "Iran's Arab neighbours are taking its best customer. With Iranian oil cut off, Saudi Arabia and Iraq supply more than two-thirds of the Middle Eastern crude China buys by sea.",
+     "keyEvidence": [
+      "China took nearly 1.4 mb/d of Iranian crude through 2025 and the first half of 2026.",
+      "Non-Iranian Gulf crude reaching China was heading for about 4.5 mb/d in October, close to the 2025 average of 4.7.",
+      "All China's seaborne crude imports: 7.5 mb/d in the third quarter, about 8.8 in October, against 10.6 in 2025."
+     ],
+     "data": [
+      {
+       "label": "China seaborne crude imports, million barrels a day (Vortexa)",
+       "value": "10.6",
+       "trueFor": "2025"
+      },
+      {
+       "label": "China seaborne crude imports, million barrels a day (Vortexa)",
+       "value": "7.5",
+       "trueFor": "2026 Q3"
+      },
+      {
+       "label": "China seaborne crude imports, million barrels a day (Vortexa)",
+       "value": "about 8.8 (projection)",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "China imports of Iranian crude, million barrels a day (Vortexa)",
+       "value": "nearly 1.4",
+       "trueFor": "2025 to mid-2026"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "October figures were a projection when published.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "reactions",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Hormuz after the MoU",
+     "authors": [
+      "Claire Jungman"
+     ],
+     "date": "2026-06-25",
+     "url": "https://www.vortexa.com/insights/hormuz-after-the-mou",
+     "type": "commentary",
+     "thesis": "The June memorandum opened a working window, not a normal strait: traffic tripled within a week, but most ships still crossed dark.",
+     "keyEvidence": [
+      "Tanker crossings rose from about 6 a day before 17 June to more than 20 a day after, with a peak of 36 on 22 June.",
+      "The record covers 823 crossings from 1 March to 23 June.",
+      "Oil through the strait reached about 20 mb/d on the best single day, against a usual 2 to 6 before the deal."
+     ],
+     "data": [
+      {
+       "label": "Tanker crossings of Hormuz per day (Vortexa curated record)",
+       "value": "just over 6",
+       "trueFor": "2026-03-01 to 2026-06-16"
+      },
+      {
+       "label": "Tanker crossings of Hormuz per day (Vortexa curated record)",
+       "value": "more than 20",
+       "trueFor": "2026-06-17 to 2026-06-23"
+      }
+     ],
+     "assumptions": "That the truce would hold through July.",
+     "caveats": "Tankers only. Written eight days into a truce that failed in the second week of July.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "timeline",
+      "hormuz",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "Reopened does not mean normalized"
+    },
+    {
+     "title": "Dark Hormuz transits",
+     "authors": [
+      "Claire Jungman"
+     ],
+     "date": "2026-05-29",
+     "url": "https://www.vortexa.com/insights/dark-hormuz-transits",
+     "type": "commentary",
+     "thesis": "Sailing dark stopped being an Iranian habit and became the normal way for anyone to get oil out.",
+     "keyEvidence": [
+      "57% of all crossings recorded since 1 March were dark.",
+      "Among loaded outbound ships the share was 58.5% in March, 54% in April and 65.2% in May.",
+      "Operators with no link to Iran made most of the dark outbound crossings."
+     ],
+     "data": [
+      {
+       "label": "Share of loaded outbound ships crossing Hormuz with transponders off, percent (Vortexa)",
+       "value": "58.5",
+       "trueFor": "2026-03"
+      },
+      {
+       "label": "Share of loaded outbound ships crossing Hormuz with transponders off, percent (Vortexa)",
+       "value": "54",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Share of loaded outbound ships crossing Hormuz with transponders off, percent (Vortexa)",
+       "value": "65.2",
+       "trueFor": "2026-05"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "A share of crossings Vortexa could reconstruct, not of every ship. It is the clearest reason not to read public transponder counts as oil flow.",
+     "policyPreference": "None.",
+     "class": "fact",
+     "pages": [
+      "hormuz",
+      "analysis",
+      "sources"
+     ],
+     "opened": true,
+     "quote": ""
     }
    ],
    "positions": [
@@ -3091,6 +5091,13 @@
      "url": "https://www.vortexa.com/insights/irans-export-floor-disappears",
      "author": "Claire Jungman",
      "date": "2026-09-15"
+    },
+    {
+     "q": "Q4",
+     "position": "A deal window is not a settlement: the June memorandum reopened the strait for weeks without normalising it.",
+     "url": "https://www.vortexa.com/insights/hormuz-after-the-mou",
+     "author": "Claire Jungman",
+     "date": "2026-06-25"
     }
    ],
    "forecastAudit": [
@@ -3099,7 +5106,15 @@
      "author": "Ioannis Papadimitriou",
      "date": "2026-10-28",
      "url": "https://www.vortexa.com/insights/crude-freight-past-the-peak-but-the",
-     "whatHappened": "Tracker readings for late November and December range from 8.6 to 11.8 mb/d depending on the week and the firm.",
+     "whatHappened": "Vortexa's own crude count was 8.6 mb/d in the first week of December, below the range. Kpler, a rival, had 9.3 for November. The second half of the call, no return to pre-war levels, has held.",
+     "verdict": "partly"
+    },
+    {
+     "forecast": "Oil prices could turn down fast once stock figures show supply has recovered.",
+     "author": "Xavier Tang",
+     "date": "2026-10-06",
+     "url": "https://www.vortexa.com/insights/bearish-signs-on-oil-markets-emerge",
+     "whatHappened": "Brent spot averaged $123.93 in October and $95.66 in November, the month the IEA reported the first stock rise of the war. The U.S. midterm result also pushed prices down.",
      "verdict": "held"
     }
    ]
@@ -3109,10 +5124,392 @@
    "hubsChecked": [
     "https://www.goldmansachs.com/insights",
     "https://oilprice.com/",
-    "https://investinglive.com/"
+    "https://investinglive.com/",
+    "https://www.zawya.com/en/business",
+    "https://www.rigzone.com/news",
+    "https://www.ogj.com/general-interest/economics-markets",
+    "https://www.hellenicshippingnews.com/"
    ],
-   "houseView": "",
+   "houseView": "Goldman's research, seen only as the press reports it, began by waiting for the strait and ended by pricing the detour. In April Daan Struyven's team put lost Gulf output at 14.5 million barrels a day and expected exports back to normal by the end of June. In June that slipped to late August. By mid-July exports had fallen below half of normal and the date was dropped. Since late August the argument has been that producers and shippers are adapting, with dark crossings and transfers at sea. Its estimate of all Gulf exports climbed from 15-16 million barrels a day then to 20.4 in November, 88% of the 2025 average, and about 22 in mid-December. That number covers every route out of the Gulf. Oil reported through Hormuz itself was only about 10. On price it has been less steady. Its fourth-quarter Brent call went from $90 to $80, and its December call from $85 back to $90, while the market averaged about $124 in October. It now expects a 2 million barrel a day glut in 2027, Brent averaging $88 that year, and new pipelines able to carry 80% of pre-war exports round the strait by the end of 2028. Two warnings run alongside: stocks are so low that prices should not collapse, and, in Sarah Kiernan's words, \"we need two parties to come to a resolution\". Goldman's method is not public, and no report says how it treats Iranian oil.",
    "publications": [
+    {
+     "title": "Goldman Sachs Says Gulf Oil Output Down 57% Amid Ongoing Iran War (as reported by GuruFocus)",
+     "authors": [
+      "Daan Struyven (quoted)",
+      "Khac Phu Nguyen"
+     ],
+     "date": "2026-04-24",
+     "url": "https://finance.yahoo.com/sectors/energy/articles/goldman-sachs-says-gulf-oil-175200526.html",
+     "type": "commentary",
+     "thesis": "At the low point Goldman counted more than half of Gulf crude output as lost and said even a full, safe reopening would take months to repair it.",
+     "keyEvidence": [
+      "Regional crude output 14.5 mb/d below pre-war in April, a fall of 57%."
+     ],
+     "data": [
+      {
+       "label": "Gulf crude output lost against pre-war, million barrels a day (Goldman)",
+       "value": "14.5 (57%)",
+       "trueFor": "2026-04"
+      }
+     ],
+     "assumptions": "A full and safe reopening with no new strikes.",
+     "caveats": "Output, not exports. Press report of client research.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "timeline"
+     ],
+     "opened": true,
+     "quote": "a restoration of output would likely take a few months"
+    },
+    {
+     "title": "Goldman raises oil forecasts as Gulf supply shock seen lasting longer",
+     "authors": [
+      "Daan Struyven (lead analyst)",
+      "Investing.com"
+     ],
+     "date": "2026-04-28",
+     "url": "https://www.hellenicshippingnews.com/goldman-raises-oil-forecasts-as-gulf-supply-shock-seen-lasting-longer/",
+     "type": "commentary",
+     "thesis": "The first slip. Goldman moved the return of normal exports from mid-May to the end of June and lifted its year-end oil price by $10.",
+     "keyEvidence": [
+      "Base case: Gulf exports normal by the end of June, previously mid-May.",
+      "Brent for the fourth quarter raised to $90 from $80; nearly $120 in the worst case."
+     ],
+     "data": [
+      {
+       "label": "Goldman forecast of Brent, fourth quarter 2026, dollars a barrel",
+       "value": "90 (was 80)",
+       "trueFor": "forecast made 2026-04-28"
+      }
+     ],
+     "assumptions": "The strait reopens fully.",
+     "caveats": "Press report of client research.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Gulf exports will not normalize until end-June"
+    },
+    {
+     "title": "Goldman now sees oil exports from Gulf producers normalizing by late August",
+     "authors": [
+      "Daan Struyven (lead analyst)",
+      "Investing.com"
+     ],
+     "date": "2026-06-13",
+     "url": "https://www.hellenicshippingnews.com/goldman-now-sees-oil-exports-from-gulf-producers-normalizing-by-late-august/",
+     "type": "commentary",
+     "thesis": "The second slip, days before the memorandum. Goldman also made a point that proved right: exports could recover fully with the strait itself at only 70% of normal.",
+     "keyEvidence": [
+      "Normal exports now expected by late August.",
+      "Pipelines and transfers could make up the rest if Hormuz ran at 70%.",
+      "Brent could reach $140 in 2027 if the strait stayed mostly shut to the end of the year."
+     ],
+     "data": [
+      {
+       "label": "Gulf oil exports before the war, million barrels a day (Goldman)",
+       "value": "23",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Goldman forecast of the 2027 surplus, million barrels a day",
+       "value": "3.5",
+       "trueFor": "forecast made 2026-06-13"
+      }
+     ],
+     "assumptions": "A deal reopens the strait.",
+     "caveats": "Press report of client research.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "We still see the availability of pipeline capacity to destock previously produced oil as the key constraint on reopening"
+    },
+    {
+     "title": "Goldman Sachs flags fresh upside risks for oil as Gulf flows falter",
+     "authors": [
+      "Yulia Zhestkova Grigsby (lead analyst)",
+      "Investing.com"
+     ],
+     "date": "2026-07-17",
+     "url": "https://www.hellenicshippingnews.com/?p=1141207",
+     "type": "commentary",
+     "thesis": "The truce unravelled in Goldman's own numbers: exports went from above 80% of normal to below half inside a month.",
+     "keyEvidence": [
+      "Exports about 11 mb/d after renewed tanker attacks.",
+      "A renewed blockade could take 1.5 to 2 mb/d of Iranian oil off the market.",
+      "Brent could pass $110 in the fourth quarter if recovery kept stalling. It did."
+     ],
+     "data": [
+      {
+       "label": "Goldman forecast of Brent, fourth quarter 2026, dollars a barrel",
+       "value": "80",
+       "trueFor": "forecast made 2026-07-17"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Press report. The same note is covered by Reuters at https://www.zawya.com/en/business/commodities/goldman-sachs-says-gulf-oil-flow-recovery-uncertain-amid-renewed-attacks-392771. Counting a loss of Iranian exports suggests, but does not prove, that Goldman's Gulf total includes Iran.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "timeline"
+     ],
+     "opened": true,
+     "quote": "the physical oil market is tightening"
+    },
+    {
+     "title": "Goldman Says Gulf Oil Exports at 2/3 of Pre-War Level (Bloomberg)",
+     "authors": [
+      "Yongchang Chin",
+      "Daan Struyven (quoted)",
+      "Yulia Zhestkova Grigsby (quoted)"
+     ],
+     "date": "2026-08-28",
+     "url": "https://www.rigzone.com/news/wire/goldman_says_gulf_oil_exports_at_23_of_prewar_level-28-aug-2026-184483-article/",
+     "type": "data",
+     "thesis": "The turn in the argument. Goldman stopped forecasting a reopening and started measuring how well the Gulf was coping without one.",
+     "keyEvidence": [
+      "Total crude and product exports of 15 to 16 mb/d, 7 to 8 below normal and up from 5 to 6 in March.",
+      "Hormuz alone was probably close to the 8 to 10 mb/d that U.S. officials claimed."
+     ],
+     "data": [
+      {
+       "label": "Oil through Hormuz alone, million barrels a day (Goldman view)",
+       "value": "8 to 10",
+       "trueFor": "late 2026-08"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Traders told Bloomberg the strait figure was nearer 6 to 8 mb/d of crude.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "producers and shippers are adapting to the Mideast conflict"
+    },
+    {
+     "title": "Goldman ups Dec'26 oil forecast to $90/bbl; 2027 worst case pegged at $125 (Business Standard, reposted)",
+     "authors": [
+      "Goldman Sachs Global Investment Research"
+     ],
+     "date": "2026-10-13",
+     "url": "https://www.hellenicshippingnews.com/goldman-ups-dec26-oil-forecast-to-90-bbl-2027-worst-case-pegged-at-125/",
+     "type": "commentary",
+     "thesis": "With Brent above $100, Goldman bet that adaptation would win and prices would fall by December.",
+     "keyEvidence": [
+      "December 2026 Brent forecast raised to $90 from $85; 2027 left at $80.",
+      "2027 could average about $125 if Gulf output stayed 5 mb/d below February, or fall into the $60s if it overshot."
+     ],
+     "data": [
+      {
+       "label": "Goldman forecast of Brent for December 2026, dollars a barrel",
+       "value": "90 (was 85)",
+       "trueFor": "note of 2026-10-11"
+      },
+      {
+       "label": "Goldman forecast of average Brent for 2027, dollars a barrel",
+       "value": "80",
+       "trueFor": "note of 2026-10-11"
+      }
+     ],
+     "assumptions": "Gulf supply keeps adapting.",
+     "caveats": "Press report of a note dated 11 October.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "We maintain our base case that continued adaptation of West Asia supply will eventually reduce crude oil prices"
+    },
+    {
+     "title": "Goldman Sachs Warns of Massive Oil Glut in 2027 (as reported by Oilprice)",
+     "authors": [
+      "Irina Slav"
+     ],
+     "date": "2026-11-16",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Massive-Oil-Glut-in-2027.html",
+     "type": "commentary",
+     "thesis": "Goldman expects too much oil in 2027 even if the strait stays contested, because transfers at sea and new pipelines have made the Gulf less dependent on it.",
+     "keyEvidence": [
+      "Supply to exceed demand by about 2 mb/d in 2027.",
+      "Brent to average $88 in 2027 and end the year near $78."
+     ],
+     "data": [
+      {
+       "label": "Goldman forecast of the 2027 surplus, million barrels a day",
+       "value": "2",
+       "trueFor": "forecast made 2026-11-16"
+      },
+      {
+       "label": "Goldman forecast of average Brent for 2027, dollars a barrel",
+       "value": "88 (78 by late 2027)",
+       "trueFor": "forecast made 2026-11-16"
+      }
+     ],
+     "assumptions": "Some disruption continues.",
+     "caveats": "Press report. The flow figures in the article are Vortexa's, not Goldman's.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs (Reuters)",
+     "authors": [
+      "Sherin Sans"
+     ],
+     "date": "2026-12-08",
+     "url": "https://www.zawya.com/en/projects/energy/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs-2884436",
+     "type": "data",
+     "thesis": "Goldman put November exports at 88% of the 2025 average and said the first week of December had set a pace above it.",
+     "keyEvidence": [
+      "November 20.4 mb/d; first week of December 25.2.",
+      "Saudi exports about 12.6 mb/d over the latest two weeks.",
+      "It judged Brent slightly underpriced, with fair value in the low $90s."
+     ],
+     "data": [
+      {
+       "label": "Saudi oil exports, million barrels a day (Goldman)",
+       "value": "12.6",
+       "trueFor": "two weeks to early 2026-12"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "The page shows no date; the note came out on a Tuesday, taken here as 8 December. One strong week is not a trend: Goldman was back to about 22 by mid-December.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "hormuz",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "We do not expect a large sharp drop in crude prices as global visible stocks remain very low and will take time to recover."
+    },
+    {
+     "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks (as reported by Oilprice)",
+     "authors": [
+      "Tsvetana Paraskova"
+     ],
+     "date": "2026-12-11",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+     "type": "data",
+     "thesis": "The recovery is in crude. Fuels and gas are still far behind.",
+     "keyEvidence": [
+      "December crude exports heading for 98% of the 2025 average, from 93% in November; fuels 62%; LNG 57%."
+     ],
+     "data": [
+      {
+       "label": "Persian Gulf crude exports as a share of the 2025 average (Goldman)",
+       "value": "93%",
+       "trueFor": "2026-11"
+      },
+      {
+       "label": "Persian Gulf crude exports as a share of the 2025 average (Goldman)",
+       "value": "98% (projection)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Persian Gulf fuel exports as a share of the 2025 average (Goldman)",
+       "value": "62% (projection)",
+       "trueFor": "2026-12"
+      },
+      {
+       "label": "Persian Gulf LNG exports as a share of the 2025 average (Goldman)",
+       "value": "57% (projection)",
+       "trueFor": "2026-12"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "A projection for a month in progress. Press report.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "now",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions (Oil & Gas Journal)",
+     "authors": [
+      "Oil & Gas Journal"
+     ],
+     "date": "2026-12-16",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55425587/goldman-sachs-sees-accelerated-energy-infrastructure-investment-following-hormuz-disruptions",
+     "type": "commentary",
+     "thesis": "The lasting effect may be steel in the ground: enough new pipeline to make Hormuz optional for most Gulf crude within two years.",
+     "keyEvidence": [
+      "Bypass capacity to grow by nearly 4 mb/d in each of 2027 and 2028, at a cost of about $25 billion."
+     ],
+     "data": [
+      {
+       "label": "Share of pre-war Gulf oil exports that pipelines could carry round Hormuz (Goldman forecast)",
+       "value": "80%",
+       "trueFor": "end of 2028 (forecast)"
+      },
+      {
+       "label": "Cost of new bypass pipelines, billion dollars (Goldman)",
+       "value": "25",
+       "trueFor": "2027 to 2028 (forecast)"
+      }
+     ],
+     "assumptions": "The projects are built on time and not attacked.",
+     "caveats": "The IEA counts about 8 mb/d of bypass capacity now and 7 more planned, at about $40 billion. Gas has no such route.",
+     "policyPreference": "None.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "could accommodate the equivalent of 80% of prewar Persian Gulf oil exports by yearend 2028"
+    },
+    {
+     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash (as reported by Oilprice)",
+     "authors": [
+      "Tsvetana Paraskova",
+      "Sarah Kiernan (quoted)"
+     ],
+     "date": "2026-12-21",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+     "type": "commentary",
+     "thesis": "A trading executive's warning that the market has priced a peace nobody has signed. This war, she said, cannot be ended by one side the way a tariff can.",
+     "keyEvidence": [
+      "Brent was down about $30 since October.",
+      "Diesel and gasoline margins still about twice their historical average."
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "A podcast remark by a sales and trading head, not a research forecast.",
+     "policyPreference": "None.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "We need two parties to come to a resolution."
+    },
     {
      "title": "Goldman: Middle East oil exports hold up despite Hormuz slowdown (as reported by Oilprice)",
      "authors": [
@@ -3129,22 +5526,72 @@
      ],
      "data": [
       {
-       "label": "Total Persian Gulf oil exports, all routes including dark ships, million barrels a day (Goldman estimate)",
-       "value": "about 6",
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "about 23",
+       "trueFor": "pre-war"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-01"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-02"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "5 to 6",
        "trueFor": "2026-03 (low)"
       },
       {
-       "label": "Total Persian Gulf oil exports, all routes including dark ships, million barrels a day (Goldman estimate)",
-       "value": "20.4 (88% of 2025 average)",
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-05"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "above 80% of normal",
+       "trueFor": "2026-06, two weeks after the memorandum"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "about 11 (below 50%)",
+       "trueFor": "mid 2026-07"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "15 to 16",
+       "trueFor": "late 2026-08"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-09"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "not found",
+       "trueFor": "2026-10"
+      },
+      {
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
+       "value": "20.4 (88% of the 2025 average)",
        "trueFor": "2026-11"
       },
       {
-       "label": "Total Persian Gulf oil exports, all routes including dark ships, million barrels a day (Goldman estimate)",
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
        "value": "25.2",
-       "trueFor": "first week of 2026-12"
+       "trueFor": "2026-12-01 to 2026-12-07"
       },
       {
-       "label": "Total Persian Gulf oil exports, all routes including dark ships, million barrels a day (Goldman estimate)",
+       "label": "Total Persian Gulf oil exports by all routes, million barrels a day (Goldman estimates as reported)",
        "value": "about 22",
        "trueFor": "mid 2026-12"
       },
@@ -3160,7 +5607,7 @@
       }
      ],
      "assumptions": "Dark exports can be estimated from loadings and arrivals.",
-     "caveats": "Client research read only as reported by the press; methods are not public.",
+     "caveats": "Client research read only as reported by the press; methods are not public. This is every route out of the Gulf, not the strait. The rows come from separate notes with slightly different baselines, so read them as levels, not a precise curve.",
      "policyPreference": "None.",
      "class": "assessment",
      "pages": [
@@ -3194,8 +5641,72 @@
      "quote": ""
     }
    ],
-   "positions": [],
-   "forecastAudit": []
+   "positions": [
+    {
+     "q": "Q2",
+     "position": "Not reopened, but adapted to: total Gulf exports reached 88% of the 2025 average in November while attacks on ships continued.",
+     "url": "https://www.zawya.com/en/projects/energy/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs-2884436",
+     "author": "Goldman Sachs research (via Reuters)",
+     "date": "2026-12-08"
+    },
+    {
+     "q": "Q4",
+     "position": "Not by one side alone: markets are too quick to treat the war as something one party can switch off.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+     "author": "Sarah Kiernan",
+     "date": "2026-12-21"
+    }
+   ],
+   "forecastAudit": [
+    {
+     "forecast": "Gulf exports return to normal by the end of June.",
+     "author": "Daan Struyven and colleagues",
+     "date": "2026-04-28",
+     "url": "https://www.hellenicshippingnews.com/goldman-raises-oil-forecasts-as-gulf-supply-shock-seen-lasting-longer/",
+     "whatHappened": "The IEA put June exports at 16.1 mb/d against about 24 before the war, and they fell back in July.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "Gulf exports return to normal by late August.",
+     "author": "Daan Struyven and colleagues",
+     "date": "2026-06-13",
+     "url": "https://www.hellenicshippingnews.com/goldman-now-sees-oil-exports-from-gulf-producers-normalizing-by-late-august/",
+     "whatHappened": "Goldman itself counted 15 to 16 mb/d on 28 August, 7 to 8 short of normal.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "Exports could recover fully with Hormuz at only 70% of normal.",
+     "author": "Daan Struyven and colleagues",
+     "date": "2026-06-13",
+     "url": "https://www.hellenicshippingnews.com/goldman-now-sees-oil-exports-from-gulf-producers-normalizing-by-late-august/",
+     "whatHappened": "Close to what happened. In November Goldman had Gulf crude exports at 93% of 2025, while Kpler had the strait at about 69%. Fuels and gas did not follow.",
+     "verdict": "partly"
+    },
+    {
+     "forecast": "Brent averages $80 in the fourth quarter of 2026.",
+     "author": "Yulia Zhestkova Grigsby and colleagues",
+     "date": "2026-07-17",
+     "url": "https://www.hellenicshippingnews.com/?p=1141207",
+     "whatHappened": "Brent spot averaged $123.93 in October, $95.66 in November and $92.81 from 1 to 22 December: about $105 over the quarter so far.",
+     "verdict": "failed"
+    },
+    {
+     "forecast": "Brent is at $90 in December 2026.",
+     "author": "Goldman Sachs research",
+     "date": "2026-10-11",
+     "url": "https://www.hellenicshippingnews.com/goldman-ups-dec26-oil-forecast-to-90-bbl-2027-worst-case-pegged-at-125/",
+     "whatHappened": "Brent spot averaged $92.81 from 1 to 22 December.",
+     "verdict": "held"
+    },
+    {
+     "forecast": "Oil supply exceeds demand by about 2 mb/d in 2027.",
+     "author": "Goldman Sachs research",
+     "date": "2026-11-16",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Massive-Oil-Glut-in-2027.html",
+     "whatHappened": "Too early to judge. Other forecasts made in December run from 1.0 to 2.5 mb/d.",
+     "verdict": "open"
+    }
+   ]
   },
   {
    "name": "Columbia University, Center on Global Energy Policy",

@@ -22,9 +22,9 @@
 
 <section class="ruler" id="scale" aria-label="The machines side by side, to scale">
   <div class="hold">
-    <div class="wrap"><h2>Next to a person</h2><p class="lede">Everything here is drawn to one scale. Scroll to pull back.</p></div>
+    <div class="wrap"><h2>Next to a person</h2><div class="now" id="scaleNow" aria-live="polite"></div></div>
     <div class="field" id="field" aria-hidden="true"><canvas id="ticks"></canvas></div>
-    <div class="wrap foot"><div class="now" id="scaleNow" aria-live="polite"></div><input type="range" id="scaleSlide" min="0" max="1000" value="0" aria-label="Pull back from a person to the largest ship"></div>
+    <div class="wrap foot"><p>All drawn to one scale. Scroll or slide to pull back.</p><input type="range" id="scaleSlide" min="0" max="1000" value="0" aria-label="Pull back from a person to the largest ship"></div>
   </div>
 </section>
 {% endblock %}

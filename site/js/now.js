@@ -28,7 +28,7 @@ document.querySelectorAll('[data-see]').forEach(b => { b.setAttribute('aria-pres
 let G = {};
 function draw() {
   const s = ui.tl, r = s.getBoundingClientRect(), W = r.width, H = r.height, ph = phone(), pad = ph ? 20 : Math.max(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--gut')) || 56, (W - 1328) / 2, W * .039), base = H - (ph ? 30 : 36), hh = ph ? 74 : 104, x = i => pad + i / N * (W - 2 * pad), y = v => base - Math.min(v, 135) / 100 * hh * .8;
-  s.replaceChildren(); s.setAttribute('viewBox', `0 0 ${W} ${H}`); G = { x, y, base, pad, W, H, top: s.getBoundingClientRect().top - $('#hero').getBoundingClientRect().top };
+  s.replaceChildren(); s.setAttribute('viewBox', `0 0 ${W} ${H}`); G = { x, y, base, pad, W, H, flags: [], top: s.getBoundingClientRect().top - $('#hero').getBoundingClientRect().top };
   const css = getComputedStyle(document.documentElement), c = n => css.getPropertyValue(n).trim();
   el(s, 'line', { x1: pad, x2: W - pad, y1: base + .5, y2: base + .5, stroke: c('--line2') });
   let d = ''; Object.entries(D.radar).forEach(([m, v]) => { if (m < '2026-03') return; const a = dayOf(m + '-01'), b = Math.min(N, dayOf(m + '-01') + new Date(Date.UTC(+m.slice(0, 4), +m.slice(5), 0)).getUTCDate()); if (b <= WAR || a > N) return; d += `${d ? 'L' : 'M'}${x(a)},${y(v.share)}L${x(b)},${y(v.share)}`; });
@@ -36,10 +36,10 @@ function draw() {
   const bw = Math.max(.8, (W - 2 * pad) / N * .62); let p = ''; trk.forEach((v, i) => { if (v > 0) p += `M${(x(i) - bw / 2).toFixed(1)},${base}V${y(v).toFixed(1)}h${bw.toFixed(1)}V${base}Z`; }); el(s, 'path', { d: p, fill: c('--lamp') });
   events.forEach(e => { if (e.i < WAR) return; el(s, 'circle', { cx: x(e.i), cy: base + (ph ? 7 : 8), r: e.weight > 2 ? 2.7 : 1.8, fill: ATTACK.has(e.category) ? c('--hit') : c('--dim') }); });
   for (let m = 0; m < 12; m++) if (!ph || m % 2 === 0) el(s, 'text', { x: x(dayOf(`2026-${String(m + 1).padStart(2, '0')}-01`)), y: base + (ph ? 25 : 29) }, ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m]);
-  (ph ? D.flags.slice(0, 1) : D.flags).forEach(([when, t, h]) => { const a = x(dayOf(when)); el(s, 'line', { x1: a, x2: a, y1: base - h * hh / 104, y2: base, stroke: c('--ink'), 'stroke-opacity': .5 }); el(s, 'text', { x: a + 7, y: base - h * hh / 104 + 11, class: 'f' }, t); });
+  (ph ? D.flags.slice(0, 1) : D.flags).forEach(([when, t, h]) => { const a = x(dayOf(when)); el(s, 'line', { x1: a, x2: a, y1: base - h * hh / 104, y2: base, stroke: c('--ink'), 'stroke-opacity': .5 }); const w = el(s, 'text', { x: a + 7, y: base - h * hh / 104 + 11, class: 'f' }, t); G.flags.push([a, a + 14 + t.length * 7.4, w]); });
   G.head = el(s, 'g'); el(G.head, 'line', { y1: base - hh + 6, y2: base + 5, stroke: c('--hit'), 'stroke-width': 2 }); el(G.head, 'circle', { cy: base - hh + 6, r: 8.5, fill: c('--hit'), stroke: c('--bg'), 'stroke-width': 3 }); G.tag = el(G.head, 'text', { y: base - hh + 11, class: 'f', 'font-weight': 600 }); head();
 }
-function head() { const a = G.x(day), right = a > G.W * .5; G.head.setAttribute('transform', `translate(${a},0)`); G.tag.setAttribute('x', right ? -16 : 16); G.tag.setAttribute('text-anchor', right ? 'end' : 'start'); G.tag.textContent = day === N ? 'Today' : fmt(day, { month: 'short', day: 'numeric' }); }
+function head() { const a = G.x(day), right = a > G.W * .5; G.head.setAttribute('transform', `translate(${a},0)`); G.tag.setAttribute('x', right ? -16 : 16); G.tag.setAttribute('text-anchor', right ? 'end' : 'start'); G.tag.textContent = day === N ? 'Today' : fmt(day, { month: 'short', day: 'numeric' }); G.flags.forEach(([l, r, w]) => { w.style.opacity = a > l - (right ? 0 : 76) && a - (right ? 76 : 0) < r ? 0 : 1; }); }
 
 // ------------------------------------------------------------------ words
 const pick = i => { let b = null; for (const e of events) { if (e.i > i) break; if (!b || e.i > b.i || (e.i === b.i && e.weight > b.weight)) b = e; } return b; };
@@ -70,7 +70,12 @@ const pin = { e: null, el: document.createElement('div') }; pin.el.className = '
 const labels = D.labels.map(l => { const e = document.createElement('div'); e.className = 'lab' + (l.big ? ' big' : ''); e.innerHTML = esc(l.en) + (l.fa ? `<span class="fa" lang="fa" dir="rtl">${l.fa}</span>` : ''); ui.pins.append(e); return { ...l, e, w: e.offsetWidth }; });
 function overlay(project, view) {
   const hero = $('#hero').getBoundingClientRect(), a = $('#lead').getBoundingClientRect(), b = $('.seen').getBoundingClientRect(), c = ui.ev.getBoundingClientRect(), hit = (r, x, y) => x > r.l - 26 && x < r.r + 26 && y > r.t - 22 && y < r.b + 22, boxes = [{ l: a.left - hero.left, r: a.right - hero.left, t: a.top - hero.top, b: b.bottom - hero.top + (phone() ? 6 : 50) }]; if (!phone()) boxes.push({ l: c.left - hero.left, r: c.right - hero.left, t: c.top - hero.top, b: c.bottom - hero.top });
-  labels.forEach(l => { const [x, y, ok] = project(l.lon, l.lat), on = ok && view.span < (l.max || 40) && view.span > (l.min || 0) && y < G.top - 26 && y > 84 && x > 8 && x < hero.width - 8 && !boxes.some(r => hit(r, x + (l.a === 'end' ? -l.w : l.a === 'mid' ? -l.w / 2 : 0) + (l.dx || 0), y + (l.dy || 0)) || hit(r, x + (l.a === 'end' ? 0 : l.a === 'mid' ? l.w / 2 : l.w) + (l.dx || 0), y + (l.dy || 0))); l.e.classList.toggle('on', on); if (on) l.e.style.transform = `translate(${(x + (l.dx || 0)).toFixed(1)}px,${(y + (l.dy || 0)).toFixed(1)}px) translate(${l.a === 'end' ? '-100%' : l.a === 'mid' ? '-50%' : '0'},-50%)`; });
+  labels.forEach(l => {
+    const [x, y, ok] = project(l.lon, l.lat), yy = y + (l.dy || 0), gap = Math.abs(l.dx || 0); let left = l.a === 'end' ? x - gap - l.w : l.a === 'mid' ? x - l.w / 2 : x + gap;
+    if (left + l.w > hero.width - 10) left = x - gap - l.w; if (left < 10) left = x + gap; const right = left + l.w;
+    const on = ok && view.span < (l.max || 40) && view.span > (l.min || 0) && yy < G.top - 26 && yy > 84 && left > 8 && right < hero.width - 8 && !boxes.some(r => hit(r, left, yy) || hit(r, right, yy) || hit(r, (left + right) / 2, yy));
+    l.e.classList.toggle('on', on); if (on) l.e.style.transform = `translate(${left.toFixed(1)}px,${yy.toFixed(1)}px) translateY(-50%)`;
+  });
   const e = pin.e || cur; if (e && e.lon != null) { const [x, y, ok] = project(e.lon, e.lat); pin.el.classList.toggle('on', ok); pin.el.style.setProperty('--c', ATTACK.has(e.category) ? 'var(--hit)' : 'var(--lamp)'); pin.el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } else pin.el.classList.remove('on');
 }
 async function boot() {

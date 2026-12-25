@@ -16,7 +16,10 @@
 "az": 140,
 "el": 16,
 "triangles": 15896,
-"off": {}
+"off": {},
+"above": 7.666,
+"below": 0,
+"height": 7.666
 },
 "b2": {
 "length": 21.0,
@@ -27,7 +30,10 @@
 "off": {
 "length": 0.0,
 "width": 0.0
-}
+},
+"above": 2.28,
+"below": 1.349,
+"height": 3.629
 },
 "bavar373": {
 "length": 12.951,
@@ -35,7 +41,10 @@
 "az": 140,
 "el": 16,
 "triangles": 17240,
-"off": {}
+"off": {},
+"above": 8.754,
+"below": 0,
+"height": 8.754
 },
 "burke": {
 "length": 155.3,
@@ -46,7 +55,10 @@
 "off": {
 "length": 0.0,
 "width": -0.1
-}
+},
+"above": 42.06,
+"below": 9.2,
+"height": 51.26
 },
 "capesize": {
 "length": 289,
@@ -57,7 +69,10 @@
 "off": {
 "length": 0.0,
 "width": 0.0
-}
+},
+"above": 37.45,
+"below": 17.8,
+"height": 55.25
 },
 "corsair": {
 "length": 7.3,
@@ -81,7 +96,10 @@
 "off": {
 "length": -0.0,
 "width": 0.0
-}
+},
+"above": 9.2,
+"below": 2.35,
+"height": 11.55
 },
 "emad": {
 "length": 16.0,
@@ -91,7 +109,10 @@
 "triangles": 3864,
 "off": {
 "length": 0.0
-}
+},
+"above": 1.006,
+"below": 1.006,
+"height": 2.012
 },
 "f15e": {
 "length": 19.4,
@@ -102,7 +123,10 @@
 "off": {
 "length": 0.0,
 "width": 0.0
-}
+},
+"above": 3.457,
+"below": 1.538,
+"height": 4.995
 },
 "f16c": {
 "length": 15.0,
@@ -113,7 +137,10 @@
 "off": {
 "length": 0.0,
 "width": -0.9
-}
+},
+"above": 3.05,
+"below": 1.299,
+"height": 4.349
 },
 "f35a": {
 "length": 15.67,
@@ -124,7 +151,10 @@
 "off": {
 "length": 0.0,
 "width": 0.0
-}
+},
+"above": 2.876,
+"below": 1.04,
+"height": 3.916
 },
 "fa18e": {
 "length": 18.4,
@@ -135,7 +165,10 @@
 "off": {
 "length": 0.0,
 "width": -1.0
-}
+},
+"above": 2.93,
+"below": 1.66,
+"height": 4.59
 },
 "fattah": {
 "length": 11.5,
@@ -145,7 +178,10 @@
 "triangles": 3728,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.573,
+"below": 0.573,
+"height": 1.146
 },
 "gbu57": {
 "length": 6.25,
@@ -155,7 +191,10 @@
 "triangles": 3960,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.849,
+"below": 0.849,
+"height": 1.697
 },
 "ghadir": {
 "length": 29.0,
@@ -166,7 +205,10 @@
 "off": {
 "length": -0.0,
 "width": 10.5
-}
+},
+"above": 5.7,
+"below": 1.52,
+"height": 7.22
 },
 "irondome": {
 "length": 6.57,
@@ -174,7 +216,10 @@
 "az": 38,
 "el": 16,
 "triangles": 9960,
-"off": {}
+"off": {},
+"above": 4.744,
+"below": 0,
+"height": 4.744
 },
 "kc135": {
 "length": 41.5,
@@ -185,7 +230,10 @@
 "off": {
 "length": 0.0,
 "width": 0.1
-}
+},
+"above": 9.2,
+"below": 2.67,
+"height": 11.87
 },
 "kheibar-shekan": {
 "length": 10.5,
@@ -195,7 +243,10 @@
 "triangles": 4364,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.573,
+"below": 0.573,
+"height": 1.146
 },
 "khorramshahr": {
 "length": 13.0,
@@ -205,7 +256,10 @@
 "triangles": 4596,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.822,
+"below": 0.822,
+"height": 1.644
 },
 "mine-maham3": {
 "length": 0.816,
@@ -213,7 +267,10 @@
 "az": 34,
 "el": 16,
 "triangles": 5484,
-"off": {}
+"off": {},
+"above": 0.45,
+"below": 1.315,
+"height": 1.765
 },
 "mine-maham7": {
 "length": 0.98,
@@ -223,7 +280,10 @@
 "triangles": 3920,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.455,
+"below": 0,
+"height": 0.455
 },
 "moss": {
 "length": 290.1,
@@ -234,7 +294,10 @@
 "off": {
 "length": 0.0,
 "width": -0.0
-}
+},
+"above": 52.65,
+"below": 11.3,
+"height": 63.95
 },
 "mq9": {
 "length": 11.0,
@@ -256,7 +319,10 @@
 "off": {
 "length": -0.0,
 "width": 4.8
-}
+},
+"above": 61.405,
+"below": 11.3,
+"height": 72.705
 },
 "noor": {
 "length": 9.98,
@@ -264,7 +330,10 @@
 "az": 142,
 "el": 16,
 "triangles": 15392,
-"off": {}
+"off": {},
+"above": 4.362,
+"below": 0,
+"height": 4.362
 },
 "patriot": {
 "length": 12.2,
@@ -274,7 +343,10 @@
 "triangles": 19064,
 "off": {
 "length": -0.0
-}
+},
+"above": 6.77,
+"below": 0,
+"height": 6.767
 },
 "paveh": {
 "length": 5.6,
@@ -284,7 +356,10 @@
 "triangles": 3600,
 "off": {
 "length": -0.0
-}
+},
+"above": 0.524,
+"below": 0.468,
+"height": 0.992
 },
 "peykaap": {
 "length": 17.3,
@@ -295,7 +370,10 @@
 "off": {
 "length": -0.0,
 "width": 0.0
-}
+},
+"above": 5.602,
+"below": 0.856,
+"height": 6.458
 },
 "qassem-basir": {
 "length": 11.0,
@@ -305,7 +383,10 @@
 "triangles": 3852,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.623,
+"below": 0.623,
+"height": 1.245
 },
 "qmax": {
 "length": 345.3,
@@ -316,7 +397,10 @@
 "off": {
 "length": -0.0,
 "width": -0.0
-}
+},
+"above": 48.65,
+"below": 12.2,
+"height": 60.85
 },
 "quds": {
 "length": 5.6,
@@ -326,7 +410,10 @@
 "triangles": 3600,
 "off": {
 "length": -0.0
-}
+},
+"above": 0.524,
+"below": 0.468,
+"height": 0.992
 },
 "s300": {
 "length": 11.821,

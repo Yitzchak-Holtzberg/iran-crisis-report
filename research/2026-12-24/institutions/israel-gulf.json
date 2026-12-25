@@ -1,0 +1,3457 @@
+{
+ "slug": "israel-gulf",
+ "asOf": "2026-12-24",
+ "institutions": [
+  {
+   "name": "Institute for National Security Studies (INSS), Tel Aviv",
+   "hubsChecked": [
+    "https://www.inss.org.il/publication/",
+    "https://www.inss.org.il/publication-sitemap.xml"
+   ],
+   "houseView": "Perspective: Israeli security establishment, written largely by former officials and academics, and often at odds with the Netanyahu government. In spring its authors backed the war's aims and argued over what force could deliver; by May 6 Raz Zimmt called Iran damaged but not defeated. They read the June memorandum as a bad bargain that put off the nuclear question. From late July Eldad Shavit and colleagues preferred continued American pressure to a quick deal confined to Hormuz, while telling Israel to stay out until Washington named an end state. In August they judged the economic campaign worth a chance but unproven. From September the focus moved south: the Houthi advance made Yemen a second front of the same war and, for Yoel Guzansky, an opening for quiet help to Riyadh. By autumn three positions were settled. Regime change is desirable but cannot be the plan. American power wins engagements and does not by itself produce political results. The Eisenkot government may reopen the Saudi file, at a higher price. INSS parts from Washington on what counts as success: U.S. officials cite barrels and ships turned back, while INSS counts enriched uranium, missile output and an agreed end state. Its December poll shows the public still divided by party on striking Iran without American consent.",
+   "publications": [
+    {
+     "title": "The U.S.–Saudi Nuclear Agreement: Proliferation Risks vs. Strategic Opportunities",
+     "authors": [
+      "Yoel Guzansky",
+      "Ram Erez"
+     ],
+     "date": "2026-12-23",
+     "url": "https://www.inss.org.il/publication/nuclear-agreement/",
+     "type": "commentary",
+     "thesis": "The U.S.-Saudi nuclear pact leaves enrichment on Saudi soil open for the future. The two authors disagree on whether the proliferation risk outweighs the value of keeping Riyadh inside an American framework.",
+     "keyEvidence": [
+      "Congress completed its review on December 14 after the Senate narrowly rejected a blocking resolution on December 8",
+      "The administration is withholding the final exchange of notes until Riyadh joins the Abraham Accords",
+      "The IAEA approved a bespoke safeguards arrangement in November that falls short of the Additional Protocol"
+     ],
+     "data": [
+      {
+       "label": "Term of the agreement",
+       "value": "30 years",
+       "trueFor": "2026"
+      }
+     ],
+     "assumptions": "Saudi ambitions do not depend only on Iran's programme.",
+     "caveats": "Two accompanying documents remain classified.",
+     "policyPreference": "Israel should capture the benefits and work to limit the long-term risks.",
+     "class": "assessment",
+     "pages": [
+      "nuclear",
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Washington risks eroding the very nonproliferation norms it built"
+    },
+    {
+     "title": "A New Government in Israel: Can the Normalization Process with Saudi Arabia Be Renewed?",
+     "authors": [
+      "Yoel Guzansky"
+     ],
+     "date": "2026-12-23",
+     "url": "https://www.inss.org.il/publication/saudi-arabia-normalization-2/",
+     "type": "commentary",
+     "thesis": "The Eisenkot government may restart talks with Riyadh, but the Saudi price on the Palestinian question has risen and the incentives Washington held have partly been spent. Houthi pressure could push Riyadh toward Israel or away from it.",
+     "keyEvidence": [
+      "Foreign Minister Lapid said in his first speech that no Palestinian state would be established in the coming years",
+      "Iron Dome was deployed in the UAE during the war",
+      "At The Hague on December 1 the Saudis asked for an irreversible track to a Palestinian state"
+     ],
+     "data": [],
+     "assumptions": "The new government keeps the credit regional states have extended for about its first hundred days.",
+     "caveats": "Says a Saudi wish for Israeli help against the Houthis is not a wish to join a front against Iran.",
+     "policyPreference": "Concrete steps on the West Bank, the Palestinian Authority and Gaza; discreet security cooperation.",
+     "class": "forecast",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "yemen"
+     ],
+     "opened": true,
+     "quote": "What constitutes a window of opportunity for Jerusalem and Washington is not necessarily one for Riyadh."
+    },
+    {
+     "title": "Between Sanctions and a Naval Blockade: China–Iran Economic Ties in the Shadow of the War",
+     "authors": [
+      "Tomer Fadlon",
+      "Raz Zimmt",
+      "Galia Lavi",
+      "Jesse R. Weinberg"
+     ],
+     "date": "2026-12-01",
+     "url": "https://www.inss.org.il/publication/china-iran-economy-2026/",
+     "type": "report",
+     "thesis": "The blockade exposed how thin the China-Iran partnership is. Beijing cut its purchases and protected its own interests, while Washington holds back from hitting large Chinese banks because it wants stable ties with Beijing.",
+     "keyEvidence": [
+      "Chinese buyers took about 90 percent of Iran's oil exports in the three years before the July blockade",
+      "China built up reserves before the war and then cut demand",
+      "Chinese goods were about 12 percent of Iran's imports in 2025"
+     ],
+     "data": [
+      {
+       "label": "Iranian oil imported by China before the blockade",
+       "value": "about 1.4 million barrels a day",
+       "trueFor": "three-year average to July 2026"
+      },
+      {
+       "label": "Iranian oil imported by China at the start of the year",
+       "value": "1.64 million barrels a day",
+       "trueFor": "first quarter of 2026"
+      },
+      {
+       "label": "China's total oil imports",
+       "value": "about 7 million barrels a day",
+       "trueFor": "June 2026"
+      }
+     ],
+     "assumptions": "Commercial trackers capture most disguised Iranian cargo.",
+     "caveats": "Official trade data miss goods sent through third countries such as the UAE.",
+     "policyPreference": "Implies that pressure stays partial unless Washington is ready to confront Chinese banks.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "inside-iran",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "because it has no real economic or diplomatic alternatives, despite its disappointment at Beijing’s limited support"
+    },
+    {
+     "title": "The Houthi-Iraqi Connection and the Threat to Israel",
+     "authors": [
+      "Yaron Schneider",
+      "Danny Citrinowicz"
+     ],
+     "date": "2026-12-01",
+     "url": "https://www.inss.org.il/publication/yemen-iraq/",
+     "type": "commentary",
+     "thesis": "Houthi operatives now work from Iraq with Shiite militias and, according to several reports, under Guard supervision. That gives Iran a deniable second direction of attack on Saudi Arabia and links two partners that used to act apart.",
+     "keyEvidence": [
+      "Iraq confirmed the September 10 attack on the East-West pipeline came from its territory and dismissed commanders in Maysan",
+      "Al-Araby Al-Jadeed, citing Iraqi sources, said the Guard and the Houthis led it",
+      "U.S. and Saudi strikes on July 29 hit militia sites in seven provinces"
+     ],
+     "data": [
+      {
+       "label": "Deaths announced by the Popular Mobilization Forces after the July 29 strikes",
+       "value": "roughly 20",
+       "trueFor": "2026-07-29"
+      }
+     ],
+     "assumptions": "Press reports of Guard supervision are accurate.",
+     "caveats": "Key attribution rests on unnamed Iraqi and regional officials.",
+     "policyPreference": "Expand intelligence cooperation with Saudi Arabia and Jordan; have Washington press Baghdad.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "iran-military",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "The picture that emerges is that of a direct Iranian-Houthi operational channel on Iraqi soil"
+    },
+    {
+     "title": "The Iranian 'Napoleon Bonaparte'? Mohsen Rezaei's Rising Standing",
+     "authors": [
+      "Raz Zimmt"
+     ],
+     "date": "2026-11-26",
+     "url": "https://www.inss.org.il/publication/mohsen-rezaei/",
+     "type": "commentary",
+     "thesis": "The new secretary of the Supreme National Security Council has become a possible broker between Mojtaba Khamenei, the Guard and Washington, but Zimmt sees him working inside the system, not changing it.",
+     "keyEvidence": [
+      "The Washington Post reported on October 29 that U.S. intelligence sees him as a central power broker",
+      "Vice President Vance wrote to him offering to meet",
+      "He met Vladimir Putin on November 5"
+     ],
+     "data": [],
+     "assumptions": "The Supreme Leader's uncertain standing leaves room for a security manager.",
+     "caveats": "Rezaei's record includes repeated failed bids for office; whether he can consolidate is open.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "inside-iran",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "the center of gravity gradually shifts toward the security establishment and the Islamic Revolutionary Guard Corps (IRGC)"
+    },
+    {
+     "title": "The Campaign in Yemen: Al-Mokha as a Case Study for Houthi Entrenchment and the Limits of Saudi Power",
+     "authors": [
+      "Danny Citrinowicz",
+      "Shmuel Nahum"
+     ],
+     "date": "2026-11-25",
+     "url": "https://www.inss.org.il/publication/mokha-yemen/",
+     "type": "report",
+     "thesis": "Satellite images of August 19 and October 28 show the Houthis digging in to stay at Mokha, after a Saudi-backed counteroffensive failed to restore stable control of the city.",
+     "keyEvidence": [
+      "Trenches, berms and roadblocks on every main route, with a double line on the southern side",
+      "Camps once used by government forces look largely empty",
+      "The airport was shut after Saudi strikes"
+     ],
+     "data": [
+      {
+       "label": "Distance from Mokha to the Bab al-Mandab strait",
+       "value": "about 80 kilometres north",
+       "trueFor": "2026"
+      },
+      {
+       "label": "Image dates compared",
+       "value": "2026-08-19 and 2026-10-28",
+       "trueFor": "2026-10-28"
+      }
+     ],
+     "assumptions": "Fortification signals intent to hold.",
+     "caveats": "The authors say the images do not prove full Houthi control outside the city or show the situation after October 28.",
+     "policyPreference": "None stated beyond the lesson that air power will not hold ground.",
+     "class": "fact",
+     "pages": [
+      "yemen"
+     ],
+     "opened": true,
+     "quote": "air superiority and tactical gains do not guarantee sustained control on the ground"
+    },
+    {
+     "title": "Regime Change in Iran: A Desirable Goal, but Not Necessarily Attainable",
+     "authors": [
+      "Raz Zimmt"
+     ],
+     "date": "2026-11-03",
+     "url": "https://www.inss.org.il/publication/iran-regime-change/",
+     "type": "commentary",
+     "thesis": "Both Netanyahu and Bennett had made toppling the regime the answer to Iran. Zimmt argues that it is desirable but cannot be planned on: the system is in severe crisis, its coercive core is cohesive, and the opposition lacks organisation and leaders.",
+     "keyEvidence": [
+      "The regime survived two wars and its nuclear and missile programmes were not eradicated",
+      "War fatigue, trauma from the crushed winter protests and national feeling restrain revolt",
+      "Hossein Taeb's appointment to lead the Basij shows preparation for unrest"
+     ],
+     "data": [
+      {
+       "label": "Inflation",
+       "value": "around 90 percent",
+       "trueFor": "autumn 2026"
+      },
+      {
+       "label": "Economic contraction",
+       "value": "at least six percent",
+       "trueFor": "autumn 2026"
+      }
+     ],
+     "assumptions": "Regime cohesion lasts at least while the external threat does.",
+     "caveats": "The author says no one can predict the timing of political change.",
+     "policyPreference": "Plan against the nuclear and missile threat without assuming regime change.",
+     "class": "assessment",
+     "pages": [
+      "inside-iran",
+      "opposition",
+      "nuclear",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "strategic planning for addressing the urgent nuclear and missile threats should not be based on regime change"
+    },
+    {
+     "title": "Less Present, Less Influential? The War in Iran and the Future of U.S. Involvement in the Middle East",
+     "authors": [
+      "Eldad Shavit",
+      "Jesse R. Weinberg"
+     ],
+     "date": "2026-10-29",
+     "url": "https://www.inss.org.il/publication/us-in-middle-east/",
+     "type": "commentary",
+     "thesis": "The war exposed the limits of a leaner American role: force did not produce a political settlement, bases proved vulnerable, and each failure of local partners drew Washington back. Partners hedge more, not less.",
+     "keyEvidence": [
+      "U.S. forces completed the withdrawal from the counter-ISIS mission in Iraq in late September; al-Tanf was evacuated in February",
+      "The chief of naval operations did not expect sailors back at the Bahrain base 'anytime soon'",
+      "Yemen was named as the test case for burden-sharing"
+     ],
+     "data": [],
+     "assumptions": "Washington wants influence without the footprint that produced it.",
+     "caveats": "Does not claim every force sent to the Gulf is taken from the Pacific.",
+     "policyPreference": "Israel should turn military strength into a regional air-defence, warning and maritime contribution and offer a credible Palestinian horizon.",
+     "class": "assessment",
+     "pages": [
+      "forces",
+      "analysis",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "The campaign has also highlighted the gap between U.S. military gains and its ability to achieve its political objectives."
+    },
+    {
+     "title": "“Siege for Siege”: The Battle for Bab al-Mandab",
+     "authors": [
+      "Yoel Guzansky",
+      "Eldad Shavit",
+      "Ari Heistein"
+     ],
+     "date": "2026-09-25",
+     "url": "https://www.inss.org.il/publication/bab-al-mandab/",
+     "type": "commentary",
+     "thesis": "The Houthi drive to Mokha turned Bab al-Mandab from a side front into a central arena of the Iran war and squeezed Saudi Arabia from east, south and north. No partner, American, Turkish or Pakistani, offered a full answer, which the authors treat as an opening for quiet Israeli help.",
+     "keyEvidence": [
+      "No oil cargo loaded on the Saudi west coast went out through Bab al-Mandab after July 20",
+      "The Houthis exempted Chinese and Russian ships, making the closure a political filter",
+      "Turkey and Pakistan had offered condemnation, not force",
+      "Washington limited itself to intelligence and support"
+     ],
+     "data": [
+      {
+       "label": "Share of Saudi seaborne oil exports leaving through Yanbu",
+       "value": "roughly 92 percent",
+       "trueFor": "June 2026"
+      },
+      {
+       "label": "Yanbu exports",
+       "value": "about 763,000 barrels a day before the crisis, around 3.8 million after",
+       "trueFor": "before the war and June 2026"
+      },
+      {
+       "label": "Voyage Yanbu to South Korea when diverted by Suez and Africa",
+       "value": "about 54 days against about 24",
+       "trueFor": "after 2026-07-20"
+      }
+     ],
+     "assumptions": "The Houthi and Iranian fronts serve one campaign even where Iran does not command each part.",
+     "caveats": "The authors call the axis decentralized and say coordination is arguable.",
+     "policyPreference": "Discreet, unconditional Israeli assistance to Riyadh; U.S. intelligence, interceptors and escorts short of a new American front.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "hormuz",
+      "reactions",
+      "forces"
+     ],
+     "opened": true,
+     "quote": "The kingdom does not lack oil; it lacks the ability to safely export it to the market."
+    },
+    {
+     "title": "From Military Force to Economic Isolation: The New Phase in Trump's Iran Policy",
+     "authors": [
+      "Eldad Shavit",
+      "Jesse R. Weinberg",
+      "Sima Shine"
+     ],
+     "date": "2026-08-27",
+     "url": "https://www.inss.org.il/publication/trumps-economy-sanctions-iran/",
+     "type": "commentary",
+     "thesis": "Operation Economic Outcast moved the campaign's weight from strikes to economic isolation, but in phases and without a stated end state. The paradox the authors identify: the better the pressure works, the stronger Iran's reason to break it by force.",
+     "keyEvidence": [
+      "About 60 designations in the first wave; major Chinese banks were spared",
+      "U.S. officials described 15 to 20 escorted tankers a night on the southern route; tracking firms could not confirm the volumes",
+      "Iran's central bank governor said on August 19 that oil exports had nearly come to a halt"
+     ],
+     "data": [
+      {
+       "label": "Hormuz oil flow claimed by the U.S. energy secretary",
+       "value": "more than 8 million barrels a day on average, about 15 million on one day",
+       "trueFor": "mid to late August 2026"
+      },
+      {
+       "label": "Hormuz oil flow measured by Kpler during the memorandum",
+       "value": "about 6.1 million barrels a day",
+       "trueFor": "60-day memorandum period"
+      },
+      {
+       "label": "Oil seen outside the Gulf that could not be tied to a transit route",
+       "value": "roughly 66 percent",
+       "trueFor": "final week of the memorandum"
+      },
+      {
+       "label": "Open-market dollar",
+       "value": "above 2 million rials",
+       "trueFor": "late August 2026"
+      }
+     ],
+     "assumptions": "Washington could hold a patient strategy that does not come naturally to Trump.",
+     "caveats": "Says it was premature to conclude Iran had lost its Hormuz leverage; records the gap between U.S. and tracker figures.",
+     "policyPreference": "Give the policy a chance, tie it to a defined end state, keep the nuclear file central, agree graduated responses to Iranian escalation.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "hormuz",
+      "inside-iran",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "whether the clock of pressure on the regime will move faster than Iran’s clock for rebuilding its capabilities"
+    },
+    {
+     "title": "The Mecca Agreement: Real Substance or Mere Intent?",
+     "authors": [
+      "Yoel Guzansky",
+      "Gallia Lindenstrauss"
+     ],
+     "date": "2026-08-20",
+     "url": "https://www.inss.org.il/publication/mecca-agreement/",
+     "type": "commentary",
+     "thesis": "The mutual-defence pact of August 7 links three heavy states with three different threat maps. The authors doubted Turkey and Pakistan would fight for Riyadh and advised Israel not to attack the pact publicly.",
+     "keyEvidence": [
+      "Pakistan was mediating between Iran and the United States while bound to Saudi Arabia",
+      "Four paths set out: status quo, declaratory deterrence, deeper military cooperation, enlargement to Egypt",
+      "No evidence that Pakistan extended a nuclear umbrella"
+     ],
+     "data": [
+      {
+       "label": "Pact signed",
+       "value": "2026-08-07",
+       "trueFor": "2026-08-07"
+      }
+     ],
+     "assumptions": "Media accounts of an unpublished text are accurate.",
+     "caveats": "The full text had not been published.",
+     "policyPreference": "Avoid open opposition; deepen ties with the UAE, Greece, Cyprus and India; keep channels to Turkey; pursue Riyadh.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "the question will not be what is written in the agreement, but what Ankara and Islamabad are prepared to risk on Riyadh’s behalf"
+    },
+    {
+     "title": "A Departure from Détente? The Roots and Limits of Saudi Arabia’s New Assertiveness",
+     "authors": [
+      "Yoel Guzansky"
+     ],
+     "date": "2026-08-17",
+     "url": "https://www.inss.org.il/publication/departure-from-detente/",
+     "type": "commentary",
+     "thesis": "Riyadh kept talking to Iran but began using force against Iran's partners in Yemen and Iraq. Guzansky reads this as deterrence added to détente, possibly tactical, and warns it could pull the kingdom back into the Yemeni quagmire.",
+     "keyEvidence": [
+      "A Saudi-led maritime force for the Red Sea and Bab al-Mandab drew 13 states; the UAE and Oman stayed out",
+      "Saudi Arabia joined U.S. strikes on Iraqi militias after drones hit its oil facilities",
+      "The July strike on Sanaa airport aimed to stop a permanent Iran-Sanaa air link"
+     ],
+     "data": [
+      {
+       "label": "States backing the Saudi maritime initiative",
+       "value": "13",
+       "trueFor": "2026-08-17"
+      }
+     ],
+     "assumptions": "Tehran would treat attacks on its partners as separate from attacks on Iran.",
+     "caveats": "Says it is premature to call this a structural break; the maritime alliance had no signed charter.",
+     "policyPreference": "Welcomes Saudi assertiveness from Israel's viewpoint, with a warning about cost.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "In other words, not war with Iran, but a campaign against its proxies."
+    },
+    {
+     "title": "From Nuclear Threshold to Nuclear Weapons? Reassessing Iran's Nuclear Doctrine",
+     "authors": [
+      "Raz Zimmt"
+     ],
+     "date": "2026-08-13",
+     "url": "https://www.inss.org.il/publication/iran-nuclear-policy/",
+     "type": "report",
+     "thesis": "Two wars in a year strengthened the Iranian camp that wants to move from nuclear threshold to nuclear weapon, but the argument in Tehran was not settled. A rival conclusion took hold as well: that control of Hormuz, not the bomb, is Iran's main strategic asset.",
+     "keyEvidence": [
+      "Ali Shamkhani said in October 2025 that Iran should have built a bomb in the 1990s",
+      "71 members of parliament called for nuclear weapons in September 2025",
+      "After June 2025 Iran worked to restore enrichment capability at Fordow and sped up building at Pickaxe Mountain"
+     ],
+     "data": [
+      {
+       "label": "Uranium enriched to 60 percent held before the war",
+       "value": "approximately 440 kilograms",
+       "trueFor": "before February 2026"
+      },
+      {
+       "label": "Advanced centrifuges remaining",
+       "value": "at least several hundred",
+       "trueFor": "as of 2026-08-13"
+      },
+      {
+       "label": "Time to enrich the stockpile to 90 percent before June 2025",
+       "value": "less than two weeks",
+       "trueFor": "eve of June 2025 war"
+      }
+     ],
+     "assumptions": "Tehran's public debate is a usable guide to its decisions.",
+     "caveats": "Based on open Iranian discourse; it does not claim to know a decision, or the current state and location of the material.",
+     "policyPreference": "Israel and the United States should convince Tehran that a breakout would turn the programme from an asset into a threat to the regime's survival.",
+     "class": "assessment",
+     "pages": [
+      "nuclear",
+      "iran-military",
+      "inside-iran"
+     ],
+     "opened": true,
+     "quote": "the country’s main strategic asset is not necessarily the nuclear option, but rather its control over the Strait of Hormuz"
+    },
+    {
+     "title": "The Crisis in Hormuz: The American Strategy, Trump's Dilemmas, and the Implications for Israel",
+     "authors": [
+      "Eldad Shavit",
+      "Jesse R. Weinberg"
+     ],
+     "date": "2026-07-26",
+     "url": "https://www.inss.org.il/publication/hormuz-crisis-usa-iran/",
+     "type": "commentary",
+     "thesis": "After the memorandum collapsed, Washington was using cumulative force to deny Iran control of Hormuz without paying for a decision. Because the strait matters more to Tehran than to Washington, raising the price could harden Iran instead of moving it, and a quick Hormuz-only deal would again defer the nuclear file.",
+     "keyEvidence": [
+      "Iran set up a Persian Gulf Straits Authority to turn military control into an institution",
+      "The Saudi strike on Sanaa airport, which the authors say Washington approved, led to the Houthi blockade of Saudi shipping",
+      "Gulf states want protection but not a war fought from their bases",
+      "Mediators proposed another ten-day ceasefire as of July 21"
+     ],
+     "data": [
+      {
+       "label": "U.S. Strategic Petroleum Reserve",
+       "value": "about 311 million barrels, lowest since at least 1983",
+       "trueFor": "week ending 2026-07-17"
+      },
+      {
+       "label": "Peak oil price in the war to that date",
+       "value": "roughly $126 a barrel",
+       "trueFor": "as of 2026-07-26"
+      }
+     ],
+     "assumptions": "Trump would still prefer an agreement he can present as a victory to a ground war or regime change by force.",
+     "caveats": "Sets out four U.S. courses of action without saying which would succeed.",
+     "policyPreference": "Israel should not widen its role until Washington agrees on objectives, end state and a nuclear answer; pressure without a deal suits Israel for now.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "diplomatic",
+      "analysis",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Limited pressure has thus far failed to lead to Iranian concessions, while expanding the campaign could draw the United States into a prolonged conflict."
+    },
+    {
+     "title": "Time to Break the Strategic Limbo: Israel’s Core Challenge",
+     "authors": [
+      "Kobi Michael"
+     ],
+     "date": "2026-07-05",
+     "url": "https://www.inss.org.il/publication/strategic-limbo/",
+     "type": "commentary",
+     "thesis": "Israel is militarily stronger than in 2023 yet strategically stuck: it wins engagements while Iran links arenas and plays the longer game. The remedy proposed is political, a functional Palestinian roadmap that reopens Saudi normalization.",
+     "keyEvidence": [
+      "Deepening crisis with the U.S. administration over the day after",
+      "American pressure tied to the Iran memorandum was limiting Israeli responses to Hezbollah",
+      "A framework agreement with Lebanon was signed on June 26, 2026"
+     ],
+     "data": [],
+     "assumptions": "Normalization with Riyadh remained available if Israel changed its Palestinian offer.",
+     "caveats": "An argument about strategy, not an assessment of Iran's capabilities.",
+     "policyPreference": "Replace the two-state formula with a security-conditioned functional roadmap and use U.S. interest in a Saudi deal as leverage.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "diplomatic",
+      "background"
+     ],
+     "opened": true,
+     "quote": "one of the lowest strategic points in its history"
+    },
+    {
+     "title": "Not Quite the End: The Implications of the U.S.–Iran Memorandum of Understanding",
+     "authors": [
+      "Eldad Shavit",
+      "Sima Shine"
+     ],
+     "date": "2026-06-22",
+     "url": "https://www.inss.org.il/publication/us-iran-negotiations/",
+     "type": "commentary",
+     "thesis": "The June memorandum ended the campaign, not the threat. Iran secured its two main demands, an end to the war and the blockade plus economic relief, while enrichment and the fate of the enriched material were deferred and missiles and proxies were left out.",
+     "keyEvidence": [
+      "Treasury waivers let Iran export oil at the interim stage, before dilution, enrichment and monitoring were settled",
+      "The enforcement mechanism, its members and what counts as a violation were undefined",
+      "Lebanon was written into the ceasefire without saying what Israel may do against Hezbollah"
+     ],
+     "data": [
+      {
+       "label": "Frozen Iranian funds the memorandum could open to use",
+       "value": "about $24-25 billion",
+       "trueFor": "reported, June 2026"
+      },
+      {
+       "label": "Reconstruction and development plan named in the text",
+       "value": "at least $300 billion",
+       "trueFor": "2026-06-17 memorandum"
+      },
+      {
+       "label": "Negotiating window",
+       "value": "60 days, extendable by mutual consent",
+       "trueFor": "from 2026-06-17"
+      }
+     ],
+     "assumptions": "The published text might not show every understanding between Washington and Tehran.",
+     "caveats": "Written days after signature; the authors say the real test would be a final agreement, if one was reached.",
+     "policyPreference": "Israel should shape the final agreement on the nuclear file and protect its freedom of action in Lebanon.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "nuclear",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": "From Israel’s perspective, the overall picture is negative and primarily entails risks."
+    },
+    {
+     "title": "In the Wake of “Roaring Lion”: Preliminary Insights, Hypotheses, and Dilemmas for Israel",
+     "authors": [
+      "Raz Zimmt"
+     ],
+     "date": "2026-05-06",
+     "url": "https://www.inss.org.il/publication/lions-roar-conclusions/",
+     "type": "commentary",
+     "thesis": "The war damaged the Islamic Republic but did not solve Israel's Iran problem. A 'Third Islamic Republic', harder and dominated by the Revolutionary Guard, survived with its command intact and its nuclear remnants in hand, so Israel must choose between seeking a decision it probably cannot win and managing the conflict.",
+     "keyEvidence": [
+      "No visible cracks in the political elite or in the Guard, Basij and police after the strikes",
+      "Iran turned pressure points, the attacks on Gulf states and the closure of Hormuz, into bargaining assets",
+      "The status quo of a closed strait facing a U.S. naval blockade was judged unstable"
+     ],
+     "data": [
+      {
+       "label": "Time since the war began",
+       "value": "more than two months",
+       "trueFor": "2026-05-06"
+      }
+     ],
+     "assumptions": "The April ceasefire would hold long enough for Tehran's new leadership to show its character.",
+     "caveats": "Labelled preliminary insights and hypotheses; the author says it was too early to judge Mojtaba Khamenei's real authority.",
+     "policyPreference": "Decide between decisive victory and conflict management; re-examine the feasibility of regime change; set red lines on missile rebuilding; coordinate with Washington.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "inside-iran",
+      "nuclear",
+      "background"
+     ],
+     "opened": true,
+     "quote": "it is clear that the war has not resolved the Iranian challenge: Iran has been damaged, but not defeated"
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Alma Research and Education Center",
+   "hubsChecked": [
+    "https://israel-alma.org/",
+    "https://israel-alma.org/wp-json/wp/v2/posts"
+   ],
+   "houseView": "Perspective: Israeli, based in the north near the Lebanese border, a small nonprofit whose work follows military detail and leans toward firm action. Alma's subject is Hezbollah first and Iran second. It distrusted the June memorandum from the start and treated the pause as time for Iran and its partners to rebuild. Its autumn work is more measured than that starting point suggests. In November it put the missiles able to reach Israel at more than 1,700, against about 2,500 on the eve of the war, and warned that the estimates are not directly comparable. The same month it wrote that Iran's partners were acting more for local reasons and less as one front, which cuts against the usual Israeli picture of a single axis under Tehran's command. It still thinks the choice to open the northern front in a renewed war might be made in Tehran. Its strongest contribution is counting: strikes, shipments, sites and missiles, each with a date. Its weakest is sourcing, because some of the most quoted figures rest on an unnamed Israeli security source. Use it for detail and for the northern front, and pair its totals with other counts.",
+   "publications": [
+    {
+     "title": "The Iranian Axis – Monthly Review (October 1–November 15, 2026)",
+     "authors": [
+      "Yaakov Lappin"
+     ],
+     "date": "2026-11-19",
+     "url": "https://israel-alma.org/the-iranian-axis-monthly-review-october-1-november-15-2026/",
+     "type": "report",
+     "thesis": "A monthly review that finds Iran rebuilding under pressure and its partners acting for local reasons. Inspectors still cannot locate or verify the enriched stockpile.",
+     "keyEvidence": [
+      "The IAEA could not verify the stockpile of about 440 kilograms or the enrichment plant at Isfahan",
+      "Pickaxe Mountain is sealed but active",
+      "Mohammad Javad Larijani called for an 80 percent enrichment capability"
+     ],
+     "data": [
+      {
+       "label": "Damaged missile production capacity restored",
+       "value": "about 20 percent",
+       "trueFor": "mid-November 2026"
+      },
+      {
+       "label": "Iranian crude and vessels stopped, per U.S. Central Command",
+       "value": "$30 billion and 150 vessels",
+       "trueFor": "mid-November 2026"
+      },
+      {
+       "label": "Iranian daily gas shortfall",
+       "value": "300 to 430 million cubic metres, depending on the estimate",
+       "trueFor": "autumn 2026"
+      }
+     ],
+     "assumptions": "Open sources and Israeli assessments can be combined.",
+     "caveats": "Mixes official claims from several sides.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "nuclear",
+      "yemen",
+      "inside-iran",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "Iran’s proxies are acting more in line with local interests and less as a united front."
+    },
+    {
+     "title": "Iran’s Missile Arsenal – Erosion, Rebuilding, Renewed Erosion, and a Further Attempt to Rebuild",
+     "authors": [
+      "Yaakov Lappin"
+     ],
+     "date": "2026-11-12",
+     "url": "https://israel-alma.org/irans-missile-arsenal-erosion-rebuilding-renewed-erosion-and-a-further-attempt-to-rebuild/",
+     "type": "report",
+     "thesis": "Iran lost a large part of its missile force and then started to rebuild it. The centre counts more than 1,700 missiles still able to reach Israel in early November, against about 2,500 on the eve of the war.",
+     "keyEvidence": [
+      "The November figure comes from an Israeli security source",
+      "Limited assembly resumed after the strikes",
+      "The two totals rest on different methods"
+     ],
+     "data": [
+      {
+       "label": "Iranian ballistic missiles able to reach Israel",
+       "value": "about 2,500",
+       "trueFor": "eve of 2026-02-28"
+      },
+      {
+       "label": "Iranian ballistic missiles able to reach Israel",
+       "value": "more than 1,700, per an Israeli security source",
+       "trueFor": "2026-11-03"
+      },
+      {
+       "label": "Ballistic missiles fired at Israel",
+       "value": "about 650",
+       "trueFor": "February-March 2026"
+      }
+     ],
+     "assumptions": "The Israeli source's count is sound.",
+     "caveats": "The authors warn that successive estimates are not directly comparable.",
+     "policyPreference": "Continued action against the missile industry.",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "nuclear",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "The ballistic threat to Israel, and Iran’s ability to rebuild it, have not been eliminated."
+    },
+    {
+     "title": "U.S. vs. Iran: Will Hezbollah Join the Conflict? A Situation Assessment",
+     "authors": [
+      "Tal Beeri"
+     ],
+     "date": "2026-11-08",
+     "url": "https://israel-alma.org/u-s-vs-iran-will-hezbollah-join-the-conflict-a-situation-assessment/",
+     "type": "commentary",
+     "thesis": "If the United States and Iran return to full-scale war, Hezbollah would weigh its own losses and Lebanese pressure, but Tehran could still make the choice for it.",
+     "keyEvidence": [
+      "Hezbollah is weaker and under pressure at home",
+      "Guard officers have a direct hand in rebuilding"
+     ],
+     "data": [],
+     "assumptions": "Tehran would call on Hezbollah if its survival were at stake.",
+     "caveats": "An assessment without a probability.",
+     "policyPreference": "Israel should prepare for a northern front in any renewed war.",
+     "class": "forecast",
+     "pages": [
+      "reactions",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "the decision on whether to enter the war may not rest entirely with Hezbollah"
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Arab Gulf States Institute (AGSI), Washington",
+   "hubsChecked": [
+    "https://agsi.org/analysis/",
+    "https://agsi.org/sitemap_index.xml"
+   ],
+   "houseView": "Perspective: a Washington institute devoted to the Gulf Arab states, where Gulf concerns are explained to an American audience by authors who do not share one line. In March its writers described Gulf capitals that had opposed the war and then feared it would stop too early. By July Hussein Ibish found that none of Trump's opening aims had been met. Retired admiral John Miller wrote in August that the trend favoured Iran and that force needed a defined end. The Yemen authors gave the clearest account of why the Houthis entered in July: rebuilt stocks, the example of Hormuz and their own quarrel with Riyadh, not simply an order from Tehran. Through the autumn the institute moved from asking whether Iran could be defeated to asking who would break a deadlock that hurts everyone. In December Ibish thought Iran had the most urgent reason to act. Economists on the site are more hopeful: Tim Callen and Kate Dourian record exports close to earlier levels and a Saudi budget that works if the wars end. AGSI differs from official Washington on the main point: it treats pressure as a stand-off with costs for the Gulf, not as progress toward Iranian surrender.",
+   "publications": [
+    {
+     "title": "Gulf Countries Will Not Be Sad To See the Back of 2026",
+     "authors": [
+      "Robert Mogielnicki"
+     ],
+     "date": "2026-12-21",
+     "url": "https://agsi.org/analysis/gulf-countries-will-not-be-sad-to-see-the-back-of-2026/",
+     "type": "commentary",
+     "thesis": "Forecasts of a Gulf rebound in 2027 rest on both straits returning to normal in the first quarter. The author does not count on it, and notes that only Oman grew in any real way in 2026.",
+     "keyEvidence": [
+      "Workarounds manage risk and do not remove it"
+     ],
+     "data": [
+      {
+       "label": "Gulf Cooperation Council growth projected by the IMF",
+       "value": "11.3 percent, if shipping normalizes early in 2027",
+       "trueFor": "2027 projection"
+      },
+      {
+       "label": "Omani growth",
+       "value": "about 4.5 percent",
+       "trueFor": "2026"
+      },
+      {
+       "label": "Saudi output",
+       "value": "contraction of 1.6 to 2.1 percent",
+       "trueFor": "2026 estimates"
+      }
+     ],
+     "assumptions": "Shipping, not oil prices, decides the rebound.",
+     "caveats": "Uses year-end estimates that will be revised.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "hormuz",
+      "now"
+     ],
+     "opened": true,
+     "quote": "Such an outcome is far from guaranteed"
+    },
+    {
+     "title": "The Politics of the Houthis’ Border Warfare",
+     "authors": [
+      "Eleonora Ardemagni"
+     ],
+     "date": "2026-12-18",
+     "url": "https://agsi.org/analysis/the-politics-of-the-houthis-border-warfare/",
+     "type": "commentary",
+     "thesis": "The border raids are politics as much as tactics. By talking of lost territories and of who should guard Mecca, the Houthis contest Saudi legitimacy and settle in for attrition along the frontier.",
+     "keyEvidence": [
+      "Houthi messaging pairs raids with claims on Najran, Jizan and Asir",
+      "Saudi Arabia leans on Yemeni units to hold the border"
+     ],
+     "data": [
+      {
+       "label": "Yemeni soldiers reportedly killed in a missile attack at al-Thuwaylah",
+       "value": "60 killed and at least 150 wounded, not officially confirmed",
+       "trueFor": "early December 2026"
+      }
+     ],
+     "assumptions": "Rhetoric about territory reflects aims, not only mobilization.",
+     "caveats": "The casualty figures come from sources quoted by AFP and were not confirmed officially.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "now",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Breaking the Blockade by Way of Abu Dhabi?",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-12-18",
+     "url": "https://agsi.org/analysis/breaking-the-blockade-by-way-of-abu-dhabi/",
+     "type": "commentary",
+     "thesis": "Iranian messaging in mid-December points to the UAE as the pressure point: hit Emirati cargo and transfer sites so that Abu Dhabi asks Washington to lift the blockade.",
+     "keyEvidence": [
+      "An adviser to the speaker of parliament named Khasab, Fujairah and transfer points as targets on December 14 and 16",
+      "The Guard navy said on December 18 that four tankers had hit mines north of Khasab"
+     ],
+     "data": [
+      {
+       "label": "Tankers said by the Guard navy to have struck mines",
+       "value": "four",
+       "trueFor": "2026-12-18, Iranian claim"
+      }
+     ],
+     "assumptions": "Statements by advisers signal intent.",
+     "caveats": "Reports Iranian claims; does not confirm them.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "now",
+      "hormuz",
+      "scenarios",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Tehran is laying the groundwork for escalation in the Strait of Hormuz."
+    },
+    {
+     "title": "Rezaei: The Blockade Is War, but the Window of Diplomacy Remains Open",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-12-15",
+     "url": "https://agsi.org/analysis/rezaei-the-blockade-is-war-but-the-window-of-diplomacy-remains-open/",
+     "type": "commentary",
+     "thesis": "Alfoneh sets out what the secretary of the Supreme National Security Council said in mid-December: an order to break the blockade had been passed to the armed forces, and a seven-condition framework for talks was still open.",
+     "keyEvidence": [
+      "Rezaei calls the blockade an act of war",
+      "He names conditions rather than a date"
+     ],
+     "data": [
+      {
+       "label": "Conditions in Rezaei's framework",
+       "value": "seven",
+       "trueFor": "2026-12-14"
+      }
+     ],
+     "assumptions": "Rezaei speaks for the council.",
+     "caveats": "Establishes what Rezaei said, not what the armed forces will do.",
+     "policyPreference": "None stated.",
+     "class": "fact",
+     "pages": [
+      "now",
+      "diplomatic",
+      "inside-iran",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "The first order to break the blockade has been communicated to the armed forces"
+    },
+    {
+     "title": "Tehran’s Other War: The Low-Intensity Insurgency in Sistan and Baluchistan",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-12-11",
+     "url": "https://agsi.org/analysis/tehrans-other-war-the-low-intensity-insurgency-in-sistan-and-baluchistan/",
+     "type": "commentary",
+     "thesis": "While the war with the United States draws attention, a low-level insurgency in the southeast is costing the security forces steadily and rising in the autumn.",
+     "keyEvidence": [
+      "Count compiled from Iranian reports and group claims"
+     ],
+     "data": [
+      {
+       "label": "People killed since the war began",
+       "value": "at least 55, of whom 51 were security personnel",
+       "trueFor": "2026-02-28 to 2026-12-11"
+      },
+      {
+       "label": "Killed between September and November",
+       "value": "29",
+       "trueFor": "September-November 2026"
+      }
+     ],
+     "assumptions": "Open reporting captures most incidents.",
+     "caveats": "A minimum count from public sources.",
+     "policyPreference": "None stated.",
+     "class": "fact",
+     "pages": [
+      "inside-iran",
+      "opposition",
+      "human-cost"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Who Will Break the Deadlock in the Gulf?",
+     "authors": [
+      "Hussein Ibish"
+     ],
+     "date": "2026-12-09",
+     "url": "https://agsi.org/analysis/who-will-break-the-deadlock-in-the-gulf/",
+     "type": "commentary",
+     "thesis": "Mutual blockade has left every party short of its aims. Washington can live with the stand-off longest, Tehran least, and Israel has its own reasons to restart the fighting, so Ibish expects someone to break the deadlock before long, most likely Iran.",
+     "keyEvidence": [
+      "The U.S. blockade and Iran's grip on Hormuz cancel each other without settling who sets the rules",
+      "Iran's economy is the clearest source of urgency: the president said in November there was no money",
+      "The Houthi war with Saudi Arabia runs partly on its own logic, which weakens any single-switch solution"
+     ],
+     "data": [
+      {
+       "label": "Iranian crude the U.S. military says the blockade has stopped",
+       "value": "more than $33 billion",
+       "trueFor": "as of early December 2026"
+      },
+      {
+       "label": "Iranian inflation",
+       "value": "about 76.8 percent",
+       "trueFor": "figure cited 2026-12-09"
+      },
+      {
+       "label": "Food price inflation",
+       "value": "above 115 percent",
+       "trueFor": "March-April 2026"
+      },
+      {
+       "label": "Open-market dollar",
+       "value": "about 3 million rials",
+       "trueFor": "late November 2026"
+      }
+     ],
+     "assumptions": "Leaders act on cost and urgency; no surprise deal is hidden from view.",
+     "caveats": "Offers no date and says each side could still decide to wait.",
+     "policyPreference": "None pressed; implies that a negotiated change in the status quo beats a military one for the Gulf states.",
+     "class": "assessment",
+     "pages": [
+      "scenarios",
+      "analysis",
+      "diplomatic",
+      "hormuz",
+      "nuclear"
+     ],
+     "opened": true,
+     "quote": "On balance, Iran probably has the greatest urgency in restructuring the present circumstances, but Israel, too, has ample incentives for seeking intensified warfare."
+    },
+    {
+     "title": "Goals and Attributes of a Postconflict Gulf Security Architecture",
+     "authors": [
+      "Vice Adm. (ret.) John W. Miller"
+     ],
+     "date": "2026-12-07",
+     "url": "https://agsi.org/analysis/goals-and-attributes-of-a-postconflict-gulf-security-architecture/",
+     "type": "commentary",
+     "thesis": "The Gulf needs a standing security system built on shared warning and defence rather than on bilateral promises. Miller offers the U.S.-Bahrain C-SIPA accord as the template.",
+     "keyEvidence": [
+      "Attacks on Gulf states showed how thin joint warning and interception were"
+     ],
+     "data": [
+      {
+       "label": "Attacks on Gulf states",
+       "value": "more than 7,000",
+       "trueFor": "war to date, December 2026"
+      }
+     ],
+     "assumptions": "Gulf states will accept integration they resisted before the war.",
+     "caveats": "A design paper; it does not say who has agreed.",
+     "policyPreference": "Regional architecture with the United States as convener.",
+     "class": "assessment",
+     "pages": [
+      "forces",
+      "reactions",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "The Gulf’s Energy Future After the Hormuz Crisis",
+     "authors": [
+      "Kate Dourian"
+     ],
+     "date": "2026-12-04",
+     "url": "https://agsi.org/analysis/the-gulfs-energy-future-after-the-hormuz-crisis/",
+     "type": "commentary",
+     "thesis": "Exports came back faster than confidence. Tanker trackers put them above 80 percent of the earlier level, yet producers and buyers are planning as though Hormuz can fail again.",
+     "keyEvidence": [
+      "Cites the International Energy Agency's November outlook",
+      "Gulf producers are paying for alternative routes"
+     ],
+     "data": [
+      {
+       "label": "Middle Eastern oil exports against the level before the war",
+       "value": "more than 80 percent, per tanker trackers",
+       "trueFor": "November 2026"
+      },
+      {
+       "label": "Hormuz flow in the agency's low case",
+       "value": "below 2 million barrels a day",
+       "trueFor": "scenario for 2035"
+      }
+     ],
+     "assumptions": "Trackers capture ships that sail with their signals off.",
+     "caveats": "The low case is a scenario, not a forecast.",
+     "policyPreference": "Build routes and restore reliability.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "there is no going back to the status quo no matter how the conflict is resolved"
+    },
+    {
+     "title": "The 2027 Saudi Budget – Ambitious but Achievable",
+     "authors": [
+      "Tim Callen"
+     ],
+     "date": "2026-12-03",
+     "url": "https://agsi.org/analysis/the-2027-saudi-budget-ambitious-but-achievable/",
+     "type": "commentary",
+     "thesis": "Riyadh's 2027 budget assumes that the wars will not do much more economic damage. Callen finds that possible only if they end soon and cleanly.",
+     "keyEvidence": [
+      "The contraction forecast for 2026 was cut after Aramco raised output from September",
+      "The budget does not state its assumption about how long the wars last"
+     ],
+     "data": [
+      {
+       "label": "Saudi real growth forecast by the finance ministry",
+       "value": "minus 2.1 percent in 2026, plus 10.9 percent in 2027",
+       "trueFor": "budget of 2026-11-24"
+      },
+      {
+       "label": "Saudi budget deficit",
+       "value": "245 billion riyals, or $65 billion, 4.9 percent of output",
+       "trueFor": "2026 estimate"
+      }
+     ],
+     "assumptions": "Oil output averages about 10.3 million barrels a day in 2027.",
+     "caveats": "The oil assumption is the author's inference.",
+     "policyPreference": "Spending restraint and slower megaprojects.",
+     "class": "forecast",
+     "pages": [
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "ambitious but achievable if regional conflicts are brought to a swift and conclusive end"
+    },
+    {
+     "title": "Iran Prepares for the Next Round of the War",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-11-24",
+     "url": "https://agsi.org/analysis/iran-prepares-for-the-next-round-of-the-war/",
+     "type": "commentary",
+     "thesis": "Iranian appointments, exercises and statements in November point to preparation for another round rather than for compromise.",
+     "keyEvidence": [
+      "Based on Iranian state and Guard media"
+     ],
+     "data": [],
+     "assumptions": "Published Iranian statements reflect planning.",
+     "caveats": "Preparation is not a decision to attack.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "inside-iran",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "What Do the U.S. Midterm Results Mean for the Gulf States?",
+     "authors": [
+      "Justin Alexander"
+     ],
+     "date": "2026-11-18",
+     "url": "https://agsi.org/analysis/what-do-the-u-s-midterm-results-mean-for-the-gulf-states/",
+     "type": "report",
+     "thesis": "The Democratic win lowers the risk of a wider war without bringing a quick peace. Gulf capitals should help Trump settle before the new Congress sits on January 3 and prepare for a smaller American footprint.",
+     "keyEvidence": [
+      "Three-quarters of voters called the war a major factor in their vote",
+      "Nearly two-thirds said starting it was the wrong call"
+     ],
+     "data": [
+      {
+       "label": "Seats won by Democrats",
+       "value": "as many as 56 in the Senate and around 260 in the House",
+       "trueFor": "2026-11-03 election"
+      },
+      {
+       "label": "Brent crude",
+       "value": "down about 20 percent since late October",
+       "trueFor": "2026-11-18"
+      }
+     ],
+     "assumptions": "Trump wants a deal more before January than after.",
+     "caveats": "Uses betting markets for some odds.",
+     "policyPreference": "Support Qatari-led mediation and widen contacts in Washington.",
+     "class": "forecast",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Lower risk of escalation, no quick peace."
+    },
+    {
+     "title": "U.S. Bases in the Gulf Have Lost Their Sanctuary: What Comes Next?",
+     "authors": [
+      "John Calabrese"
+     ],
+     "date": "2026-11-05",
+     "url": "https://agsi.org/analysis/u-s-bases-in-the-gulf-have-lost-their-sanctuary-what-comes-next/",
+     "type": "commentary",
+     "thesis": "The war ended the idea that Gulf bases are safe rear areas. Washington now has to choose between dispersal, hardening, a lighter rotational presence or a move offshore, while interceptor stocks take years to rebuild.",
+     "keyEvidence": [
+      "Reuters counted attacks on dozens of U.S. sites",
+      "Four basing models are compared, each with a cost for host states"
+     ],
+     "data": [
+      {
+       "label": "Direct cost of the war estimated by the Congressional Budget Office",
+       "value": "$38 billion",
+       "trueFor": "through 2026-08-01"
+      },
+      {
+       "label": "Cost in a Pentagon document seen by the Wall Street Journal",
+       "value": "$47.1 billion, excluding at least $5 billion of base damage",
+       "trueFor": "as of 2026-10-16"
+      },
+      {
+       "label": "Attacks on U.S. sites counted by Reuters",
+       "value": "135 attacks on 84 sites",
+       "trueFor": "as cited 2026-11-05"
+      },
+      {
+       "label": "Stocks of certain interceptors used",
+       "value": "half to two-thirds; at least five years to replenish",
+       "trueFor": "as cited 2026-11-05"
+      }
+     ],
+     "assumptions": "Host governments still want an American presence.",
+     "caveats": "Munition figures come from outside estimates.",
+     "policyPreference": "A dispersed posture agreed with host states.",
+     "class": "assessment",
+     "pages": [
+      "forces",
+      "analysis",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "The Iran war has shattered that assumption"
+    },
+    {
+     "title": "Israeli Politics Can’t Address International, Especially Saudi, Concerns",
+     "authors": [
+      "Hussein Ibish"
+     ],
+     "date": "2026-11-03",
+     "url": "https://agsi.org/analysis/israeli-politics-cant-address-international-especially-saudi-concerns/",
+     "type": "commentary",
+     "thesis": "The Israeli election changed the names more than the terms. No party that could govern offers what Riyadh asks on the Palestinians, and the war has made Israel look like a source of instability to the Gulf.",
+     "keyEvidence": [
+      "Published a week after the October 27 vote, before the Eisenkot government existed",
+      "The 2023 U.S.-Saudi track was built on a modest Palestinian component that no longer suffices"
+     ],
+     "data": [],
+     "assumptions": "Saudi terms on Palestinian statehood are real, not a bargaining posture.",
+     "caveats": "Written before Eisenkot formed a government in December.",
+     "policyPreference": "A genuine Israeli shift toward coexistence before any new normalization drive.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "A defeat for Netanyahu will not undo any of that, particularly not in short order."
+    },
+    {
+     "title": "How the Houthis Fight, Negotiate, and Win",
+     "authors": [
+      "Gregory D. Johnsen"
+     ],
+     "date": "2026-10-30",
+     "url": "https://agsi.org/analysis/how-the-houthis-fight-negotiate-and-win/",
+     "type": "commentary",
+     "thesis": "Houthi success comes from unity and patience, not from superior arms. They use ceasefires to regroup and talks to bank gains, so a deal that only stops the shooting would repeat the pattern of 2018 and 2022.",
+     "keyEvidence": [
+      "Earlier truces left the group stronger",
+      "The opposing camp answers to several patrons with different aims",
+      "The October strike on Riyadh airport showed reach as well as intent"
+     ],
+     "data": [
+      {
+       "label": "People killed in the attack on Riyadh airport",
+       "value": "at least 12",
+       "trueFor": "2026-10-10"
+      }
+     ],
+     "assumptions": "The movement's cohesion survives the loss of senior commanders.",
+     "caveats": "History is a guide, not proof, of what the group will do next.",
+     "policyPreference": "Do not treat a truce as a settlement.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "diplomatic",
+      "background"
+     ],
+     "opened": true,
+     "quote": "They win because they are focused and unified, while their opponents tend to be divided and distracted."
+    },
+    {
+     "title": "The Houthi Strategy to Break Saudi Resolve",
+     "authors": [
+      "Fatima Abo Alasrar"
+     ],
+     "date": "2026-10-20",
+     "url": "https://agsi.org/analysis/the-houthi-strategy-to-break-saudi-resolve/",
+     "type": "commentary",
+     "thesis": "A week after arguing the pact could change the balance, Abo Alasrar judged that it had failed as a deterrent. The Houthis aim past Yemen: they want to break Saudi willingness to carry on.",
+     "keyEvidence": [
+      "Riyadh's airport was hit five days after the pact was activated",
+      "Targets were chosen for their weight in Saudi public life"
+     ],
+     "data": [
+      {
+       "label": "Days between activation of the pact and the attack on Riyadh airport",
+       "value": "five",
+       "trueFor": "2026-10-05 to 2026-10-10"
+      }
+     ],
+     "assumptions": "Saudi public tolerance is the centre of gravity.",
+     "caveats": "Deterrence may look different if partners deploy at scale.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "the pact failed as a deterrent – five days later the Houthis hit Riyadh’s airport"
+    },
+    {
+     "title": "The Committee of Six and Strategic Decision Making in Iran",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-10-16",
+     "url": "https://agsi.org/analysis/the-committee-of-six-and-strategic-decision-making-in-iran/",
+     "type": "commentary",
+     "thesis": "Iran's key decisions now come from the old nuclear committee under a new name, acting in the leader's name while he stays out of sight.",
+     "keyEvidence": [
+      "President Pezeshkian described a six-member team to CBS News on September 26",
+      "Foreign Minister Araghchi had described the same body in July"
+     ],
+     "data": [],
+     "assumptions": "Official remarks describe real practice.",
+     "caveats": "Membership is reconstructed from the Iranian press.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "inside-iran",
+      "diplomatic",
+      "nuclear"
+     ],
+     "opened": true,
+     "quote": "the committee proposes and the collective leadership decides"
+    },
+    {
+     "title": "The Houthis Confront the Mecca Alliance",
+     "authors": [
+      "Fatima Abo Alasrar"
+     ],
+     "date": "2026-10-13",
+     "url": "https://agsi.org/analysis/the-houthis-confront-the-mecca-alliance/",
+     "type": "commentary",
+     "thesis": "By invoking the Mecca pact, Riyadh turned a bilateral fight into a coalition one. That could change Houthi calculations if Turkish and Pakistani help is real, but it also risks stretching the war.",
+     "keyEvidence": [
+      "Saudi Arabia activated the pact on October 5",
+      "The Houthis answered by widening their list of enemies"
+     ],
+     "data": [
+      {
+       "label": "Pakistani troops reportedly allowed under the arrangement",
+       "value": "up to 80,000",
+       "trueFor": "reported, October 2026"
+      }
+     ],
+     "assumptions": "Partners send forces that fight, not only forces that guard.",
+     "caveats": "Troop figures are reported ceilings, not deployments.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Is Iran's Economy in Free Fall or Will It Prove Resilient?",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-10-06",
+     "url": "https://agsi.org/analysis/is-irans-economy-in-free-fall-or-will-it-prove-resilient/",
+     "type": "commentary",
+     "thesis": "Iranian media tell two stories. Reformist papers count lost jobs and shrinking household budgets; Guard outlets say land borders and domestic industry will outlast the blockade.",
+     "keyEvidence": [
+      "More than 24,000 workshops, factories and shops were damaged or destroyed, per reports cited by Etemad"
+     ],
+     "data": [
+      {
+       "label": "Workers registered for unemployment insurance after war damage to workplaces",
+       "value": "around 290,000",
+       "trueFor": "end of July 2026"
+      }
+     ],
+     "assumptions": "Both camps select facts.",
+     "caveats": "No reliable national jobless figure exists.",
+     "policyPreference": "None stated.",
+     "class": "fact",
+     "pages": [
+      "inside-iran",
+      "human-cost"
+     ],
+     "opened": true,
+     "quote": "Iranian media outlets are offering sharply contrasting assessments of Iran’s economic endurance."
+    },
+    {
+     "title": "Pipeline Attacks Expose Limits of Saudi Export Flexibility",
+     "authors": [
+      "Kate Dourian"
+     ],
+     "date": "2026-09-18",
+     "url": "https://agsi.org/analysis/pipeline-attacks-expose-limits-of-saudi-export-flexibility/",
+     "type": "commentary",
+     "thesis": "The September 10 drone strikes on pumping stations showed that the bypass is itself a target. Riyadh has several routes and each one can be hit.",
+     "keyEvidence": [
+      "Exports from Yanbu stopped after the strikes",
+      "The U.S. energy secretary said the line would be back within days"
+     ],
+     "data": [
+      {
+       "label": "Crude exports from Yanbu",
+       "value": "from about 750,000 to about 4 million barrels a day within weeks of the war's start",
+       "trueFor": "spring 2026"
+      },
+      {
+       "label": "Oil price after the attack",
+       "value": "above $100 a barrel",
+       "trueFor": "September 2026"
+      }
+     ],
+     "assumptions": "Aramco can repair pumping stations quickly.",
+     "caveats": "Written while the line was still down.",
+     "policyPreference": "Keep several imperfect routes open at once.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Saudi Arabia is running out of options to get its oil to market"
+    },
+    {
+     "title": "Saudi Arabia’s Grim Options as the Houthis Storm Mokha",
+     "authors": [
+      "Gregory D. Johnsen"
+     ],
+     "date": "2026-09-17",
+     "url": "https://agsi.org/analysis/saudi-arabias-grim-options-as-the-houthis-storm-mokha/",
+     "type": "commentary",
+     "thesis": "The fall of Mokha left Riyadh with five choices, from paying the Houthis to a ground war, and none that solves the problem. Without Saudi air cover the coastal forces the UAE had once built gave way within days.",
+     "keyEvidence": [
+      "The crown prince reportedly asked Trump twice on September 10 for direct help and was turned down",
+      "National Resistance Forces collapsed on the coast",
+      "Saudi exports were already well below normal before the ground offensive"
+     ],
+     "data": [
+      {
+       "label": "Saudi crude exports, normal level",
+       "value": "about 6.5 million barrels a day",
+       "trueFor": "before the war"
+      },
+      {
+       "label": "Saudi crude exports",
+       "value": "about 3.2 million barrels a day",
+       "trueFor": "August 2026"
+      }
+     ],
+     "assumptions": "Washington's refusal would hold.",
+     "caveats": "The account of the two calls rests on press reports.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "Saudi Arabia now finds itself in a difficult position with five broad options, none of which are good."
+    },
+    {
+     "title": "Charting a Path to a Durable End State in Iran",
+     "authors": [
+      "Vice Adm. (ret.) John W. Miller"
+     ],
+     "date": "2026-08-19",
+     "url": "https://live-agsi.pantheonsite.io/analysis/charting-a-path-to-a-durable-end-state-in-iran/",
+     "type": "commentary",
+     "thesis": "The former Fifth Fleet commander argues that heavy strikes did not produce an end state and that time was working for Iran in the summer. He wants force tied to diplomacy, partners and a defined outcome in the strait.",
+     "keyEvidence": [
+      "The April ceasefire followed a very large strike campaign without settling Hormuz or the nuclear file",
+      "Iran's first-month missile and drone salvos fell mostly on Gulf states"
+     ],
+     "data": [
+      {
+       "label": "Targets struck by the April ceasefire",
+       "value": "about 24,000",
+       "trueFor": "2026-04-08"
+      },
+      {
+       "label": "Iranian launches in the first month",
+       "value": "4,295 drones, 1,840 ballistic missiles and 37 cruise missiles",
+       "trueFor": "28 February to late March 2026"
+      }
+     ],
+     "assumptions": "Washington can still set terms if it decides what it wants.",
+     "caveats": "Launch counts are compiled from national statements.",
+     "policyPreference": "Pair pressure with a regional security framework and clear terms for navigation.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "iran-military",
+      "hormuz",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "the strategic situation appears to be trending to favor Iran"
+    },
+    {
+     "title": "Trump’s Impossible Dilemma: Return To War With Iran or Not?",
+     "authors": [
+      "Hussein Ibish"
+     ],
+     "date": "2026-07-29",
+     "url": "https://agsi.org/analysis/trumps-impossible-dilemma-return-to-war-with-iran-or-not/",
+     "type": "commentary",
+     "thesis": "After the June memorandum collapsed, Trump faced two bad choices: a wider war that his public, his stockpiles and his Gulf partners could not comfortably carry, or a stand-off that leaves Iran holding the strait and its nuclear remnants.",
+     "keyEvidence": [
+      "Interceptor stocks were low",
+      "Gulf states wanted Iran weakened but not a war run from their territory",
+      "Decision-making in Tehran had passed to a small committee around the Guard"
+     ],
+     "data": [
+      {
+       "label": "U.S. service members killed",
+       "value": "14 or 18, depending on the source",
+       "trueFor": "2026-07-29"
+      },
+      {
+       "label": "U.S. service members injured",
+       "value": "more than 600",
+       "trueFor": "2026-07-29"
+      }
+     ],
+     "assumptions": "Trump wants an exit he can call a win.",
+     "caveats": "Notes that casualty counts differ by source.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "scenarios",
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "none of Trump’s goals at the beginning of the war have been accomplished, and some have become harder to attain"
+    },
+    {
+     "title": "Why the Houthis Entered the War",
+     "authors": [
+      "Gregory D. Johnsen"
+     ],
+     "date": "2026-07-27",
+     "url": "https://agsi.org/analysis/why-the-houthis-entered-the-war/",
+     "type": "commentary",
+     "thesis": "The Houthis came in when it suited them: they had rebuilt their stocks, watched Iran turn Hormuz into leverage, and wanted to force Riyadh to pay and lift restrictions. The July strike on Sanaa airport was the trigger, not the cause.",
+     "keyEvidence": [
+      "Saudi crude had been rerouted to the Red Sea, which made it reachable",
+      "Tankers were attacked on July 23",
+      "The group had stayed out from late February to mid-July"
+     ],
+     "data": [
+      {
+       "label": "Saudi crude exports",
+       "value": "about 4.6 million barrels a day, more than 80 percent through the Red Sea",
+       "trueFor": "July 2026"
+      },
+      {
+       "label": "Oil price",
+       "value": "above $100 a barrel after the tanker attacks",
+       "trueFor": "2026-07-23"
+      }
+     ],
+     "assumptions": "Houthi decisions can be read from Houthi interests as much as from Iranian requests.",
+     "caveats": "Written in the first week of the Red Sea blockade.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Iran’s New Doctrine: A Forever War in the Strait of Hormuz",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-06-30",
+     "url": "https://agsi.org/analysis/irans-new-doctrine-a-forever-war-in-the-strait-of-hormuz/",
+     "type": "commentary",
+     "thesis": "During the June pause, voices close to the Supreme National Security Council argued that only the power to close Hormuz, not a signed text, restrains Washington.",
+     "keyEvidence": [
+      "Summarizes a Nour News article of June 30 calling for managed closure and action against bypass routes"
+     ],
+     "data": [],
+     "assumptions": "Nour News reflects the council's thinking.",
+     "caveats": "One Iranian argument among several.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "iran-military",
+      "background"
+     ],
+     "opened": true,
+     "quote": "only deterrence – not diplomacy – can shape U.S. behavior"
+    },
+    {
+     "title": "The Houthi Balancing Act",
+     "authors": [
+      "Gregory D. Johnsen"
+     ],
+     "date": "2026-06-26",
+     "url": "https://agsi.org/analysis/the-houthi-balancing-act/",
+     "type": "commentary",
+     "thesis": "In late June Johnsen judged a Houthi return to Red Sea attacks unlikely, because the group was balancing Iran, Riyadh, its own public and its finances. It happened within four weeks.",
+     "keyEvidence": [
+      "Oil had jumped almost 6 percent on a Houthi threat in early June",
+      "Missiles at Israel were the cheaper way to show loyalty to Tehran"
+     ],
+     "data": [
+      {
+       "label": "Oil price move on the Houthi threat",
+       "value": "almost 6 percent",
+       "trueFor": "early June 2026"
+      }
+     ],
+     "assumptions": "The interests that favoured restraint would hold.",
+     "caveats": "Did not foresee the Saudi strike on Sanaa airport.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "hormuz",
+      "background"
+     ],
+     "opened": true,
+     "quote": "As worrying as that scenario is, however, it is unlikely to materialize."
+    },
+    {
+     "title": "Will \"Hormuz\" be the American \"Suez\"?",
+     "authors": [
+      "Hussein Ibish"
+     ],
+     "date": "2026-06-16",
+     "url": "https://agsi.org/analysis/will-hormuz-be-the-american-suez/",
+     "type": "commentary",
+     "thesis": "Written as the June memorandum was being signed: a deal that trades only the reopening of the strait for an end to blockade and bombing could mark the start of an American retreat from the Gulf.",
+     "keyEvidence": [
+      "The nuclear file, missiles and partners were all put off",
+      "Closing the strait had proved cheap for Iran"
+     ],
+     "data": [
+      {
+       "label": "Highly enriched uranium thought to be buried near Isfahan",
+       "value": "over 900 pounds",
+       "trueFor": "June 2026"
+      }
+     ],
+     "assumptions": "Gulf partners judge Washington by outcomes.",
+     "caveats": "The terms were not yet public.",
+     "policyPreference": "A new containment policy instead of withdrawal.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "hormuz",
+      "background"
+     ],
+     "opened": true,
+     "quote": "a signifier encapsulating an era of national humiliation and imperial climbdown"
+    },
+    {
+     "title": "Why Saudi Arabia and the UAE Are Urging Trump to Continue a War They Did Not Want",
+     "authors": [
+      "Hussein Ibish"
+     ],
+     "date": "2026-03-27",
+     "url": "https://agsi.org/analysis/why-saudi-arabia-and-the-uae-are-urging-trump-to-continue-a-war-they-did-not-want/",
+     "type": "commentary",
+     "thesis": "Riyadh and Abu Dhabi opposed the war before it began. Once Iran had seized control of Hormuz they feared an early stop more, because it would leave them facing a neighbour that had learned how to choke them.",
+     "keyEvidence": [
+      "The UAE shut Iranian institutions and threatened to freeze assets",
+      "Gulf states knew they would be the targets of retaliation"
+     ],
+     "data": [],
+     "assumptions": "More pressure could make Iran give up the strait.",
+     "caveats": "Written in week five; Gulf positions differed from each other.",
+     "policyPreference": "End the war only with limits on missiles, militias and interference with shipping.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "hormuz",
+      "background"
+     ],
+     "opened": true,
+     "quote": "a catastrophic outcome, leaving them worse off than before the war began"
+    },
+    {
+     "title": "The Houthi Conundrum and the War in Iran",
+     "authors": [
+      "Gregory D. Johnsen"
+     ],
+     "date": "2026-03-10",
+     "url": "https://agsi.org/analysis/the-houthi-conundrum-and-the-war-in-iran/",
+     "type": "commentary",
+     "thesis": "The Houthi absence was the surprise of the war's first week. Johnsen thought they might enter if the campaign faltered, and that they would do so for their own domestic gain.",
+     "keyEvidence": [
+      "Compares March 2026 with the group's silence during the June 2025 war"
+     ],
+     "data": [],
+     "assumptions": "The Houthis weigh Yemen first.",
+     "caveats": "Admits that inability, unwillingness and patience look alike from outside.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "background"
+     ],
+     "opened": true,
+     "quote": "the Houthis may see an opportunity to inject themselves into the conflict"
+    },
+    {
+     "title": "Under Mojtaba, the IRGC Will Reign Supreme",
+     "authors": [
+      "Ali Alfoneh"
+     ],
+     "date": "2026-03-09",
+     "url": "https://agsi.org/analysis/under-mojtaba-the-irgc-will-reign-supreme/",
+     "type": "commentary",
+     "thesis": "Mojtaba Khamenei's election finished a long shift from clerical to military rule. Alfoneh expected the Guard to govern behind him.",
+     "keyEvidence": [
+      "The Guard reportedly lobbied for his selection",
+      "He lacks the clerical rank and public record of his father"
+     ],
+     "data": [],
+     "assumptions": "The new leader depends on those who raised him.",
+     "caveats": "The page was corrected: he was wounded on February 28.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "inside-iran",
+      "background"
+     ],
+     "opened": true,
+     "quote": "Yet the real ruler of Iran is likely to be the Islamic Revolutionary Guard Corps"
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Gulf Research Center (GRC), Jeddah",
+   "hubsChecked": [
+    "https://www.grc.net/commentary",
+    "https://www.grc.net/single-commentary/460"
+   ],
+   "houseView": "Perspective: Saudi, close to official thinking in Riyadh and useful for what the kingdom wants others to hear. In June its writers worried that the Islamabad memorandum traded Gulf interests for a quick exit, and one warned of a Gulf pushed into Finnish-style neutrality. By late August John Sfakianakis described a region that had grown better at absorbing shocks without becoming safer, and put the odds of another American strike round that autumn at about 60 percent. After the Houthi offensive the tone hardened. Saleh Alkhathlan argued that ideology, not grievance, drives the movement and that concessions will not buy quiet. Yet the centre never called for Iran's collapse: Layla Ali wrote in October that Riyadh has no interest in a broken neighbour. On Washington the complaint is steady and specific. The problem is not American capability but the lack of consultation, as Amnah Mosly's survey found in November. The energy papers by Naji Abi-Aad are the most sceptical voice on American claims that Hormuz will soon be worthless; gas, he notes, has no bypass. The centre publishes little that criticizes Saudi decisions, and its papers seldom examine how the July strike on Sanaa airport helped to start the southern war.",
+   "publications": [
+    {
+     "title": "\" Zero Hormuz\" Strategy: The Oil Pipeline System in the Gulf by 2030",
+     "authors": [
+      "Naji Abi-Aad"
+     ],
+     "date": "2026-12-10",
+     "url": "https://www.grc.net/single-commentary/455",
+     "type": "commentary",
+     "thesis": "Gulf producers can build most of a bypass for crude by 2030, but not a complete one, and the new lines carry their own exposure to attack.",
+     "keyEvidence": [
+      "Uses the International Energy Agency's 2026 outlook for cost and capacity"
+     ],
+     "data": [
+      {
+       "label": "Cost of the pipeline build-out",
+       "value": "about $40 billion for about 6.8 million barrels a day",
+       "trueFor": "IEA outlook 2026, to 2030"
+      },
+      {
+       "label": "Added transport cost",
+       "value": "about $2 a barrel",
+       "trueFor": "IEA outlook 2026"
+      },
+      {
+       "label": "East-West pipeline capacity",
+       "value": "raised from 5 to 7 million barrels a day, with 10 million planned",
+       "trueFor": "December 2026"
+      },
+      {
+       "label": "Habshan-Fujairah pipeline",
+       "value": "1.5 million barrels a day nominal, about 1.8 million in practice",
+       "trueFor": "December 2026"
+      }
+     ],
+     "assumptions": "Finance and security hold for four years.",
+     "caveats": "Covers crude only; gas has no pipeline alternative.",
+     "policyPreference": "Build redundancy on several coasts.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "GCC-China Relations in an Era of Multipolarity: Strategic Convergence, Economic Interdependence, and Emerging Geopolitical Challenges",
+     "authors": [
+      "Layla Ali"
+     ],
+     "date": "2026-12-06",
+     "url": "https://www.grc.net/single-commentary/454",
+     "type": "report",
+     "thesis": "The war showed the limit of China's role in the Gulf: a large buyer and builder that did not use its weight in Tehran when Gulf states were hit. Ties will stay selective rather than become an alignment.",
+     "keyEvidence": [
+      "Traces ties from 1971 to the 2023 Saudi-Iran agreement and the 2026 war"
+     ],
+     "data": [],
+     "assumptions": "Beijing had leverage it chose not to use.",
+     "caveats": "Leverage is inferred from trade, not shown by documents.",
+     "policyPreference": "Make Chinese engagement conditional on reliable outcomes.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "Beijing proved unwilling to use its leverage over Tehran as Iranian strikes hit GCC states"
+    },
+    {
+     "title": "After the U.S.-Israel-Iran War: The State and Trajectory of U.S.-GCC Relations",
+     "authors": [
+      "Amnah Mosly"
+     ],
+     "date": "2026-11-30",
+     "url": "https://www.grc.net/single-commentary/450",
+     "type": "report",
+     "thesis": "Specialists surveyed in the United States and the Gulf described a partnership that works militarily and fails politically: Gulf capitals learned of decisions that exposed them to attack instead of taking part in them.",
+     "keyEvidence": [
+      "A survey of U.S. and Gulf specialists",
+      "A forward command was announced for Kuwait on November 10",
+      "Gulf states absorbed the bulk of Iran's missiles and drones"
+     ],
+     "data": [
+      {
+       "label": "Iranian missiles and drones fired at Gulf states",
+       "value": "more than 7,000",
+       "trueFor": "war to date, November 2026"
+      }
+     ],
+     "assumptions": "Consultation can be made binding without a treaty.",
+     "caveats": "Expert opinion, not a sample of the public or of officials.",
+     "policyPreference": "A formal consultation mechanism between Washington and the Gulf Cooperation Council.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "forces",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "the core problem in U.S.-GCC relations is not a shortage of American capability but a deficit of consultation and predictability"
+    },
+    {
+     "title": "What do the Attacks on KAFD tell us about the Houthis",
+     "authors": [
+      "Saleh Alkhathlan"
+     ],
+     "date": "2026-11-29",
+     "url": "https://www.grc.net/single-commentary/449",
+     "type": "commentary",
+     "thesis": "Attacks on Riyadh's financial district show a movement driven by ideology and regional ambition, not merely a party seeking a share of power in Sanaa. The author concludes that concessions will not buy quiet.",
+     "keyEvidence": [
+      "Buildings used by Aramco and the Public Investment Fund were among the targets",
+      "Gives the Saudi account of the July flights to Sanaa"
+     ],
+     "data": [],
+     "assumptions": "Target choice reveals intent.",
+     "caveats": "A Saudi reading; Houthi grievances get little space.",
+     "policyPreference": "Firm response and wider international pressure on the Houthis.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Saudi Arabia and China: Sustaining Rapprochement Amid Diverging Priorities",
+     "authors": [
+      "Layla Ali"
+     ],
+     "date": "2026-11-12",
+     "url": "https://www.grc.net/single-commentary/445",
+     "type": "commentary",
+     "thesis": "Riyadh is asking Beijing to make the 2023 Saudi-Iran agreement mean something. Chinese support in words has not closed the gap between Saudi expectations and Chinese caution.",
+     "keyEvidence": [
+      "Saudi national security adviser Musaad Al-Aiban carried a letter from the crown prince to Beijing on November 2"
+     ],
+     "data": [],
+     "assumptions": "Tehran listens to Beijing on the Houthis.",
+     "caveats": "Based on public readouts.",
+     "policyPreference": "Reciprocal restraint tied to the Beijing agreement.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "yemen"
+     ],
+     "opened": true,
+     "quote": "the political investment in rapprochement must yield tangible improvements in security"
+    },
+    {
+     "title": "Blind Spot The Rising Houthi Threat",
+     "authors": [
+      "Saleh M. Alkhathlan"
+     ],
+     "date": "2026-11-09",
+     "url": "https://www.grc.net/single-commentary/444",
+     "type": "commentary",
+     "thesis": "The world underrated the Houthis for years. Alkhathlan uses United Nations panel findings to argue that their ties with armed groups across the Red Sea make them more than a Yemeni or Saudi problem.",
+     "keyEvidence": [
+      "UN Panel of Experts reporting for 2024 and 2025 on links with al-Qaeda in the Arabian Peninsula, al-Shabaab and Islamic State in Somalia"
+     ],
+     "data": [],
+     "assumptions": "The panel's links amount to a network.",
+     "caveats": "The panel reports cooperation, not joint command.",
+     "policyPreference": "Treat the group as an international threat.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Beyond Condemnation: Turning Solidarity with Saudi Arabia into Protection",
+     "authors": [
+      "Amnah Mosly"
+     ],
+     "date": "2026-10-27",
+     "url": "https://www.grc.net/single-commentary/441",
+     "type": "commentary",
+     "thesis": "Condemnation of the strike on Riyadh's airport was broad; protection was not. The test is whether partners turn statements into air defence, troops and pressure on the Houthis.",
+     "keyEvidence": [
+      "Trump said the United States 'may' join Saudi strikes",
+      "France announced troops, radars and air defences on September 24",
+      "The Mecca agreement was waiting for Turkish ratification"
+     ],
+     "data": [
+      {
+       "label": "Casualties at King Khalid International Airport",
+       "value": "13 dead and 309 wounded, per Saudi civil aviation authorities",
+       "trueFor": "2026-10-10"
+      }
+     ],
+     "assumptions": "Pledges can be measured in deployments.",
+     "caveats": "Casualty figures are the Saudi authorities' own.",
+     "policyPreference": "Turn the Mecca agreement and talks with Tehran into concrete steps.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "human-cost",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "Condemnation is where responsibility begins, not where it ends"
+    },
+    {
+     "title": "Saudi Foreign Policy Moving Forward: Security, Sovereignty, and a Path to De-escalation",
+     "authors": [
+      "Layla Ali"
+     ],
+     "date": "2026-10-05",
+     "url": "https://www.grc.net/single-commentary/437",
+     "type": "commentary",
+     "thesis": "Riyadh wants its sovereignty defended and the war wound down at the same time. The author sees no Saudi gain in Iran's collapse, because a broken neighbour would send its trouble across the Gulf.",
+     "keyEvidence": [
+      "Seven months of force had not produced a lasting settlement",
+      "Saudi channels to Tehran, Beijing and Washington stayed open"
+     ],
+     "data": [],
+     "assumptions": "Iran's leaders will trade restraint for economic relief.",
+     "caveats": "Reflects a Saudi viewpoint and says so through its framing.",
+     "policyPreference": "A sovereignty-based settlement with Gulf states at the table.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "yemen",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "Riyadh has no interest in an Iran whose prolonged instability generates new threats for surrounding states."
+    },
+    {
+     "title": "Reducing Reliance on the Strait of Hormuz With Additional & Resilient Oil & Gas Pipelines",
+     "authors": [
+      "Naji Abi-Aad"
+     ],
+     "date": "2026-09-29",
+     "url": "https://www.grc.net/single-commentary/436",
+     "type": "commentary",
+     "thesis": "The author disputes the U.S. treasury secretary's claim that Hormuz will be worthless within two years. Pipelines take longer, cross several states, and do nothing for gas.",
+     "keyEvidence": [
+      "Both Washington and Tehran are trying to control passage",
+      "Transit states must share the gains for a line to be safe"
+     ],
+     "data": [
+      {
+       "label": "Crude leaving through Hormuz before the war",
+       "value": "around 20 million barrels a day",
+       "trueFor": "before 28 February 2026"
+      }
+     ],
+     "assumptions": "Construction timetables follow past Gulf projects.",
+     "caveats": "Does not model a crash programme.",
+     "policyPreference": "Build and maintain several routes at once.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "the Strait is likely to retain its importance well beyond the next two years"
+    },
+    {
+     "title": "Toward a Formal U.S.-GCC Framework: Completing the Dual-Track Strategy",
+     "authors": [
+      "Amnah Mosly"
+     ],
+     "date": "2026-09-16",
+     "url": "https://www.grc.net/single-commentary/431",
+     "type": "commentary",
+     "thesis": "Gulf states still want Washington and no longer want to depend on it alone. The paper proposes a formal U.S.-Gulf framework alongside stronger regional capability.",
+     "keyEvidence": [
+      "The June 25 joint statement in Manama repeated the 2022 Jeddah language almost word for word",
+      "Arms sales continued through the summer"
+     ],
+     "data": [
+      {
+       "label": "Possible arms sale to Saudi Arabia",
+       "value": "$5.75 billion",
+       "trueFor": "notified, late summer 2026"
+      }
+     ],
+     "assumptions": "A framework can survive changes of administration.",
+     "caveats": "Does not say what Washington would accept.",
+     "policyPreference": "A written U.S.-Gulf security framework.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "forces"
+     ],
+     "opened": true,
+     "quote": "What has shifted is confidence that reliance on Washington alone can deliver that objective."
+    },
+    {
+     "title": "If Troubles in Crossing Hormuz Persist The Gulf LNG Industry Could be Heading for an Existential Crisis",
+     "authors": [
+      "Naji Abi-Aad"
+     ],
+     "date": "2026-09-06",
+     "url": "https://www.grc.net/single-commentary/423",
+     "type": "commentary",
+     "thesis": "Gas is the Gulf's weakest point. Oil can go round Hormuz in part, liquefied gas cannot, and a long disruption would push buyers to other suppliers for good.",
+     "keyEvidence": [
+      "Qatar suspended output at Ras Laffan on March 4 and Abu Dhabi halted Das Island on March 23",
+      "18 cargoes left Ras Laffan from March to August against 509 a year earlier"
+     ],
+     "data": [
+      {
+       "label": "Qatari liquefied gas exports",
+       "value": "6.16 million tons in February, 0.78 in March, 1.52 in July",
+       "trueFor": "2026"
+      },
+      {
+       "label": "Supply cut off from world markets",
+       "value": "about 83 million tons a year, around 20 percent of global supply",
+       "trueFor": "from March 2026"
+      }
+     ],
+     "assumptions": "Buyers will not wait years for Gulf supply.",
+     "caveats": "Dates from early September, before later partial recovery.",
+     "policyPreference": "Find export routes for gas outside Hormuz.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "The global market has no adequate replacement capacity to cover the 83-million-ton shortfall in gas supply that it has been facing since March"
+    },
+    {
+     "title": "Asian Partners and Gulf Security: Diverging Responses to Regional Instability",
+     "authors": [
+      "Layla Ali"
+     ],
+     "date": "2026-09-02",
+     "url": "https://www.grc.net/single-commentary/421",
+     "type": "commentary",
+     "thesis": "Asian customers of Gulf oil answered the war in different ways, from quiet diplomacy to naval escorts, and none took on the security burden.",
+     "keyEvidence": [
+      "Compares the responses of the main Asian importers"
+     ],
+     "data": [],
+     "assumptions": "Energy dependence will pull Asia into Gulf security in time.",
+     "caveats": "Describes policy, not private bargaining.",
+     "policyPreference": "Turn buyers into security partners.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "The Gulf’s New Normal: Managed Instability and Recurrent War?",
+     "authors": [
+      "John Sfakianakis"
+     ],
+     "date": "2026-08-30",
+     "url": "https://www.grc.net/single-commentary/417",
+     "type": "commentary",
+     "thesis": "The Gulf has learned to live with repeated shocks rather than escape them. Sfakianakis put the odds of another U.S. strike round in the autumn at about 60 percent and argued that strikes would not settle who controls Hormuz.",
+     "keyEvidence": [
+      "Oil prices and freight rates had come down although the strait stayed contested",
+      "Pakistani troops and aircraft had arrived to help defend the kingdom",
+      "Bypass routes absorbed part of the shock"
+     ],
+     "data": [
+      {
+       "label": "Hormuz oil flow at its low",
+       "value": "about 2 million barrels a day against about 20 million before the war",
+       "trueFor": "spring 2026 low"
+      },
+      {
+       "label": "Brent crude",
+       "value": "$89.31 a barrel",
+       "trueFor": "2026-08-28"
+      },
+      {
+       "label": "Very large crude carrier day rate",
+       "value": "about $470,000 in June, about $140,000 in mid-August",
+       "trueFor": "June and August 2026"
+      },
+      {
+       "label": "Pakistani deployment in Saudi Arabia",
+       "value": "about 8,000 troops and about 16 aircraft",
+       "trueFor": "August 2026"
+      }
+     ],
+     "assumptions": "Neither side can impose terms on the strait by force.",
+     "caveats": "The 60 percent figure is the author's own judgement, not a model result.",
+     "policyPreference": "Build resilience and bypass capacity while talks go on.",
+     "class": "forecast",
+     "pages": [
+      "analysis",
+      "scenarios",
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "The Gulf is not becoming more stable. It is becoming better at absorbing instability without breaking."
+    },
+    {
+     "title": "After the Strikes: Rebuilding Gulf-Iran Relations and the Future of Gulf Security",
+     "authors": [
+      "Layla Ali"
+     ],
+     "date": "2026-07-16",
+     "url": "https://www.grc.net/single-commentary/408",
+     "type": "commentary",
+     "thesis": "Iranian strikes on Gulf states broke the trust built since the 2023 Beijing agreement. Repair is possible only if Iran accepts limits on missiles, drones and partners, not only on enrichment.",
+     "keyEvidence": [
+      "Written as strikes and the blockade resumed in mid-July"
+     ],
+     "data": [],
+     "assumptions": "Gulf states will keep channels to Tehran open whatever the damage.",
+     "caveats": "Written before the Houthi blockade of Saudi shipping.",
+     "policyPreference": "Tie restored relations to verifiable non-aggression.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "The Islamabad MOU and the Challenges Ahead for the Gulf States",
+     "authors": [
+      "Joon-Yong Park"
+     ],
+     "date": "2026-06-25",
+     "url": "https://www.grc.net/single-commentary/401",
+     "type": "commentary",
+     "thesis": "The Islamabad memorandum paused the war but left the Gulf states exposed: they were outside the room while the strait, sanctions and U.S. force levels near Iran were bargained over.",
+     "keyEvidence": [
+      "The text committed Washington to end the blockade within 30 days and to pull forces back from Iran's vicinity after a final deal",
+      "A first committee met at Bürgenstock on June 23"
+     ],
+     "data": [
+      {
+       "label": "Time set for a final agreement",
+       "value": "60 days",
+       "trueFor": "from June 2026"
+      }
+     ],
+     "assumptions": "The parties would keep to the timetable.",
+     "caveats": "Records mixed expert reaction at the time.",
+     "policyPreference": "Closer Gulf cooperation with South Korea in defence and energy.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Finlandization of the Gulf",
+     "authors": [
+      "Saleh Al-Khathlan"
+     ],
+     "date": "2026-06-16",
+     "url": "https://www.grc.net/single-commentary/391",
+     "type": "commentary",
+     "thesis": "A settlement that leaves Iran with its missiles and a say over Hormuz could push the Gulf states toward the self-limiting neutrality Finland practised beside the Soviet Union. The author warns against it.",
+     "keyEvidence": [
+      "Published the day before the Islamabad memorandum was signed"
+     ],
+     "data": [],
+     "assumptions": "Washington might trade Gulf interests for a quick exit.",
+     "caveats": "A warning, not a prediction.",
+     "policyPreference": "Gulf states should build their own deterrence.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "background"
+     ],
+     "opened": true,
+     "quote": ""
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Emirates Policy Center (EPC), Abu Dhabi",
+   "hubsChecked": [
+    "https://epc.ae/en",
+    "https://epc.ae/api/post"
+   ],
+   "houseView": "Perspective: Emirati, led by Ebtesam Al Ketbi, close to Abu Dhabi's strategic thinking and the most prolific of the Gulf centres on this war. In March one of its authors expected harassment in Hormuz instead of closure, which events disproved. After the June memorandum its Israel unit called the text a strategic blow to Israel, and its Iran unit doubted that it would last. From August the centre rated escalation above settlement, repeated that ranking on October 26, and then softened it on November 20, when elections in Israel and the United States had lowered the odds of an early new round. Al Ketbi's own essays make a broader case: the war may end long before the Gulf feels safe, because many actors can block peace and none can impose it. The centre reads Hormuz and Bab al-Mandab as one Iranian play in two straits, a closer link between Tehran and Sanaa than Yemeni or Washington-based Gulf authors accept. On Hormuz it is more hopeful than others, seeing Iran's lever as worn down. On Israel's new government it is unsentimental: the Iranian file has become American policy, whoever sits in Jerusalem.",
+   "publications": [
+    {
+     "title": "The Gulf in 2026: A Year of Profound Change Toward a New Security Order",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-12-22",
+     "url": "https://epc.ae/en/details/featured/the-gulf-in-2026-a-year-of-profound-change-toward-a-new-security-order",
+     "type": "commentary",
+     "thesis": "A new Gulf order began to form before the war ended. Hormuz became a bargaining object, U.S. protection a question rather than a given, and Gulf states started to use their own economic weight, as the UAE did when it cut trade with Iran in August.",
+     "keyEvidence": [
+      "The June memorandum guaranteed free passage for 60 days only",
+      "A U.S. forward command in Kuwait and a Qatar-Turkey pact followed in November",
+      "A partial U.S.-Iran settlement could still leave Gulf states exposed"
+     ],
+     "data": [
+      {
+       "label": "Ships and seafarers stuck in the Gulf",
+       "value": "up to 400 ships and about 6,000 seafarers, per the International Maritime Organization",
+       "trueFor": "2026-08-28"
+      },
+      {
+       "label": "UAE halt to trade with Iran",
+       "value": "announced 2026-08-19",
+       "trueFor": "2026-08-19"
+      }
+     ],
+     "assumptions": "Tehran will adapt its network of partners rather than give it up.",
+     "caveats": "A year-end essay with few figures.",
+     "policyPreference": "Gulf states should help write the settlement, not receive it.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "reactions",
+      "hormuz",
+      "diplomatic",
+      "nuclear"
+     ],
+     "opened": true,
+     "quote": "Iranian influence may be shifting from a centralized structure to a more decentralized one"
+    },
+    {
+     "title": "The Formation of the Eisenkot Government in Israel: Domestic Challenges and Regional Trends",
+     "authors": [
+      "EPC Israel and Palestine Studies Unit"
+     ],
+     "date": "2026-12-21",
+     "url": "https://epc.ae/en/details/featured/the-formation-of-the-eisenkot-government-in-israel-domestic-challenges-and-regional-trends",
+     "type": "brief",
+     "thesis": "Israel's new minority government will be driven by survival at home. On Iran it follows Washington, open to a nuclear deal or to joint action, so the change of prime minister alters tone more than direction.",
+     "keyEvidence": [
+      "Approved 58 to 50, short of a majority of the 120-seat parliament",
+      "Avigdor Lieberman holds defence and Yair Lapid foreign affairs",
+      "The March 2027 budget is the first real test"
+     ],
+     "data": [
+      {
+       "label": "Parliamentary vote for the new government",
+       "value": "58 to 50",
+       "trueFor": "2026-12-10"
+      }
+     ],
+     "assumptions": "Coalition arithmetic, not doctrine, will shape decisions.",
+     "caveats": "Written eleven days after the vote.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "the Iranian file has effectively become a matter of US policy"
+    },
+    {
+     "title": "The Shenzhen Summit and Beyond: Limits of Agreement Among Major Powers and Implications for the Gulf and the Iran War",
+     "authors": [
+      "EPC China Studies Unit"
+     ],
+     "date": "2026-12-16",
+     "url": "https://epc.ae/en/details/scenario/the-shenzhen-summit-and-beyond-limits-of-agreement-among-major-powers-and-implications-for-the-gulf-and-the-iran-war",
+     "type": "brief",
+     "thesis": "Beijing used its November summit to manage its rivalry with Washington, not to end the Gulf war. The public text did not mention Iran or Hormuz.",
+     "keyEvidence": [
+      "A trilateral meeting took place on November 19",
+      "The declaration is silent on Iran and Hormuz"
+     ],
+     "data": [],
+     "assumptions": "What is left out of a declaration is a signal.",
+     "caveats": "Private exchanges are unknown.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Evoking the Cuban Missile Crisis: Why Is Iran Considering Using Oil Tankers to Challenge the US Blockade?",
+     "authors": [
+      "Mohammad Alzghool"
+     ],
+     "date": "2026-11-30",
+     "url": "https://epc.ae/en/details/scenario/evoking-the-cuban-missile-crisis-why-is-iran-considering-using-oil-tankers-to-challenge-the-us-blockade-",
+     "type": "brief",
+     "thesis": "Iran's threats to break the blockade echo the brinkmanship of 1962: a show of readiness to fight, meant to win a deal. The economic clock is real, because output and export revenue are falling fast.",
+     "keyEvidence": [
+      "More than 14 tankers were waiting near Kharg",
+      "A Kpler analyst said revenue from crude exports could reach zero by mid-December",
+      "The author thinks it may stay at the level of signals"
+     ],
+     "data": [
+      {
+       "label": "Iranian crude output, per OPEC",
+       "value": "about 3.3 million barrels a day in 2025, 1.9 million in October 2026",
+       "trueFor": "October 2026"
+      },
+      {
+       "label": "Iranian exports and imports",
+       "value": "down 34 and 20 percent",
+       "trueFor": "first half of Iranian year 1405, March-September 2026"
+      }
+     ],
+     "assumptions": "Tehran calculates like a state that fears a wider war.",
+     "caveats": "Revenue forecast belongs to a market analyst.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "inside-iran",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Iran in the Aftermath of the Shenzhen Trilateral Summit: Prospects for a Settlement and the Limits of Major Power Consensus",
+     "authors": [
+      "EPC Iran Studies Unit"
+     ],
+     "date": "2026-11-25",
+     "url": "https://epc.ae/en/details/brief/iran-in-the-aftermath-of-the-shenzhen-trilateral-summit-prospects-for-a-settlement-and-the-limits-of-major-power-consensus",
+     "type": "brief",
+     "thesis": "The meeting of the American, Chinese and Russian leaders on November 19 raised hopes in the region and produced nothing specific on Iran. Tehran expected as much, counting on the rivalry of the three.",
+     "keyEvidence": [
+      "Trump said he and Xi agreed that Hormuz must stay open and that Iran must not have a bomb"
+     ],
+     "data": [],
+     "assumptions": "Great-power rivalry protects Iran from a joint front.",
+     "caveats": "Private understandings cannot be ruled out.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "diplomatic",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "concluded without any specific announcement on Iran"
+    },
+    {
+     "title": "The Last Bet: The Impact of Israeli and US Election Results on the Prospects for Military Action Against Iran",
+     "authors": [
+      "EPC Israel and Palestine Studies Unit"
+     ],
+     "date": "2026-11-20",
+     "url": "https://epc.ae/en/details/brief/the-last-bet-the-impact-of-israeli-and-us-election-results-on-the-prospects-for-military-action-against-iran",
+     "type": "brief",
+     "thesis": "Elections in both countries lowered the odds of an early new round against Iran. Israel wants to finish the job but will not act against Washington's will.",
+     "keyEvidence": [
+      "Republican losses in the November 3 midterms weakened the case for escalation",
+      "Cites a September Israeli poll: 47 percent of Jewish Israelis for strikes on Iran, 39 percent against"
+     ],
+     "data": [
+      {
+       "label": "Jewish Israelis supporting strikes on Iran",
+       "value": "47 percent for, 39 percent against, INSS poll as cited by EPC",
+       "trueFor": "September 2026"
+      }
+     ],
+     "assumptions": "Domestic politics outweighs military opportunity.",
+     "caveats": "Leaves room for a U.S. decision to change everything.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "The United States remains the decisive actor in determining whether a new confrontation with Iran will occur."
+    },
+    {
+     "title": "The Gulf Between War and Settlement: From Managing Threats to Changing the Rules of Security",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-11-17",
+     "url": "https://epc.ae/en/details/featured/the-gulf-between-war-and-settlement-from-managing-threats-to-changing-the-rules-of-security",
+     "type": "commentary",
+     "thesis": "An end to the U.S.-Iran war would not by itself make the Gulf safe. The rules matter more than the ceasefire: who may close a strait, who may arm a militia, and who answers when a Gulf city is hit.",
+     "keyEvidence": [
+      "Gulf states bore attacks in a war they did not choose",
+      "The threats that matter most to them are not on the U.S.-Iran agenda"
+     ],
+     "data": [],
+     "assumptions": "Washington will settle for less than the Gulf needs.",
+     "caveats": "Normative argument.",
+     "policyPreference": "A settlement with Gulf states at the table and binding rules on navigation, missiles and proxies.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "reactions",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "The war between the United States and Iran may end long before the Gulf feels secure."
+    },
+    {
+     "title": "Between Calm and Escalation: Potential Conflict Scenarios between the US and Iran and their Implications for the Gulf Region",
+     "authors": [
+      "Mohammed Barhouma"
+     ],
+     "date": "2026-11-06",
+     "url": "https://epc.ae/en/details/scenario/between-calm-and-escalation-potential-conflict-scenarios-between-the-us-and-iran-and-their-implications-for-the-gulf-region",
+     "type": "report",
+     "thesis": "A state of no war and no peace suits Iran better than it suits the Gulf. A dash for a bomb looks unlikely soon because Iran is so deeply penetrated, but it will not give up the programme.",
+     "keyEvidence": [
+      "Bahrain and Oman offered rival designs for a regional security system in the autumn"
+     ],
+     "data": [],
+     "assumptions": "Tehran fears detection more than it wants a weapon now.",
+     "caveats": "First published in Arabic a week before the U.S. vote.",
+     "policyPreference": "A Gulf-led regional framework.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "reactions",
+      "nuclear"
+     ],
+     "opened": true,
+     "quote": "it would also be inaccurate to assume that Tehran will easily abandon its nuclear program"
+    },
+    {
+     "title": "Last-Minute Message: Can Partial Solutions Succeed in Revitalizing the Diplomatic Track between the US and Iran?",
+     "authors": [
+      "EPC Iran Studies Unit"
+     ],
+     "date": "2026-11-05",
+     "url": "https://epc.ae/en/details/brief/last-minute-message-can-partial-solutions-succeed-in-revitalizing-the-diplomatic-track-between-the-us-and-iran-",
+     "type": "brief",
+     "thesis": "Vice President Vance's letter to Mohsen Rezaei opened a narrow path: set aside regional quarrels, simplify the nuclear file and trade partial steps. The unit called it perhaps the last chance to avoid war.",
+     "keyEvidence": [
+      "Pakistan's army chief visited Tehran on October 20",
+      "The Supreme Leader met Rezaei on October 27"
+     ],
+     "data": [],
+     "assumptions": "Rezaei can deliver the system.",
+     "caveats": "The content of the letter is known only from press reports.",
+     "policyPreference": "Partial, sequenced deals.",
+     "class": "forecast",
+     "pages": [
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "may represent the final opportunity to prevent a war whose warning signs are already becoming difficult to ignore"
+    },
+    {
+     "title": "All Roads Lead to Escalation: Prospects for the Next Phase of the US-Iran Confrontation",
+     "authors": [
+      "EPC Iran Studies Unit"
+     ],
+     "date": "2026-10-26",
+     "url": "https://epc.ae/en/details/scenario/all-roads-lead-to-escalation-prospects-for-the-next-phase-of-the-us-iran-confrontation4",
+     "type": "report",
+     "thesis": "In late October the unit rated escalation the most probable path and a settlement the least likely, because each side believed time was on its side.",
+     "keyEvidence": [
+      "Mediation had stalled",
+      "The blockade was tightening while Iran rearmed"
+     ],
+     "data": [],
+     "assumptions": "Economic pain pushes Tehran to act rather than to concede.",
+     "caveats": "Scenario ranking without a date.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "diplomatic",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "The Controversy Over the Decline of the Strategic Value of Hormuz: Complications and Prospects",
+     "authors": [
+      "Mohammed Barhouma"
+     ],
+     "date": "2026-10-15",
+     "url": "https://epc.ae/en/details/featured/the-controversy-over-the-decline-of-the-strategic-value-of-hormuz-complications-and-prospects",
+     "type": "brief",
+     "thesis": "Pipelines, rerouting and the southern lane have worn down Iran's hold over Hormuz without ending it. The Gulf states should plan for coexistence with a weaker lever, not for its disappearance.",
+     "keyEvidence": [
+      "Weighs the claim that Hormuz will soon be worthless against the time pipelines need"
+     ],
+     "data": [],
+     "assumptions": "Bypass projects stay funded.",
+     "caveats": "Gas has no bypass.",
+     "policyPreference": "Pragmatic coexistence with Iran backed by redundancy.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "reactions",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "a reality in which Iran’s leverage has eroded"
+    },
+    {
+     "title": "Who Has the Power to End Wars? The Middle East’s Elusive Endgame",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-10-12",
+     "url": "https://epc.ae/en/details/brief/who-has-the-power-to-end-wars-the-middle-east-s-elusive-endgame9",
+     "type": "commentary",
+     "thesis": "The region's wars go on because many actors hold a veto over peace and none can impose it. Military advantage no longer converts into an ending.",
+     "keyEvidence": [
+      "Compares Gaza, Lebanon, Yemen and the Iran war"
+     ],
+     "data": [],
+     "assumptions": "Spoilers act on local gain.",
+     "caveats": "Broad comparison; little new data.",
+     "policyPreference": "Bring the holders of the veto into the bargain.",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Yet neither side has been able to determine how the war ends."
+    },
+    {
+     "title": "Iran Under Inflationary Pressure: Scenarios of the Economic Crisis During the Current Iranian Year",
+     "authors": [
+      "EPC Iran Studies Unit"
+     ],
+     "date": "2026-10-08",
+     "url": "https://epc.ae/en/details/scenario/iran-under-inflationary-pressure-scenarios-of-the-economic-crisis-during-the-current-iranian-year",
+     "type": "report",
+     "thesis": "Inflation had become the main front inside Iran. The unit expected it to stay near record levels to March 2027 and to pass 100 percent in the worst case, with a risk of unrest.",
+     "keyEvidence": [
+      "The paper sets Iran's prices against America's shrinking oil reserve as the two clocks of the war"
+     ],
+     "data": [
+      {
+       "label": "Annual inflation in Iran",
+       "value": "close to 89 percent, with food above 128 percent",
+       "trueFor": "autumn 2026"
+      }
+     ],
+     "assumptions": "The blockade and Operation Economic Outcast stay in force.",
+     "caveats": "Iranian price data vary by source and month.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "inside-iran",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Under the most pessimistic scenario, inflation could surpass 100 percent"
+    },
+    {
+     "title": "Iran and the ‘Straits Game’ in Hormuz and Bab El-Mandab: Calculating the Impact and Consequences",
+     "authors": [
+      "Mohammad Alzghool"
+     ],
+     "date": "2026-10-02",
+     "url": "https://epc.ae/en/details/brief/iran-and-the-straits-game-in-hormuz-and-bab-el-mandab-calculating-the-impact-and-consequences",
+     "type": "brief",
+     "thesis": "Tehran is running the same play in two straits. Closing Hormuz gave it leverage; the Houthi hold on Bab al-Mandab is a second edition that raises the price of the blockade.",
+     "keyEvidence": [
+      "Houthi moves on the coast followed the resumed blockade",
+      "U.S. consumers felt it through fuel prices"
+     ],
+     "data": [
+      {
+       "label": "Oil exports against prewar levels",
+       "value": "down 36 percent for Kuwait and Iraq, down 48 percent for Saudi Arabia",
+       "trueFor": "August 2026"
+      },
+      {
+       "label": "U.S. fuel prices",
+       "value": "up 37 percent on the year",
+       "trueFor": "early autumn 2026"
+      }
+     ],
+     "assumptions": "Tehran and Sanaa coordinate closely.",
+     "caveats": "Other analysts give the Houthis more autonomy.",
+     "policyPreference": "Treat both straits as one problem.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "yemen",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Iraqi Militias After September 30: Alternative Iranian Disarmament Architecture",
+     "authors": [
+      "EPC Iraq Studies Unit"
+     ],
+     "date": "2026-09-28",
+     "url": "https://epc.ae/en/details/scenario/iraqi-militias-after-september-30-alternative-iranian-disarmament-architecture",
+     "type": "report",
+     "thesis": "Iran managed to separate the American withdrawal from the question of militia weapons. The deadline came to mark the end of the coalition mission, not disarmament.",
+     "keyEvidence": [
+      "Baghdad began to speak of reorganization, not disarmament"
+     ],
+     "data": [],
+     "assumptions": "Tehran keeps command links after formal integration.",
+     "caveats": "Later steps by Baghdad in November and December came after this paper.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "reactions",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": "September 30 no longer constitutes the practical deadline for the dissolution and disarmament of Iraqi militias."
+    },
+    {
+     "title": "The GCC States and Iran: From Managing Risk to Engineering a Difficult Neighborhood",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-09-24",
+     "url": "https://epc.ae/en/details/brief/the-gcc-states-and-iran-from-managing-risk-to-engineering-a-difficult-neighborhood",
+     "type": "brief",
+     "thesis": "Gulf states must live beside Iran whatever happens to its government. That calls for standing rules and separate tools for defence, trade and talks, not one policy of either pressure or calm.",
+     "keyEvidence": [
+      "Uses the Gulf ministerial statement of June 10 as evidence of a harder common line"
+     ],
+     "data": [],
+     "assumptions": "Iran remains a permanent neighbour under any regime.",
+     "caveats": "Few details on enforcement.",
+     "policyPreference": "Rules-based coexistence backed by deterrence.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "Containing escalation after it occurs is no longer sufficient."
+    },
+    {
+     "title": "Simmering: Features of the New US “Rationalization” Approach Toward Iran",
+     "authors": [
+      "Mohammad Alzghool"
+     ],
+     "date": "2026-09-14",
+     "url": "https://epc.ae/en/details/scenario/simmering-features-of-the-new-us-rationalization-approach-toward-iran",
+     "type": "report",
+     "thesis": "The raids of August 30 to September 2 marked a change of method: fewer targets, chosen to blunt Iran's threat to shipping, with sanctions doing the main work. Thin munition stocks and the coming midterms drove the change.",
+     "keyEvidence": [
+      "Links the raids to the economic campaign announced on August 24",
+      "Rocket launchers thought to be laying mines were among the targets"
+     ],
+     "data": [],
+     "assumptions": "The White House can keep the conflict at a low boil.",
+     "caveats": "Motives are inferred from timing.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "forces",
+      "hormuz",
+      "diplomatic",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "the strain of diminishing military ammunition stocks, the proximity of the US midterm elections"
+    },
+    {
+     "title": "The Iran War and the Test of Multipolarity in the Gulf",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-09-07",
+     "url": "https://epc.ae/en/details/brief/the-iran-war-and-the-test-of-multipolarity-in-the-gulf",
+     "type": "brief",
+     "thesis": "The war proved that Washington is still hard to replace in defence and that the Gulf's economy is already tied to Asia. The two facts now have to be managed together.",
+     "keyEvidence": [
+      "Chinese and Indian trade with the Gulf outweighs their security role"
+     ],
+     "data": [
+      {
+       "label": "China's trade with the Gulf Cooperation Council",
+       "value": "more than $288 billion",
+       "trueFor": "2024"
+      },
+      {
+       "label": "India's trade with the Gulf Cooperation Council",
+       "value": "$178.56 billion",
+       "trueFor": "fiscal year 2024-25"
+      }
+     ],
+     "assumptions": "Asian powers will not offer security soon.",
+     "caveats": "Trade figures predate the war.",
+     "policyPreference": "Keep the U.S. shield and widen economic partners.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "The Iran war tested the Gulf’s emerging multipolarity rather than bringing it to an end."
+    },
+    {
+     "title": "A Door Open to Various Possibilities: Scenarios for Iran-US Confrontation",
+     "authors": [
+      "EPC Iran Studies Unit"
+     ],
+     "date": "2026-08-31",
+     "url": "https://epc.ae/en/details/scenario/a-door-open-to-various-possibilities-scenarios-for-iran-us-confrontation",
+     "type": "report",
+     "thesis": "At the end of August the unit saw a diplomatic opening but thought escalation likelier.",
+     "keyEvidence": [
+      "Written a week after Operation Economic Outcast began"
+     ],
+     "data": [],
+     "assumptions": "Neither side would pay the price of a deal.",
+     "caveats": "Ranks paths without percentages.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Beyond Hormuz: The New Geography of Gulf Security",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-08-18",
+     "url": "https://epc.ae/en/details/brief/beyond-hormuz-the-new-geography-of-gulf-security1",
+     "type": "brief",
+     "thesis": "Protecting one strait is no longer enough. Ports, pipelines and roads that avoid it are a form of deterrence because they take value away from the threat.",
+     "keyEvidence": [
+      "Argues from the experience of the 2026 closure"
+     ],
+     "data": [],
+     "assumptions": "Geography can be changed with money and time.",
+     "caveats": "New routes can be attacked as well.",
+     "policyPreference": "Invest in alternative ports, lines and overland corridors.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Every alternative outlet diminishes Hormuz’s role as a tool of political and strategic pressure."
+    },
+    {
+     "title": "Israel and the US-Iran Escalation: Anticipating a Wider Confrontation",
+     "authors": [
+      "EPC Israel and Palestine Studies Unit"
+     ],
+     "date": "2026-08-03",
+     "url": "https://epc.ae/en/details/brief/israel-and-the-us-iran-escalation-anticipating-a-wider-confrontation",
+     "type": "brief",
+     "thesis": "In the summer Israel saw the memorandum's collapse as proof that Iran cannot be trusted and expected a wider war. It chose to gain from American strikes without joining them, which also suited Trump.",
+     "keyEvidence": [
+      "Israel stayed outside the July strikes",
+      "Washington wanted to run the crisis alone"
+     ],
+     "data": [],
+     "assumptions": "Israel would be called on only if escalation widened.",
+     "caveats": "First published in Arabic on July 22.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "Israel is seeking to capitalize on US strikes and the naval blockade of Iranian ports without directly entering the confrontation"
+    },
+    {
+     "title": "Who Owns Hormuz? Toward a Charter to Prevent the Monopolization of the Strait",
+     "authors": [
+      "Ebtesam Al Ketbi"
+     ],
+     "date": "2026-07-30",
+     "url": "https://epc.ae/en/details/featured/who-owns-hormuz-toward-a-charter-to-prevent-the-monopolization-of-the-strait",
+     "type": "commentary",
+     "thesis": "The strait needs rules that no single state can suspend. Al Ketbi proposes a Hormuz charter: free passage without fees, ships kept out of political quarrels, equal members and independent inquiries.",
+     "keyEvidence": [
+      "Builds on an Omani idea modelled on Malacca and Singapore",
+      "Accepts Iran's legitimate role as a coastal state"
+     ],
+     "data": [],
+     "assumptions": "Tehran would accept equality instead of control.",
+     "caveats": "A proposal; it does not say who would enforce it.",
+     "policyPreference": "A multilateral charter with Iran inside it.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Iran cannot be excluded from any future arrangements concerning the strait."
+    },
+    {
+     "title": "A Strategic Loss: Israel and the US-Iran MoU",
+     "authors": [
+      "EPC Israel and Palestine Studies Unit"
+     ],
+     "date": "2026-06-24",
+     "url": "https://epc.ae/en/details/featured/a-strategic-loss-israel-and-the-us-iran-mou",
+     "type": "brief",
+     "thesis": "The June memorandum was read in Israel as a defeat: the war stopped with Iran's stockpile, missiles and partners in place. The unit expected Israel to turn to covert action.",
+     "keyEvidence": [
+      "Israel was not a party to the text"
+     ],
+     "data": [],
+     "assumptions": "The memorandum would hold for some time.",
+     "caveats": "It collapsed within weeks.",
+     "policyPreference": "None stated.",
+     "class": "forecast",
+     "pages": [
+      "diplomatic",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": "represents a strategic blow to Israel"
+    },
+    {
+     "title": "Disruption without Closure: Can Iran Still Threaten Navigation in the Strait of Hormuz Despite Declining Naval Capabilities?",
+     "authors": [
+      "Noura Al Breiki"
+     ],
+     "date": "2026-03-18",
+     "url": "https://epc.ae/en/details/scenario/disruption-without-closure-can-iran-still-threaten-navigation-in-the-strait-of-hormuz-despite-declining-naval-capabilities-",
+     "type": "brief",
+     "thesis": "In the third week of the war the author expected harassment and insurance shocks in Hormuz instead of a near-total stop.",
+     "keyEvidence": [
+      "Reasoned from past episodes of tanker harassment"
+     ],
+     "data": [],
+     "assumptions": "Iran would protect its own exports by keeping the lane open.",
+     "caveats": "Written while traffic was still falling.",
+     "policyPreference": "Joint protection of shipping.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "background"
+     ],
+     "opened": true,
+     "quote": "the primary risk is not a total closure of the Strait of Hormuz, but rather persistent low-intensity maritime instability"
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Al Jazeera Centre for Studies, Doha",
+   "hubsChecked": [
+    "https://studies.aljazeera.net/en",
+    "https://studies.aljazeera.net/ar"
+   ],
+   "houseView": "Perspective: Qatari, part of the Al Jazeera network, publishing in Arabic and English and giving space to Iranian authors whom Western institutes seldom print. The site refuses automated readers, so this entry rests on search extracts and is thinner than the others. The line has been steady since spring. In late April the centre said that neither American force nor the closure of Hormuz had delivered, and described the result as a tense stalemate. In August Arash Marzbanmehr, an analyst at a Tehran think tank, argued that Iran did not see time as its enemy. In October a brief called an invasion highly improbable and talks under the blockade the most rational course. In November Marzbanmehr rated confrontation below full-scale war the likeliest outcome, a forecast that had held by December 24. On Yemen the centre broke with the mood of September: it saw the Houthi gains on the coast as a possible strategic trap. Its December work turns to what follows, with papers on a return to shadow war between Israel and Iran, on Iran's decision to drop its missile range limit, and on Gulf economies that recover only in part. The assumption that runs through it is that a settlement needs concessions from both sides.",
+   "publications": [
+    {
+     "title": "New Halls and Shadows of an Old War",
+     "authors": [
+      "Arash Marzbanmehr"
+     ],
+     "date": "2026-11-07",
+     "url": "https://studies.aljazeera.net/en/analyses/new-halls-and-shadows-old-war",
+     "type": "commentary",
+     "thesis": "After the U.S. and Israeli elections the author expected neither peace nor full war. He sets out three paths, a held stalemate, limited strikes and wider escalation, and finds the first the likeliest.",
+     "keyEvidence": [
+      "Weighs the effect of both elections on the choice for war"
+     ],
+     "data": [],
+     "assumptions": "Both sides still gain more by waiting than by fighting.",
+     "caveats": "Read through search extracts only; the site refuses automated readers.",
+     "policyPreference": "None seen in the extract.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "diplomatic",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": "continued confrontation below the threshold of full-scale war remains the most likely near-term outcome"
+    },
+    {
+     "title": "Between Renewed Confrontation and a Negotiated Settlement: The Fate of a War That Was Never Meant to Last",
+     "authors": [
+      "Al Jazeera Centre for Studies (no author shown)"
+     ],
+     "date": "2026-10-18",
+     "url": "https://studies.aljazeera.net/en/policy-briefs/between-renewed-confrontation-and-negotiated-settlement-fate-war-was-never-meant-last",
+     "type": "brief",
+     "thesis": "Bombing did not break the regime's will and an invasion is highly improbable, so talks under a tightened blockade are the most rational course. The war ends only by decisive defeat or by compromise.",
+     "keyEvidence": [
+      "Compares three U.S. options: more strikes, a ground invasion, or talks with mutual concessions",
+      "Limited American munitions would shorten any new campaign"
+     ],
+     "data": [],
+     "assumptions": "Each side still expects the other to give way first.",
+     "caveats": "Read through search extracts only.",
+     "policyPreference": "Negotiation with concessions on both sides.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "diplomatic",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Expansion and Exposure: The Paradox of Houthi Control of Bab al-Mandeb",
+     "authors": [
+      "Al Jazeera Centre for Studies (no author shown)"
+     ],
+     "date": "2026-09-15",
+     "url": "https://studies.aljazeera.net/en/policy-briefs/expansion-and-exposure-paradox-houthi-control-bab-al-mandeb",
+     "type": "brief",
+     "thesis": "The Houthi gains on the coast are a tactical success that could become a strategic trap: a force built for mountains now has to hold a long, flat and exposed coastline.",
+     "keyEvidence": [
+      "Mokha fell on September 10, then Dhubab, Mayyun and the Hanish islands",
+      "Four paths are set out; consolidation was rated the likeliest"
+     ],
+     "data": [
+      {
+       "label": "Territory taken on the west coast",
+       "value": "about 5,400 square kilometres",
+       "trueFor": "mid-September 2026"
+      },
+      {
+       "label": "Exposed Houthi supply route",
+       "value": "about 300 kilometres",
+       "trueFor": "mid-September 2026"
+      }
+     ],
+     "assumptions": "Saudi and government forces could exploit the exposure.",
+     "caveats": "Read through search extracts only.",
+     "policyPreference": "None seen in the extract.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "forces",
+      "scenarios"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Six Months Into the Iran War: The Search for an Endgame",
+     "authors": [
+      "Arash Marzbanmehr"
+     ],
+     "date": "2026-08-18",
+     "url": "https://studies.aljazeera.net/en/analyses/six-months-iran-war-search-endgame",
+     "type": "commentary",
+     "thesis": "Both sides were locked in place in August. Washington was buying time with sanctions and occasional strikes, while Tehran did not see time as its enemy, so a limited agreement was the most that could be expected.",
+     "keyEvidence": [
+      "Iran was trying to use energy-market risk, U.S. costs and Gulf exposure"
+     ],
+     "data": [],
+     "assumptions": "Tehran can absorb the blockade longer than Washington expects.",
+     "caveats": "Read through search extracts only.",
+     "policyPreference": "None seen in the extract.",
+     "class": "forecast",
+     "pages": [
+      "scenarios",
+      "analysis",
+      "hormuz",
+      "diplomatic"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Stalemate: A Fragile Balance in the Iran War",
+     "authors": [
+      "Al Jazeera Centre for Studies (no author shown)"
+     ],
+     "date": "2026-04-29",
+     "url": "https://studies.aljazeera.net/en/policy-briefs/stalemate-fragile-balance-iran-war",
+     "type": "brief",
+     "thesis": "Three weeks after the ceasefire the centre judged that neither force nor the closure of Hormuz had delivered. It saw three ways forward: a drawn-out stand-off ending in partial concessions, renewed large-scale war, or revived mediation.",
+     "keyEvidence": [
+      "Washington had not imposed its demands and Iran had not imposed its own"
+     ],
+     "data": [],
+     "assumptions": "Mediators would need time.",
+     "caveats": "Read through search extracts only.",
+     "policyPreference": "None seen in the extract.",
+     "class": "forecast",
+     "pages": [
+      "analysis",
+      "hormuz",
+      "scenarios",
+      "background"
+     ],
+     "opened": false,
+     "quote": "US efforts to impose demands on Iran by force have failed"
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  },
+  {
+   "name": "Sana'a Center for Strategic Studies",
+   "hubsChecked": [
+    "https://sanaacenter.org/publications/perspectives-and-analyses",
+    "https://sanaacenter.org/the-yemen-review/jul-sept-2026"
+   ],
+   "houseView": "Perspective: Yemeni and independent, critical of the Houthis and also of the government, the Saudi coalition and Washington. It is the only institution here that puts Yemenis, not straits, at the centre. In June Thomas Juneau wrote that Washington had failed in every stated aim and that Iran would give the Houthis more support. When war returned in July and August the centre's experts disagreed openly: Abdulghani Al-Iryani disputed that Tehran drives the conflict and expected Riyadh to wait, while Hussam Radman saw pressure for a deal tied to a wider U.S.-Iran understanding. The fall of Mokha two weeks later overtook the first view. By October the common ground was clearer. Yemen had entered its most dangerous phase since the 2022 truce, containment had failed, and the camp opposing the Houthis still lacked one command. Maged Al-Madhaji argued that a quick calm would feed the next escalation. The difference from Washington is one of ownership: Americans can treat the Houthis as a shipping problem and leave, Yemenis and Saudis cannot. The centre published little on the front lines after early November, and its December paper is about Yemeni workers' remittances, a reminder of what the war costs people.",
+   "publications": [
+    {
+     "title": "Saudi Arabia’s Regularization of Yemeni Workers Offers an Opportunity for Strategic Economic Integration",
+     "authors": [
+      "Wadhah Al-Awlaqi"
+     ],
+     "date": "2026-12-10",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28910",
+     "type": "commentary",
+     "thesis": "Yemen survives on money sent home from Saudi Arabia. A 60-day Saudi scheme to regularize workers protects that lifeline during the war, and the author wants it turned into lasting economic ties.",
+     "keyEvidence": [
+      "Deportations would also carry risks for Saudi security"
+     ],
+     "data": [
+      {
+       "label": "Formal remittances to Yemen",
+       "value": "$3.6 billion",
+       "trueFor": "2025"
+      },
+      {
+       "label": "Yemenis formally living and working in Saudi Arabia",
+       "value": "more than 1.8 million",
+       "trueFor": "2022"
+      },
+      {
+       "label": "Yemenis below the poverty line",
+       "value": "80 percent",
+       "trueFor": "undated in the article"
+      }
+     ],
+     "assumptions": "Riyadh will extend the December 11 deadline.",
+     "caveats": "Informal transfers can only be estimated.",
+     "policyPreference": "Longer permits and joint economic planning.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "human-cost"
+     ],
+     "opened": true,
+     "quote": "Yemen’s stability is now a major determinant of broader Gulf stability."
+    },
+    {
+     "title": "How the Houthis’ Image Took Shape and What It Obscured",
+     "authors": [
+      "Maged Al-Madhaji"
+     ],
+     "date": "2026-11-05",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28680",
+     "type": "commentary",
+     "thesis": "Outsiders saw a local militia, then an Iranian proxy, then a partner for peace. Each picture hid the group's own project, and its restraint after 2022 was misread as moderation.",
+     "keyEvidence": [
+      "Reviews how diplomats and media described the group over a decade"
+     ],
+     "data": [],
+     "assumptions": "Better reading of the group would have changed policy.",
+     "caveats": "Retrospective.",
+     "policyPreference": "Judge the group by its stated aims.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "background"
+     ],
+     "opened": true,
+     "quote": "Without an answer, the Houthis’ temporary restraint was mistaken for a permanent change in their objectives."
+    },
+    {
+     "title": "Yemen’s Two Wars: 2015 and 2026",
+     "authors": [
+      "Maysaa Shuja Al-Deen"
+     ],
+     "date": "2026-10-15",
+     "url": "https://sanaacenter.org/the-yemen-review/jul-sept-2026/28556",
+     "type": "commentary",
+     "thesis": "The 2015 war was mostly about who governs Yemen and how. The 2026 war is about whether a republic survives, and it is tied far more closely to the regional war. Both camps are better armed and the anti-Houthi side is still not under one command.",
+     "keyEvidence": [
+      "Houthi intelligence, drones and missiles have improved",
+      "Saudi Arabia is more cautious about direct intervention than in 2015"
+     ],
+     "data": [],
+     "assumptions": "The republican cause can hold a divided camp together.",
+     "caveats": "The author offers no forecast.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "background"
+     ],
+     "opened": true,
+     "quote": "Yemen now finds itself in a fundamentally different and more dangerous conflict."
+    },
+    {
+     "title": "The Saudi Search for Security",
+     "authors": [
+      "Khaled Monassar"
+     ],
+     "date": "2026-10-15",
+     "url": "https://sanaacenter.org/the-yemen-review/jul-sept-2026/28524",
+     "type": "commentary",
+     "thesis": "Refused by Washington and unwilling to line up with Israel and the UAE, Riyadh turned to Turkey and Pakistan. Yemen will show whether that is a strategy or a stopgap.",
+     "keyEvidence": [
+      "Both partners moved from symbolic statements to pledges of troops",
+      "Saudi weakness is traced to unclear aims, centralized decisions and reliance on paid loyalty"
+     ],
+     "data": [
+      {
+       "label": "Mecca Joint Defense Agreement signed",
+       "value": "2026-08-07",
+       "trueFor": "2026-08-07"
+      }
+     ],
+     "assumptions": "The United States is losing both will and capacity to intervene as before.",
+     "caveats": "The author gives no prediction.",
+     "policyPreference": "Act early; delay makes the threat dearer.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "There is little time to act."
+    },
+    {
+     "title": "Back to War",
+     "authors": [
+      "Ned Whalley"
+     ],
+     "date": "2026-10-15",
+     "url": "https://sanaacenter.org/the-yemen-review/jul-sept-2026/28584",
+     "type": "report",
+     "thesis": "A quarter-by-quarter record of how a dispute over one runway in Sanaa became the heaviest fighting in Yemen in almost five years.",
+     "keyEvidence": [
+      "The Houthis answered the airport strike with missiles on Abha, then a blockade on July 20 and tanker attacks four days later",
+      "Perim fell in early September and was retaken in October",
+      "Taiz was reported cut off"
+     ],
+     "data": [
+      {
+       "label": "Killed and wounded in missile strikes on camps in Hadramawt and Marib",
+       "value": "45 killed, 400 wounded",
+       "trueFor": "2026-08-06"
+      },
+      {
+       "label": "Killed in fighting at Al-Tuhayta",
+       "value": "nearly 100, with more than 300 wounded",
+       "trueFor": "2026-08-08"
+      },
+      {
+       "label": "Casualties reported by the National Resistance on the coast",
+       "value": "about 2,000",
+       "trueFor": "early September 2026"
+      },
+      {
+       "label": "People displaced since the September offensive",
+       "value": "at least 213,000, per UN reporting",
+       "trueFor": "mid-October 2026"
+      },
+      {
+       "label": "Saudi air and missile strikes claimed by the Houthi spokesman",
+       "value": "2,177",
+       "trueFor": "mid-October 2026"
+      }
+     ],
+     "assumptions": "Party casualty claims are reported as claims.",
+     "caveats": "Several totals come from the warring parties.",
+     "policyPreference": "None stated.",
+     "class": "fact",
+     "pages": [
+      "yemen",
+      "timeline",
+      "human-cost",
+      "forces"
+     ],
+     "opened": true,
+     "quote": "the largest shifts in territorial control and the highest casualties in nearly five years"
+    },
+    {
+     "title": "How Have the Houthis Become So Dangerous?",
+     "authors": [
+      "Maged Al-Madhaji"
+     ],
+     "date": "2026-10-14",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28567",
+     "type": "commentary",
+     "thesis": "The Houthis grew dangerous through a mix of Iranian supply, state capture and the mistakes of their opponents. Buying calm now would feed the next escalation, and the result in Yemen will shape the region for at least a decade.",
+     "keyEvidence": [
+      "Traces how truces and payments strengthened the group"
+     ],
+     "data": [],
+     "assumptions": "The state's collapse, not ideology alone, made the group's rise possible.",
+     "caveats": "Written by a founder of the centre as commentary.",
+     "policyPreference": "Address the causes, not only the attacks.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "background"
+     ],
+     "opened": true,
+     "quote": "De-escalation can stop attacks in the near term, while facilitating drivers of further escalation."
+    },
+    {
+     "title": "Yemen’s Return to War: Implications for Gulf Security",
+     "authors": [
+      "Yasar Qatarneh",
+      "Khaldoon Abdulla",
+      "Ahmed Dahshan"
+     ],
+     "date": "2026-10-14",
+     "url": "https://sanaacenter.org/publications/28522",
+     "type": "report",
+     "thesis": "The renewed war ties Yemen's front lines to Gulf airports, pipelines and sea lanes, so Gulf security can no longer be planned apart from a Yemeni settlement.",
+     "keyEvidence": [
+      "Links Bab al-Mandab, the Saudi interior and the southern front"
+     ],
+     "data": [],
+     "assumptions": "Gulf states will act together when the cost is shared.",
+     "caveats": "Policy paper; details of force levels are limited.",
+     "policyPreference": "A joint Gulf approach to Yemen.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "hormuz"
+     ],
+     "opened": true,
+     "quote": "Yemen has entered its most dangerous phase of conflict since the 2022 truce."
+    },
+    {
+     "title": "Yemen’s War Resumes, But the Endgame Remains Uncertain",
+     "authors": [
+      "Osamah Al Rawhani"
+     ],
+     "date": "2026-10-06",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28470",
+     "type": "commentary",
+     "thesis": "Riyadh, the Yemeni government and outside powers agree that containment failed, but not on what victory means or who will pay for it. Retaking Sanaa was a long shot; regaining key ground could still change the bargaining.",
+     "keyEvidence": [
+      "The government announced its campaign on October 4",
+      "The anti-Houthi camp lacks one command",
+      "Riyadh may leave if the cost keeps rising"
+     ],
+     "data": [],
+     "assumptions": "Saudi commitment is the decisive variable.",
+     "caveats": "Written two days into the counteroffensive.",
+     "policyPreference": "Concerted action by the government, Riyadh and partners.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "scenarios",
+      "diplomatic"
+     ],
+     "opened": true,
+     "quote": "If they do not act in concert to alleviate this threat, there will be further cycles of conflict"
+    },
+    {
+     "title": "The Perennial Problem of the Houthis",
+     "authors": [
+      "Ned Whalley"
+     ],
+     "date": "2026-09-16",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28342",
+     "type": "commentary",
+     "thesis": "Washington treats the Houthis as a problem to be managed from a distance. Yemenis and Saudis cannot, and every pause bought by outside powers has left the group stronger.",
+     "keyEvidence": [
+      "Written a week after the fall of Mokha"
+     ],
+     "data": [],
+     "assumptions": "The movement's aims are stable across truces.",
+     "caveats": "An essay, not a forecast.",
+     "policyPreference": "A strategy owned by Yemenis and their neighbours.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "Unlike the US, they will never be able to walk away."
+    },
+    {
+     "title": "Yemen’s Return to War: What is the Endgame? Reactions from Sana’a Center Experts",
+     "authors": [
+      "Hussam Radman",
+      "Abdulghani Al-Iryani",
+      "Maysaa Shuja Al-Deen",
+      "Lara Uhlenhaut"
+     ],
+     "date": "2026-08-24",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/28199",
+     "type": "commentary",
+     "thesis": "Four of the centre's experts disagreed in public. Radman saw pressure for a deal that would feed a U.S.-Iran understanding; Al-Iryani disputed that Iran drives the war and expected Riyadh to wait; Shuja Al-Deen saw a convergence with Tehran that may not last.",
+     "keyEvidence": [
+      "The 2023 roadmap is still the reference text for a deal",
+      "More than 60 percent of Saudi oil exports were leaving from Yanbu"
+     ],
+     "data": [
+      {
+       "label": "Yemenis in need of aid",
+       "value": "22 million",
+       "trueFor": "2026"
+      },
+      {
+       "label": "Yemenis facing food insecurity",
+       "value": "18.3 million",
+       "trueFor": "2026"
+      }
+     ],
+     "assumptions": "The front lines of August would hold.",
+     "caveats": "Written two weeks before the Houthi offensive on the coast.",
+     "policyPreference": "Al-Iryani wants the 2023 roadmap revived.",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "diplomatic",
+      "human-cost",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "This convergence, however, may not last."
+    },
+    {
+     "title": "Why the US Failed to Defeat Iran and What it Means for the Axis of Resistance",
+     "authors": [
+      "Thomas Juneau"
+     ],
+     "date": "2026-06-20",
+     "url": "https://sanaacenter.org/publications/perspectives-and-analyses/27637",
+     "type": "commentary",
+     "thesis": "Washington set aims that air power could not deliver. Iran came out poorer and hurt but with its regime, its hold on Hormuz and its partners, so more support to the Houthis was to be expected.",
+     "keyEvidence": [
+      "Regime change, disarmament and an end to support for partners were all missed",
+      "The Houthis were stronger than in 2023"
+     ],
+     "data": [
+      {
+       "label": "Strikes on Iran",
+       "value": "around 20,000",
+       "trueFor": "28 February to 8 April 2026"
+      }
+     ],
+     "assumptions": "The June memorandum froze, and did not settle, the conflict.",
+     "caveats": "Written days after the memorandum was signed.",
+     "policyPreference": "Lower the aims to what can be achieved.",
+     "class": "forecast",
+     "pages": [
+      "analysis",
+      "iran-military",
+      "yemen",
+      "scenarios",
+      "background"
+     ],
+     "opened": true,
+     "quote": "Washington has not come close to achieving any of these objectives."
+    }
+   ],
+   "positions": [],
+   "forecastAudit": []
+  }
+ ],
+ "sharpestDisagreements": [],
+ "gaps": []
+}

@@ -1323,6 +1323,51 @@
      "quote": "Mojtaba Khamenei will likely prove worse than his father"
     },
     {
+     "title": "How Iran Sees the War",
+     "authors": [
+      "Mohammad Ayatollahi Tabaar"
+     ],
+     "date": "2026-03-20",
+     "url": "https://www.foreignaffairs.com/iran/how-iran-sees-war",
+     "type": "commentary",
+     "thesis": "According to a search extract, he argues that the war gives Iran's leaders a new claim to legitimacy, as defenders against foreign attack, and cover for a harsher crackdown at home.",
+     "keyEvidence": [],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Behind the Foreign Affairs paywall; only a search extract was seen.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "inside-iran",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "The Stunning Failure of Iranian Deterrence",
+     "authors": [
+      "Nicole Grajewski",
+      "Ankit Panda"
+     ],
+     "date": "2026-03-19",
+     "url": "https://www.foreignaffairs.com/iran/stunning-failure-iranian-deterrence",
+     "type": "commentary",
+     "thesis": "According to search extracts, they argue that Iran's deterrence collapsed through a chain of its own errors, including missile attacks that gave its enemies practice in stopping them.",
+     "keyEvidence": [],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Behind the Foreign Affairs paywall; only search extracts were seen. The date is that of a republished listing and may be a day or two late.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "background"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
      "title": "The Greatest Dangers May Lie Ahead",
      "authors": [
       "Nicole Grajewski",
@@ -1383,6 +1428,38 @@
      ],
      "opened": true,
      "quote": "the comparative record of mass protests against undemocratic governments is daunting"
+    },
+    {
+     "title": "Israel and the US strike Iran. It is a tragedy of Tehran's own making",
+     "authors": [
+      "Nicole Grajewski"
+     ],
+     "date": "2026-02-28",
+     "url": "https://thebulletin.org/2026/02/israel-and-the-us-strike-iran-it-is-a-tragedy-of-tehrans-own-making/",
+     "type": "commentary",
+     "thesis": "On the first day of the war she argued that the nuclear program was no near-term threat, because the June 2025 strikes had already largely neutralized it. Iran's own mistake was to come close enough to a bomb to be attacked, but not close enough to deter anyone.",
+     "keyEvidence": [
+      "Iran was not enriching uranium, and its main sites had been destroyed or put out of use.",
+      "She read the strikes as aimed at weakening the state itself, not only its nuclear program."
+     ],
+     "data": [
+      {
+       "label": "Time Iran would need to restore its nuclear program",
+       "value": "one to three years (analysts); roughly two years (Pentagon); months for partial enrichment (UN inspectors)",
+       "trueFor": "2026-02-28"
+      }
+     ],
+     "assumptions": "Iran would need political will, scarce parts and no further strikes to rebuild.",
+     "caveats": "Published by the Bulletin of the Atomic Scientists. She puts the January 2026 killings at 'tens of thousands', far above the 7,015 a rights group had counted by February 15.",
+     "policyPreference": "None stated.",
+     "class": "assessment",
+     "pages": [
+      "nuclear",
+      "background",
+      "timeline"
+     ],
+     "opened": true,
+     "quote": "Iran had built the appearance of a deterrent without the substance of one."
     },
     {
      "title": "U.S. Aims in Iran Extend Beyond Nuclear Issues",
@@ -1673,7 +1750,7 @@
      "author": "Mohammad Ayatollahi Tabaar",
      "date": "2026-10-15",
      "url": "https://www.foreignaffairs.com/podcasts/irans-long-war",
-     "whatHappened": "Iran attacked more than 30 vessels in October, the most of any month, but only 12 incidents followed in the first 12 days of November (Brookings). Full-scale fighting had not resumed by December 24.",
+     "whatHappened": "Iran attacked more than 30 vessels in October, the most of any month to that point, but only 12 incidents followed in the first 12 days of November (Brookings). Full-scale fighting had not resumed by December 24.",
      "verdict": "partly"
     },
     {
@@ -1693,7 +1770,7 @@
     "https://www.brookings.edu/collection/the-state-of-the-strait-of-hormuz/",
     "https://www.brookings.edu/collection/blowback-how-the-iran-war-may-change-the-world/"
    ],
-   "houseView": "Brookings has no single line; each piece gives only its authors' views. From the first week its Iran scholars doubted that bombing would bring down the regime. In March Suzanne Maloney expected a battered version of it to survive, and in April she said the war had missed its own aims. In May Robert Kagan called Iran's hold on the strait a defeat that force could not reverse; Michael O'Hanlon called that a plausible worst case. The June memorandum then broke down over passage through the strait. By December the question had become how to live with a long contest. The December 17 papers say crude exports were back near the prewar level by September, through escorts and pipelines, while Qatari gas and refined fuels stayed scarce. Maloney calls the result a volatile stalemate and sees talks as the most workable way out. Caitlin Talmadge wants pressure paired with believable promises of restraint. Kari Heerman, Aslı Aydıntaşbaş and Melanie Sisson would accept a formal Iranian part in running the strait. There is a real split over readiness. O'Hanlon and Michael Poznansky argued in June that thin stocks would not tempt China to attack, while Bruce Jones and Andrew Yeo say the war is wearing down the Navy and U.S. standing in Asia. Philip Gordon warned in September that hurting Iran is not the same as having a way to end the war.",
+   "houseView": "Brookings has no single line; each piece gives only its authors' views. From the first week most of those who wrote doubted that bombing would bring down the regime. In March Suzanne Maloney expected a battered version of it to survive, and in April she said the war had missed its own aims. In May Robert Kagan called Iran's hold on the strait a defeat that force could not reverse; Michael O'Hanlon called that a plausible worst case. The June memorandum then broke down over passage through the strait. By December the question had become how to live with a long contest. The December 17 papers say crude exports were back near the prewar level by September, through escorts and pipelines, while Qatari gas and refined fuels stayed scarce. Maloney calls the result a volatile stalemate and sees talks as the most workable way out. Caitlin Talmadge wants pressure paired with believable promises of restraint. Kari Heerman, Aslı Aydıntaşbaş and Melanie Sisson would accept a formal Iranian part in running the strait. There is a real split over readiness. O'Hanlon and Michael Poznansky argued in June that thin stocks would not tempt China to attack, while Bruce Jones and Andrew Yeo say the war is wearing down the Navy and U.S. standing in Asia. Philip Gordon warned in September that hurting Iran is not the same as having a way to end the war.",
    "publications": [
     {
      "title": "America's difficult choices in the Strait of Hormuz",
@@ -2754,6 +2831,54 @@
      "quote": "the global oil market is suffering a supply shortfall larger than those in the 1973 and 1979 oil crises combined"
     },
     {
+     "title": "The Third Islamic Republic",
+     "authors": [
+      "Suzanne Maloney"
+     ],
+     "date": "2026-04-01",
+     "url": "https://www.foreignaffairs.com/iran/third-islamic-republic-middle-east-suzanne-maloney",
+     "type": "commentary",
+     "thesis": "According to a search extract, she argues that the men now in charge want a state run by the Revolutionary Guard and the security services, and that this may prove an overreach. Her free April 8 podcast covers the same ground.",
+     "keyEvidence": [],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Behind the Foreign Affairs paywall; only a search extract was seen.",
+     "policyPreference": "",
+     "class": "forecast",
+     "pages": [
+      "inside-iran",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "The Hormuz Minefield",
+     "authors": [
+      "Caitlin Talmadge"
+     ],
+     "date": "2026-03-13",
+     "url": "https://cis.mit.edu/news/hormuz-minefield",
+     "type": "commentary",
+     "thesis": "Two weeks into the war she warned that mines, missiles, drones and small boats working together could turn the strait into a gauntlet that would be slow and costly to break.",
+     "keyEvidence": [
+      "Most of Iran's regular navy was sunk, but the Revolutionary Guard's own navy had long planned for this fight.",
+      "Administration officials told lawmakers that they had not prepared for Iran trying to close the strait (CNN)."
+     ],
+     "data": [],
+     "assumptions": "Iran had planned well enough, and kept enough weapons, to fight for the strait.",
+     "caveats": "First published by Foreign Affairs. Only the free excerpt on MIT's site was read.",
+     "policyPreference": "None in the excerpt.",
+     "class": "forecast",
+     "pages": [
+      "hormuz",
+      "iran-military",
+      "timeline"
+     ],
+     "opened": true,
+     "quote": "Clearing mines is always slow and difficult"
+    },
+    {
      "title": "Can Iran's regime survive the war?",
      "authors": [
       "Suzanne Maloney",
@@ -2903,7 +3028,7 @@
     },
     {
      "q": "Q3",
-     "position": "Further from one, but because of the June 2025 strikes, not this war.",
+     "position": "The program was set back in a meaningful way by the June 2025 strikes, not by this war.",
      "url": "https://www.energypolicy.columbia.edu/suzanne-maloney-on-whether-perpetual-conflict-is-new-normal-for-the-gulf/",
      "author": "Suzanne Maloney",
      "date": "2026-07-14"
@@ -3033,6 +3158,14 @@
      "verdict": "held"
     },
     {
+     "forecast": "An Iranian campaign in the strait would be slow, costly and hard to break.",
+     "author": "Caitlin Talmadge",
+     "date": "2026-03-13",
+     "url": "https://cis.mit.edu/news/hormuz-minefield",
+     "whatHappened": "An estimated 80 mines were still in the main lanes in July (CFR), and attacks on ships hit a record in October (Brookings). Crude found ways around, but the threat has not been removed.",
+     "verdict": "held"
+    },
+    {
      "forecast": "Getting rid of the regime is 'the relatively easy part'; filling the gap is harder.",
      "author": "Philip H. Gordon",
      "date": "2026-03-05",
@@ -3125,7 +3258,7 @@
      "author": "Suzanne Maloney",
      "date": "2026-07-20",
      "url": "https://www.npr.org/2026/07/20/nx-s1-5900950/the-war-with-iran-is-escalating-what-next",
-     "whatHappened": "That describes the autumn: attacks on ships peaked in October, U.S. strikes on November 6 were limited, and no settlement had come by December 24.",
+     "whatHappened": "That describes the autumn: attacks on ships hit a record in October, U.S. strikes on November 6 were limited, and no settlement had come by December 24.",
      "verdict": "held"
     },
     {
@@ -3169,7 +3302,7 @@
     "https://www.cfr.org/experts/ray-takeyh/archive",
     "https://www.foreignaffairs.com/regions/iran"
    ],
-   "houseView": "CFR takes no institutional position, and its fellows disagree in public. In April its president, Michael Froman, saw a change of leaders in Tehran, not a change of regime. In June Max Boot judged the war not worth its price. Ray Takeyh, who calls the June 2025 strikes a success, said in September that the February war was 'unnecessary and unwise'. Ed Husain is the exception: he thinks the Arabian Peninsula is safer with Iran's forces cut down. In May Boot urged both sides to lift their blockades first and talk later; in August Elliott Abrams feared Trump would take a bad deal. By autumn the argument was about leverage. Takeyh and Steven Cook doubt that sanctions move such a regime, but Takeyh thinks a lasting shipping lane along Oman would strip Iran of its best card. Boot says more oil at sea does not mean Iran is about to give in. Cook calls the result a strategic defeat unless it is reversed and says the U.S.-led regional order is over, yet he wants more help for Saudi Arabia against the Houthis. The defense fellows are the most alarmed: their August report says the war left the United States badly short of weapons it would need against China. The December pieces expect the standoff to last into 2027, and CFR's survey of more than 600 experts ranks a longer Iran war and deeper Saudi intervention in Yemen among its top four dangers.",
+   "houseView": "CFR takes no institutional position, and its fellows disagree in public. In April its president, Michael Froman, saw a change of leaders in Tehran, not a change of regime. In June Max Boot judged the war not worth its price. Ray Takeyh, who calls the June 2025 strikes a success, said in September that the February war was 'unnecessary and unwise'. Ed Husain is the exception: he thinks the Arabian Peninsula is safer with Iran's forces cut down. In April and May Boot urged both sides to lift their blockades first and talk later; in August Elliott Abrams feared Trump would take a bad deal. By autumn the argument was about leverage. Takeyh and Steven Cook doubt that sanctions move such a regime, but Takeyh thinks a lasting shipping lane along Oman would strip Iran of its best card. Boot says more oil at sea does not mean Iran is about to give in. Cook calls the result a strategic defeat unless it is reversed and says the U.S.-led regional order is over, yet he wants more help for Saudi Arabia against the Houthis. The defense fellows are the most alarmed: their August report says the war left the United States badly short of weapons it would need against China. The December pieces expect the standoff to last into 2027, and CFR's survey of more than 600 experts ranks a longer Iran war and deeper Saudi intervention in Yemen among its top four dangers.",
    "publications": [
     {
      "title": "The Spillover: The Energy Outlook for 2027",
@@ -3327,7 +3460,7 @@
      "date": "2026-12-15",
      "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman",
      "type": "podcast",
-     "thesis": "Froman expects the wars in Iran and Ukraine to drag on through 2027. Having shown it can close the strait, he says, Iran keeps that power whatever happens next.",
+     "thesis": "Froman expects the wars in Iran and Ukraine to drag on in 2027. Having shown it can close the strait, he says, Iran keeps that power whatever happens next.",
      "keyEvidence": [],
      "data": [],
      "assumptions": "",
@@ -4765,6 +4898,83 @@
      "quote": "Military pressure alone won't neutralize the Wilayat al Faqih ideology."
     },
     {
+     "title": "An 'Open for Open' Hormuz Deal Could Break the Iran Stalemate",
+     "authors": [
+      "Max Boot"
+     ],
+     "date": "2026-04-20",
+     "url": "https://www.cfr.org/articles/an-open-for-open-hormuz-deal-could-break-the-iran-stalemate",
+     "type": "commentary",
+     "thesis": "The broad talks were stuck, so Boot proposed a narrow swap: both sides lift their blockades of the strait, and the harder nuclear talks follow.",
+     "keyEvidence": [
+      "The Revolutionary Guard publicly rebuked Iran's foreign ministry for offering to open the strait while the U.S. blockade went on.",
+      "The 2015 nuclear deal took more than 18 months to negotiate."
+     ],
+     "data": [
+      {
+       "label": "Damage to Iran from U.S. and Israeli strikes",
+       "value": "an estimated $270 billion",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "What Iran still had",
+       "value": "40% of its drones and 60% of its missile launchers (New York Times estimate)",
+       "trueFor": "2026-04"
+      },
+      {
+       "label": "Normal ship traffic through the strait",
+       "value": "roughly 130 a day",
+       "trueFor": "before the war"
+      }
+     ],
+     "assumptions": "Both governments want the war to end.",
+     "caveats": "The June deal followed this outline and was dead within about a month.",
+     "policyPreference": "An 'open for open' swap first, with professional diplomats taking over the talks.",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "diplomatic",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": "Because both countries are now complicit in keeping the strait closed, neither one will lose face by opening it"
+    },
+    {
+     "title": "How the Iran War Confirmed, Contradicted, and Complicated U.S. Policy",
+     "authors": [
+      "Elisa Ewers",
+      "Ariane Tabatabai (Chicago Council on Global Affairs)"
+     ],
+     "date": "2026-04-15",
+     "url": "https://www.cfr.org/articles/how-the-iran-war-confirmed-contradicted-and-complicated-u-s-policy",
+     "type": "commentary",
+     "thesis": "Most of what happened had been foreseen in decades of U.S. planning; the failure was in not listening. Experts were right that the regime would survive, and wrong about how hard Iran would hit its neighbors and how little its allies would do at first.",
+     "keyEvidence": [
+      "Iran fired on all six Gulf monarchies on the first day, and later on Iraq, Jordan, Cyprus and Turkey.",
+      "The Houthis fired their first shots only a month into the war.",
+      "Planners expected Iran to close the strait as a last resort. It closed it early and let its own oil through."
+     ],
+     "data": [
+      {
+       "label": "Killed when a school was bombed",
+       "value": "170, mostly children",
+       "trueFor": "2026-04-15"
+      }
+     ],
+     "assumptions": "Iran does not have to win; it has to outlast Washington.",
+     "caveats": "Written in April. The Houthis later joined the fighting in force.",
+     "policyPreference": "Rebuild U.S. assumptions about Iran before setting policy for after the war.",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "analysis",
+      "hormuz",
+      "background"
+     ],
+     "opened": true,
+     "quote": "Iran doesn't have to win this war militarily; it just needs to outlast U.S. resolve."
+    },
+    {
      "title": "Coercing Iran: Why Trump's Hormuz Blockade Has a Short Fuse",
      "authors": [
       "Max Boot"
@@ -4896,7 +5106,7 @@
     },
     {
      "q": "Q1",
-     "position": "In part, yes. The Arabian Peninsula is safer with Iran's forces and nuclear program cut down.",
+     "position": "The Arabian Peninsula is safer with Iran's forces and nuclear program cut down.",
      "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed",
      "author": "Ed Husain",
      "date": "2026-08-27"
@@ -4931,7 +5141,7 @@
     },
     {
      "q": "Q3",
-     "position": "Further from one. The program is disabled in a way that would be hard to rebuild, though not obliterated.",
+     "position": "The program is disabled in a way that would be hard to rebuild, though not obliterated.",
      "url": "https://www.cfr.org/event/how-will-the-iran-war-end",
      "author": "Ray Takeyh",
      "date": "2026-09-08"
@@ -4966,7 +5176,7 @@
     },
     {
      "q": "Q4",
-     "position": "Not soon. He expects the war to drag on through 2027.",
+     "position": "Not soon. He expects the war to drag on in 2027.",
      "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman",
      "author": "Michael Froman",
      "date": "2026-12-15"
@@ -5036,7 +5246,7 @@
     },
     {
      "q": "Q6",
-     "position": "Iran has sent no oil through the strait since July, but that does not mean it is about to give in.",
+     "position": "Iran had sent no oil through the strait since July, but that did not mean it was about to give in.",
      "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse",
      "author": "Max Boot",
      "date": "2026-10-05"
@@ -5091,7 +5301,7 @@
      "author": "Max Boot",
      "date": "2026-04-14",
      "url": "https://www.cfr.org/articles/coercing-iran-why-trumps-hormuz-blockade-has-a-short-fuse",
-     "whatHappened": "Iran had not given in by December 24, though it has sent no oil through the strait since July. In September the Houthis took the coast at Bab el-Mandeb.",
+     "whatHappened": "Iran had not given in by December 24, though by October it had sent no oil through the strait since July (Boot, October 5). In September the Houthis took the coast at Bab el-Mandeb.",
      "verdict": "held"
     },
     {
@@ -5099,7 +5309,7 @@
      "author": "Max Boot",
      "date": "2026-05-04",
      "url": "https://www.cfr.org/articles/trumps-project-freedom-isnt-going-to-open-the-strait-of-hormuz",
-     "whatHappened": "Guarded shuttle tankers and pipelines restored most crude exports by September. But attacks on ships peaked in October and normal traffic has not returned (Brookings).",
+     "whatHappened": "Guarded shuttle tankers and pipelines restored most crude exports by September. But attacks on ships hit a record in October and normal traffic has not returned (Brookings).",
      "verdict": "partly"
     },
     {
@@ -5147,7 +5357,7 @@
      "author": "Ray Takeyh",
      "date": "2026-07-31",
      "url": "https://www.cfr.org/articles/will-iran-turn-into-a-forever-war-2",
-     "whatHappened": "It widened in September and October with the Houthi offensive and a peak in attacks on ships. U.S. strikes then stayed limited through December 24.",
+     "whatHappened": "It widened in September and October with the Houthi offensive and a record number of attacks on ships. U.S. strikes then stayed limited through December 24.",
      "verdict": "partly"
     },
     {
@@ -5253,7 +5463,7 @@
   },
   {
    "question": "Can the blockade and sanctions bend Iran?",
-   "sideA": "They are the best tool there is. Abrams (CFR, August 11) says Iran is at its weakest and the pressure should stay on. Caitlin Talmadge (Brookings, December 17) thinks the screws are tightening, but only pays off with a believable promise of U.S. restraint.",
+   "sideA": "Yes, if Washington holds on. Elliott Abrams (CFR, August 11) says Iran is at its weakest and wants the blockade kept. Caitlin Talmadge (Brookings, December 17) sees the screws tightening, but says pressure pays off only with a believable promise of U.S. restraint.",
    "sideB": "Not on their own. Gordon (Brookings, September 8) warns against confusing pain for Iran with a way to a settlement. Steven Cook (CFR, August 26) calls the link between isolation and collapse very uncertain. Heerman (Brookings, December 17) says neither more pressure nor relief will secure the strait by itself.",
    "urls": [
     "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat",
@@ -5303,13 +5513,14 @@
   }
  ],
  "gaps": [
-  "Paywalled essays. The body text of these Foreign Affairs essays was not used: Sadjadpour (November 24), Tabaar (October 1 and March 20), Gordon (October 12), Haass and Kissane (September 23), Horowitz (September 25), Daalder and Lindsay (November 20), Horowitz and Kahl (undated), Maloney (April 1), Talmadge (March 13) and Grajewski and Panda (March). Where they appear here it is from titles, free listings or search extracts, marked opened: false. Some page downloads made early in this work contained subscriber text; none of it is quoted or summarized here.",
+  "Paywalled essays. The body text of these Foreign Affairs essays was not used: Sadjadpour (November 24), Tabaar (October 1 and March 20), Gordon (October 12), Haass and Kissane (September 23), Horowitz (September 25), Daalder and Lindsay (November 20), Maloney (April 1) and Grajewski and Panda (March); for Talmadge (March 13) only the free excerpt on MIT's site was read. Also listed there but not read: O'Hanlon on Congress, Liu on China, Hamzawy on the Gulf, Maloney on the regime's staying power, Gabuev, Grajewski and Vakulenko on Russia, and Horowitz and Kahl. Where the essays appear here it is from titles, free listings or search extracts, marked opened: false. Some page downloads made early in this work contained subscriber text; none of it is quoted or summarized here.",
   "Takeyh's Wall Street Journal and Washington Post articles with Reuel Marc Gerecht are paywalled, and the Foundation for Defense of Democracies, which reposts them, refused our requests (403). Gordon's July 23 article in Foreign Policy was not read either.",
   "Nicole Grajewski: we found nothing by her on the war after spring 2026.",
-  "Read only in part: CFR's podcasts of August 26, October 22, December 15 (summary only) and December 22; CFR's 'Out of Ammo' and Ladnier reports; the Carnegie papers by Grober, Feldstein (May) and Hamzawy (April); and Brookings pieces by Jones (June), Moore, Signé and Rand and the 22-author collection of March 3. Not reached: Carnegie's October paper on Houthi supply networks, 'Demystifying the Nuclear Threshold' (July 9) and 'The Twilight of Oil' (October 30).",
+  "Read only in part: CFR's podcasts of August 26, October 22, December 15 (summary only) and December 22; CFR's 'Out of Ammo' and Ladnier reports; the Carnegie papers by Grober, Feldstein (May) and Hamzawy (April); and Brookings pieces by Jones (June), Moore, Signé and Rand and the 22-author collection of March 3. Not reached: Carnegie's October paper on Houthi supply networks, 'Demystifying the Nuclear Threshold' (July 9), 'The Twilight of Oil' (October 30), two CFR articles of April 13, and CFR podcasts of August 12, August 19 and November 12.",
   "No transcript was found for Carnegie's autumn event with Sadjadpour and Maloney.",
   "Oil figures that look alike count different things, so do not merge them. Crude exports by all routes: back to the prewar level in September (Brookings, December 17), but just under 70% of it for the Gulf in September (Kpler, cited by Boot, October 5). Energy traffic: perhaps half (Sadjadpour's estimate, December 1). Oil through the strait alone: maybe 5 of 20 million barrels a day (Lindsay, August 26), about 80% of normal by December 17 (IEA, as cited on a CFR podcast). Tanker transits: 42% below prewar in the week to November 21 (Brookings).",
   "Gas and fuels: Brookings puts Qatar's gas exports at about 30% of prewar on December 17; ship-tracking counts elsewhere suggest about two cargoes a day against three. Brookings gives Gulf refined-fuel exports as 37% of prewar on November 30 and about 50% on December 17.",
+  "Deaths in Iran's January 2026 crackdown: Lob cites a rights group's count of at least 7,015 by February 15; Grajewski wrote of 'tens of thousands' on February 28. We could not settle it.",
   "Who hit Saudi Arabia's East-West pipeline in September is disputed: Brookings says the Houthis; Carnegie and the Saudi foreign ministry (as reported by CTP-ISW) say the drones came from Iraq.",
   "Accounts of the June memorandum differ. One Carnegie author dates it to May. Its life is put at about 26 days (Maloney), a little over two weeks (Vaez) or until mid-August (Gross). The delayed U.S. arms for Taiwan are put at nearly $30 billion (Yeo) and $14 billion (Lindsay)."
  ]

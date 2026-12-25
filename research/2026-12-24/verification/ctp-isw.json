@@ -1,0 +1,866 @@
+{
+ "slug": "ctp-isw",
+ "items": [
+  {
+   "id": "houseView",
+   "title": "House view",
+   "verdict": "corrected",
+   "note": "The 90 percent fall in missile fire was presented as the authors' finding. It is a U.S. Central Command figure they repeat, so it now sits only in the May 4 entry with that label. \"Unbearable\" became the source's own word, \"untenable\". The rest matches the entries below.",
+   "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-ii-iranian-missile-forces"
+  },
+  {
+   "id": "P0",
+   "title": "The Days of the Iranian Regime are Numbered | Special Report",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/the-days-of-the-iranian-regime-are-numbered-special-report"
+  },
+  {
+   "id": "P1",
+   "title": "Iran War's Impact on the Red Sea and Horn of Africa: Africa File Special Edition",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-houthi-israel-us-saudi-uae-red-sea-horn-africa-file"
+  },
+  {
+   "id": "P2",
+   "title": "Russian Offensive Campaign Assessment, March 7, 2026",
+   "verdict": "confirmed",
+   "note": "Text and quote confirmed. The caveat also holds: ISW's November 25 assessment reports four Patriot shipments delayed since September.",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-march-7-2026"
+  },
+  {
+   "id": "P3",
+   "title": "Applying US Air Warfare Theory and Doctrine to Evaluate the Campaign against Iran, Part 1",
+   "verdict": "corrected",
+   "note": "The evidence line about strikes \"mapped by CTP-ISW from open sources\" is not in the report, and the stated assumption (Iran's war aims as the yardstick) was wrong: the report judges the campaign by U.S. and Israeli political objectives. Both replaced with what the text says; the authors' own limits added.",
+   "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-1"
+  },
+  {
+   "id": "P4",
+   "title": "Applying US Air Warfare Theory and Doctrine to Evaluate the Campaign against Iran, Part II: Iranian Missile Forces",
+   "verdict": "corrected",
+   "note": "The 90 percent figure is a belligerent's claim: the report's footnote is a U.S. Central Command post, and Adm. Brad Cooper gave the same number on March 5. Relabeled. The assumption about imports and the policy line (\"tie any deal to limits\") are not in the report and were replaced. Counts of 15 guidance and 18 fuel plants and the 10,000-missile goal confirmed.",
+   "url": "https://www.timesofisrael.com/liveblog_entry/iranian-ballistic-missile-attacks-down-90-since-start-of-war-says-us-centcom-chief/"
+  },
+  {
+   "id": "P5",
+   "title": "Nicholas Carl: US and Iran are now in the 'Battle of Hormuz' (Lazar Focus podcast, The Times of Israel)",
+   "verdict": "corrected",
+   "note": "Page, date, host and quote confirmed on the publisher's page. Dropped the clause \"none of these is certain\", which could not be found in the write-up.",
+   "url": "https://www.timesofisrael.com/nicholas-carl-us-and-iran-are-now-in-the-battle-of-hormuz/"
+  },
+  {
+   "id": "P6",
+   "title": "Houthi Blockade in the Red Sea; The Federal Government of Somalia and Puntland Clash: Africa File, July 23, 2026",
+   "verdict": "corrected",
+   "note": "Text, numbers and quote confirmed. Added a caveat because CTP-ISW contradicts its own oil price six weeks later.",
+   "url": "https://www.criticalthreats.org/analysis/red-sea-houthi-somalia-fgs-puntland"
+  },
+  {
+   "id": "P7",
+   "title": "Iran Update Evening Special Report, July 24, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-24-2026"
+  },
+  {
+   "id": "P8",
+   "title": "Iran Update Evening Special Report, July 26, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-26-2026"
+  },
+  {
+   "id": "P9",
+   "title": "Iran Update Special Report, July 28, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-july-28-2026"
+  },
+  {
+   "id": "P10",
+   "title": "Iran Update Evening Special Report, August 2, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-august-2-2026-6a6fa8e93a5ad"
+  },
+  {
+   "id": "P11",
+   "title": "Iran Update Special Report, August 10, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-10-2026"
+  },
+  {
+   "id": "P12",
+   "title": "Iran Update Special Report, August 17, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-17-2026"
+  },
+  {
+   "id": "P13",
+   "title": "Iran Update, August 19, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-19-2026"
+  },
+  {
+   "id": "P14",
+   "title": "Iran Update: August 21, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-21-2026"
+  },
+  {
+   "id": "P15",
+   "title": "Iran Update, August 26, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-26-2026-6a8f7a6ebddf3"
+  },
+  {
+   "id": "P16",
+   "title": "Iran Update: August 27, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and quote match the page. The absence of an order to build a weapon is stated as CTP-ISW's own observation, not as proof.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-27-2026"
+  },
+  {
+   "id": "P17",
+   "title": "Iran Update, August 31, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date and address match the saved page, which shows no byline. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-31-20266-6a9622f2e0757"
+  },
+  {
+   "id": "P18",
+   "title": "The Militant Republic of Iran",
+   "verdict": "corrected",
+   "note": "Two conclusions were invented: that waiting for moderates is a poor plan, and that U.S. policy should be built for a harder regime. Neither is in the report. The men who pushed the succession were also misnamed, and the 2005 \"Islamic bomb\" remark is Israeli media reporting, not \"on record\".",
+   "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran"
+  },
+  {
+   "id": "P19",
+   "title": "Iran Update, September 2, 2026",
+   "verdict": "corrected",
+   "note": "Numbers confirmed. Added that CTP-ISW uses two different pre-war baselines within two days.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-4-2026"
+  },
+  {
+   "id": "P20",
+   "title": "Iran Update, September 4, 2026",
+   "verdict": "downgraded",
+   "note": "CTP-ISW does write that oil stayed below $100 since May, but the U.S. Energy Information Administration's own Brent page shows otherwise: June 3 ($101.69), July 23 ($105.32), July 24 ($100.31), September 3 ($100.52) and September 4 ($102.24), besides 16 days in May. Do not use the figure as fact.",
+   "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+  },
+  {
+   "id": "P21",
+   "title": "Iran Update, September 9, 2026",
+   "verdict": "downgraded",
+   "note": "\"Washington reported no hits\" is not in this update and was removed. The tanker attacks were marked \"observed\"; the text says Iran \"likely\" carried them out.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-9-2026"
+  },
+  {
+   "id": "P22",
+   "title": "Iran Update: September 10, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-10-2026"
+  },
+  {
+   "id": "P23",
+   "title": "Iran Update, September 11, 2026",
+   "verdict": "corrected",
+   "note": "CTP-ISW did not itself place the Houthis in al Aradi; it says they \"reportedly advanced\" there. Quote and distances confirmed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-11-2026"
+  },
+  {
+   "id": "P24",
+   "title": "Iran Update, September 14, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-14-2026"
+  },
+  {
+   "id": "P25",
+   "title": "Houthis Threaten the Bab al Mandeb; Sahel-Sahara Rivalries Fuel Rebel Groups: Africa File, September 17, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/red-sea-saudi-arabia-houthi-niger-libya-chad-fla-fpl-lna-laaf"
+  },
+  {
+   "id": "P26",
+   "title": "Iran Update, September 17, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-17-2026"
+  },
+  {
+   "id": "P27",
+   "title": "Iran Update, September 18, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-18-2026"
+  },
+  {
+   "id": "P28",
+   "title": "Iran Update, September 23, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-23-2026"
+  },
+  {
+   "id": "P29",
+   "title": "Iran Update, October 5, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-5-2026"
+  },
+  {
+   "id": "P30",
+   "title": "Iran Update, October 6, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-6-2026"
+  },
+  {
+   "id": "P31",
+   "title": "Iran Update: October 12, 2026",
+   "verdict": "corrected",
+   "note": "The geolocated footage was from eastern Jabal Habashi, not al Misrakh. The airport toll rose after this update.",
+   "url": "https://www.cnbc.com/2026/10/13/riyadh-airport-attacks-aviation.html"
+  },
+  {
+   "id": "P32",
+   "title": "Iran Update, October 14, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "P33",
+   "title": "Iran Update, October 21, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-21-2026"
+  },
+  {
+   "id": "P34",
+   "title": "Iran Update: October 28, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-28-2026"
+  },
+  {
+   "id": "P35",
+   "title": "Iranian-Backed Iraqi Militias Seek to Undermine Baghdad's Disarmament Efforts",
+   "verdict": "corrected",
+   "note": "Evidence, quote and policy line confirmed in the republished copy, whose address is now given. ISW's own page could not be opened, but seven later CTP pages cite it.",
+   "url": "https://eurasia.ro/2026/10/30/iranian-backed-iraqi-militias-seek-to-undermine-baghdads-disarmament-efforts/"
+  },
+  {
+   "id": "P36",
+   "title": "Iran Update: October 29, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026"
+  },
+  {
+   "id": "P37",
+   "title": "Iran Update: November 04, 2026",
+   "verdict": "downgraded",
+   "note": "\"It would recover if U.S. aircraft left\" was stronger than the source, which says the reliance on weak systems lasts only while U.S. forces are present and that Iran \"could\" acquire new radars. The line that a departure \"would hand the strait back\" is not in the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-04-2026"
+  },
+  {
+   "id": "P38",
+   "title": "Iran Update, November 6, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-6-2026"
+  },
+  {
+   "id": "P39",
+   "title": "Iran Update: November 09, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026"
+  },
+  {
+   "id": "P40",
+   "title": "Iran Update, November 10, 2026",
+   "verdict": "corrected",
+   "note": "The update does not mention insurers. Thesis reworded to what it says about the shipping industry and energy markets. Quote confirmed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-10-2026"
+  },
+  {
+   "id": "P41",
+   "title": "Iranian Direct Action in the United States and Europe Must Be Understood Through a Framework of War, Not Terrorism",
+   "verdict": "corrected",
+   "note": "Text and quote confirmed. The Fairford account is backed by other outlets; Iran's denial was missing and has been added.",
+   "url": "https://www.axios.com/2026/10/04/us-b-1-bombers-evacuated-from-uk-base-after-attack-threats-from-iran"
+  },
+  {
+   "id": "P42",
+   "title": "Iran Update, November 16, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-16-2026-6afb96125161a"
+  },
+  {
+   "id": "P43",
+   "title": "Iran Update, November 20, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date and address match the saved page, which shows no byline. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-20-2026"
+  },
+  {
+   "id": "P44",
+   "title": "Iran Update, November 24, 2026",
+   "verdict": "corrected",
+   "note": "The update does not call the booster Iran's \"strongest\"; it says the Haj Qassem has a stronger propulsion system, by Iranian media accounts.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-24-2026"
+  },
+  {
+   "id": "P45",
+   "title": "Iran Update, November 30, 2026",
+   "verdict": "downgraded",
+   "note": "\"Could not hold\" overstated the source, which says a Saudi exit would undermine the government's ability to resist. Quote confirmed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be"
+  },
+  {
+   "id": "P46",
+   "title": "Iran Update, December 2, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
+  },
+  {
+   "id": "P47",
+   "title": "Iran Update: December 03, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026"
+  },
+  {
+   "id": "P48",
+   "title": "Iran Update, December 4, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026"
+  },
+  {
+   "id": "P49",
+   "title": "Iran Update, December 8, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date and address match the saved page, which shows no byline. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-8-2026"
+  },
+  {
+   "id": "P50",
+   "title": "Iran Update, December 10, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7"
+  },
+  {
+   "id": "P51",
+   "title": "Iran Update, December 15, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026"
+  },
+  {
+   "id": "P52",
+   "title": "Iran Update, December 16, 2026",
+   "verdict": "corrected",
+   "note": "\"Iran's strongest Iraqi ally\" is not in the text. Added the brigades' names and what followed, since the entry was out of date by December 23.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+  },
+  {
+   "id": "P53",
+   "title": "Iran’s Africa Tour Headlines Diplomatic Flurry in Northwest Africa: Africa File, December 17, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-libya-aes-niger-ghana-sudan-rsf-ethiopia-egypt-saudi-arabia-jubbaland-puntland-somalia-haftar-russia-france-turkey-algeria-drc-iscap-adf-ecowas-eu"
+  },
+  {
+   "id": "P54",
+   "title": "Iranian Efforts to Lift the Naval Blockade Could Restart Major Fighting in the Persian Gulf",
+   "verdict": "downgraded",
+   "note": "Targets are U.S. ships and aircraft, not bases. The attack comparison was marked \"observed\" but comes from the Washington Post. \"Zero exports to China\" narrows an IMF statement about all seaborne exports, and a Kpler analyst says some fuel still moved.",
+   "url": "https://insiderpaper.com/imf-says-war-taking-heavy-toll-on-iran-economy-seaborne-oil-exports-at-zero/"
+  },
+  {
+   "id": "P55",
+   "title": "Iran Update, December 21, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+  },
+  {
+   "id": "P56",
+   "title": "Iran Update, December 23, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+  },
+  {
+   "id": "P57",
+   "title": "Iran Update, December 24, 2026",
+   "verdict": "confirmed",
+   "note": "Title, date, byline and address match the saved page. The quote is word for word, and the thesis, evidence and numbers match the text.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
+  },
+  {
+   "id": "P58",
+   "title": "Interactive Map: U.S. and Israeli Strikes in Iran (2026)",
+   "verdict": "confirmed",
+   "note": "No article to read. Title, date range (to December 24, 2:00 PM ET) and the map team's names match the public map record.",
+   "url": "https://storymaps.arcgis.com/stories/089bc1a2fe684405a67d67f13bd31324"
+  },
+  {
+   "id": "Q1-0",
+   "title": "Position: Partly. The spring campaign cut Iran's ability to project force, but a deal that fails to secure the strait would undo much of what it gained.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-1"
+  },
+  {
+   "id": "Q1-1",
+   "title": "Position: Rebuilding Iran's missile force will take years, yet Iran could shoot better when fighting resumed than at the end of the first round.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/applying-us-air-warfare-theory-and-doctrine-to-evaluate-the-campaign-against-iran-part-ii-iranian-missile-forces"
+  },
+  {
+   "id": "Q1-2",
+   "title": "Position: Iran can recover quickly at unit level, but that does not necessarily offset the damage done to its missile factories.",
+   "verdict": "corrected",
+   "note": "Two of six authors were missing. The source says \"do not necessarily offset\", so \"does not cancel\" was softened.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-may-13-2026"
+  },
+  {
+   "id": "Q1-3",
+   "title": "Position: Limited strikes were not enough. About 1,000 targets hit in July had not changed what Tehran was willing to fight for.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-26-2026"
+  },
+  {
+   "id": "Q2-4",
+   "title": "Position: Recognition is the prize. Without it Iran must keep attacking ships to enforce its claim, so no deal should grant it.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-must-not-rule-the-strait-of-hormuz"
+  },
+  {
+   "id": "Q2-5",
+   "title": "Position: U.S. escorts and strikes were having some success against Iran's hold on the strait.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-2-2026"
+  },
+  {
+   "id": "Q2-6",
+   "title": "Position: Iran can again hit ships in the strait. It has overcome, or worked around, the limits that U.S. strikes imposed in early September.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "Q2-7",
+   "title": "Position: U.S. forces keep tankers moving. Iran's reliance on weaker weapons and lookouts will last only as long as the U.S. military is present.",
+   "verdict": "downgraded",
+   "note": "Softened to match the source, which does not say Iran \"would recover its reach\".",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-04-2026"
+  },
+  {
+   "id": "Q3-8",
+   "title": "Position: Does not say closer or further. No sign of an order to build or of a workable path, though figures on the edge of power call for one more openly.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-27-2026"
+  },
+  {
+   "id": "Q3-9",
+   "title": "Position: Mohsen Rezaei, one of the men now in charge, has indicated support for acquiring nuclear weapons.",
+   "verdict": "downgraded",
+   "note": "The report says this of Rezaei only. The entry had stretched it to all the men in charge.",
+   "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran"
+  },
+  {
+   "id": "Q3-10",
+   "title": "Position: Iran is quickly rebuilding Taleghan 2 at Parchin, a site tied to past weapons work, according to the Institute for Science and International Security.",
+   "verdict": "corrected",
+   "note": "The source names one site, not several, and the finding belongs to the Institute for Science and International Security.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-17-2026"
+  },
+  {
+   "id": "Q4-11",
+   "title": "Position: By endurance: it goes on until one side outlasts the other. If Iran ends it with money and formal control of Hormuz, Iran has won.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.timesofisrael.com/nicholas-carl-us-and-iran-are-now-in-the-battle-of-hormuz/"
+  },
+  {
+   "id": "Q4-12",
+   "title": "Position: Sequence is the obstacle. Tehran wants some economic relief before it eases the strait or gives anything on the nuclear program.",
+   "verdict": "corrected",
+   "note": "The source says \"some economic relief\", which is wider than relief from the blockade.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-30-2026"
+  },
+  {
+   "id": "Q4-13",
+   "title": "Position: No early deal. Tehran wants its seven conditions met first and would probably reject a plan that starts with the nuclear program.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026"
+  },
+  {
+   "id": "Q4-14",
+   "title": "Position: Not settled, and it could widen. Using force to lift the blockade could restart major fighting, though so far it is mostly talk.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
+  },
+  {
+   "id": "Q5-15",
+   "title": "Position: Before the war: the Islamic Republic cannot last in its present form, though when and how it changes cannot be known.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/the-days-of-the-iranian-regime-are-numbered-special-report"
+  },
+  {
+   "id": "Q5-16",
+   "title": "Position: Exposed. Economic pressure could threaten the regime's stability before its dominant faction decides to make concessions.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-21-2026"
+  },
+  {
+   "id": "Q5-17",
+   "title": "Position: Harder, not softer. A small circle of Revolutionary Guards veterans now rules, at least as uncompromising as the men it replaced.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran"
+  },
+  {
+   "id": "Q6-18",
+   "title": "Position: It hurts but has won no major concession. Iran's September offer largely repeated the June memorandum.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-28-2026"
+  },
+  {
+   "id": "Q6-19",
+   "title": "Position: Increasingly untenable for Iran. Other export routes do not replace the crude income lost to the blockade.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026"
+  },
+  {
+   "id": "Q6-20",
+   "title": "Position: It works well enough to be dangerous. The economic damage is severe, and Tehran is debating force to break it.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
+  },
+  {
+   "id": "Q7-21",
+   "title": "Position: It hands Iran's partner a second chokepoint. Washington should not let the Houthis consolidate control of the Bab al Mandeb.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-11-2026"
+  },
+  {
+   "id": "Q7-22",
+   "title": "Position: Concessions will not buy lasting quiet. The Houthis want money and open ports as steps toward ruling all of Yemen.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-18-2026"
+  },
+  {
+   "id": "Q7-23",
+   "title": "Position: A Saudi exit would weaken the Yemeni government's ability to resist and help the Houthis toward ruling all of Yemen.",
+   "verdict": "downgraded",
+   "note": "\"Unable to hold\" overstated the source.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be"
+  },
+  {
+   "id": "Q8-24",
+   "title": "Position: In the war's first week, heavy use of Patriot interceptors in the Gulf gave Russia an opening against Ukraine's thin supply.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-march-7-2026"
+  },
+  {
+   "id": "Q8-25",
+   "title": "Position: Touched only in passing. Iranian threats and attacks pushed U.S. bombers and tankers off British bases; overall readiness is not measured.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/Iranian-direct-action-in-the-US-and-Europe-Must-Be-Understood"
+  },
+  {
+   "id": "Q8-26",
+   "title": "Position: Barely addressed. One line says China gains as the war drains U.S. munitions stocks; no estimate is given.",
+   "verdict": "confirmed",
+   "note": "The position is what the named authors argue, and the byline and date match the page.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-8-2026"
+  },
+  {
+   "id": "forecast-0",
+   "title": "Forecast: The Islamic Republic cannot last in its present form; some major change will come, for better or worse.",
+   "verdict": "corrected",
+   "note": "Verdict \"open\" is fair. Added that the authors had named Khamenei's death as one route to change.",
+   "url": "https://www.criticalthreats.org/analysis/the-militant-republic-of-iran"
+  },
+  {
+   "id": "forecast-1",
+   "title": "Forecast: If the Houthis joined the war, they would probably strike Israel directly.",
+   "verdict": "corrected",
+   "note": "Verdict \"held\" is fair. CTP dates the first missile to March 27; news reports date it to the morning of March 28 local time. Both are now given.",
+   "url": "https://www.aljazeera.com/news/2026/3/28/yemens-houthis-claim-responsibility-for-a-missile-attack-on-israel-2"
+  },
+  {
+   "id": "forecast-2",
+   "title": "Forecast: The Houthis were unlikely to attack Gulf energy sites or Red Sea shipping unless their red lines were crossed.",
+   "verdict": "corrected",
+   "note": "Verdict \"partly\" is fair, but the entry did not say why. The authors' red lines were Gulf states entering the war or a ground operation in Iran; the break came over Saudi strikes on Sanaa.",
+   "url": "https://www.criticalthreats.org/analysis/red-sea-houthi-somalia-fgs-puntland"
+  },
+  {
+   "id": "forecast-3",
+   "title": "Forecast: If fighting resumed, Iran could fire relatively more missiles, and more effectively, in the first days.",
+   "verdict": "corrected",
+   "note": "Verdict \"partly\" is fair. The July 17 deaths are confirmed by CTP-ISW (July 24) and, as two dead and one missing at the time, by NPR. The missile claim comes from U.S. officials quoted by the Wall Street Journal.",
+   "url": "https://www.npr.org/2026/07/18/nx-s1-5899039/us-troops-killed-missing-iran-jordan"
+  },
+  {
+   "id": "forecast-4",
+   "title": "Forecast: Without recognition of its control, Iran would have to keep attacking ships to enforce its claim.",
+   "verdict": "corrected",
+   "note": "Verdict \"held\" is fair. The count of 21 attacks is Reuters', from maritime security sources; Al Jazeera repeats it.",
+   "url": "https://aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+  },
+  {
+   "id": "forecast-5",
+   "title": "Forecast: Tehran would sooner continue or widen the fighting than give up its main demands.",
+   "verdict": "confirmed",
+   "note": "Forecast, outcome and verdict match the updates of September 3, 4 and 9 and October 14.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "forecast-6",
+   "title": "Forecast: Iran would answer the Emirates' trade halt with more military and economic pressure.",
+   "verdict": "confirmed",
+   "note": "Forecast, outcome and verdict match the updates of September 3 and 9 and October 14.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "forecast-7",
+   "title": "Forecast: Economic pressure could threaten the regime's stability before its leaders decide to make concessions.",
+   "verdict": "confirmed",
+   "note": "Verdict \"open\" is fair. The stability judgment is CTP-ISW's own sentence, not only that of the Iranian officials it quotes. Protests at seven or more universities are confirmed; no concession is recorded.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026"
+  },
+  {
+   "id": "forecast-8",
+   "title": "Forecast: The limits that U.S. strikes put on Iran at sea were temporary, and Iran would rebuild or adapt.",
+   "verdict": "confirmed",
+   "note": "Verdict \"held\" is fair. The October 14 update says Iran could again hit ships effectively.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "forecast-9",
+   "title": "Forecast: Mediation, or talking to Iran, would probably fail to restrain the Houthis.",
+   "verdict": "confirmed",
+   "note": "Verdict \"held\" is fair. The Tehran visit, the November advance and the December fighting around Taiz are all confirmed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
+  },
+  {
+   "id": "forecast-10",
+   "title": "Forecast: If outside powers gave Saudi Arabia more military help, the Houthis would most likely extend their ship blockade to U.S.-linked and other partners' vessels.",
+   "verdict": "corrected",
+   "note": "Verdict changed from \"open\" to \"failed\". The forecast covered more intelligence, targeting or air defense help, not only U.S. strikes. CTP-ISW itself said on October 10 that such help had expanded. The one probable Houthi ship attack its updates record after September 23 was on a Saudi-linked tanker, on December 16. No deadline was set, so an editor could still argue for \"open\".",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-16-2026-6b23379c9768b"
+  },
+  {
+   "id": "forecast-11",
+   "title": "Forecast: Yemeni government forces would probably take Mokha within days.",
+   "verdict": "confirmed",
+   "note": "Verdict \"failed\" is fair. The October 6 update adjusts the assessment, and the coast was given up on November 15.",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/10/09/yemeni-forces-complete-control-over-bab-almandeb-perim-island"
+  },
+  {
+   "id": "forecast-12",
+   "title": "Forecast: Iran was unlikely to answer Vice President Vance's letter positively.",
+   "verdict": "corrected",
+   "note": "Verdict \"held\" is fair and now has an outside source: Rezaei said on December 14 that he had still not replied.",
+   "url": "https://tass.com/world/2235015"
+  },
+  {
+   "id": "forecast-13",
+   "title": "Forecast: Iran was unlikely to accept the reported Qatari plan that began with the nuclear program.",
+   "verdict": "confirmed",
+   "note": "Verdict \"held\" is fair. The December 17 Araghchi statement is in the December 23 update.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+  },
+  {
+   "id": "forecast-14",
+   "title": "Forecast: Houthi advances were a growing threat to Aden, the government's capital.",
+   "verdict": "corrected",
+   "note": "Verdict \"open\" is fair. Dated the pause and named the weapon used on the coast guard headquarters.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+  },
+  {
+   "id": "forecast-15",
+   "title": "Forecast: Kataib Hezbollah would most likely try to coerce Iraq's prime minister into dropping his plan to send forces into Jurf al Sakhr.",
+   "verdict": "corrected",
+   "note": "The forecast was that the militia would \"attempt to\" coerce, not that it would succeed, so the wording was fixed. \"The militia stayed\" was out of date: CTP-ISW said on December 23 that most fighters had been made to leave. Some analysts call the change cosmetic. Verdict \"partly\" kept.",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar"
+  },
+  {
+   "id": "forecast-16",
+   "title": "Forecast: Iran would probably try to run the U.S. blockade \"in the coming days\".",
+   "verdict": "corrected",
+   "note": "Verdict \"failed\" is fair. One bulk carrier did run on November 26, as single ships had before; the deliberate attempt to break the blockade that the update foresaw did not come. The Washington Post also reported Iran struggling to break through.",
+   "url": "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
+  },
+  {
+   "id": "forecast-17",
+   "title": "Forecast: Hezbollah's protests would probably not force Lebanon to drop its criminal cases.",
+   "verdict": "confirmed",
+   "note": "Verdict \"held\" is fair. The rally size, the continuing prosecution and the Christmas pause are confirmed.",
+   "url": "https://www.reuters.com/world/middle-east/hezbollah-suspends-lebanon-protests-christmas-holiday-2026-12-24/"
+  },
+  {
+   "id": "monthly 2026-07",
+   "title": "Monthly note 2026-07",
+   "verdict": "confirmed",
+   "note": "Every dated fact found in the cited updates. Added the July 23 Africa File, the source for the July 20 blockade of Saudi ports.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-24-2026"
+  },
+  {
+   "id": "monthly 2026-08",
+   "title": "Monthly note 2026-08",
+   "verdict": "confirmed",
+   "note": "Every dated fact found in the cited updates.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-august-2-2026-6a6fa8e93a5ad"
+  },
+  {
+   "id": "monthly 2026-09",
+   "title": "Monthly note 2026-09",
+   "verdict": "confirmed",
+   "note": "Every dated fact found in the updates. Added the September 9 update, the source for the ten tankers.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-september-9-2026"
+  },
+  {
+   "id": "monthly 2026-10",
+   "title": "Monthly note 2026-10",
+   "verdict": "confirmed",
+   "note": "Every dated fact found in the cited updates. The airport toll later rose to at least 13.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-6-2026"
+  },
+  {
+   "id": "monthly 2026-11",
+   "title": "Monthly note 2026-11",
+   "verdict": "corrected",
+   "note": "The missile-range change is a statement by a Revolutionary Guards spokesman, reported in the November 10 update, which was not cited. Both fixed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-10-2026"
+  },
+  {
+   "id": "monthly 2026-12",
+   "title": "Monthly note 2026-12",
+   "verdict": "corrected",
+   "note": "\"Iran cannot bear the blockade for long\" overstated a judgment that Tehran is unlikely to tolerate the status quo. Added the Iraqi withdrawal, which the entry missed.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+  },
+  {
+   "id": "disagreement-0",
+   "title": "Disagreement: Is the stalemate over the strait stable?",
+   "verdict": "corrected",
+   "note": "Jeffrey's position and date confirmed. \"Because Tehran weakens faster\" was not found in the public text and was dropped.",
+   "url": "https://www.washingtoninstitute.org/policy-analysis/case-stalemate-iran"
+  },
+  {
+   "id": "disagreement-1",
+   "title": "Disagreement: Can pressure win the strait back, or should Washington settle?",
+   "verdict": "confirmed",
+   "note": "Kelanic (October 30) and DePetris (December 8) confirmed on the publisher's pages.",
+   "url": "https://www.defensepriorities.org/qa/washingtons-foreign-policy-scramble-to-lower-fuel-prices/"
+  },
+  {
+   "id": "disagreement-2",
+   "title": "Disagreement: What should be done about Houthi control of the Bab al Mandeb?",
+   "verdict": "corrected",
+   "note": "DePetris argues against a U.S. war with the Houthis, which is narrower than \"should stay out\". Minor confirmed.",
+   "url": "https://www.defensepriorities.org/opinion/trump-is-right-to-avoid-a-war-with-the-houthis/"
+  },
+  {
+   "id": "disagreement-3",
+   "title": "Disagreement: How long will Iran need to rebuild its missile industry?",
+   "verdict": "corrected",
+   "note": "The \"months, not years\" estimate covers Iran's whole defense industrial base, not its missile force. Question and both sides reworded so they compare like with like.",
+   "url": "https://www.yahoo.com/news/articles/iran-rebuilding-military-industrial-faster-070936171.html"
+  },
+  {
+   "id": "disagreement-4",
+   "title": "Disagreement: Was Iran losing its grip on the strait? CTP-ISW against itself",
+   "verdict": "confirmed",
+   "note": "Both sides match the September 2, September 4, October 14 and December 18 texts.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-october-14-2026"
+  },
+  {
+   "id": "disagreement-5",
+   "title": "Disagreement: Does pressure break the regime or harden it? CTP-ISW against itself",
+   "verdict": "corrected",
+   "note": "The essay is a New York Times piece by Becca Wasser and Dina Esfandiary, both of Bloomberg Economics, not by Wasser of CNAS alone. \"Accepts the pain\" came from the August 21 update, not the September 1 report.",
+   "url": "https://www.almendron.com/tribuna/the-upside-of-an-american-pullback-in-the-middle-east/"
+  },
+  {
+   "id": "gap-0",
+   "title": "Gap: Readiness (Q8) is hardly addressed: one line on U.S. munitions stocks (December ",
+   "verdict": "confirmed",
+   "note": "Matches the November 13 and December 8 texts and the Russia team's passages.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-8-2026"
+  },
+  {
+   "id": "gap-1",
+   "title": "Gap: The nuclear program is thinly covered. It figures in the key takeaways of 3 of t",
+   "verdict": "confirmed",
+   "note": "Recounted: 128 update pages are saved, 126 with readable takeaways, 3 of them on the nuclear program. Added the 14 updates saved separately.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-august-27-2026"
+  },
+  {
+   "id": "gap-2",
+   "title": "Gap: ISW's own website refused the automated reader. Its October 22 special report on",
+   "verdict": "confirmed",
+   "note": "ISW's site refused this reader as well. The October 28 report was read in the republished copy.",
+   "url": "https://understandingwar.org/research/middle-east/iranian-backed-iraqi-militias-seek-to-undermine-baghdads-disarmament-efforts/"
+  },
+  {
+   "id": "gap-3",
+   "title": "Gap: No byline is shown on the December 18 blockade report, on the copy of the Octobe",
+   "verdict": "confirmed",
+   "note": "No byline on any of the six pages named.",
+   "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
+  },
+  {
+   "id": "gap-4",
+   "title": "Gap: Counts of ships and barrels in these updates are second-hand, mostly from U.S. C",
+   "verdict": "confirmed",
+   "note": "The footnotes for ship and oil counts lead to U.S. Central Command, Axios, Bloomberg, Reuters and the Financial Times.",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026"
+  },
+  {
+   "id": "gap-5",
+   "title": "Gap: No autumn essay or interview on Iran by Frederick or Kimberly Kagan was found. S",
+   "verdict": "confirmed",
+   "note": "One fresh search also found nothing by Frederick or Kimberly Kagan; the results are about Robert Kagan of Brookings.",
+   "url": "https://brookings.edu/articles/has-the-us-lost-the-iran-war/"
+  }
+ ]
+}

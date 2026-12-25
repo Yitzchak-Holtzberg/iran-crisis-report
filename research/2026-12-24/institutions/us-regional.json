@@ -1582,7 +1582,7 @@
        "trueFor": "2026-12-15 to 2026-12-20"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the rest is at Seatrade Maritime News and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "fact",
@@ -1607,7 +1607,7 @@
       "The share who see the United States mainly as a friend is rising, not falling."
      ],
      "data": [],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the full article is at The National Interest and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "assessment",
@@ -1897,7 +1897,7 @@
       "Eisenkot doubts that Israel can stay on a permanent war footing."
      ],
      "data": [],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the full article is at Foreign Affairs and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "assessment",
@@ -1954,7 +1954,7 @@
        "trueFor": "2026-11-05"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the rest is at Seatrade Maritime News and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "fact",
@@ -2113,7 +2113,7 @@
       "The Saudi crown prince has asked Trump for help, including joint air operations over Yemen."
      ],
      "data": [],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the full article is at The National Interest and was not read.",
      "policyPreference": "Diplomacy among Gulf allies instead of another U.S. bombing campaign.",
      "class": "assessment",
@@ -2138,7 +2138,7 @@
       "Attention has been on crude while other cargoes recover slowly."
      ],
      "data": [],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the rest is at Seatrade Maritime News and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "assessment",
@@ -2206,7 +2206,7 @@
        "trueFor": "October 2026"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the full article is at The National Interest and was not read.",
      "policyPreference": "Pair sanctions with diplomacy and foreign assistance.",
      "class": "assessment",
@@ -2490,7 +2490,7 @@
        "trueFor": "loaded in August 2026"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the rest is at Seatrade Maritime News and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "fact",
@@ -2595,7 +2595,7 @@
        "trueFor": "early September 2026"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the full article is at Foreign Affairs and was not read. The government side later retook Perim and part of the coast, on October 9 according to CTP-ISW.",
      "policyPreference": "None stated in the part read.",
      "class": "assessment",
@@ -2740,7 +2740,7 @@
        "trueFor": "2026"
       }
      ],
-     "assumptions": "",
+     "assumptions": "None visible in the opening that was read.",
      "caveats": "Only the opening is on the Institute's page; the rest is at Seatrade Maritime News and was not read.",
      "policyPreference": "None stated in the part read.",
      "class": "assessment",
@@ -3583,7 +3583,7 @@
     },
     {
      "forecast": "The war could be the last step to a long-term ceasefire.",
-     "author": "James F. Jeffrey",
+     "author": "James Jeffrey",
      "date": "2026-06-25",
      "url": "https://www.washingtoninstitute.org/policy-analysis/iran-didnt-win-war-tehran-still-losing-long-game",
      "whatHappened": "The memorandum had collapsed by July 13, eighteen days after he wrote (Farzin Nadimi, Washington Institute, July 24).",
@@ -3610,7 +3610,7 @@
      "author": "Farzin Nadimi",
      "date": "2026-07-24",
      "url": "https://www.washingtoninstitute.org/policy-analysis/changing-irans-coercive-calculus-requires-more-massing-us-forces",
-     "whatHappened": "Two days later CTP-ISW reached the same judgment, and Iran was still attacking ships there in December (CTP-ISW daily update, July 26 and December 12).",
+     "whatHappened": "Two days later CTP-ISW reached the same judgment, and Iran was still attacking ships there in December (CTP-ISW daily updates, July 26 and December 12).",
      "verdict": "held"
     },
     {
@@ -3623,14 +3623,14 @@
     },
     {
      "forecast": "As the blockade drags on, Tehran’s position is likely to weaken faster than Washington’s.",
-     "author": "James F. Jeffrey",
+     "author": "James Jeffrey",
      "date": "2026-09-03",
      "url": "https://www.washingtoninstitute.org/policy-analysis/case-stalemate-iran",
-     "whatHappened": "Unsettled. Iran’s economy is far worse, but the war helped cost the president’s party control of Congress on November 3, and Tehran has made no major concession.",
+     "whatHappened": "Unsettled. Iran’s economy is far worse, but the war helped cost the president’s party control of Congress on November 3 (Atlantic Council, November 4), and Tehran has made no major concession.",
      "verdict": "open"
     },
     {
-     "forecast": "Iran could restart drones quickly, but full-scale missile production might take a few years.",
+     "forecast": "Drone production may already be back, but full-scale missile production might take a few years.",
      "author": "Michael Eisenstadt and Farzin Nadimi",
      "date": "2026-09-15",
      "url": "https://www.washingtoninstitute.org/policy-analysis/how-iran-might-rebuild-its-devastated-military-courting-risk-reinforcing-success",
@@ -3820,7 +3820,7 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "The Republican rout in the US midterm elections on November 3, which Vance blamed squarely on the war, may push Trump toward a settlement"
+     "quote": ""
     },
     {
      "title": "Curb Your Enthusiasm: Why the Midterms Might Not Change Much in US Middle East Policy",
@@ -4638,7 +4638,7 @@
     },
     {
      "q": "Q8",
-     "position": "Forces were moved from Asia for this war, and exercises there were canceled or cut.",
+     "position": "Forces were moved from Asia for this war, and exercises with allies were canceled or cut.",
      "url": "https://mei.edu/wp-content/uploads/2026/09/Middle-East-Beyond-Iran-War-report-full.pdf#page=102",
      "author": "Brian Katulis",
      "date": "2026-09-15"
@@ -5031,7 +5031,7 @@
       "inside-iran"
      ],
      "opened": false,
-     "quote": "the Islamic Republic remains determined to fight"
+     "quote": ""
     },
     {
      "title": "Trump’s Hormuz Squeeze Has Iran Strangled. Now Slam Its Back Door, Too",
@@ -5085,7 +5085,7 @@
      ],
      "data": [],
      "assumptions": "Assumes the blockade can be kept up politically.",
-     "caveats": "Read through search extracts; the site refused direct reading. The quoted line is Ben Taleblu’s, confirmed in two separate searches.",
+     "caveats": "Read through search extracts; the site refused direct reading. The quoted line is Ben Taleblu’s, shown in quotation marks in a search extract.",
      "policyPreference": "Keep the blockade; no short strike.",
      "class": "forecast",
      "pages": [
@@ -5565,7 +5565,7 @@
       "timeline"
      ],
      "opened": false,
-     "quote": "a dangerous shift in the Iranian threshold for, and the conditions governing, the use of overt and direct force"
+     "quote": ""
     },
     {
      "title": "The Middle East Moves Toward a Multifront Maritime War",
@@ -5862,7 +5862,7 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "Iran cannot survive a sustained closure of the strait"
+     "quote": ""
     },
     {
      "title": "What the US Naval Blockade Would Mean for Iran’s Economy",
@@ -6093,7 +6093,7 @@
      "q": "Q5",
      "position": "Down but not out: it keeps its grip on power and gets growing help from Russia and China.",
      "url": "https://www.fdd.org/wp-content/uploads/2026/07/Book_AxisOfAggressors_ExecSummary_v08.cleaned.pdf",
-     "author": "Bradley Bowman and Elaine K. Dezenski and Mark Montgomery",
+     "author": "Bradley Bowman, Elaine K. Dezenski and Mark Montgomery",
      "date": "2026-07-08"
     },
     {
@@ -6178,7 +6178,7 @@
      "author": "Miad Maleki",
      "date": "2026-04-23",
      "url": "https://media.fdd.org/wp-content/uploads/2026/04/FDD_MediaCall_Irans-economic-damage-from-Operation-Epic-Fury-_Transcript.pdf",
-     "whatHappened": "Kpler put the limit at 20 to 24 days. Deep cuts did come: output was 1.86 million barrels a day in October, 46 percent below prewar, by IEA figures (https://www.iranintl.com/en/202611135975).",
+     "whatHappened": "Kpler put the limit at 20 to 24 days (https://www.kpler.com/blog/iran-faces-forced-shut-ins-as-storage-ceiling-collides-with-reservoir-constraints). Deep cuts did come: output was 1.86 million barrels a day in October, 46 percent below prewar, by IEA figures (https://www.iranintl.com/en/202611135975).",
      "verdict": "partly"
     },
     {
@@ -6194,7 +6194,7 @@
      "author": "Bridget Toomey",
      "date": "2026-07-09",
      "url": "https://www.fdd.org/analysis/2026/07/09/how-the-houthis-could-put-the-world-in-double-dire-straits/",
-     "whatHappened": "Eleven days later they declared a blockade on Saudi Arabia, and in September they took Red Sea coast (CTP-ISW daily update, July 21 and September 11).",
+     "whatHappened": "Eleven days later they declared a blockade on Saudi Arabia, and in September they took Red Sea coast (CTP-ISW daily updates, July 21 and September 11).",
      "verdict": "held"
     },
     {
@@ -6202,7 +6202,7 @@
      "author": "Behnam Ben Taleblu",
      "date": "2026-07-30",
      "url": "https://www.fdd.org/analysis/2026/07/30/iran-strikes-jordan-to-probe-washingtons-escalation-limits/",
-     "whatHappened": "Iran struck American and allied bases again on September 1, and by mid-November was attacking American sites almost daily (CTP-ISW daily update, September 1 and November 18).",
+     "whatHappened": "Iran struck American and allied bases again on September 1, and by mid-November was attacking American sites almost daily (CTP-ISW daily updates, September 1 and November 18).",
      "verdict": "held"
     },
     {
@@ -6351,11 +6351,11 @@
   }
  ],
  "gaps": [
-  "The Middle East Institute, the Foundation for Defense of Democracies and the Long War Journal refused automated readers. Their entries rest on search extracts and on the institutions’ own PDFs. Pages that were not read are marked opened: false, and most of those carry no quote. (One early batch of requests to the Long War Journal used a browser-style user agent. All were refused and none was retried.)",
+  "The Middle East Institute, the Foundation for Defense of Democracies and the Long War Journal refused automated readers. Their entries rest on search extracts and on the institutions’ own PDFs. Pages that were not read are marked opened: false and carry no quote, except one short line by Behnam Ben Taleblu (November 5) that a search extract showed in quotation marks. (One early batch of requests to the Long War Journal used a browser-style user agent. All were refused and none was retried.)",
   "Holly Dagres now writes for the Washington Institute, not the Atlantic Council. No Institute piece by her after June was read, though her profile lists one dated June 22, so her autumn views come from her own newsletter, The Iranist.",
   "Days not confirmed: Smith and Levitt (December 1), Michael Singh’s summer essay (entered as September 15) and the Axis of Aggressors summary (July 8 is the date of the file).",
   "Seen but left out because the date, the author or the text could not be confirmed: the Middle East Institute’s second-quarter energy recap, Brian Katulis on three long-term effects of the president’s Middle East approach (mid-2026) and John Calabrese on the shock to Asia (spring 2026). Several articles by these authors in Foreign Affairs and The National Interest could be seen only as openings.",
-  "None of the four publishes its own interceptor counts or has access to nuclear sites. They rely on CSIS, the Government Accountability Office and the International Atomic Energy Agency.",
+  "No publication read here gives an independent count of interceptors or first-hand access to nuclear sites. They cite CSIS, the Government Accountability Office and the International Atomic Energy Agency.",
   "Several economic figures from the Foundation for Defense of Democracies are its own counts and were not checked independently, such as the 85 percent fall in Iranian oil loadings and the $435 million daily cost of a blockade.",
   "Sources differ by a day on when Mokha fell: the Middle East Institute says September 9, the Washington Institute says the Thursday, September 10.",
   "No December publication by Jonathan Panikoff was found."
