@@ -1,7 +1,7 @@
 {
  "slug": "hormuz",
  "asOf": "2026-12-24",
- "stateOfPlay": "",
+ "stateOfPlay": "Oil is getting out of the Gulf, but the Strait of Hormuz is not open. Both things were true at Christmas, and most confusion about the strait comes from quoting only one of them.\n\nThe International Energy Agency counts 11.8 million barrels of oil a day passing through in November. Before the war it was about 20 million; in March it was 2.3 million. Another six million a day went round the strait. In all, Gulf exports were 28 percent below normal. Ship-tracking signals suggest that only about three vessels a day cross, but that counts only ships that announce themselves. Kpler, a tracking firm that adds satellite pictures and port records, confirmed 28 a day in November. About 100 a day was normal.\n\nThe gap is explained by a relay. Supertankers load inside the Gulf, switch off their transponders and run for the open sea, with American aircraft and warships in the area rather than alongside. Off Fujairah or Sohar they pump the cargo into another tanker and go back for more, a round trip of about 16 days. More than 100 supertankers now do this work, up from about 30 in June.\n\nThe relay was built for crude and helps other cargoes much less. Liquefied gas is hard to pass between ships at sea, so Qatar's carriers must make the crossing themselves. Qatar shipped about half its usual volume in November, and three of its carriers have been hit this month. In one mid-December week about six loaded gas ships were seen crossing, against more than 20 before the war. Diesel and petrol lag. Container ships and fertiliser have barely returned. About 6,000 seafarers remain trapped.\n\nTwo countries are stopping ships. Iran threatens any that cross without its permission, and in December strikes widely blamed on it spread to tankers at anchor off the UAE, Oman and Iraq, where cargoes change hands. The United States blockades Iran. It says it has turned back 175 ships since July and disabled eight. By early December Kpler had recorded no Iranian crude loaded for export since 24 August. The blockade has cut Iran's income. It has not made Iran open the strait. The UN's shipping agency has confirmed 183 incidents and 30 seafarers killed; three of the dead were Indian crewmen killed by American fire in June.\n\nOfficial claims need care. Iran says mines are destroying the tankers, but AFP read reports of some 200 attacks and found no mine strike. Washington says the main lanes are clear of mines, which no outsider has confirmed. American officials reassure shipowners that 96 percent of ships leave unharmed. That means about one in 25 does not, and insurers charge 6 to 10 percent of a ship's value for a single trip.\n\nNor is a deal near. The UN reported \"clear progress\" in Tehran on 22 December on a plan to register and monitor ships. It would begin with about five fertiliser vessels a day, and it needs a yes from both Tehran and Washington. Iran wants the blockade lifted first. President Trump says he no longer needs an agreement.\n\nWhat exists is a war zone that oil companies have learned to work in, at a high price. The recovery is real, but it rests on two stretches of water, about a hundred large tankers and crews still willing to sail, and Iran has begun to aim at all three. Early counts show crossings falling to 126 last week from 215 the week before. Late reports will raise that number. If it stays low into January, the attacks are working.",
  "facts": [
   {
    "id": "hormuz-f01",
@@ -262,30 +262,6 @@
    ]
   },
   {
-   "id": "hormuz-f10",
-   "claim": "On 21 September satellite radar showed five tankers loading at once at Iraq's Basra terminal while none of them broadcast a position there.",
-   "value": "5",
-   "unit": "tankers loading, none visible on AIS",
-   "trueFor": "2026-09-21",
-   "status": "established",
-   "attribution": "Kpler, from EU Sentinel-1 radar",
-   "caveat": "One image, one day. It shows how much a transponder count can miss, not a typical daily total.",
-   "pages": [
-    "hormuz",
-    "sources"
-   ],
-   "sources": [
-    {
-     "publisher": "Kpler",
-     "title": "How Mideast Gulf crude exports returned to pre-war levels",
-     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
-     "date": "2026-09-29",
-     "opened": true,
-     "quote": "on 21 September, Sentinel-1 imagery showed 5 tankers loading at once at the Al Basrah Oil Terminal, none broadcasting a position there."
-    }
-   ]
-  },
-  {
    "id": "hormuz-f11",
    "claim": "The U.S. government's own energy statisticians say ship-tracking signals for the strait have been especially unreliable since February.",
    "value": "",
@@ -476,11 +452,11 @@
    "id": "hormuz-f17",
    "claim": "Counting Hormuz and every workaround, Kpler saw 22.9 million barrels a day leave the region in the week to 7 December, against 23.3 million before the war.",
    "value": "22.9",
-   "unit": "million barrels a day, all routes, excluding Iran",
+   "unit": "million barrels a day, all routes",
    "trueFor": "week to 2026-12-07",
    "status": "attributed",
    "attribution": "Kpler, reported by Bloomberg",
-   "caveat": "One strong week, before the mid-December attacks. The IEA's November figure for the region is 28 percent below pre-war.",
+   "caveat": "One strong week, before the mid-December attacks. The article does not say what is left out; Kpler's counts normally exclude Iran. The IEA's November figure for the region is 28 percent below pre-war.",
    "pages": [
     "now",
     "hormuz",
@@ -505,7 +481,7 @@
    "trueFor": "week to 2026-12-14",
    "status": "attributed",
    "attribution": "Goldman Sachs, reported by investingLive",
-   "caveat": "The first number uses reported crossings; the second estimates everything that left, however it left. Quoted alone, either one misleads.",
+   "caveat": "The reported figure was almost 15 million a week earlier, and late reports usually raise it. The first number uses reported crossings; the second estimates everything that left. Quoted alone, either one misleads.",
    "pages": [
     "now",
     "hormuz",
@@ -729,7 +705,7 @@
    "trueFor": "2026-12-01 to 2026-12-15",
    "status": "attributed",
    "attribution": "Kpler, reported by Bloomberg",
-   "caveat": "Loadings, not confirmed crossings. Two of Ras Laffan's 14 production lines are out until 2029, so it cannot reach three a day.",
+   "caveat": "Loadings, not crossings. Goldman Sachs saw only about six loaded LNG tankers cross in a mid-December week, against more than 20 before the war. Two of Ras Laffan's 14 production lines are out until 2029.",
    "pages": [
     "now",
     "hormuz",
@@ -751,6 +727,14 @@
      "date": "2026-12-08",
      "opened": true,
      "quote": ""
+    },
+    {
+     "publisher": "investingLive (Goldman Sachs data)",
+     "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
+     "url": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "About six loaded LNG tankers crossed the strait in the latest week shown, compared with more than 20 before the war."
     }
    ]
   },
@@ -1380,7 +1364,7 @@
    "trueFor": "2026-08-28",
    "status": "attributed",
    "attribution": "Admiral Brad Cooper, U.S. Central Command",
-   "caveat": "U.S. forces have since destroyed two Guard sea drones they say were laying new mines, on 29 November and 3 December.",
+   "caveat": "In July the UN's shipping agency had guessed at about 80 mines and Italy at 'dozens'. The U.S. says it has since destroyed two Guard sea drones laying new ones, on 29 November and 3 December.",
    "pages": [
     "hormuz",
     "forces"
@@ -1401,6 +1385,14 @@
      "date": "2026-12-03",
      "opened": true,
      "quote": ""
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Italy ready to help clear Hormuz mines",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-07-02/hormuz-iran-mines-italy-mine-clearing-22147338.html",
+     "date": "2026-07-02",
+     "opened": true,
+     "quote": "estimated the number at about 80"
     }
    ]
   },
@@ -1657,36 +1649,2446 @@
    ]
   },
   {
-   "id": "hormuz-f54",
-   "claim": "Satellite navigation around the strait is badly jammed: 8,739 false ship positions were logged in one week.",
-   "value": "8,739",
-   "unit": "anomalous AIS positions in seven days",
-   "trueFor": "2026-12-10 to 2026-12-16",
+   "id": "hormuz-f55",
+   "claim": "About 6,000 seafarers were still trapped inside the Gulf at the start of December, down from 20,000 in the spring.",
+   "value": "6,000",
+   "unit": "seafarers unable to leave the Gulf",
+   "trueFor": "2026-12-02",
    "status": "attributed",
-   "attribution": "UK Maritime Trade Operations",
-   "caveat": "Jamming is another reason transponder counts undercount, and it raises the risk of collisions and groundings.",
+   "attribution": "International Maritime Organization Secretary-General Arsenio Dominguez, to the UN Security Council",
+   "caveat": "The agency gave the same figure in late August and in October, so either almost nobody has got out since or the number is not being recounted.",
    "pages": [
+    "now",
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Marine Insight",
+     "title": "IMO chief tells UN Security Council seafarers need protection",
+     "url": "https://www.marineinsight.com/imo-chief-un-security-council-seafarers-protection/",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "Around 6,000 seafarers remain trapped in the Gulf"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f56",
+   "claim": "Three of the 30 seafarers killed died from American fire: Indian crew of the tanker Settebello, disabled by U.S. forces in June for allegedly running the blockade.",
+   "value": "3",
+   "unit": "Indian seafarers killed by U.S. forces",
+   "trueFor": "2026-06-09 to 2026-06-10",
+   "status": "established",
+   "attribution": "India's shipping minister; U.S. Central Command acknowledged the strike",
+   "caveat": "The ship's managers deny it ignored warnings and say it had no Iranian oil. Trackers had linked it to Iranian cargoes before.",
+   "pages": [
+    "hormuz",
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Third Tanker Disabled by U.S. Forces This Week Puts Focus on Indian Seafarers",
+     "url": "https://gcaptain.com/third-tanker-disabled-by-u-s-forces-this-week-puts-focus-on-indian-seafarers/",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "three Indian seafarers were killed after U.S. forces disabled the Palau-flagged tanker Settebello in the Gulf of Oman."
+    },
+    {
+     "publisher": "The Maritime Executive",
+     "title": "U.S. Forces Disable Third Tanker This Week Off Oman with Indian Crew",
+     "url": "https://maritime-executive.com/article/u-s-forces-disable-third-tanker-this-week-off-oman-with-indian-crew",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "It confirmed that three Indian seafarers initially reported as missing are now confirmed as deceased."
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f57",
+   "claim": "Gas was hit far harder than oil: LNG through Hormuz averaged 1.4 billion cubic feet a day in July to September, against about 11 billion before the war.",
+   "value": "1.4",
+   "unit": "billion cubic feet of LNG a day, quarterly average",
+   "trueFor": "2026 Q3",
+   "status": "established",
+   "attribution": "U.S. Energy Information Administration, from Vortexa tracking",
+   "caveat": "The spring figure was 0.8. Shipments have risen a good deal since September, so this is not today's rate. LNG is hard to move from ship to ship at sea, so gas carriers have to make the crossing themselves.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Short-Term Energy Outlook: energy security and chokepoint flows",
+     "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "gCaptain / Bloomberg",
+     "title": "Qatar Boosts LNG Traffic Via Hormuz as Global Shortage Bites",
+     "url": "https://gcaptain.com/qatar-boosts-lng-traffic-via-hormuz-as-global-shortage-bites/",
+     "date": "2026-09-25",
+     "opened": true,
+     "quote": "That's more challenging for LNG, however, due to the technical difficulties of transferring the super-chilled fuel."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f58",
+   "claim": "Loaded crude tankers leaving the Gulf rose from 35 in March to 158 in October, then slipped to 138 in November.",
+   "value": "158",
+   "unit": "loaded crude tankers leaving through Hormuz in the month",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "Kpler ship records published by Al Jazeera; monthly count is ours",
+   "caveat": "December had 71 by the 20th, but late-confirmed crossings will raise that. Most of these ships carry about two million barrels.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Of the 883 crude cargoes, 746 were carried by VLCCs."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f59",
+   "claim": "Refined fuels lag well behind crude: only 68 tankers left the Gulf in November with petrol, diesel or fuel oil, fewer than in June.",
+   "value": "68",
+   "unit": "loaded refined-fuel tankers leaving the Gulf",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler ship records published by Al Jazeera",
+   "caveat": "Damaged refineries are part of the reason, not only danger at sea. Vortexa's 75 percent figure looks better because it counts bottled gas and ports outside the strait.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Refined fuels lagged. Just 68 tankers left the Gulf carrying petrol, diesel or fuel oil, fewer than in June"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f60",
+   "claim": "At a London meeting in December U.S. officials urged shipowners to send more ships, citing a 96 percent rate of leaving unharmed, but offered no extra protection.",
+   "value": "96",
+   "unit": "percent of ships leaving the Gulf without being hit, as cited by U.S. officials",
+   "trueFor": "reported 2026-12-10",
+   "status": "attributed",
+   "attribution": "Four people familiar with the talks, to Reuters; Central Command would not discuss the details",
+   "caveat": "Turned around, 96 percent means about one ship in 25 is hit. How the figure was worked out has not been published.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via BOE Report)",
+     "title": "US pushes for Hormuz traffic increase at industry meeting, sources say",
+     "url": "https://boereport.com/2026/12/10/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "offered no additional military support despite the security risks"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f61",
+   "claim": "Attacks have reached Iraq's oil terminals: drones hit three tankers off Basra within hours on 23 December.",
+   "value": "3",
+   "unit": "tankers hit off Basra in one day",
+   "trueFor": "2026-12-23",
+   "status": "established",
+   "attribution": "Iraq's Security Media Cell",
+   "caveat": "A security source said exports stopped that day. The oil ministry said they did not. Nobody has claimed the attacks.",
+   "pages": [
+    "now",
     "hormuz",
     "iran-military"
    ],
    "sources": [
     {
-     "publisher": "UK Maritime Trade Operations (UKMTO)",
-     "title": "Voluntary Reporting Area weekly overview, 2026-12-18",
-     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
-     "date": "2026-12-18",
-     "opened": false,
-     "quote": ""
+     "publisher": "Al Jazeera",
+     "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "The security source said Iraq was unable to export oil on Wednesday due to the escalating attacks on oil tankers."
+    },
+    {
+     "publisher": "TASS (citing Shafaq News)",
+     "title": "Iraqi Oil Ministry on tanker attacks near Basra",
+     "url": "https://tass.com/world/2240325",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The attacks on tankers near Basra have not led to any disruptions in oil exports."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f62",
+   "claim": "Fertiliser is still largely shut in: only eight ships carrying urea left the Gulf in September.",
+   "value": "8",
+   "unit": "urea ships leaving the Gulf in the month",
+   "trueFor": "2026-09",
+   "status": "attributed",
+   "attribution": "EnterpriseAM, citing industry data",
+   "caveat": "The latest month found. Before the war almost a third of the world's traded urea passed through the strait. No November or December count was found.",
+   "pages": [
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "EnterpriseAM",
+     "title": "Stranded fertilizer and costly diesel could cut global harvests in 2027",
+     "url": "https://enterpriseam.com/infrastructure/2026/10/22/stranded-fertilizer-and-costly-diesel-could-cut-global-harvests-in-2027/",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "Only eight urea vessels left Gulf waters in September."
     }
    ]
   }
  ],
- "events": [],
- "series": [],
- "disputes": [],
- "gaps": [],
+ "events": [
+  {
+   "id": "hormuz-e01",
+   "date": "2026-03-01",
+   "title": "First merchant ships are hit, three seafarers die",
+   "what": "Four ships were struck on the second day of the war, one of them in port in Bahrain. Two crew died on the Skylight and one on the MKD Vyom; a shipyard worker died in Bahrain.",
+   "why": "Owners stopped sailing before Iran had formally closed anything.",
+   "category": "maritime",
+   "actors": [
+    "not stated by IMO"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.26,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e02",
+   "date": "2026-03-02",
+   "title": "Iran's Guard declares the strait closed",
+   "what": "A senior adviser to the Guard's commander said the strait was closed and that any ship trying to pass would be set ablaze.",
+   "why": "The world's main oil and gas route lost about nine-tenths of its traffic within days.",
+   "category": "maritime",
+   "actors": [
+    "Iran (IRGC)"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says will attack any ship trying to pass through Strait of Hormuz",
+     "url": "https://www.aljazeera.com/news/2026/3/2/iran-says-will-attack-any-ship-trying-to-pass-through-strait-of-hormuz",
+     "date": "2026-03-02",
+     "opened": true,
+     "quote": "If anyone tries to pass, the heroes of the Revolutionary Guard and the regular navy will set those ships ablaze"
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Historic U.S. and Iran negotiations in Pakistan end without agreement",
+     "url": "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement",
+     "date": "2026-04-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e03",
+   "date": "2026-04-13",
+   "title": "U.S. blockades Iran's ports",
+   "what": "Central Command began stopping all shipping to and from Iranian ports at 10 a.m. Eastern time. Ships bound for other Gulf states were to pass freely.",
+   "why": "From this day two navies, not one, were stopping ships in the same waters.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US, Iran, UAE trade Hormuz attack claims: What we know",
+     "url": "https://www.aljazeera.com/news/2026/5/5/us-iran-uae-trade-hormuz-attack-claims-what-we-know",
+     "date": "2026-05-05",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "NPR",
+     "title": "The U.S. military says it will blockade Iranian ports as Iran peace talks collapse",
+     "url": "https://www.npr.org/2026/04/12/nx-s1-5782538/u-s-iran-peace-talks-islamabad-collapse",
+     "date": "2026-04-12",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "Congressional Research Service",
+     "title": "The Strait of Hormuz: Security Developments and Impacts on Oil, Gas, and Other Commodities (R45281)",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.8.pdf",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "President Trump ordered a U.S. blockade of Iranian ports and ships"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e04",
+   "date": "2026-04-18",
+   "title": "Iran opens the strait, then shuts it",
+   "what": "Iran declared the strait open to commercial ships on 17 April and reversed itself on 18 April because the U.S. blockade continued. Guard gunboats fired on a tanker, and a container ship was hit.",
+   "why": "It tied the reopening of the strait to the lifting of the blockade, a link that still blocks a deal.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Iran closes Strait of Hormuz over U.S. blockade and fires on ships",
+     "url": "https://www.pbs.org/newshour/world/irans-military-closes-strait-of-hormuz-again-citing-u-s-blockade",
+     "date": "2026-04-18",
+     "opened": true,
+     "quote": "Iran reversed its reopening of the crucial waterway and fired on ships attempting to pass"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e05",
+   "date": "2026-04-19",
+   "title": "U.S. seizes the Iranian ship Touska",
+   "what": "USS Spruance fired its deck gun into the engine room of the Iranian container ship Touska after six hours of ignored warnings, and Marines boarded it.",
+   "why": "It was the first Iranian ship taken by force under the blockade.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman off Chabahar",
+   "lat": 25.0,
+   "lon": 60.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US captures Iranian ship Touska amid mediation efforts: All we know",
+     "url": "https://www.aljazeera.com/news/2026/4/20/us-captures-iranian-ship-touska-amid-mediation-efforts-all-we-know",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "Subsequently, US Marines from the 31st Marine Expeditionary Unit clambered onto the Touska, and captured the ship."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e06",
+   "date": "2026-05-04",
+   "title": "First U.S. convoy effort ends in a clash",
+   "what": "The U.S. began guiding stranded ships out of the Gulf and said it sank six Iranian boats. The UAE said it engaged 12 ballistic missiles, three cruise missiles and four drones, and a fire broke out at Fujairah.",
+   "why": "The operation was dropped within days, and escorts later resumed quietly, at night and without a name.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "United Arab Emirates"
+   ],
+   "place": "Strait of Hormuz and Fujairah",
+   "lat": 25.17,
+   "lon": 56.36,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US, Iran, UAE trade Hormuz attack claims: What we know",
+     "url": "https://www.aljazeera.com/news/2026/5/5/us-iran-uae-trade-hormuz-attack-claims-what-we-know",
+     "date": "2026-05-05",
+     "opened": true,
+     "quote": "a US warship had been hit by two Iranian drones after it refused orders to turn back from the strait."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e07",
+   "date": "2026-05-08",
+   "title": "U.S. disables two Iranian tankers",
+   "what": "U.S. forces disabled two tankers they said were running the blockade, a day after saying they had stopped attacks on three Navy ships. Iran called it a breach of the ceasefire.",
+   "why": "It showed the blockade would be enforced with gunfire even during a truce.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.3,
+   "lon": 57.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "U.S. fires on and disables 2 more Iranian tankers as tensions rise in the Strait of Hormuz",
+     "url": "https://www.pbs.org/newshour/world/u-s-fires-on-and-disables-2-more-iranian-tankers-as-tensions-rise-in-the-strait-of-hormuz",
+     "date": "2026-05-08",
+     "opened": true,
+     "quote": "The attacks cast more doubt on a tenuous month-old ceasefire that the United States has insisted is still in effect."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e08",
+   "date": "2026-05-18",
+   "title": "Iran sets up an office to license passage",
+   "what": "Tehran's new Persian Gulf Strait Authority moved towards handing out permits. Press reports spoke of fees up to $2 million a trip, but no price list was ever published.",
+   "why": "Iran's claim to decide who may cross became an institution, with a blacklist to follow.",
+   "category": "maritime",
+   "actors": [
+    "Persian Gulf Strait Authority"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "Iran's \"Persian Gulf Strait Authority\" Takes Steps Towards Operations",
+     "url": "https://maritime-executive.com/article/iran-s-persian-gulf-strait-authority-takes-steps-towards-operations",
+     "date": "2026-05-18",
+     "opened": true,
+     "quote": "The toll regime under the PGSA could reportedly cost international shipowners a fee of up to $2 million per passage in Bitcoin or yuan."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e09",
+   "date": "2026-06-09",
+   "title": "U.S. fire kills three on the tanker Settebello",
+   "what": "U.S. forces disabled the Palau-flagged tanker off Oman, saying it was breaking the blockade. The chief engineer, an engine fitter and a deck cadet, all Indian, were killed.",
+   "why": "They were the first deaths tied to the American blockade rather than to Iran.",
+   "category": "maritime",
+   "actors": [
+    "U.S. Central Command",
+    "India"
+   ],
+   "place": "25 nautical miles east of Shinas, Oman",
+   "lat": 24.74,
+   "lon": 56.93,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Third Tanker Disabled by U.S. Forces This Week Puts Focus on Indian Seafarers",
+     "url": "https://gcaptain.com/third-tanker-disabled-by-u-s-forces-this-week-puts-focus-on-indian-seafarers/",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "three Indian seafarers were killed after U.S. forces disabled the Palau-flagged tanker Settebello in the Gulf of Oman."
+    },
+    {
+     "publisher": "The Maritime Executive",
+     "title": "U.S. Forces Disable Third Tanker This Week Off Oman with Indian Crew",
+     "url": "https://maritime-executive.com/article/u-s-forces-disable-third-tanker-this-week-off-oman-with-indian-crew",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "It confirmed that three Indian seafarers initially reported as missing are now confirmed as deceased."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e10",
+   "date": "2026-06-12",
+   "title": "U.S. admits it escorts tankers at night",
+   "what": "Interior Secretary Doug Burgum said American forces were helping more than 20 ships out on some nights. President Trump said 22 had left in the dark without lights.",
+   "why": "It was the first public description of the system that now moves most of the oil.",
+   "category": "maritime",
+   "actors": [
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "US Ships Escort Oil Tankers Through Hormuz at Night, Burgum Says",
+     "url": "https://gcaptain.com/us-ships-escort-oil-tankers-through-hormuz-at-night-burgum-says/",
+     "date": "2026-06-12",
+     "opened": true,
+     "quote": "some nights, more than 20 ships coming out"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e11",
+   "date": "2026-06-17",
+   "title": "June deal reopens the strait for 60 days",
+   "what": "The two presidents signed a 14-point memorandum remotely, Trump at Versailles. It declared an end to military operations on all fronts, reopened Hormuz free of charge for 60 days and opened talks on a nuclear deal.",
+   "why": "Traffic jumped, but the 60 days were never completed.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan",
+    "Qatar"
+   ],
+   "place": "Versailles, France",
+   "lat": 48.8049,
+   "lon": 2.1204,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump formally signs U.S.-Iran deal as questions linger about nuclear program, missiles",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "the immediate and permanent end to military operations on all fronts, including in Lebanon."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What's in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+     "date": "2026-08-07",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e12",
+   "date": "2026-06-18",
+   "title": "U.S. lifts the first blockade",
+   "what": "Central Command said all blockade enforcement had stopped, 66 days after it began. Warships stayed in the area.",
+   "why": "Over 140 ships had been turned back and nine disabled in 66 days.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US military says it has lifted naval blockade of Iranian ports",
+     "url": "https://www.aljazeera.com/news/2026/6/18/us-military-says-it-has-lifted-naval-blockade-of-iranian-ports",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "All US military blockade enforcement efforts have ceased,"
+    },
+    {
+     "publisher": "NPR",
+     "title": "U.S. lifts blockade on Iranian ports as 60-day clock for a final deal starts ticking",
+     "url": "https://www.npr.org/2026/06/18/nx-s1-5863517/trump-iran-deal-blockade-strait-hormuz",
+     "date": "2026-06-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e13",
+   "date": "2026-07-07",
+   "title": "Three tankers hit, and the truce fails",
+   "what": "Projectiles hit the Qatari LNG carrier Al Rekayyat, the Saudi supertanker Wedyan and the Cyprus Prosperity on 6 and 7 July. The U.S. answered with strikes on more than 80 Iranian targets.",
+   "why": "The attacks and the American reply ended the only period of open passage since March.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Qatar",
+    "Saudi Arabia"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.4,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17?",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "Three more vessels were attacked in separate incidents:"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "commenced on July 7"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e14",
+   "date": "2026-07-11",
+   "title": "Gas carriers stop crossing",
+   "what": "The Al Hamra left the Gulf with a cargo on 11 July. Kpler then saw no LNG carrier enter or leave for weeks.",
+   "why": "Unlike crude, gas had no relay of shuttle ships to fall back on.",
+   "category": "economy",
+   "actors": [
+    "Qatar",
+    "United Arab Emirates"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "No LNG tankers cross Strait of Hormuz since July 11",
+     "url": "https://www.kpler.com/blog/no-lng-tankers-cross-strait-of-hormuz-since-july-11-amid-escalating-us-iran-conflict",
+     "date": "2026-07",
+     "opened": true,
+     "quote": "No LNG carriers have transited the Strait of Hormuz since July 11."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e15",
+   "date": "2026-07-14",
+   "title": "U.S. brings the blockade back",
+   "what": "The blockade of Iranian ports resumed at 4 p.m. Eastern time on Trump's orders, 26 days after it was lifted. He dropped a plan announced a day earlier to charge 20 percent on cargo through the strait.",
+   "why": "This second blockade is the one still in force.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "A U.S. military blockade on Iranian ports resumed at 4 p.m. ET, at President Trump's orders."
+    },
+    {
+     "publisher": "NPR",
+     "title": "The U.S. is back to blockading Iran as the Strait of Hormuz standoff escalates",
+     "url": "https://www.npr.org/2026/07/14/nx-s1-5893257/us-iran-updates",
+     "date": "2026-07-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e16",
+   "date": "2026-08-25",
+   "title": "Iran and Oman agree a temporary route",
+   "what": "Iran said ships could use a corridor seven miles wide that starts in Iranian waters, with Iranian permission. Coordinates, start date and charges were not given.",
+   "why": "It would have put Tehran in charge of the gate, and shippers did not treat it as a reopening.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "Oman"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran, Oman agree on temporary Hormuz route: What we know",
+     "url": "https://www.aljazeera.com/news/2026/8/26/iran-oman-agree-on-temporary-hormuz-route-what-we-know",
+     "date": "2026-08-26",
+     "opened": true,
+     "quote": "will only be allowed to pass if Iran grants them permission"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e17",
+   "date": "2026-08-28",
+   "title": "U.S. says shipping lanes are clear of mines",
+   "what": "Central Command said it had cleared Iran's mines from the marked shipping lanes, three days after President Trump claimed every mine was gone. It did not say how many it had found, and the multinational maritime centre kept its mine warnings in force.",
+   "why": "The claim covered marked lanes only, gave no count and has not been independently confirmed.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "JMIC"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.45,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Military Says It Has Cleared Iran's Mines From Strait of Hormuz Shipping Lanes",
+     "url": "https://gcaptain.com/u-s-military-says-it-has-cleared-irans-mines-from-strait-of-hormuz-shipping-lanes/",
+     "date": "2026-08-27",
+     "opened": true,
+     "quote": "there remains a risk from drifting or uncharted mines in and near the TSS, with mine danger areas still active."
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "US forces 'got the job done' in clearing mines from Strait of Hormuz, CENTCOM boss says",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-08-28/cooper-hormuz-iran-mines-navy-centcom-22682672.html",
+     "date": "2026-08-28",
+     "opened": true,
+     "quote": "Cooper did not say when mine-clearing operations started or how many mines had been cleared."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e18",
+   "date": "2026-08-30",
+   "title": "U.S. hits mine launchers on Larak Island",
+   "what": "U.S. forces hit two rocket launchers that Central Command said were about to fire mines into the strait. Iran answered with missiles at bases in Jordan and a drone at the UAE.",
+   "why": "It ended a lull in the fighting and, on the American account, showed Iran was still trying to mine the strait.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran",
+    "Jordan",
+    "United Arab Emirates"
+   ],
+   "place": "Larak Island",
+   "lat": 26.86,
+   "lon": 56.35,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Jordan and Bahrain face Iranian missiles and drones as hostilities flare",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-strikes-strait-of-hormuz-larak-island/",
+     "date": "2026-09-02",
+     "opened": true,
+     "quote": "We're going to hit them hard."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e19",
+   "date": "2026-09-08",
+   "title": "U.S. destroys five Iranian oil tankers",
+   "what": "Central Command said it destroyed five Guard-linked crude carriers after missiles were fired at a U.S. warship on two successive days. Three others had been hit on 5 September.",
+   "why": "Iranian crude exports had already stopped; this removed ships that might have restarted them.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran (IRGC)"
+   ],
+   "place": "Gulf of Oman and near Kharg Island",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship",
+     "url": "https://www.dvidshub.net/news/574128/us-destroys-5-irgc-tankers-after-iran-targets-another-american-warship",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "American forces directed the crews to abandon ship before the vessels were struck and rendered inoperable."
+    },
+    {
+     "publisher": "Investing.com / Reuters",
+     "title": "Iran and US hit tankers in biggest wave of attacks on shipping since war began",
+     "url": "https://www.investing.com/news/world-news/iran-attacks-us-base-in-jordan-ships-near-hormuz-after-tankers-sunk-4892699",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Iran said on Wednesday it had attacked 10 ships near the Strait of Hormuz after the U.S. sank five Iranian oil tankers"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e20",
+   "date": "2026-09-10",
+   "title": "Drones shut Saudi Arabia's bypass pipeline",
+   "what": "Drones launched from Maysan province hit the East-West pipeline in the Riyadh and Medina areas. Saudi Arabia stopped the line and announced it on 11 September.",
+   "why": "The main way round the strait proved as easy to hit as the strait itself.",
+   "category": "economy",
+   "actors": [
+    "Saudi Arabia",
+    "Iraq",
+    "Iraqi militias"
+   ],
+   "place": "Medina area, Saudi Arabia",
+   "lat": 24.4672,
+   "lon": 39.6111,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says East-West pipeline hit by drones launched from Iraq",
+     "url": "https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "Saudi Arabia has shut down its East-West oil pipeline after it was hit by drones launched from Iraq."
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks",
+     "url": "https://www.pbs.org/newshour/world/saudi-oil-pipeline-hit-in-strikes-will-be-mostly-out-of-service-for-several-weeks",
+     "date": "2026-09-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e21",
+   "date": "2026-10-05",
+   "title": "At least 12 tanker attacks in one week",
+   "what": "Maritime security sources told Reuters of at least 12 attacks on oil and gas tankers around Hormuz between 28 September and 5 October. The UN's shipping agency confirmed nine incidents.",
+   "why": "Attacks rose just as oil flows neared their wartime peak.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "IMO"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.4,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Attacks on tankers in Hormuz hit highest of any week since start of Iran war, sources say",
+     "url": "https://www.al-monitor.com/originals/2026/10/attacks-tankers-hormuz-hit-highest-any-week-start-iran-war-sources-say",
+     "date": "2026-10-07",
+     "opened": true,
+     "quote": "That was the highest number of attacks in a single week since the US war with Iran began on February 28, the sources said."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e22",
+   "date": "2026-10-14",
+   "title": "Container ship GFS Pride sinks",
+   "what": "The Singapore-flagged ship was hit on 13 October, caught fire and sank the next day; all 21 crew were evacuated. Iran said it struck a mine, while Central Command and the multinational monitoring centre said a projectile hit it.",
+   "why": "It was the third merchant ship lost, and the two sides still disagree about what sank it.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States",
+    "Singapore"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.3,
+   "lon": 56.6,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Two ships sink near Hormuz after being hit by projectiles amid surge in attacks",
+     "url": "https://www.al-monitor.com/originals/2026/10/two-ships-sink-near-hormuz-after-being-hit-projectiles-amid-surge-attacks",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "GFS PRIDE sustained damage and a fire on board, and has since sunk."
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "Containership Sinks as Hormuz Attacks Spiral Out of Control",
+     "url": "https://gcaptain.com/containership-sinks-as-hormuz-attacks-spiral-out-of-control/",
+     "date": "2026-10-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e23",
+   "date": "2026-10-24",
+   "title": "Oil spill reaches the UAE coast",
+   "what": "Satellite images showed oil from a stricken tanker, identified by experts as the Gem No. 2, widening off Umm Al Quwain. Umm Al Quwain and Ras Al Khaimah closed their beaches.",
+   "why": "Damage from the attacks was no longer confined to ships and crews.",
+   "category": "maritime",
+   "actors": [
+    "United Arab Emirates"
+   ],
+   "place": "Off Umm Al Quwain, UAE",
+   "lat": 25.75,
+   "lon": 55.45,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Oil spill off UAE widens, satellite images show, prompting more beach closures",
+     "url": "https://www.al-monitor.com/originals/2026/10/oil-spill-uae-widens-satellite-images-show-prompting-more-beach-closures",
+     "date": "2026-10-26",
+     "opened": true,
+     "quote": "the oil spill has widened over the last few days."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e24",
+   "date": "2026-11-04",
+   "title": "Two-day reopening plan goes nowhere",
+   "what": "Security chief Mohsen Rezaei dismissed Washington's reply to a plan that would reopen Hormuz over two days if the U.S. met seven demands, among them an end to sanctions and the blockade.",
+   "why": "Iran's terms put the end of the blockade before the opening of the strait; Washington wants the reverse.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States",
+    "Qatar"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "America's response to Iran's rights and demands was not convincing"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e25",
+   "date": "2026-11-30",
+   "title": "Gas carriers have their busiest month",
+   "what": "LNG carriers crossed 85 times in November, the most since the war began. Forty-eight left loaded, 39 of them from Qatar.",
+   "why": "Gas was at last moving, but at about half the pre-war rate and with no relay to protect it.",
+   "category": "economy",
+   "actors": [
+    "Qatar"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "LNG carriers crossed 85 times in November, the most in any month and up from none in March."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e26",
+   "date": "2026-12-01",
+   "title": "Trump says he needs no Iran deal",
+   "what": "Trump said the United States was not really looking for an agreement and would keep the blockade as long as needed. Iranian officials answered that they had plans to break it.",
+   "why": "It removed any early prospect of trading the blockade for an open strait.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "We don't think we need an agreement any longer."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e27",
+   "date": "2026-12-06",
+   "title": "U.S. disables the tanker Fogas",
+   "what": "Aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman after its crew ignored orders. Central Command said it was the seventh ship disabled and 166 had been turned back since July.",
+   "why": "The count of ships stopped by force kept rising with no end date set.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.8,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e28",
+   "date": "2026-12-07",
+   "title": "Qatari gas carrier Umm Slal is hit",
+   "what": "The carrier was struck near Khasab and Qatar blamed Iran. Two more ships of the same company, Al Kharsaah and Al Shamal, were hit on 14 and 22 December.",
+   "why": "Qatar cannot shuttle its gas, so each carrier hit threatens the recovery directly.",
+   "category": "maritime",
+   "actors": [
+    "Qatar",
+    "Iran (blamed by Qatar)"
+   ],
+   "place": "9 nautical miles north-east of Khasab, Oman",
+   "lat": 26.31,
+   "lon": 56.34,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain / Bloomberg",
+     "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+     "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Insurance Journal / Bloomberg",
+     "title": "LNG tankers attacked near Khor Fakkan and in the Persian Gulf",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/23/896948.htm",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "was hit by an unidentified object"
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e29",
+   "date": "2026-12-10",
+   "title": "U.S. presses shipowners to send more ships",
+   "what": "Reuters reported that American officials told a London meeting it was safe to cross, citing a 96 percent rate of ships leaving unharmed. They offered no extra protection.",
+   "why": "It shows traffic is limited by owners' nerve as well as by Iran.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "shipping companies"
+   ],
+   "place": "London",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters (via BOE Report)",
+     "title": "US pushes for Hormuz traffic increase at industry meeting, sources say",
+     "url": "https://boereport.com/2026/12/10/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "offered no additional military support despite the security risks"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e30",
+   "date": "2026-12-11",
+   "title": "Energy agency says November flow held steady",
+   "what": "The IEA put oil through the strait at 11.8 million barrels a day in November. Shipments by pipeline and other bypass routes fell by 880,000 to six million.",
+   "why": "The overall fall in Gulf exports came from the bypass routes, not from the strait.",
+   "category": "economy",
+   "actors": [
+    "International Energy Agency"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Flows through the strait held broadly steady at 11.8 million bpd."
+    },
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, December 2026",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+     "date": "2026-12-11",
+     "opened": false,
+     "quote": "Flows through the Strait of Hormuz were broadly steady at 11.8 mb/d, while shipments via bypass routes dipped by 880 kb/d to 6 mb/d."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e31",
+   "date": "2026-12-11",
+   "title": "Iran threatens ships that call at Israel",
+   "what": "Its Gulf Strait Authority said any ship stopping at an Israeli port from 1 January 2027 would be barred from Hormuz for up to 24 months.",
+   "why": "It widened the blacklist from ships that cross without permission to ships that trade with an enemy.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Israel"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran's 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "The 24-month horizon is the message."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e32",
+   "date": "2026-12-13",
+   "title": "U.S. denies any ship has hit a mine",
+   "what": "Iran's Guard said five tankers had struck mines that day. Central Command answered that no ship had ever hit a sea mine in the recognised lanes.",
+   "why": "Iran's version lets it sink ships without admitting an attack.",
+   "category": "maritime",
+   "actors": [
+    "U.S. Central Command",
+    "Islamic Revolutionary Guard Corps"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.45,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Middle East Eye",
+     "title": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e33",
+   "date": "2026-12-15",
+   "title": "Iran orders its forces to break the blockade",
+   "what": "Security chief Mohsen Rezaei said the armed forces had orders to neutralise the U.S. blockade on a set timeline and would strike warships that came too close.",
+   "why": "The orders were followed by more attacks on tankers, not by any known breach of the American line.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "When the arrangement fell apart in the ensuing weeks, the US reintroduced the blockade on July 14."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e34",
+   "date": "2026-12-16",
+   "title": "Eight tankers hit in a single day",
+   "what": "Maritime security sources told Reuters that Iran hit at least eight tankers between 16 and 17 December, off Basra, Fujairah and Khafji and in the strait. Six were carrying crude.",
+   "why": "The targets were now ships at anchor and at transfer points, where the oil relay changes hands.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United Arab Emirates",
+    "Iraq",
+    "Saudi Arabia"
+   ],
+   "place": "Off Fujairah, UAE",
+   "lat": 25.25,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran attacks most tankers in single day since start of war",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Maritime security sources told Reuters that at least eight of the tankers were hit by Iran"
+    },
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+     "date": "2026-12-17",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e35",
+   "date": "2026-12-22",
+   "title": "UN reports progress on safe passage",
+   "what": "After talks with Foreign Minister Abbas Araghchi in Tehran, the UN said there was clear progress on its plan to register and monitor ships. It still needs political agreement.",
+   "why": "The plan starts with about five fertiliser ships a day, so it is an aid corridor and not a reopening.",
+   "category": "diplomacy",
+   "actors": [
+    "United Nations",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "UN official reports progress on Hormuz mechanism after talks with Iran",
+     "url": "https://www.iranintl.com/en/202612220186",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "There is clear progress on the discussions on the UN proposed Mechanism for the Strait of Hormuz,"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
+     "url": "https://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "five fertiliser-carrying vessels a day"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e36",
+   "date": "2026-12-22",
+   "title": "U.S. disables an eighth ship, the Ken G",
+   "what": "American aircraft disabled the Panama-flagged bulk carrier in the Gulf of Oman after it left Bandar Abbas. The U.S. put its total at 175 ships turned back since July.",
+   "why": "The blockade is being kept up at full strength with no talks to end it.",
+   "category": "maritime",
+   "actors": [
+    "U.S. Central Command"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "since July it has turned back 175 commercial ships that tried to run the blockade and disabled eight that did not comply"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e37",
+   "date": "2026-12-23",
+   "title": "Drones hit three tankers off Basra",
+   "what": "Three tankers were struck within hours in Iraqi waters. A security source said exports stopped for the day; the oil ministry said they did not.",
+   "why": "Iraq has almost no other way to sell its oil, so its terminals are the relay's most exposed point.",
+   "category": "maritime",
+   "actors": [
+    "Iraq"
+   ],
+   "place": "Off Basra, Iraq",
+   "lat": 29.68,
+   "lon": 48.8,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "The security source said Iraq was unable to export oil on Wednesday due to the escalating attacks on oil tankers."
+    },
+    {
+     "publisher": "TASS (citing Shafaq News)",
+     "title": "Iraqi Oil Ministry on tanker attacks near Basra",
+     "url": "https://tass.com/world/2240325",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The attacks on tankers near Basra have not led to any disruptions in oil exports."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-e38",
+   "date": "2026-12-24",
+   "title": "Tanker Al Tarf is hit at anchor",
+   "what": "A tanker was hit 22 nautical miles north of Sohar, with casualties, and a tug beside another tanker was hit off Shinas. Two Indian seafarers were missing.",
+   "why": "The waters off Sohar are one of the two places where the oil relay changes ships.",
+   "category": "maritime",
+   "actors": [
+    "Oman",
+    "Iran"
+   ],
+   "place": "Off Sohar, Oman",
+   "lat": 24.73,
+   "lon": 56.75,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "It added that multiple casualties were reported but no environmental impact."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "A subdued Christmas Eve as tensions continue in Hormuz, attacks in Yemen and Gaza",
+     "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Search and rescue teams were looking for two Indian seafarers who were missing."
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "hormuz-iea-strait",
+   "label": "Oil through the strait, monthly (IEA)",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-02",
+     20
+    ],
+    [
+     "2026-03",
+     2.3
+    ],
+    [
+     "2026-04",
+     2.7
+    ],
+    [
+     "2026-05",
+     2.7
+    ],
+    [
+     "2026-06",
+     8.2
+    ],
+    [
+     "2026-08",
+     7.6
+    ],
+    [
+     "2026-09",
+     10.9
+    ],
+    [
+     "2026-11",
+     11.8
+    ]
+   ],
+   "source": {
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "date": "2026-12-11"
+   },
+   "note": "Crude, refined products and LPG that crossed the strait, including Iran's and including cargo carried dark and handed over in the Gulf of Oman. February is the pre-war norm of about 20. No July or October figure was found; the agency called November 'broadly steady'. August was later revised down, to about 7.2 by implication. March to June were read in the reports themselves; August to November from search extracts and The National."
+  },
+  {
+   "id": "hormuz-iea-gulf-total",
+   "label": "All Gulf oil exports, every route (IEA)",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-02",
+     24.5
+    ],
+    [
+     "2026-04",
+     10.5
+    ],
+    [
+     "2026-05",
+     9.6
+    ],
+    [
+     "2026-06",
+     16.1
+    ],
+    [
+     "2026-07",
+     15
+    ],
+    [
+     "2026-08",
+     13
+    ],
+    [
+     "2026-10",
+     18.4
+    ],
+    [
+     "2026-11",
+     17.8
+    ]
+   ],
+   "source": {
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "date": "2026-12-11"
+   },
+   "note": "The strait plus pipelines and ports that avoid it. Mostly first estimates; the agency has since revised several by up to one million. No March or September figure was found. Oman is left out."
+  },
+  {
+   "id": "hormuz-iea-bypass",
+   "label": "Oil sent round the strait (IEA)",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-04",
+     7.8
+    ],
+    [
+     "2026-05",
+     6.9
+    ],
+    [
+     "2026-06",
+     7.9
+    ],
+    [
+     "2026-09",
+     5.6
+    ],
+    [
+     "2026-10",
+     6.9
+    ],
+    [
+     "2026-11",
+     6.0
+    ]
+   ],
+   "source": {
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "date": "2026-12-11"
+   },
+   "note": "Saudi Red Sea, UAE Fujairah and Iraq's northern line. October is worked out from the agency's statement that November fell by 880,000 barrels a day to six million."
+  },
+  {
+   "id": "hormuz-kpler-crude",
+   "label": "Crude cleared through the strait, monthly (Kpler)",
+   "unit": "million barrels in the month",
+   "points": [
+    [
+     "2026-02",
+     420
+    ],
+    [
+     "2026-03",
+     6
+    ],
+    [
+     "2026-04",
+     40
+    ],
+    [
+     "2026-05",
+     71
+    ],
+    [
+     "2026-06",
+     176
+    ],
+    [
+     "2026-09",
+     313
+    ],
+    [
+     "2026-10",
+     307
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler",
+    "url": "https://www.kpler.com/blog/explainer-higher-risk-tankers-lift-a-growing-share-of-mideast-gulf-crude",
+    "date": "2026-11-03"
+   },
+   "note": "Crude and condensate only, Iran's cargoes left out, counting oil moved by shuttle and handed over in the Gulf of Oman. February stands for a normal pre-war month. No July, August or November figure was given."
+  },
+  {
+   "id": "hormuz-eia-oil",
+   "label": "Oil through the strait, quarterly (U.S. government)",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2025-Q2",
+     21.1
+    ],
+    [
+     "2025-Q3",
+     21.4
+    ],
+    [
+     "2025-Q4",
+     21.6
+    ],
+    [
+     "2026-Q1",
+     15.0
+    ],
+    [
+     "2026-Q2",
+     5.1
+    ],
+    [
+     "2026-Q3",
+     9.1
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+    "date": "2026-11-16"
+   },
+   "note": "Crude, condensate and refined products, built on Vortexa tracking plus the agency's own checks. It sees less dark cargo than Kpler or the IEA, so it runs lower."
+  },
+  {
+   "id": "hormuz-eia-lng",
+   "label": "LNG through the strait, quarterly (U.S. government)",
+   "unit": "billion cubic feet a day",
+   "points": [
+    [
+     "2025-Q2",
+     11.0
+    ],
+    [
+     "2025-Q3",
+     10.9
+    ],
+    [
+     "2025-Q4",
+     10.5
+    ],
+    [
+     "2026-Q1",
+     7.4
+    ],
+    [
+     "2026-Q2",
+     0.8
+    ],
+    [
+     "2026-Q3",
+     1.4
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+    "date": "2026-11-16"
+   },
+   "note": "Liquefied natural gas, nearly all from Qatar. Shipments have risen since September, which this table does not yet show."
+  },
+  {
+   "id": "hormuz-lng-crossings",
+   "label": "LNG carriers crossing the strait (Kpler)",
+   "unit": "crossings in the month, both directions",
+   "points": [
+    [
+     "2026-03",
+     0
+    ],
+    [
+     "2026-04",
+     4
+    ],
+    [
+     "2026-05",
+     8
+    ],
+    [
+     "2026-06",
+     40
+    ],
+    [
+     "2026-11",
+     85
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler; Al Jazeera",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "Loaded and empty ships together. Only months the firm has published. None crossed for about three weeks after 11 July."
+  },
+  {
+   "id": "hormuz-crude-tankers-out",
+   "label": "Loaded crude tankers leaving the Gulf",
+   "unit": "ships a day, monthly average",
+   "points": [
+    [
+     "2026-03",
+     1.1
+    ],
+    [
+     "2026-04",
+     1.4
+    ],
+    [
+     "2026-05",
+     0.9
+    ],
+    [
+     "2026-06",
+     3.5
+    ],
+    [
+     "2026-07",
+     3.0
+    ],
+    [
+     "2026-08",
+     2.4
+    ],
+    [
+     "2026-09",
+     4.5
+    ],
+    [
+     "2026-10",
+     5.1
+    ],
+    [
+     "2026-11",
+     4.6
+    ],
+    [
+     "2026-12",
+     3.6
+    ]
+   ],
+   "source": {
+    "publisher": "Al Jazeera (Kpler data)",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "Our monthly count from the 883 crude cargoes in the published ship file. Totals: 35, 42, 29, 106, 94, 75, 135, 158, 138 and 71. December runs to the 20th and will be revised up."
+  },
+  {
+   "id": "hormuz-container-crossings",
+   "label": "Container ships crossing the strait",
+   "unit": "crossings in the month, both directions",
+   "points": [
+    [
+     "2026-03",
+     29
+    ],
+    [
+     "2026-04",
+     41
+    ],
+    [
+     "2026-05",
+     23
+    ],
+    [
+     "2026-06",
+     58
+    ],
+    [
+     "2026-07",
+     46
+    ],
+    [
+     "2026-08",
+     15
+    ],
+    [
+     "2026-09",
+     19
+    ],
+    [
+     "2026-10",
+     20
+    ],
+    [
+     "2026-11",
+     21
+    ],
+    [
+     "2026-12",
+     19
+    ]
+   ],
+   "source": {
+    "publisher": "Al Jazeera (Kpler data)",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "Our monthly count from the published ship file. December runs to the 20th."
+  },
+  {
+   "id": "hormuz-seafarers-killed",
+   "label": "Seafarers killed, by month of attack",
+   "unit": "deaths",
+   "points": [
+    [
+     "2026-03",
+     11
+    ],
+    [
+     "2026-04",
+     0
+    ],
+    [
+     "2026-05",
+     1
+    ],
+    [
+     "2026-06",
+     3
+    ],
+    [
+     "2026-07",
+     2
+    ],
+    [
+     "2026-08",
+     4
+    ],
+    [
+     "2026-09",
+     3
+    ],
+    [
+     "2026-10",
+     0
+    ],
+    [
+     "2026-11",
+     2
+    ],
+    [
+     "2026-12",
+     4
+    ]
+   ],
+   "source": {
+    "publisher": "International Maritime Organization",
+    "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+    "date": "2026-12-24"
+   },
+   "note": "Confirmed deaths in the UN agency's list for the Gulf, the strait and the Gulf of Oman, 30 in all. A shipyard worker killed on 1 March is left out. Three of June's dead were killed by U.S. forces. December runs to the 24th."
+  },
+  {
+   "id": "hormuz-us-incidents",
+   "label": "Incidents caused by U.S. blockade enforcement",
+   "unit": "incidents in the month",
+   "points": [
+    [
+     "2026-03",
+     0
+    ],
+    [
+     "2026-04",
+     1
+    ],
+    [
+     "2026-05",
+     4
+    ],
+    [
+     "2026-06",
+     4
+    ],
+    [
+     "2026-07",
+     2
+    ],
+    [
+     "2026-08",
+     1
+    ],
+    [
+     "2026-09",
+     1
+    ],
+    [
+     "2026-10",
+     1
+    ],
+    [
+     "2026-11",
+     2
+    ],
+    [
+     "2026-12",
+     1
+    ]
+   ],
+   "source": {
+    "publisher": "International Maritime Organization; U.S. Central Command",
+    "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+    "date": "2026-12-24"
+   },
+   "note": "Entries in the UN agency's list of 183 that match Central Command's own statements, 17 in all. Our matching."
+  },
+  {
+   "id": "hormuz-blockade-turned-back",
+   "label": "Ships turned back by the second U.S. blockade",
+   "unit": "ships, running total since 14 July",
+   "points": [
+    [
+     "2026-07-14",
+     0
+    ],
+    [
+     "2026-08-11",
+     55
+    ],
+    [
+     "2026-08-28",
+     75
+    ],
+    [
+     "2026-10-10",
+     135
+    ],
+    [
+     "2026-11-29",
+     158
+    ],
+    [
+     "2026-12-06",
+     166
+    ],
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Central Command, as reported by Euronews",
+    "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+    "date": "2026-12-23"
+   },
+   "note": "The U.S. military's own count, not independently checked. The first blockade, 13 April to 18 June, turned back more than 140."
+  },
+  {
+   "id": "hormuz-insurance-low",
+   "label": "War-risk insurance per crossing, lowest quote",
+   "unit": "percent of the ship's value",
+   "points": [
+    [
+     "2026-02",
+     0.25
+    ],
+    [
+     "2026-06",
+     2
+    ],
+    [
+     "2026-07",
+     7.5
+    ],
+    [
+     "2026-10",
+     5
+    ],
+    [
+     "2026-11",
+     5
+    ],
+    [
+     "2026-12",
+     6
+    ]
+   ],
+   "source": {
+    "publisher": "Transport Intelligence, citing Argus and Marsh",
+    "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+    "date": "2026-12-16"
+   },
+   "note": "Lowest price quoted for one trip through the strait. February is the pre-war price; June is after the June deal; July is late July."
+  },
+  {
+   "id": "hormuz-insurance-high",
+   "label": "War-risk insurance per crossing, highest quote",
+   "unit": "percent of the ship's value",
+   "points": [
+    [
+     "2026-02",
+     0.25
+    ],
+    [
+     "2026-06",
+     2
+    ],
+    [
+     "2026-07",
+     10
+    ],
+    [
+     "2026-10",
+     10
+    ],
+    [
+     "2026-11",
+     10
+    ],
+    [
+     "2026-12",
+     10
+    ]
+   ],
+   "source": {
+    "publisher": "Transport Intelligence, citing Argus and Marsh",
+    "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+    "date": "2026-12-16"
+   },
+   "note": "Highest price quoted for one trip. A no-claims refund can halve the bill if the ship gets through unharmed."
+  }
+ ],
+ "monthlyFlows": {
+  "note": "Oil and gas through the strait by month and by counter. Blank (null) means no figure was found, not zero. The rows measure different things and must not be averaged or subtracted from one another. February is the pre-war norm. December is part of a month.",
+  "columns": [
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "rows": [
+   {
+    "source": "International Energy Agency",
+    "counts": "All oil through the strait: crude, products and LPG, Iran included",
+    "unit": "million barrels a day",
+    "values": [
+     20,
+     2.3,
+     2.7,
+     2.7,
+     8.2,
+     null,
+     7.6,
+     10.9,
+     null,
+     11.8,
+     null
+    ],
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   },
+   {
+    "source": "International Energy Agency",
+    "counts": "All Gulf oil exports by every route, Oman left out",
+    "unit": "million barrels a day",
+    "values": [
+     24.5,
+     null,
+     10.5,
+     9.6,
+     16.1,
+     15,
+     13,
+     null,
+     18.4,
+     17.8,
+     null
+    ],
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   },
+   {
+    "source": "International Energy Agency",
+    "counts": "Oil sent round the strait by pipeline and other ports",
+    "unit": "million barrels a day",
+    "values": [
+     null,
+     null,
+     7.8,
+     6.9,
+     7.9,
+     null,
+     null,
+     5.6,
+     6.9,
+     6.0,
+     null
+    ],
+    "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+   },
+   {
+    "source": "Kpler",
+    "counts": "Oil through the strait: crude and refined products, no LPG, Iran left out",
+    "unit": "million barrels a day",
+    "values": [
+     17.1,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     11.7
+    ],
+    "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
+   },
+   {
+    "source": "Kpler",
+    "counts": "Crude and condensate only, Iran left out",
+    "unit": "million barrels in the month",
+    "values": [
+     420,
+     6,
+     40,
+     71,
+     176,
+     null,
+     null,
+     313,
+     307,
+     null,
+     null
+    ],
+    "url": "https://www.kpler.com/blog/explainer-higher-risk-tankers-lift-a-growing-share-of-mideast-gulf-crude"
+   },
+   {
+    "source": "Kpler ship file, our count",
+    "counts": "Loaded crude tankers leaving",
+    "unit": "ships a day",
+    "values": [
+     null,
+     1.1,
+     1.4,
+     0.9,
+     3.5,
+     3.0,
+     2.4,
+     4.5,
+     5.1,
+     4.6,
+     3.6
+    ],
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+   },
+   {
+    "source": "Kpler",
+    "counts": "LNG carriers, loaded and empty, both ways",
+    "unit": "crossings in the month",
+    "values": [
+     null,
+     0,
+     4,
+     8,
+     40,
+     null,
+     null,
+     null,
+     null,
+     85,
+     null
+    ],
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+   },
+   {
+    "source": "U.S. Energy Information Administration",
+    "counts": "Crude and products, quarterly average shown in the middle month of each quarter",
+    "unit": "million barrels a day",
+    "values": [
+     15.0,
+     null,
+     null,
+     5.1,
+     null,
+     null,
+     9.1,
+     null,
+     null,
+     null,
+     null
+    ],
+    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
+   },
+   {
+    "source": "U.S. Energy Information Administration",
+    "counts": "LNG, quarterly average shown in the middle month of each quarter",
+    "unit": "billion cubic feet a day",
+    "values": [
+     7.4,
+     null,
+     null,
+     0.8,
+     null,
+     null,
+     1.4,
+     null,
+     null,
+     null,
+     null
+    ],
+    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
+   }
+  ]
+ },
+ "disputes": [
+  {
+   "question": "How much oil goes through the strait?",
+   "positions": [
+    {
+     "who": "International Energy Agency",
+     "says": "11.8 million barrels a day in November, all oil including LPG.",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+    },
+    {
+     "who": "Kpler",
+     "says": "About 11.7 million in the month to 20 December, without Iranian oil. For the week to 18 October it saw about 14 million.",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
+    },
+    {
+     "who": "Vortexa",
+     "says": "9.2 million in that same October week, a third less than Kpler.",
+     "url": "https://politifact.com/factchecks/2026/nov/11/byron-donalds/florida-byron-donalds-iran-war-strait-hormuz-oil/"
+    },
+    {
+     "who": "U.S. Energy Information Administration",
+     "says": "9.1 million on average from July to September, and little change in October.",
+     "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
+    },
+    {
+     "who": "Goldman Sachs",
+     "says": "About 10 million in the week to 14 December.",
+     "url": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/"
+    }
+   ],
+   "whyTheyDiffer": "Most of the oil moves on ships that hide. Kpler and the IEA count cargo that reappears in the Gulf of Oman on another ship; Vortexa and those who use its data count less of it. They also differ on LPG, on Iran and on whether they quote a week or a month."
+  },
+  {
+   "question": "Are Gulf oil exports back to normal?",
+   "positions": [
+    {
+     "who": "Kpler, via Bloomberg",
+     "says": "Very nearly: 22.9 million barrels a day by all routes in the week to 7 December, against 23.3 million before the war.",
+     "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/"
+    },
+    {
+     "who": "International Energy Agency",
+     "says": "No: 17.8 million in November, 28 percent below pre-war.",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+    }
+   ],
+   "whyTheyDiffer": "Kpler, whose counts normally leave out Iran, gave one very good week. The IEA includes Iran, whose exports are blockaded, and averages the month. Crude is close to recovery; diesel, bottled gas and LNG are not. The near-normal claim holds for crude alone, in good weeks."
+  },
+  {
+   "question": "Who controls the strait?",
+   "positions": [
+    {
+     "who": "Iran",
+     "says": "It does: every ship needs its permit, and 273 that ignored this were on its blacklist by early December.",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
+    },
+    {
+     "who": "United States",
+     "says": "Shipping moves under its protection: about 4,500 ships in recent months.",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+     "who": "Lloyd's List Intelligence",
+     "says": "Three in ten ships on Iran's route in the autumn had no visible Iranian business, so some owners trust Tehran's permit more than Washington's cover.",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
+    }
+   ],
+   "whyTheyDiffer": "Neither side controls it. Iran can make any crossing dangerous but cannot stop the oil. The U.S. can bring ships through but cannot keep them from being hit. Each quotes the half that suits it."
+  },
+  {
+   "question": "Are mines hitting ships, and are the lanes clear?",
+   "positions": [
+    {
+     "who": "Iran's Revolutionary Guard",
+     "says": "Tankers keep exploding on mines after leaving its approved route.",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
+    {
+     "who": "U.S. Central Command",
+     "says": "The main lanes are clear and no ship has ever hit a mine in them.",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+    },
+    {
+     "who": "AFP analysis",
+     "says": "None of some 200 attack reports mentions a ship striking a mine; experts still think mines are very likely on the old main lane.",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+    },
+    {
+     "who": "Multinational maritime centre, August",
+     "says": "Drifting and uncharted mines remain a risk in and near the lanes.",
+     "url": "https://gcaptain.com/u-s-military-says-it-has-cleared-irans-mines-from-strait-of-hormuz-shipping-lanes/"
+    }
+   ],
+   "whyTheyDiffer": "Blaming mines lets Iran deny firing. On the evidence, missiles and drones are doing the damage. The American claim is narrower than it sounds: it covers marked lanes, and nobody outside has checked it. Both can be true: no mine strikes so far, and some mines still there."
+  },
+  {
+   "question": "Is American protection good enough?",
+   "positions": [
+    {
+     "who": "U.S. officials",
+     "says": "Yes: 96 percent of ships leave the Gulf without being hit.",
+     "url": "https://boereport.com/2026/12/10/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say/"
+    },
+    {
+     "who": "Dimitris Maniatis, head of the security firm Marisks",
+     "says": "No: \"Asking shipowners to be bold is not a maritime security strategy.\"",
+     "url": "https://boereport.com/2026/12/10/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say/"
+    },
+    {
+     "who": "Windward",
+     "says": "About one ship was attacked for every 30 assisted crossings in November.",
+     "url": "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+    },
+    {
+     "who": "Insurers",
+     "says": "They price one crossing at 6 to 10 percent of the ship's value.",
+     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/"
+    }
+   ],
+   "whyTheyDiffer": "They largely agree on the odds and differ on whether the odds are acceptable. A shuttle ship makes the trip about every 16 days, so a small risk each time adds up quickly for the same crew."
+  },
+  {
+   "question": "Is the American blockade working?",
+   "positions": [
+    {
+     "who": "U.S. Central Command",
+     "says": "Yes: 175 ships turned back and eight disabled since July.",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
+    {
+     "who": "Kpler, on crude",
+     "says": "No Iranian crude has been loaded for export since 24 August.",
+     "url": "https://aa.com.tr/en/americas/factbox-what-has-100-days-of-us-economic-pressure-meant-for-iran/4146815"
+    },
+    {
+     "who": "Kpler, on everything else",
+     "says": "More than 180 cargoes of fuel, bottled gas and petrochemicals still got out.",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html"
+    },
+    {
+     "who": "Iran",
+     "says": "It has begun to break the blockade.",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+    }
+   ],
+   "whyTheyDiffer": "It has stopped Iran's crude, its main source of money, and leaks on smaller cargoes. It has not done what it was meant to do, which was to make Iran open the strait. No evidence was found of an Iranian crude cargo getting through in December."
+  },
+  {
+   "question": "Did Iraq stop exporting oil on 23 December?",
+   "positions": [
+    {
+     "who": "Unnamed Iraqi security official, to Al Jazeera",
+     "says": "Yes, Iraq could not export that day.",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "who": "Iraqi oil ministry",
+     "says": "No disruption so far, though more attacks would certainly hurt.",
+     "url": "https://tass.com/world/2240325"
+    }
+   ],
+   "whyTheyDiffer": "One is an anonymous official on the day, the other a ministry with buyers to reassure. The area where tankers transfer cargo off Basra was suspended. December loading data, not yet published, will settle it."
+  },
+  {
+   "question": "Is a safe-passage deal close?",
+   "positions": [
+    {
+     "who": "United Nations",
+     "says": "There is clear progress, but political agreement is still needed.",
+     "url": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
+    },
+    {
+     "who": "Abbas Araghchi, Iranian foreign minister",
+     "says": "The strait can open the day after the U.S. lifts the blockade and meets its June promises.",
+     "url": "https://news.antiwar.com/2026/12/15/araghchi-us-must-fulfill-its-commitments-under-islamabad-mou-for-strait-of-hormuz-to-reopen/"
+    },
+    {
+     "who": "Donald Trump",
+     "says": "\"We don't think we need an agreement any longer.\"",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ],
+   "whyTheyDiffer": "The UN is describing a technical plan, and the plan is ready. The decision is political, and each capital wants the other to move first. The UN's starting point is about five fertiliser ships a day, so even a yes would not reopen the strait to oil."
+  }
+ ],
+ "gaps": [
+  "No IEA figure for oil through the strait in July or October was found. The agency's August to December reports refused automated reading, so those months rest on search extracts and press reports.",
+  "The U.S. has not published how many mines it found, which ships it protects, or how it worked out its 96 percent figure.",
+  "Nobody has published an estimate of attacks that go unreported, although UKMTO says most ships that are hit stay silent. Every attack total here is therefore a minimum.",
+  "No tonnage was found for fertiliser, sulphur or ammonia through the strait after September.",
+  "Whether any owner has paid Iran for passage, and how much, is not known. Paying would break U.S. sanctions, so silence proves nothing.",
+  "The text of the UN safe-passage plan is not public, and neither Tehran nor Washington has said what it would accept.",
+  "Counts for the second half of December are provisional. Kpler usually raises recent weeks by 40 to 50 percent, so the sharp fall reported before Christmas may shrink.",
+  "The UN agency's list does not say who attacked a ship. We could match 17 entries to U.S. statements and two to ships Iran detained; blame for the other 164 rests on governments, security sources and inference."
+ ],
  "attackLog": {
-  "note": "",
+  "note": "Every row is one of the 183 incidents the International Maritime Organization had confirmed in the Gulf, the Strait of Hormuz and the Gulf of Oman by 24 December 2026. It counts incidents, not all proven attacks: 17 were caused by U.S. forces enforcing the blockade, including the seizure of the Touska, and two are ships that Iran detained. The deaths add up to 31 because one was a shipyard worker; the agency counts 30 seafarers. Positions are worked out from the agency's written descriptions, such as '9 NM north-east of Khasab', and are approximate; 85 rows give no usable place and are left without coordinates. The agency does not name the attacker, so 'not stated by IMO' means exactly that. UKMTO says most ships that are hit do not report it, so the true number is higher.",
   "rows": [
    {
     "date": "2026-12-24",
