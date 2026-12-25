@@ -1,0 +1,3265 @@
+{
+ "slug": "yemen-saudi",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Yemen's war came back in July, and the Houthis have the better of it. On 24 December, by the account of the government's own officials, they took Jabal Arous, the mountain that looks down on the besieged city of Taiz. They told the city to surrender.\n\nIt began on 13 July, when Yemen's Saudi-backed government bombed the runway at Sanaa airport to stop an Iranian plane landing. The Houthis fired at a Saudi airport the same day and a week later declared a blockade of Saudi shipping. In September they swept down the Red Sea coast and took Mokha, the islands and the shore of Bab el-Mandeb. A government offensive in October, with more than 100 Saudi aircraft overhead, won back part of that coast and claimed Mokha. Mokha was not retaken. By mid-November the government had given up the rest to protect Aden, its temporary capital. The Houthis now stand about 60 km from Aden, by the government's own estimate. Specialists doubt they will storm it soon, since cutting its roads would cost them less.\n\nThe government's trouble is less a shortage of weapons than of unity. Its side is made up of northern army units, southern separatists who want their own country, and brigades that depend on Saudi or Emirati pay. Riyadh broke the strongest separatist force in January. No relief column for Taiz is in sight.\n\nTwo popular stories do not hold up. The first is that the Red Sea is shut. The blockade is aimed at Saudi Arabia and has been thinly enforced: seven merchant ships attacked since July, six of them before September. Suez carried a third more ships in early December than a year before. The second is that bombing will turn the war. Saudi Arabia flew 433 raids in November and killed 263 civilians, by an independent count. Analysts see no discernible effect on the Houthi advance.\n\nNor have Houthi missiles broken Saudi Arabia. By Saudi state television's count they have killed 24 civilians there. They closed Riyadh's airport for about two weeks and have struck at its best-known towers. Yet Saudi crude exports in October were the highest since February.\n\nIran arms and advises the Houthis. The evidence does not show that it commands them: analysts say they passed over an Iranian call to close the strait in July and acted when their own airport was bombed. So a deal with Tehran might not end this war. Nor will Riyadh's allies. Egypt, Pakistan and Britain have sent or promised men or aircraft to guard the kingdom, not to fight in Yemen, and Turkey has ruled out attacking it. Donald Trump had strikes prepared in September and then pulled back.\n\nYemenis are paying for it. The monitoring group ACLED has recorded about 13,550 deaths since August, fighters and civilians together; the true number is not known. More than 400,000 people have fled. The drive from Aden to Taiz takes 26 hours instead of three. A UN food convoy that left Aden on 4 December was still on that road two weeks later. No famine has been declared, but specialists call it a credible risk from February if the siege drags on and tightens.\n\nThere is no ceasefire and no confirmed negotiation. The Houthis want a deal with Riyadh alone, covering ports, airports and oil money. Riyadh says they must settle with Yemen's government. The side that is gaining ground has little reason to hurry.",
+ "facts": [
+  {
+   "id": "yemen-saudi-f01",
+   "claim": "The truce between Saudi Arabia and the Houthis broke on 13 July 2026, when Yemen's Saudi-backed government bombed the runway at Sanaa airport to stop an Iranian plane landing and the Houthis answered with missiles at Abha.",
+   "value": "13 July 2026",
+   "unit": "date",
+   "trueFor": "2026-07-13",
+   "status": "established",
+   "attribution": "Yemeni defence ministry claimed the runway strike; the Houthis blamed Saudi Arabia and claimed Abha",
+   "caveat": "Who actually flew the raid is argued over. The Yemeni government claimed it; the Houthis say it was the Saudi air force.",
+   "pages": [
+    "yemen",
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Houthis fire missiles at Saudi Arabia, breaking years of calm",
+     "url": "https://www.al-monitor.com/originals/2026/07/houthis-accuse-saudi-arabia-striking-sanaa-airport-vow-retaliation",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": "the runway at Sanaa International Airport had been targeted to prevent an Iranian plane from landing in violation of Yemeni sovereignty."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f02",
+   "claim": "On 20 July the Houthis declared a naval blockade of Saudi Arabia, calling it a reply to the long Saudi closure of their own ports and airport.",
+   "value": "20 July 2026",
+   "unit": "date",
+   "trueFor": "2026-07-20",
+   "status": "established",
+   "attribution": "Houthi statement",
+   "caveat": "It named Saudi shipping, not all shipping.",
+   "pages": [
+    "yemen",
+    "timeline",
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis declare naval blockade of Saudi Arabia: What to know",
+     "url": "https://www.aljazeera.com/news/2026/7/20/yemens-houthis-declare-naval-blockade-of-saudi-arabia-what-to-know",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "Houthi leaders in Yemen have declared a naval blockade against Saudi Arabia, effective immediately."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f03",
+   "claim": "The Houthis did not open this front on Iran's timetable: analysts say they passed over earlier Iranian calls in July to close Bab el-Mandeb and moved only after Sanaa airport was hit.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-07-21",
+   "status": "attributed",
+   "attribution": "Critical Threats Project and ISW assessment",
+   "caveat": "An outside reading of Houthi motives, not a document or an admission.",
+   "pages": [
+    "yemen",
+    "iran-military",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 21 July 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-21-2026",
+     "date": "2026-07-21",
+     "opened": true,
+     "quote": "The Houthis did not adhere to earlier Iranian calls in July to close the Bab al Mandeb Strait during the recent conflict"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f04",
+   "claim": "Mokha, on the Red Sea coast, fell to the Houthis on 10 September and has not been retaken, although the government announced its recapture in early October.",
+   "value": "10 September 2026",
+   "unit": "date",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "AFP and Yemeni military source for the capture; Reuters for the failure to retake it",
+   "caveat": "The government's 5 October recapture claim was widely reported. Reuters, satellite analysts and later events do not support it.",
+   "pages": [
+    "yemen",
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "Yemen's Houthis seize key city on Red Sea",
+     "url": "https://www.al-monitor.com/originals/2026/09/yemens-houthis-seize-key-city-red-sea-military-source",
+     "date": "2026-09-10",
+     "opened": true,
+     "quote": "Yemen's Houthis seized control of the strategic Red Sea port city of Mocha on Thursday"
+    },
+    {
+     "publisher": "Reuters via KFGO",
+     "title": "After Yemen setback, Saudi Arabia replaces military commander",
+     "url": "https://kfgo.com/2026/11/16/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "they were unable to drive the Houthis entirely away from the area or to retake the city of al-Mocha further up the coast."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f05",
+   "claim": "Satellite pictures taken on 28 October show trenches, earth walls and roadblocks around Mokha, with a double trench line facing south, where an attack would come from.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-28",
+   "status": "established",
+   "attribution": "INSS and ImageSat International image analysis",
+   "caveat": "The pictures show fortification. The authors say they do not prove control of the countryside, or what happened after 28 October.",
+   "pages": [
+    "yemen",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS and ImageSat International",
+     "title": "The Campaign in Yemen: Al-Mokha as a Case Study for Houthi Entrenchment and the Limits of Saudi Power",
+     "url": "https://www.inss.org.il/publication/mokha-yemen/",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "most notably a double defensive line south of the city"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f06",
+   "claim": "Government forces abandoned Dhubab airport and the shore of Bab el-Mandeb on 15 November, and the Houthis filled the gap.",
+   "value": "15 November 2026",
+   "unit": "date",
+   "trueFor": "2026-11-15",
+   "status": "established",
+   "attribution": "Announced by the southern forces themselves",
+   "caveat": "The government called it a redeployment. A Yemeni military analyst told Al Jazeera it was a retreat.",
+   "pages": [
+    "yemen",
+    "now",
+    "timeline",
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Pullback by Yemen government forces hands Houthis greater leverage over Bab Al Mandeb",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/15/southern-yemeni-forces-withdraw-from-area-near-bab-al-mandab/",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "ceding control of the strategic waterway to the Houthis."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthis edge closer to Aden as Yemeni forces pull out of Bab al-Mandeb",
+     "url": "https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "the withdrawal left a vast vacuum filled by the Houthis"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f07",
+   "claim": "The November advance gave the Houthis about 60 km of coastline on the Gulf of Aden, beyond the strait itself, as far as Khor Umairah.",
+   "value": "60",
+   "unit": "kilometres of coast",
+   "trueFor": "2026-11-17",
+   "status": "attributed",
+   "attribution": "Middle East Eye",
+   "caveat": "Control of a coast road is not the same as control of every village behind it.",
+   "pages": [
+    "yemen",
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Middle East Eye",
+     "title": "Yemen's government forces withdraw from Bab al-Mandab and west coast to defend Aden",
+     "url": "https://www.middleeasteye.net/news/yemen-government-forces-withdraw-bab-mandab-west-coast-defend-aden",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "The latest advance has given the Houthis control of approximately 60km of coastline along the Gulf of Aden"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f08",
+   "claim": "The Houthis are dug in at Bab el-Mandeb: satellite pictures show a new trench line about 29 km long west of Jabal Kharaz, cut between 22 October and 3 November.",
+   "value": "29",
+   "unit": "kilometres of trench",
+   "trueFor": "2026-11-03",
+   "status": "established",
+   "attribution": "Satellite analysis, mostly Planet Labs images",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Garowe Online",
+     "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab",
+     "url": "https://www.garoweonline.com/en/news/world/satellite-images-show-houthis-digging-trenches-around-bab-al-mandab",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "No such line was visible on Oct. 22, and it had reached Huwayrib by Nov. 3."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f09",
+   "claim": "The Houthis are roughly 60 km from Aden, by the government's own estimate, and have paused there while they concentrate on Taiz.",
+   "value": "60",
+   "unit": "kilometres",
+   "trueFor": "2026-12-15",
+   "status": "attributed",
+   "attribution": "Yemeni government military spokesman",
+   "caveat": "Reports from mid-November to mid-December give 60 to 100 km. They measure from different front-line villages and to different edges of the city.",
+   "pages": [
+    "yemen",
+    "now",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Aden: Between the Houthi threat and political disputes",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "about 60km (37 miles), according to estimates by the Yemeni government military spokesman"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 21 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "The Houthis have largely paused offensive operations on other fronts in southwestern Yemen in recent days"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f10",
+   "claim": "Taiz has been completely surrounded since 12 October; the last main road to Aden was cut at al-Turbah on 4 October.",
+   "value": "12 October 2026",
+   "unit": "date",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "Critical Threats Project and ISW; Al Jazeera",
+   "caveat": "Small amounts of food still came in over mountain tracks in November.",
+   "pages": [
+    "yemen",
+    "now",
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 12 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-12-2026",
+     "date": "2026-10-12",
+     "opened": true,
+     "quote": "The Houthis fully encircled Taiz City on October 12"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping the siege of Yemen's Taiz, and the price families are paying",
+     "url": "https://www.aljazeera.com/news/2026/10/28/mapping-the-siege-of-yemens-taiz-and-the-price-families-are-paying",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "The Houthis took the town of al-Turbah by October 4, severing the Taiz-Al-Turbah-Aden Road, the main artery for goods."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f11",
+   "claim": "On 24 December the Houthis took Jabal Arous, the highest point above Taiz, and called on the city to surrender.",
+   "value": "24 December 2026",
+   "unit": "date",
+   "trueFor": "2026-12-24",
+   "status": "attributed",
+   "attribution": "Houthi announcement, confirmed to AFP by four Yemeni government officials",
+   "caveat": "The summit changed hands several times in the preceding days. The government says it is counter-attacking and still holds nearby hills.",
+   "pages": [
+    "now",
+    "yemen",
+    "timeline",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 24 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Four Yemeni government officials confirmed to AFP that the Houthis took ”full control” of Jabal Arous."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+     "url": "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Government forces still held several surrounding hills and military positions as fierce fighting continued"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f12",
+   "claim": "Nobody is close to relieving Taiz: a rescue force would have to fight through about 90 km of Houthi-held ground.",
+   "value": "90",
+   "unit": "kilometres",
+   "trueFor": "2026-12-14",
+   "status": "attributed",
+   "attribution": "Critical Threats Project and ISW",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "scenarios",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 14 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-14-2026",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "these disparate forces lack the ability to coordinate an offensive that must advance 90 kilometers into the Houthi rear to accomplish a breakout."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f13",
+   "claim": "The government's big offensive, \"Dawn of Yemen\", began on 4 October with more than 100 Saudi aircraft overhead and had stalled at Dhubab within days.",
+   "value": "100",
+   "unit": "Saudi aircraft, more than",
+   "trueFor": "2026-10-05",
+   "status": "attributed",
+   "attribution": "Critical Threats Project and ISW",
+   "caveat": "It did retake Dhubab, Perim and al-Aradi for a few weeks.",
+   "pages": [
+    "yemen",
+    "timeline",
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 5 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-5-2026",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "Over 100 Saudi aircraft provided air support to Yemeni government-aligned forces during the initial assault"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 7 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-07-2026",
+     "date": "2026-10-07",
+     "opened": true,
+     "quote": "pushing Houthi forces back to Dhubab"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f14",
+   "claim": "The offensive failed for a political reason before a military one: the forces on the government side do not answer to one command and do not want the same country.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-07",
+   "status": "attributed",
+   "attribution": "Critical Threats Project and ISW; Mohammed al-Qadhi, conflict analyst, to Reuters",
+   "caveat": "A judgement, though one shared by almost every specialist consulted.",
+   "pages": [
+    "yemen",
+    "analysis",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 7 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-07-2026",
+     "date": "2026-10-07",
+     "opened": true,
+     "quote": "indicative of a lack of coordination among the various Yemeni government-aligned groups and their commanders"
+    },
+    {
+     "publisher": "Reuters via KFGO",
+     "title": "After Yemen setback, Saudi Arabia replaces military commander",
+     "url": "https://kfgo.com/2026/11/16/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "The government was aiming to recapture Sanaa, but now they are defending Aden"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f15",
+   "claim": "Tariq Saleh's National Resistance Forces, which held Mokha for years, were effectively destroyed in September and are being rebuilt and folded into other units.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-10",
+   "status": "attributed",
+   "attribution": "Yemeni military sources, via Critical Threats Project and ISW",
+   "caveat": "A Marib analyst says he still has about ten brigades on paper.",
+   "pages": [
+    "yemen",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 10 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "the NRF was effectively destroyed during the Houthis’ offensive along the Red Sea coastal plain in September 2026."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f16",
+   "claim": "In January Saudi Arabia broke the main southern separatist force, the Emirati-backed Southern Transitional Council; its leaders now say that cleared the way for the Houthis.",
+   "value": "January 2026",
+   "unit": "date",
+   "trueFor": "2026-11-17",
+   "status": "attributed",
+   "attribution": "Amr al-Bidh, the council's representative",
+   "caveat": "Self-serving, but independent analysts also link January's split to September's collapse.",
+   "pages": [
+    "yemen",
+    "analysis",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthi advance on Aden may spur resurgence of Yemen's southern separatists",
+     "url": "https://www.aljazeera.com/news/2026/11/17/houthi-advance-on-aden-sparks-resurgence-of-yemens-southern-separatists",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "the most effective anti-Houthi force in Yemen was taken apart by decisions in Riyadh, not by the Houthis"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f17",
+   "claim": "The separatists will not fight beyond the old southern border and in October demanded a referendum on independence.",
+   "value": "October 2026",
+   "unit": "date",
+   "trueFor": "2026-10-18",
+   "status": "attributed",
+   "attribution": "HNGN, citing the Guardian and southern statements",
+   "caveat": "Some southern units did begin reinforcing the front west of Aden on 12 November.",
+   "pages": [
+    "yemen",
+    "analysis",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "HNGN",
+     "title": "UAE Returns to Yemen War Under Saudi Air Cover",
+     "url": "https://www.hngn.com/articles/273541/20261018/uae-returns-yemen-war-under-saudi-air-cover.htm",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "fighters still refuse to deploy beyond the former South Yemen's boundaries"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 13 November 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-13-2026",
+     "date": "2026-11-13",
+     "opened": true,
+     "quote": "began to reinforce the Southern Giants Brigades and Homeland Shield Forces in southwest Lahij Governorate on November 12."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f18",
+   "claim": "The United Arab Emirates, which left Yemen in January after a clash with Riyadh, is reported to have resumed paying southern brigades in October under Saudi air cover.",
+   "value": "October 2026",
+   "unit": "date",
+   "trueFor": "2026-10-18",
+   "status": "attributed",
+   "attribution": "The Guardian's Yemeni sources, relayed by HNGN and CTP-ISW",
+   "caveat": "Neither government has confirmed it.",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "HNGN",
+     "title": "UAE Returns to Yemen War Under Saudi Air Cover",
+     "url": "https://www.hngn.com/articles/273541/20261018/uae-returns-yemen-war-under-saudi-air-cover.htm",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "Neither government has confirmed the deal publicly."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 18 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-18-2026",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "agreed to resume salary payments for unspecified Yemeni government-aligned forces fighting the Houthis"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f19",
+   "claim": "The deadliest strike on Saudi Arabia hit Riyadh's King Khalid airport on 10 October: at least 12 dead and 309 wounded by the Saudi count.",
+   "value": "12",
+   "unit": "killed",
+   "trueFor": "2026-10-10",
+   "status": "established",
+   "attribution": "Saudi civil aviation authority",
+   "caveat": "Amnesty International later put the dead at 13. ACLED counts at least 18 killed at the airport over four days of strikes that week.",
+   "pages": [
+    "yemen",
+    "timeline",
+    "human-cost",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says 12 killed, 300 wounded in Houthi attack on Riyadh airport",
+     "url": "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured",
+     "date": "2026-10-10",
+     "opened": true,
+     "quote": "At the latest count, at least 309 people were wounded, it said."
+    },
+    {
+     "publisher": "Amnesty International via ReliefWeb",
+     "title": "Saudi Arabia/Yemen: Civilians must not pay the price of escalation in hostilities",
+     "url": "https://reliefweb.int/report/yemen/saudi-arabiayemen-civilians-must-not-pay-price-escalation-hostilities",
+     "date": "2026-10-14",
+     "opened": true,
+     "quote": "killed 13 people and wounded hundreds"
+    },
+    {
+     "publisher": "ACLED",
+     "title": "Escalating Houthi attacks disrupt Saudi aviation and increase risks to energy exports",
+     "url": "https://acleddata.com/report/escalating-houthi-attacks-disrupt-saudi-aviation-and-increase-risks-energy-exports",
+     "date": "2026-10-23",
+     "opened": true,
+     "quote": "which have killed at least 18 people and wounded more than 300."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f20",
+   "claim": "Saudi state television counted 24 civilians killed and 513 injured by Houthi attacks between August and 9 December.",
+   "value": "24",
+   "unit": "civilians killed",
+   "trueFor": "2026-12-09",
+   "status": "attributed",
+   "attribution": "Al-Ekhbariya, Saudi state broadcaster",
+   "caveat": "A government count that leaves out soldiers. Deaths reported since, such as the worker killed at Jizan port on 20 December, come on top.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Houthi attacks killed 24 civilians, injured 513 in Saudi Arabia since August: Report",
+     "url": "https://www.aa.com.tr/en/middle-east/houthi-attacks-killed-24-civilians-injured-513-in-saudi-arabia-since-august-report/4153482",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "Houthi attacks on Saudi Arabia killed 24 civilians and injured 513 others from August to December"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f21",
+   "claim": "Riyadh's airport is open but shrunken: in mid-December British Airways, Lufthansa, Air France, KLM and Emirates were still not flying there.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-13",
+   "status": "established",
+   "attribution": "Contrail, from airline notices and flight tracking",
+   "caveat": "Return dates run from early January to the end of February and have slipped before.",
+   "pages": [
+    "yemen",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Contrail",
+     "title": "Is Riyadh Airport Open? Yes, but Many Airlines Are Staying Away Into 2027",
+     "url": "https://www.thecontrail.org/riyadh-airport-reopening-flights-permission/",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "But many foreign airlines still haven't come back after October's Houthi attacks, and several are staying away into 2027."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f22",
+   "claim": "A projectile struck at Riyadh's Kingdom Tower at 1.20 am on 9 December, injuring 13; it was the sixth strike on a tall building there since November.",
+   "value": "13",
+   "unit": "injured",
+   "trueFor": "2026-12-09",
+   "status": "established",
+   "attribution": "Saudi Civil Defence; Reuters reporter at the scene",
+   "caveat": "The coalition said it had shot down both missiles. Onlookers at first saw no marks on the tower; the owner later ordered repairs.",
+   "pages": [
+    "yemen",
+    "now",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (Australia), with Reuters",
+     "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+     "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "the sixth strike on a tall building since November"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "injuring 13 people and causing material damage, according to Saudi authorities."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f23",
+   "claim": "The strikes have not stopped Saudi oil: crude exports reached 6.27 million barrels a day in October, the most since February.",
+   "value": "6.27",
+   "unit": "million barrels a day",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "Joint Organisations Data Initiative, reported by Reuters",
+   "caveat": "These are figures Saudi Arabia files itself, and October followed a September low caused by the pipeline shutdown.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "now",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via BOE Report",
+     "title": "Saudi crude oil exports hit eight-month high in October, data shows",
+     "url": "https://boereport.com/2026/12/21/saudi-crude-oil-exports-hit-eight-month-high-in-october-data-shows/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "rose nearly 16.5% from September to 6.27 million barrels per day, the highest level since February"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f24",
+   "claim": "The heaviest blow to Saudi oil did not come from Yemen: drones launched from Iraq shut the East-West pipeline on 10 September.",
+   "value": "10 September 2026",
+   "unit": "date",
+   "trueFor": "2026-09-11",
+   "status": "established",
+   "attribution": "Saudi Arabia; Iraq condemned the attack and dismissed a commander",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says East-West pipeline hit by drones launched from Iraq",
+     "url": "https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "Saudi Arabia has shut down its East-West oil pipeline after it was hit by drones launched from Iraq."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f25",
+   "claim": "Nearly 60% of Houthi attacks recorded by ACLED up to mid-October fell on Saudi Arabia's three southern border provinces, not on Riyadh.",
+   "value": "60",
+   "unit": "per cent, nearly",
+   "trueFor": "2026-10-14",
+   "status": "attributed",
+   "attribution": "ACLED",
+   "caveat": "Covers mid-July to 14 October. Attacks on Riyadh rose afterwards.",
+   "pages": [
+    "yemen",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "ACLED",
+     "title": "Escalating Houthi attacks disrupt Saudi aviation and increase risks to energy exports",
+     "url": "https://acleddata.com/report/escalating-houthi-attacks-disrupt-saudi-aviation-and-increase-risks-energy-exports",
+     "date": "2026-10-23",
+     "opened": true,
+     "quote": "have been concentrated in the southern provinces of Asir, Jizan, and Najran."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f26",
+   "claim": "Saudi air raids killed 263 civilians in Yemen in November, the worst month for civilian harm from the air since December 2017.",
+   "value": "263",
+   "unit": "civilians killed",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Yemen Data Project",
+   "caveat": "An independent count built from open reporting; it uses the lowest credible toll. The coalition says it hits only military targets.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "November was the worst month for civilian harm in Saudi air raids since December 2017"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f27",
+   "claim": "From 13 July to the end of November the same project counted 1,127 Saudi air raids and 509 civilians killed, 113 of them children.",
+   "value": "509",
+   "unit": "civilians killed",
+   "trueFor": "2026-11-30",
+   "status": "attributed",
+   "attribution": "Yemen Data Project",
+   "caveat": "One raid can be several bombs. December is not yet counted.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "113 of the 509 deaths (22%)."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f28",
+   "claim": "The bombing has not slowed the Houthi ground war: analysts find \"no discernible impact\" on their advances.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-21",
+   "status": "attributed",
+   "attribution": "Critical Threats Project and ISW",
+   "caveat": "They say strikes on ports, factories and fuel take time to reach the front line, if they ever do.",
+   "pages": [
+    "yemen",
+    "analysis",
+    "forces",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 21 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "have thus far made no discernible impact on the Houthis' ability to achieve a series of tactical and operational successes"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f29",
+   "claim": "Seventeen people were killed at a camp for poor families on the northern edge of Sanaa on 22 December, and who killed them is not settled.",
+   "value": "17",
+   "unit": "killed",
+   "trueFor": "2026-12-22",
+   "status": "disputed",
+   "attribution": "Houthi-run health ministry for the toll",
+   "caveat": "The Houthis blame a Saudi strike. The government says a Houthi missile fired from Dhamar fell there. Reuters confirmed where the hospital footage was filmed, not who fired.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Reuters could not independently verify the origin of the launched attack."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f30",
+   "claim": "The blockade has been thinly enforced at sea: seven merchant ships were attacked between 20 July and 17 December, and six of those came before September.",
+   "value": "7",
+   "unit": "merchant ships",
+   "trueFor": "2026-12-17",
+   "status": "established",
+   "attribution": "German Navy Shipping Centre",
+   "caveat": "The German list says the seventh, the Lilac, sank. The British monitor withdrew that report.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security Update Brief, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "a total of seven (7) commercial vessels have been"
+    },
+    {
+     "publisher": "Security Council Report",
+     "title": "Yemen, December 2026 Monthly Forecast",
+     "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "there have been no confirmed attacks attributed to the group since August"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f31",
+   "claim": "Traffic through Suez is rising, not collapsing: 726 ships passed in the first half of December, against 531 a year earlier, and canal income doubled to $373 million.",
+   "value": "726",
+   "unit": "ship transits",
+   "trueFor": "2026-12-15",
+   "status": "attributed",
+   "attribution": "Suez Canal Authority",
+   "caveat": "The canal authority's own figures, and the comparison is with a year already depressed by the 2023-25 Houthi attacks.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Zawya / Arab Finance",
+     "title": "Suez Canal revenues surge 100.5% in first 15 days of December",
+     "url": "https://www.zawya.com/en/business/north-africa/suez-canal-revenues-surge-100.5-in-first-15-days-of-december-2960565",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "726 vessels transited the canal since the beginning of December, with a combined net tonnage of 45.6 million tons"
+    },
+    {
+     "publisher": "Fresh Plaza",
+     "title": "Suez Canal forecasts US$6.4 billion in revenue as shipping traffic recovers",
+     "url": "https://www.freshplaza.com/north-america/article/9905083/suez-canal-forecasts-us-6-4-billion-in-revenue-as-shipping-traffic-recovers/",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The canal recorded 726 vessel transits during the first 15 days of December 2026, compared with 531 during the corresponding period last year."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f32",
+   "claim": "The Saudi-linked tanker Lilac, hit off Djibouti on 16 December, did not sink as first reported; it was still burning and adrift two days later.",
+   "value": "4 to 7",
+   "unit": "missing",
+   "trueFor": "2026-12-18",
+   "status": "unverified",
+   "attribution": "UK Maritime Trade Operations, which withdrew its report of a sinking; Djibouti's presidency",
+   "caveat": "Nobody has claimed the attack. It may be Houthi; that is not established.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Heyday News",
+     "title": "Tanker Lilac still afloat and burning off Djibouti; up to 7 missing",
+     "url": "https://heyday.news/articles/lilac-tanker-afloat-burning-djibouti-missing-crew-1323125f",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "The British maritime monitor UKMTO has withdrawn its report that the Saudi-linked tanker sank."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f33",
+   "claim": "Houthi threats against Jeddah thinned the queue but did not close the port: 19 ships were waiting on 15 December, about 40% below normal, while the berths stayed busy.",
+   "value": "19",
+   "unit": "ships at anchor",
+   "trueFor": "2026-12-15",
+   "status": "established",
+   "attribution": "Windward, satellite radar",
+   "caveat": "A single satellite pass. None of the strikes the Houthis claimed on the port had been confirmed.",
+   "pages": [
+    "yemen",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Houthi Threats Cut Ships Waiting Off Jeddah Port by 40%, but the Port Keeps Working",
+     "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "None of the claimed strikes have been confirmed."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f34",
+   "claim": "Iran supplies and advises the Houthis but does not command them. Officials told Reuters that Tehran gave arms and guidance for the capture of Mokha.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-10",
+   "status": "attributed",
+   "attribution": "Yemeni, Iranian and regional sources to Reuters, via CTP-ISW",
+   "caveat": "Tehran denies directing the group.",
+   "pages": [
+    "yemen",
+    "iran-military",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 10 September 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-10-2026",
+     "date": "2026-09-10",
+     "opened": true,
+     "quote": "Iran provided arms and guidance to the Houthis to support the offensive to seize Mokha Port"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f35",
+   "claim": "The Houthis can now build much of their own arsenal: investigators found evidence of local missile airframe and motor assembly.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-14",
+   "status": "established",
+   "attribution": "Conflict Armament Research, from seized parts",
+   "caveat": "Based on parts that were caught. It does not show how many missiles are made.",
+   "pages": [
+    "yemen",
+    "iran-military",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Conflict Armament Research",
+     "title": "Field Dispatch: Houthi ballistic missile manufacturing",
+     "url": "https://www.conflictarm.com/wp-content/uploads/2026/10/CAR-Field-Dispatch_Houthi-Ballistic-Missile-Manufacturing-October-2026.pdf",
+     "date": "2026-10-14",
+     "opened": true,
+     "quote": "evidence points to local airframe and"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f36",
+   "claim": "Trump ordered strikes on the Houthis prepared in September at the Saudi crown prince's request, then pulled back as bombs were being loaded.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-20",
+   "status": "attributed",
+   "attribution": "The New York Times, citing US officials, republished by The Philadelphia Inquirer",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "reactions",
+    "timeline",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "The New York Times via The Philadelphia Inquirer",
+     "title": "Trump gets caught in a dilemma over a Saudi plea for military help",
+     "url": "https://www.inquirer.com/news/nation-world/donald-trump-saudi-request-houthis-20260921.html",
+     "date": "2026-09-21",
+     "opened": true,
+     "quote": "troops were loading bombs onto U.S. warplanes selected for the missions, and the wave of attacks was just about to begin"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f37",
+   "claim": "The United States helps the Saudi campaign with intelligence and, since early October, by refuelling Saudi jets, which it had stopped doing in 2018; it has not bombed the Houthis.",
+   "value": "October 2026",
+   "unit": "date",
+   "trueFor": "2026-10-05",
+   "status": "attributed",
+   "attribution": "A US official to Al Jazeera, reported by Antiwar.com; CTP-ISW for intelligence",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Antiwar.com",
+     "title": "US Resumes Refueling Saudi Fighter Jets for Yemen War After Eight Years",
+     "url": "https://news.antiwar.com/2026/10/05/us-resumes-refueling-saudi-fighter-jets-for-yemen-war-after-eight-years/",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "The US is refueling Saudi fighter jets as part of its support for Riyadh’s war in Yemen"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 5 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-5-2026",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "US intelligence is reportedly supporting the air campaign"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f38",
+   "claim": "Britain flies Typhoons to shoot down missiles and drones over Saudi Arabia and refuels Saudi jets, including those striking Houthi targets, but does not bomb Yemen itself.",
+   "value": "20 October 2026",
+   "unit": "date",
+   "trueFor": "2026-10-20",
+   "status": "established",
+   "attribution": "UK Ministry of Defence",
+   "caveat": "London calls all of this defensive. Its own statement says the refuelling supports Saudi operations \"to degrade Houthi military targets in Yemen\".",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Government",
+     "title": "Operational update 20 October: UK military support to the Kingdom of Saudi Arabia",
+     "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "These aircraft will operate in a defensive role and will not conduct offensive strikes against the Houthis."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f39",
+   "claim": "The allies who came to Saudi Arabia's aid came to guard it, not to fight in Yemen: Egypt has sent troops, armour and missiles to protect \"sensitive sites\", numbers undisclosed.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-11",
+   "status": "established",
+   "attribution": "Egypt's foreign minister",
+   "caveat": "Sources told The National the Egyptians numbered in the hundreds.",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Egyptian Foreign Minister says country's military is helping Saudi Arabia defend 'sensitive' sites",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/11/egypts-foreign-minister-says-countrys-military-is-helping-saudi-arabia-defend-sensitive-sites/",
+     "date": "2026-11-11",
+     "opened": true,
+     "quote": "in a defensive rather than offensive capacity."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f40",
+   "claim": "Pakistan announced on 29 November that it would send troops under its August pact with Riyadh and Ankara, without a number, task or arrival date.",
+   "value": "29 November 2026",
+   "unit": "date",
+   "trueFor": "2026-11-29",
+   "status": "established",
+   "attribution": "Pakistan's military, reported by AP",
+   "caveat": "Reuters reported in May that about 8,000 Pakistani troops were already in the kingdom under an earlier agreement.",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's statement didn't disclose the number of soldiers, specific assignments, duration of the deployment or when troops would arrive."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Can Turkey and Pakistan defend Saudi Arabia from the Houthis?",
+     "url": "https://www.newarab.com/analysis/can-turkey-and-pakistan-defend-saudi-arabia-houthis",
+     "date": "2026-10-12",
+     "opened": true,
+     "quote": "Reuters reported in May that Islamabad had deployed about 8,000 troops under the 2025 Strategic Mutual Defence Agreement"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f41",
+   "claim": "Turkey pledged rapid help on 5 October without saying what or when, and its ministers have ruled out attacking Yemen from Saudi soil.",
+   "value": "5 October 2026",
+   "unit": "date",
+   "trueFor": "2026-10-12",
+   "status": "attributed",
+   "attribution": "Joint statement of the three pact members; The New Arab",
+   "caveat": "Turkish technical and air-defence teams were reported in the kingdom before the pact. We found no later public announcement of a troop deployment; that is not proof there was none.",
+   "pages": [
+    "yemen",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "The New Arab",
+     "title": "Can Turkey and Pakistan defend Saudi Arabia from the Houthis?",
+     "url": "https://www.newarab.com/analysis/can-turkey-and-pakistan-defend-saudi-arabia-houthis",
+     "date": "2026-10-12",
+     "opened": true,
+     "quote": "left troop numbers, equipment, missions, and deployment schedules publicly unspecified."
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Turkey rules out launching attacks on Yemen from Saudi Arabia",
+     "url": "https://www.middleeasteye.net/news/turkey-rules-out-launching-attacks-yemen-saudi-arabia",
+     "date": "2026-10-08",
+     "opened": true,
+     "quote": "Turkey will not send troops to another country's territory to launch an attack there"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f42",
+   "claim": "ACLED records about 13,550 people killed in Yemen's fighting between 1 August and 18 December, fighters and civilians together; October, with 4,473, is the deadliest month in its record, which starts in 2015.",
+   "value": "13,554",
+   "unit": "reported deaths",
+   "trueFor": "2026-12-18",
+   "status": "attributed",
+   "attribution": "ACLED, via the UN's Humanitarian Data Exchange; our addition of its monthly totals",
+   "caveat": "Compiled from news and local reports, some of which come from the warring sides. December covers 18 days. Nearly three-quarters of the deaths were in Taiz (6,465) and Lahij (3,491).",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Yemen - Conflict Events",
+     "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "A weekly dataset providing the total number of reported political violence events and fatalities in Yemen broken down by month."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+     "url": "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "At least 13,000 people, including fighters and civilians,"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f43",
+   "claim": "Hospitals reporting to the World Health Organization counted 2,785 dead and 13,041 injured from August to 14 December.",
+   "value": "2,785",
+   "unit": "deaths",
+   "trueFor": "2026-12-14",
+   "status": "attributed",
+   "attribution": "WHO, from the government side's emergency operations centre",
+   "caveat": "Provisional. It mixes fighters and civilians and covers only government-held areas and those who reached a hospital.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "World Health Organization",
+     "title": "Conflict Escalation in Yemen, Situation Report 16",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "The provisional cumulative total since August is 15,826 (13,041 injured, 2,785 deaths)."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f44",
+   "claim": "In November 1,117 civilians were killed or injured across Yemen by all sides, the most in any month since monitoring began in 2018.",
+   "value": "1,117",
+   "unit": "civilians killed or injured",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Civilian Impact Monitoring Project, cited by aid agencies",
+   "caveat": "373 of them died.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "ReliefWeb / NGO joint statement",
+     "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years",
+     "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "This was the highest monthly toll since CIMP began monitoring in 2018"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f45",
+   "claim": "More than 400,000 people have fled their homes inside Yemen since August, and the UN refugee agency says the number could pass 800,000 by May.",
+   "value": "400,000",
+   "unit": "people displaced, more than",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "UNHCR",
+   "caveat": "The May figure is a planning projection that assumes fighting continues at the present pace.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "World News in Brief: Yemen displacement could double",
+     "url": "https://news.un.org/en/story/2026/12/1169058",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "has exceeded 400,000 and could pass 800,000 by May 2027 if fighting continues at its current pace"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f46",
+   "claim": "A 20-litre can of petrol in besieged Taiz cost 120,000 riyals, about $77, in late October, four times the price a year before.",
+   "value": "120,000",
+   "unit": "Yemeni riyals per 20 litres",
+   "trueFor": "2026-10-28",
+   "status": "established",
+   "attribution": "Al Jazeera price survey in the city",
+   "caveat": "Prices in government-held areas use a different, weaker riyal from the one in Sanaa. The two cannot be compared.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping the siege of Yemen's Taiz, and the price families are paying",
+     "url": "https://www.aljazeera.com/news/2026/10/28/mapping-the-siege-of-yemens-taiz-and-the-price-families-are-paying",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "container of petrol now costs 120,000 riyals ($77), four times last year’s price of 30,000 riyals ($19)."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f47",
+   "claim": "The road from Aden to Taiz used to take three hours and now takes about 26, and truck traffic into the city has fallen by 80%.",
+   "value": "26",
+   "unit": "hours, about",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "UN humanitarian office, reported by Asharq Al-Awsat",
+   "caveat": "Asharq Al-Awsat is Saudi-owned; the figures are the UN's.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Asharq Al-Awsat",
+     "title": "International Reports Warn Houthi Siege is Pushing Taiz Toward Famine",
+     "url": "https://english.aawsat.com/arab-world/5355625-international-reports-warn-houthi-siege-pushing-taiz-toward-famine",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The journey between the two cities, which previously took three hours, now takes approximately 26 hours."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f48",
+   "claim": "No famine has been declared. The specialist warning is conditional: famine in Taiz city is a credible risk from February to May 2027 if the siege lasts and tightens.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-17",
+   "status": "attributed",
+   "attribution": "FEWS NET",
+   "caveat": "In November FEWS NET thought it more likely that the siege would not be protracted. It has tightened since.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "FEWS NET",
+     "title": "A prolonged, tightened siege would likely lead to Famine (IPC Phase 5) in Ta'izz City",
+     "url": "https://fews.net/middle-east-and-europe/yemen/alert/november-2026",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "FEWS NET assesses a credible risk of Famine (IPC Phase 5) in Ta’izz City starting during February-May 2027"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f49",
+   "claim": "The UN's first food convoy for Taiz since the fighting grew left Aden on 4 December and was still stuck in Tawr al-Baha on 17 December.",
+   "value": "13",
+   "unit": "days",
+   "trueFor": "2026-12-17",
+   "status": "attributed",
+   "attribution": "United Nations, reported by Press Insider",
+   "caveat": "No later report of its arrival was found.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Press Insider",
+     "title": "Yemen Houthis threaten Aden with a million trapped in Taiz",
+     "url": "https://pressinsider.com/news/yemen-houthis-aden-taiz-siege",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "the convoy was still in the district of Tawr al-Baha in Lahj, between the two cities."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f50",
+   "claim": "Donors had paid for 23.5% of the UN's Yemen aid plan by 6 December: $508 million of the $2.16 billion sought.",
+   "value": "23.5",
+   "unit": "per cent funded",
+   "trueFor": "2026-12-06",
+   "status": "established",
+   "attribution": "UN humanitarian office",
+   "caveat": "UN News put it at \"just over a quarter\" on 22 December.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "'Why have they cut aid?' Hungry Yemenis struggle to feed families amid war",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "had received $508.1m in funding as of December 6, compared with the $2.16bn sought"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f51",
+   "claim": "In the Houthi-held north the food is in the shops but people cannot buy it. A widow in Hodeidah, Umm Sami, buys flour a day at a time.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-27",
+   "status": "established",
+   "attribution": "Al Jazeera interviews",
+   "caveat": "Food imports to the north rose 10% over the summer while fuel imports fell about 85% in August.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Why are families going hungry in northern Yemen even where food is on sale?",
+     "url": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "Sometimes we buy a little flour or oil that lasts just one day because we cannot afford a whole bag"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f52",
+   "claim": "The World Food Programme no longer works in the Houthi-held north, where most Yemenis live: it stopped in 2025 after staff were detained, then ended contracts for 365 workers in January 2026.",
+   "value": "365",
+   "unit": "staff contracts ended",
+   "trueFor": "2026-01",
+   "status": "established",
+   "attribution": "World Food Programme, reported by Al Jazeera",
+   "caveat": "Money and security were both given as reasons.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "'Why have they cut aid?' Hungry Yemenis struggle to feed families amid war",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "terminated contracts with 365 employees in northern Yemen"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f53",
+   "claim": "The Houthis were holding 73 UN staff in the autumn, and a second UN worker died in their custody in October.",
+   "value": "73",
+   "unit": "UN staff detained",
+   "trueFor": "2026-10-31",
+   "status": "established",
+   "attribution": "United Nations, via Security Council Report",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Security Council Report",
+     "title": "Yemen, December 2026 Monthly Forecast",
+     "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "bringing the number of detained UN national personnel to an unprecedented 73 people."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f54",
+   "claim": "Cholera is steady at a high level rather than exploding: 392 suspected cases were reported in the first week of December in the five worst-hit government-side provinces.",
+   "value": "392",
+   "unit": "suspected cases in a week",
+   "trueFor": "2026-12-06",
+   "status": "attributed",
+   "attribution": "World Health Organization",
+   "caveat": "Nothing comparable is published for Houthi areas, so the national picture is unknown.",
+   "pages": [
+    "yemen",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "World Health Organization",
+     "title": "Conflict Escalation in Yemen, Situation Report 16",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Cholera has plateaued at a high level."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f55",
+   "claim": "There is no ceasefire and no confirmed Saudi-Houthi negotiation. The Houthis publicised terms sent through Oman on 29 November and said Riyadh had not answered positively.",
+   "value": "29 November 2026",
+   "unit": "date",
+   "trueFor": "2026-11-30",
+   "status": "established",
+   "attribution": "Mahdi al-Mashat, Houthi political council",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "diplomatic",
+    "scenarios",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are Yemen's warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "He said Riyadh had yet to respond positively to the proposal, which was conveyed by Oman"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f56",
+   "claim": "The two sides want different talks. The Houthis want a deal with Riyadh alone; Riyadh says they must settle with Yemen's government under the UN plan.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-30",
+   "status": "established",
+   "attribution": "Both sides' public statements",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are Yemen's warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "the Houthis are insisting on a bilateral peace deal struck with Saudi Arabia, bypassing any direct agreement with the Yemeni government."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f57",
+   "claim": "Specialists doubt that the Houthis will storm Aden soon; cutting its roads would cost them far less.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-25",
+   "status": "attributed",
+   "attribution": "Abdulghani al-Iryani, Sana'a Center, to The New Arab",
+   "caveat": "Others, including Baraa Shiban of RUSI, think the city is the aim.",
+   "pages": [
+    "yemen",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "The New Arab",
+     "title": "Houthi gains, Aden in sight: Can Saudi Arabia turn the tide?",
+     "url": "https://www.newarab.com/analysis/houthi-gains-aden-sight-can-saudi-arabia-turn-tide",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "going into the city would require tens of thousands of fighters and the losses would be in the thousands."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f58",
+   "claim": "The Yemeni government's October claim that the Houthis used chemical weapons near Taiz has no evidence behind it.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-29",
+   "status": "unverified",
+   "attribution": "Yemeni government; assessed by CTP-ISW",
+   "caveat": "",
+   "pages": [
+    "yemen",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 29 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "The Yemeni government provided no evidence to substantiate these claims"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f59",
+   "claim": "Marib, the government's last stronghold in the north and home to its gas fields, is still in government hands, with fighting on its edges.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "UN envoy, for continued clashes; government army statements for the front",
+   "caveat": "Most reporting from Marib is the government army's own. We found no independent account of the front line in December.",
+   "pages": [
+    "yemen",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "UN Yemen envoy seeks Iran's support to avert further escalation, revive peace talks",
+     "url": "https://www.arabnews.com/middle-east/un-yemen-envoy-seeks-irans-support-to-avert-further-escalation-revive-peace-talks-3016868",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "with heavy fighting concentrated in Taiz and Lahj and continued clashes in Marib and Al-Jawf."
+    },
+    {
+     "publisher": "HNGN",
+     "title": "UAE Returns to Yemen War Under Saudi Air Cover",
+     "url": "https://www.hngn.com/articles/273541/20261018/uae-returns-yemen-war-under-saudi-air-cover.htm",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "the government's last stronghold in the north and the site of its most valuable gas fields"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f60",
+   "claim": "Hodeidah, the port that brings in 70 to 80% of Yemen's imports, is still held by the Houthis and still working, but it was bombed in November more than in any month since 2018.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-30",
+   "status": "attributed",
+   "attribution": "Al Jazeera; Yemen Data Project",
+   "caveat": "No assessment of the port's present capacity was found.",
+   "pages": [
+    "yemen",
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are Yemen's warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "struck last week – handling 70 to 80 percent of these imports."
+    },
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "Al-Hudaydah was hit by the highest number of Saudi air raids in any month since December 2018"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-f61",
+   "claim": "The Hanish islands in the southern Red Sea were taken by the Houthis on 10 and 11 September, and we found no report that the government has got them back.",
+   "value": "11 September 2026",
+   "unit": "date",
+   "trueFor": "2026-12-16",
+   "status": "attributed",
+   "attribution": "Yemeni government official, via CTP-ISW",
+   "caveat": "No independent picture of who is on the islands today was found.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 11 September 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-11-2026",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "The Houthis seized control of the Greater and Lesser Hanish islands in the southern Red Sea"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "yemen-saudi-e01",
+   "date": "2026-07-13",
+   "title": "Sanaa runway bombed, Houthis fire on Abha",
+   "what": "Yemen's government bombed the runway at Sanaa airport to stop an Iranian plane landing. The Houthis blamed Saudi Arabia and fired missiles at Abha airport, their first claimed attack on the kingdom since March 2022.",
+   "why": "It ended four years of quiet between Riyadh and Sanaa.",
+   "category": "strike",
+   "actors": [
+    "Yemeni government",
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Abha airport, Saudi Arabia",
+   "lat": 18.2404,
+   "lon": 42.6566,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Houthis fire missiles at Saudi Arabia, breaking years of calm",
+     "url": "https://www.al-monitor.com/originals/2026/07/houthis-accuse-saudi-arabia-striking-sanaa-airport-vow-retaliation",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": "The strikes are the first claimed by the Houthis against Saudi Arabia since an informal truce went into effect in March 2022"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e02",
+   "date": "2026-07-20",
+   "title": "Houthis declare a blockade of Saudi Arabia",
+   "what": "The Houthis announced a naval embargo on Saudi Arabia, effective at once, in answer to what they call a Saudi siege of their own ports and airport.",
+   "why": "It turned a cross-border exchange into a contest over the Red Sea.",
+   "category": "maritime",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Sanaa, Yemen",
+   "lat": 15.3694,
+   "lon": 44.191,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis declare naval blockade of Saudi Arabia: What to know",
+     "url": "https://www.aljazeera.com/news/2026/7/20/yemens-houthis-declare-naval-blockade-of-saudi-arabia-what-to-know",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "Houthi leaders in Yemen have declared a naval blockade against Saudi Arabia, effective immediately."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e03",
+   "date": "2026-07-22",
+   "title": "Saudi tanker Encelia hit in the Red Sea",
+   "what": "The Houthis said they attacked two Saudi tankers. Saudi Arabia confirmed the Encelia was hit and its crew safe; it gave no details on the second.",
+   "why": "The first ship struck under the blockade.",
+   "category": "maritime",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Southern Red Sea",
+   "lat": 13.6,
+   "lon": 42.6,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis claim attack on two Saudi oil tankers",
+     "url": "https://www.aljazeera.com/news/2026/7/22/yemens-houthis-claim-attack-on-two-saudi-oil-tankers",
+     "date": "2026-07-22",
+     "opened": true,
+     "quote": "The Saudi Press Agency reported that the Encelia had been hit"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e04",
+   "date": "2026-08-06",
+   "title": "Houthi missiles kill dozens of government troops",
+   "what": "Missiles and drones hit government camps in Hadramawt and Marib. A monitoring group put the dead at about 45, some 30 of them in Hadramawt.",
+   "why": "It showed the war would be fought on land as well as at sea.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Marib, Yemen",
+   "lat": 15.4591,
+   "lon": 45.3253,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "SARI Global via ReliefWeb",
+     "title": "Yemen: sharp escalation in Houthi strike lethality and widening cross-border campaign, 3-9 August 2026",
+     "url": "https://reliefweb.int/report/yemen/yemen-sharp-escalation-houthi-strike-lethality-and-widening-cross-border-campaign-3-9-august-2026",
+     "date": "2026-08-17",
+     "opened": true,
+     "quote": "against Nation's Shield camps in Hadramawt and against Marib, killed some 45"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e05",
+   "date": "2026-08-07",
+   "title": "Saudi Arabia, Turkey and Pakistan sign defence pact",
+   "what": "The three signed a mutual defence agreement in Mecca, treating an armed attack on one as an attack on all.",
+   "why": "Riyadh has leaned on it since, and has received guards rather than fighters.",
+   "category": "diplomacy",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan"
+   ],
+   "place": "Mecca, Saudi Arabia",
+   "lat": 21.3891,
+   "lon": 39.8579,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What's in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "stipulating that an armed attack against any of the three would be regarded as an attack on all"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e06",
+   "date": "2026-08-11",
+   "title": "Cargo ship Tihamah hit, sailors and coastguards killed",
+   "what": "Missiles struck the Tanzanian-flagged supply ship Tihamah near Bab el-Mandeb. The Houthis said it carried Saudi military equipment; the government called it a civilian ferry.",
+   "why": "Human Rights Watch lists it among attacks that may be war crimes.",
+   "category": "maritime",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Bab el-Mandeb",
+   "lat": 12.66,
+   "lon": 43.4,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Human Rights Watch",
+     "title": "Yemen: New Attacks by Houthi Include Likely War Crimes",
+     "url": "https://www.hrw.org/news/2026/09/15/yemen-new-attacks-by-houthi-include-likely-war-crimes",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "the vessel was targeted with “three consecutive ballistic missiles.”"
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security Update Brief, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on August 11th, resulting in a fire on"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e07",
+   "date": "2026-08-24",
+   "title": "Saudi tanker Amzan struck far up the Red Sea",
+   "what": "A projectile hit the Saudi tanker Amzan and started a small fire on deck. It sailed on under its own power.",
+   "why": "It was the last confirmed Red Sea ship attack until December.",
+   "category": "maritime",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Red Sea, off Yanbu",
+   "lat": 24.0,
+   "lon": 37.6,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security Update Brief, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on August 24th by an unidentified projectile."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e08",
+   "date": "2026-09-08",
+   "title": "Houthi barrage wounds 73 in Saudi Arabia",
+   "what": "Saudi officials said missiles and drones wounded 73 civilians, women and children among them, in attacks on civilian and energy sites.",
+   "why": "It came as Houthi ground forces were already driving down the Red Sea coast.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Southern Saudi Arabia",
+   "lat": 17.4933,
+   "lon": 44.1277,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says 73 wounded as Houthis attack civilian and energy sites",
+     "url": "https://www.aljazeera.com/news/2026/9/8/houthi-attacks-on-saudi-arabia-have-wounded-73-civilians-official-says",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "Saudi Arabia says 73 wounded as Houthis attack civilian and energy sites"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e09",
+   "date": "2026-09-10",
+   "title": "Houthis take the port of Mokha",
+   "what": "Government troops withdrew and the Houthis entered Mokha after a week-long drive down the coast. AFP counted more than 500 dead in that week, most of them fighters.",
+   "why": "The government lost its main Red Sea port and the road to the strait lay open.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government",
+    "National Resistance Forces"
+   ],
+   "place": "Mokha, Yemen",
+   "lat": 13.3194,
+   "lon": 43.2478,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "Yemen's Houthis seize key city on Red Sea",
+     "url": "https://www.al-monitor.com/originals/2026/09/yemens-houthis-seize-key-city-red-sea-military-source",
+     "date": "2026-09-10",
+     "opened": true,
+     "quote": "the fighting in Yemen has left more than 500 dead, mostly combatants, according to an AFP tally"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e10",
+   "date": "2026-09-11",
+   "title": "Houthis occupy Perim and the Hanish islands",
+   "what": "Houthi fighters landed on the Hanish islands and took Perim, which sits in the middle of Bab el-Mandeb.",
+   "why": "It put them within short range of every ship using the strait.",
+   "category": "maritime",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Perim Island, Bab el-Mandeb",
+   "lat": 12.6583,
+   "lon": 43.4167,
+   "locationPrecision": "exact",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 11 September 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-11-2026",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "The Houthis seized control of the Greater and Lesser Hanish islands in the southern Red Sea"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e11",
+   "date": "2026-09-16",
+   "title": "Saudi F-15 shot down west of Marib",
+   "what": "The Houthis said they shot down a Saudi F-15. The BBC located the wreckage in verified video. Riyadh did not confirm the loss.",
+   "why": "It showed that Saudi control of the air is not free of cost.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Royal Saudi Air Force"
+   ],
+   "place": "West of Marib, Yemen",
+   "lat": 15.45,
+   "lon": 45.1,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "BBC News via Finwire",
+     "title": "Verified video shows wreckage of Saudi fighter jet shot down over Yemen",
+     "url": "https://finwire.io/news/world-news/verified-video-shows-wreckage-of-saudi-fighter-jet-shot-down-over-yemen",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "BBC Verify used the position of the sun and satellite imagery to locate the distinctive landscape"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e12",
+   "date": "2026-09-20",
+   "title": "Trump calls off strikes on the Houthis",
+   "what": "The president told the Pentagon to prepare strikes after a call from the Saudi crown prince, then pulled back as aircraft were being armed. He said the Houthis had so far agreed not to fight the United States.",
+   "why": "Saudi Arabia has had to fight this war without American bombs.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Saudi Arabia",
+    "Houthis (Ansar Allah)"
+   ],
+   "place": "Washington, United States",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The New York Times via The Philadelphia Inquirer",
+     "title": "Trump gets caught in a dilemma over a Saudi plea for military help",
+     "url": "https://www.inquirer.com/news/nation-world/donald-trump-saudi-request-houthis-20260921.html",
+     "date": "2026-09-21",
+     "opened": true,
+     "quote": "There would be no U.S. airstrikes against the Houthis"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e13",
+   "date": "2026-10-04",
+   "title": "Houthis cut the last Taiz to Aden road",
+   "what": "Houthi forces took al-Turbah, south of Taiz, after the local government commander fled to Aden, according to Yemeni sources.",
+   "why": "It began the siege of a city of roughly a million people.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Al-Turbah, Taiz governorate",
+   "lat": 13.2128,
+   "lon": 44.1242,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 4 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-04-2026",
+     "date": "2026-10-04",
+     "opened": true,
+     "quote": "capturing the strategically vital town of al Turbah on October 4"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e14",
+   "date": "2026-10-05",
+   "title": "Government offensive pushes along the coast",
+   "what": "Backed by more than 100 Saudi aircraft, government forces launched \"Dawn of Yemen\" on 4 October and advanced to Dhubab. They announced the recapture of Mokha; it did not hold up.",
+   "why": "This was the government's best chance to reverse September, and it stalled within days.",
+   "category": "strike",
+   "actors": [
+    "Yemeni government",
+    "Saudi-led coalition",
+    "Giants Brigades",
+    "Houthis (Ansar Allah)"
+   ],
+   "place": "Dhubab, Yemen",
+   "lat": 12.9436,
+   "lon": 43.4106,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 5 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-5-2026",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "launched an offensive to capture Mokha city and secure the coastline along the Bab al Mandeb Strait on October 4"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e15",
+   "date": "2026-10-10",
+   "title": "Missile strike on Riyadh airport kills 12",
+   "what": "A strike on King Khalid International Airport killed at least 12 people, four of them Saudis, and wounded 309. It was the third attack on the airport that week.",
+   "why": "The deadliest attack on Saudi Arabia in this war emptied the capital's airport of foreign airlines.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "King Khalid International Airport, Riyadh",
+   "lat": 24.9576,
+   "lon": 46.6988,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says 12 killed, 300 wounded in Houthi attack on Riyadh airport",
+     "url": "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured",
+     "date": "2026-10-10",
+     "opened": true,
+     "quote": "marked the third assault by the Houthis on the international airport this week"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e16",
+   "date": "2026-10-12",
+   "title": "Taiz is completely surrounded",
+   "what": "Houthi forces closed the ring around Taiz, the government's last big city in the highlands.",
+   "why": "The city has been under siege ever since.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Taiz, Yemen",
+   "lat": 13.5789,
+   "lon": 44.0219,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 12 October 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-12-2026",
+     "date": "2026-10-12",
+     "opened": true,
+     "quote": "The Houthis fully encircled Taiz City on October 12"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e17",
+   "date": "2026-10-13",
+   "title": "Aramco headquarters in Dhahran attacked",
+   "what": "The headquarters of Saudi Aramco, on the Gulf coast, came under attack. ACLED counts it among about a dozen incidents that damaged Saudi energy sites.",
+   "why": "It is more than 1,000 km from the nearest Houthi-held ground.",
+   "category": "economy",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Aramco"
+   ],
+   "place": "Dhahran, Saudi Arabia",
+   "lat": 26.309,
+   "lon": 50.143,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "ACLED",
+     "title": "Escalating Houthi attacks disrupt Saudi aviation and increase risks to energy exports",
+     "url": "https://acleddata.com/report/escalating-houthi-attacks-disrupt-saudi-aviation-and-increase-risks-energy-exports",
+     "date": "2026-10-23",
+     "opened": true,
+     "quote": "the 13 October attack on its headquarters in Dhahran"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e18",
+   "date": "2026-10-15",
+   "title": "Missiles hit the presidential palace in Aden",
+   "what": "Missiles struck al-Maashiq palace, the government's seat, killing five people and wounding 16. The prime minister survived; two of his bodyguards did not.",
+   "why": "It brought the war to the capital the government was meant to be safe in.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Al-Maashiq palace, Aden",
+   "lat": 12.772,
+   "lon": 45.041,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthis strike Yemen's Aden: What that means",
+     "url": "https://www.aljazeera.com/news/2026/10/17/iran-backed-houthis-strike-yemens-aden-what-that-means",
+     "date": "2026-10-17",
+     "opened": true,
+     "quote": "killing five people and wounding 16, on Thursday."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e19",
+   "date": "2026-10-19",
+   "title": "Missiles kill 73 recruits at Shabwa camp",
+   "what": "Three ballistic missiles hit government security recruits during training. The provincial media office put the dead at 73 and the governor said more than 200 were hurt.",
+   "why": "One of the deadliest single strikes of the war, far behind the front.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Shabwa, Yemen",
+   "lat": 14.54,
+   "lon": 46.83,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Death toll from Houthi attack on Yemen training camp rises to 73",
+     "url": "https://www.al-monitor.com/originals/2026/10/death-toll-houthi-attack-yemen-training-camp-rises-73",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "Local authorities said three ballistic missiles hit security forces on Monday during training."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e20",
+   "date": "2026-10-20",
+   "title": "Britain sends Typhoons to defend Saudi skies",
+   "what": "London said RAF Typhoons would shoot down missiles and drones over Saudi Arabia, and extended refuelling of Saudi jets. It ruled out bombing the Houthis itself.",
+   "why": "Britain, like the United States, has kept out of the bombing itself.",
+   "category": "diplomacy",
+   "actors": [
+    "United Kingdom",
+    "Saudi Arabia"
+   ],
+   "place": "Saudi Arabia",
+   "lat": 23.9,
+   "lon": 45.1,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "UK Government",
+     "title": "Operational update 20 October: UK military support to the Kingdom of Saudi Arabia",
+     "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "The UK will fly defensive counter air missions to support the protection of Saudi cities"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e21",
+   "date": "2026-11-06",
+   "title": "Air raid on Taiz market kills 30",
+   "what": "A Saudi air raid hit al-Hadarah market in al-Waziiyah district, killing 30 civilians and injuring eight.",
+   "why": "It was one of five raids that caused half of November's civilian deaths from the air.",
+   "category": "strike",
+   "actors": [
+    "Saudi-led coalition"
+   ],
+   "place": "Al-Waziiyah, Taiz governorate",
+   "lat": 13.18,
+   "lon": 43.77,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "killing 30 civilians and injuring eight."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e22",
+   "date": "2026-11-07",
+   "title": "Air raid near Sanaa kills 44, half children",
+   "what": "A Saudi raid on a house in Bani Hushaysh killed 44 people, including 21 children and 10 women. A second raid followed and was logged as hitting rescuers.",
+   "why": "The deadliest Saudi raid of the renewed war.",
+   "category": "strike",
+   "actors": [
+    "Saudi-led coalition"
+   ],
+   "place": "Bani Hushaysh, near Sanaa",
+   "lat": 15.48,
+   "lon": 44.35,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "YDP recorded 44 civilians killed and 40 injured in the air raid."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e23",
+   "date": "2026-11-15",
+   "title": "Government abandons Bab el-Mandeb to save Aden",
+   "what": "Southern forces left Dhubab airport and the coast by the strait, saying they were needed to protect Aden. The Houthis moved in and pushed on along the Gulf of Aden.",
+   "why": "The Houthis now hold the whole Yemeni shore of one of the world's main shipping lanes.",
+   "category": "strike",
+   "actors": [
+    "Yemeni government",
+    "Giants Brigades",
+    "Houthis (Ansar Allah)"
+   ],
+   "place": "Dhubab airport, near Bab el-Mandeb",
+   "lat": 12.9436,
+   "lon": 43.4106,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Middle East Eye",
+     "title": "Yemen's government forces withdraw from Bab al-Mandab and west coast to defend Aden",
+     "url": "https://www.middleeasteye.net/news/yemen-government-forces-withdraw-bab-mandab-west-coast-defend-aden",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Yemeni government forces announced the withdrawal of their troops from the Bab al-Mandab area and Dhubab military airport"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e24",
+   "date": "2026-11-16",
+   "title": "King Salman replaces the Yemen war commander",
+   "what": "A royal decree moved Lt Gen Fahd al-Salman to an advisory post and gave the coalition to the armed forces chief, Gen Fayyad al-Ruwaili.",
+   "why": "Riyadh gave no reason; Western diplomats said it was the battlefield.",
+   "category": "leadership",
+   "actors": [
+    "Saudi Arabia"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via KFGO",
+     "title": "After Yemen setback, Saudi Arabia replaces military commander",
+     "url": "https://kfgo.com/2026/11/16/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "Saudi Arabia replaced the commander overseeing its coalition against Yemen’s Iran-allied Houthis on Monday"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e25",
+   "date": "2026-11-23",
+   "title": "Air raid on Lahij bus kills 23",
+   "what": "A raid on a bus in al-Maqatirah killed 23 civilians. Another the same day hit a housing complex in Hodeidah and killed 17.",
+   "why": "Lahij took more raids in November than in any month on record.",
+   "category": "strike",
+   "actors": [
+    "Saudi-led coalition"
+   ],
+   "place": "Al-Maqatirah, Lahij governorate",
+   "lat": 13.3,
+   "lon": 44.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi air raids reach record high (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "23 Nov. Al-Maqatirah, Lahij (bus): 29 casualties, 23 killed."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e26",
+   "date": "2026-11-29",
+   "title": "Houthis publicise a peace offer through Oman",
+   "what": "Mahdi al-Mashat set out terms: a full ceasefire, open ports and airports, oil exports to pay public salaries, and a prisoner release. He said Riyadh had not replied positively.",
+   "why": "It is the clearest offer on the table, and it leaves out Yemen's government.",
+   "category": "diplomacy",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Oman",
+    "Saudi Arabia"
+   ],
+   "place": "Sanaa, Yemen",
+   "lat": 15.3694,
+   "lon": 44.191,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are Yemen's warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "the reopening of airports and seaports; oil exports to pay public sector salaries; and the release of all prisoners."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e27",
+   "date": "2026-11-30",
+   "title": "Missiles kill 60 Yemeni soldiers inside Saudi Arabia",
+   "what": "Three missiles hit a unit of Yemeni government troops based in southern Saudi Arabia, killing 60, according to CTP-ISW.",
+   "why": "Troops being held in reserve across the border were not out of reach.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Southern Saudi Arabia",
+   "lat": 17.2,
+   "lon": 43.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 1 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-1-2026",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "with three missiles on November 30, which killed 60 Yemeni soldiers."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e28",
+   "date": "2026-12-03",
+   "title": "Syrian navy chief dies at a Saudi base",
+   "what": "Several Syrian advisers died, including the navy commander, Maj Gen Mohammad al-Saud. Syrian and regional officials blamed a Houthi strike; the Saudi and Syrian ministries said it was a training accident.",
+   "why": "Official denials and private accounts cannot both be true.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Syria",
+    "Saudi Arabia"
+   ],
+   "place": "Southwestern Saudi Arabia",
+   "lat": 17.5,
+   "lon": 42.9,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 3 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "the Saudi and Syrian defense ministries claimed that the Syrian military officials were killed in a training accident"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e29",
+   "date": "2026-12-04",
+   "title": "UN food convoy for Taiz gets stuck on road",
+   "what": "The first UN convoy for Taiz since the fighting grew set out with about 300 tonnes of food. On 17 December it was still in Tawr al-Baha, between the two cities.",
+   "why": "It shows how little aid the siege lets through.",
+   "category": "humanitarian",
+   "actors": [
+    "United Nations",
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Tawr al-Baha, Lahij governorate",
+   "lat": 13.18,
+   "lon": 44.35,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Press Insider",
+     "title": "Yemen Houthis threaten Aden with a million trapped in Taiz",
+     "url": "https://pressinsider.com/news/yemen-houthis-aden-taiz-siege",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "the UN said the convoy was still in the district of Tawr al-Baha in Lahj"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e30",
+   "date": "2026-12-09",
+   "title": "Projectile hits Kingdom Tower in Riyadh",
+   "what": "At 1.20 am a projectile struck at the foot of the 300-metre tower, blowing out shopfronts and injuring 13 people. The Houthis had told people to leave the day before.",
+   "why": "It was the sixth strike on a tall Riyadh building since November.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Kingdom Tower, Riyadh",
+   "lat": 24.7114,
+   "lon": 46.6744,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "ABC News (Australia), with Reuters",
+     "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+     "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "A Reuters reporter saw the bright streak of a projectile heading towards an area near the base of the 300-metre tower"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e31",
+   "date": "2026-12-13",
+   "title": "Worst day of casualties in Taiz hospitals",
+   "what": "Hospitals reported 234 people killed or wounded in Taiz in one day, during a run of Houthi assaults on the city that government forces repelled.",
+   "why": "The daily toll nationally more than doubled in a week.",
+   "category": "humanitarian",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Taiz, Yemen",
+   "lat": 13.5789,
+   "lon": 44.0219,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "World Health Organization",
+     "title": "Conflict Escalation in Yemen, Situation Report 16",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Taiz accounted for 646 (77%), including 234 on 13 December."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e32",
+   "date": "2026-12-16",
+   "title": "Tanker Lilac attacked and set ablaze off Djibouti",
+   "what": "The Dominica-flagged tanker, linked to a Saudi group, was hit after unloading in Djibouti. Nineteen people were rescued by a yacht and four to seven were missing. First reports that it sank were withdrawn.",
+   "why": "If the Houthis did it, their sea campaign has restarted after a four-month gap.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker",
+    "Bakri Group-linked operator"
+   ],
+   "place": "Gulf of Aden, off Djibouti",
+   "lat": 11.95,
+   "lon": 43.55,
+   "locationPrecision": "area",
+   "status": "unverified",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Heyday News",
+     "title": "Tanker Lilac still afloat and burning off Djibouti; up to 7 missing",
+     "url": "https://heyday.news/articles/lilac-tanker-afloat-burning-djibouti-missing-crew-1323125f",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "The tanker Lilac did not sink off Djibouti."
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e33",
+   "date": "2026-12-17",
+   "title": "UN envoy takes his appeal to Tehran",
+   "what": "Hans Grundberg ended a visit to Tehran, where he asked Foreign Minister Araghchi and other officials to back a return to talks.",
+   "why": "A sign of who the UN thinks has influence. No result was announced.",
+   "category": "diplomacy",
+   "actors": [
+    "United Nations",
+    "Iran"
+   ],
+   "place": "Tehran, Iran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "UN Yemen envoy seeks Iran's support to avert further escalation, revive peace talks",
+     "url": "https://www.arabnews.com/middle-east/un-yemen-envoy-seeks-irans-support-to-avert-further-escalation-revive-peace-talks-3016868",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Grundberg concluded his visit to the Iranian capital on Thursday, where he met Foreign Minister Abbas Araghchi"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e34",
+   "date": "2026-12-19",
+   "title": "Coalition strikes ships and fuel tanks at Ras Isa",
+   "what": "Saudi strikes hit docked ships and storage tanks at Ras Isa, a key fuel port for Houthi-held Yemen, according to CTP-ISW. The coalition said it acted against three vessels it accused of smuggling. The Houthis answered by threatening Saudi ports.",
+   "why": "It squeezes fuel for hospitals and pumps as well as for fighters.",
+   "category": "economy",
+   "actors": [
+    "Saudi-led coalition",
+    "Houthis (Ansar Allah)"
+   ],
+   "place": "Ras Isa port, Hodeidah governorate",
+   "lat": 15.12,
+   "lon": 42.6,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via 104.9 The Wolf",
+     "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+     "url": "https://www.1049thewolf.com/2026/12/25/vessel-struck-at-yemens-ras-isa-port-military-sources-say/",
+     "date": "2026-12-25",
+     "opened": true,
+     "quote": "it accused of smuggling supplies ​to the port, saying they had entered ​Yemeni waters without permits"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 21 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Saudi Arabia most recently struck docked vessels and storage tanks at the Houthi-controlled port of Ras Issa on December 19"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e35",
+   "date": "2026-12-20",
+   "title": "Worker killed at Jizan port, Jeddah gas firm hit",
+   "what": "A projectile struck a pier at Jizan port, killing one worker and wounding two, Saudi state media said. A drone hit a gas company in Jeddah the same day.",
+   "why": "The attacks on Saudi ports and fuel continue week after week.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi Arabia"
+   ],
+   "place": "Jizan port, Saudi Arabia",
+   "lat": 16.9,
+   "lon": 42.54,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via BOE Report",
+     "title": "Saudi crude oil exports hit eight-month high in October, data shows",
+     "url": "https://boereport.com/2026/12/21/saudi-crude-oil-exports-hit-eight-month-high-in-october-data-shows/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "A worker was killed and two others were wounded after a projectile struck part of a pier at Saudi Arabia’s Jazan port"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e36",
+   "date": "2026-12-22",
+   "title": "Seventeen die in camp for poor families",
+   "what": "An explosion at the Ahfad Bilal camp in north Sanaa killed 17 people and wounded 30, the Houthi-run health ministry said. Each side blames the other.",
+   "why": "Reuters could not establish who fired.",
+   "category": "humanitarian",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Saudi-led coalition",
+    "Yemeni government"
+   ],
+   "place": "Bani al-Harith, Sanaa",
+   "lat": 15.45,
+   "lon": 44.22,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "At least 17 people were killed and 30 wounded in an attack on a camp housing impoverished families"
+    }
+   ]
+  },
+  {
+   "id": "yemen-saudi-e37",
+   "date": "2026-12-24",
+   "title": "Houthis take the mountain above Taiz",
+   "what": "The Houthis captured Jabal Arous, the highest point in the governorate, after more than 100 fighters on both sides were killed in a night of fighting. They called on Taiz to surrender.",
+   "why": "From the summit they can watch and shell the southern half of the city.",
+   "category": "strike",
+   "actors": [
+    "Houthis (Ansar Allah)",
+    "Yemeni government"
+   ],
+   "place": "Jabal Arous, south of Taiz",
+   "lat": 13.5,
+   "lon": 44.03,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, 24 December 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The Houthis likely captured Jabal Arous, the highest point in Taiz Governorate"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "yemen-saudi-s01",
+   "label": "People killed in Yemen's fighting each month, 2026",
+   "unit": "reported deaths",
+   "points": [
+    [
+     "2026-01",
+     184
+    ],
+    [
+     "2026-02",
+     147
+    ],
+    [
+     "2026-03",
+     177
+    ],
+    [
+     "2026-04",
+     150
+    ],
+    [
+     "2026-05",
+     100
+    ],
+    [
+     "2026-06",
+     119
+    ],
+    [
+     "2026-07",
+     266
+    ],
+    [
+     "2026-08",
+     817
+    ],
+    [
+     "2026-09",
+     3304
+    ],
+    [
+     "2026-10",
+     4473
+    ],
+    [
+     "2026-11",
+     3144
+    ],
+    [
+     "2026-12",
+     1816
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "All political violence, fighters and civilians together. December runs to the 18th only. Built from news and local reports, some from the warring sides. Monthly totals are our addition of ACLED's district figures."
+  },
+  {
+   "id": "yemen-saudi-s02",
+   "label": "Deaths in attacks aimed at civilians in Yemen each month, 2026",
+   "unit": "reported deaths",
+   "points": [
+    [
+     "2026-01",
+     26
+    ],
+    [
+     "2026-02",
+     22
+    ],
+    [
+     "2026-03",
+     51
+    ],
+    [
+     "2026-04",
+     36
+    ],
+    [
+     "2026-05",
+     16
+    ],
+    [
+     "2026-06",
+     21
+    ],
+    [
+     "2026-07",
+     20
+    ],
+    [
+     "2026-08",
+     61
+    ],
+    [
+     "2026-09",
+     504
+    ],
+    [
+     "2026-10",
+     330
+    ],
+    [
+     "2026-11",
+     389
+    ],
+    [
+     "2026-12",
+     335
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "Only events ACLED codes as targeting civilians. It leaves out civilians killed in strikes on other targets, so it understates the civilian toll. December runs to the 18th only."
+  },
+  {
+   "id": "yemen-saudi-s03",
+   "label": "Saudi air raids on Yemen each month since July 2026",
+   "unit": "air raids",
+   "points": [
+    [
+     "2026-07",
+     4
+    ],
+    [
+     "2026-08",
+     0
+    ],
+    [
+     "2026-09",
+     253
+    ],
+    [
+     "2026-10",
+     437
+    ],
+    [
+     "2026-11",
+     433
+    ]
+   ],
+   "source": {
+    "publisher": "Yemen Data Project",
+    "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+    "date": "2026-12-13"
+   },
+   "note": "One raid is every strike on one place within about an hour, so it may be several bombs. July counts from the 13th. Months before November are from the project's data file."
+  },
+  {
+   "id": "yemen-saudi-s04",
+   "label": "Civilians killed in Saudi air raids each month since July 2026",
+   "unit": "civilians killed",
+   "points": [
+    [
+     "2026-07",
+     0
+    ],
+    [
+     "2026-08",
+     0
+    ],
+    [
+     "2026-09",
+     66
+    ],
+    [
+     "2026-10",
+     140
+    ],
+    [
+     "2026-11",
+     263
+    ]
+   ],
+   "source": {
+    "publisher": "Yemen Data Project",
+    "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+    "date": "2026-12-13"
+   },
+   "note": "Lowest credible toll for each raid. The months add to 469, while the project's December bulletin gives 509 for the whole period. The difference is not explained; use 509 for the total."
+  },
+  {
+   "id": "yemen-saudi-s05",
+   "label": "Deaths reported by hospitals in government-held Yemen, running total",
+   "unit": "deaths since August 2026",
+   "points": [
+    [
+     "2026-10-25",
+     1677
+    ],
+    [
+     "2026-10-30",
+     1771
+    ],
+    [
+     "2026-11-08",
+     2098
+    ],
+    [
+     "2026-11-16",
+     2260
+    ],
+    [
+     "2026-11-23",
+     2361
+    ],
+    [
+     "2026-11-30",
+     2460
+    ],
+    [
+     "2026-12-08",
+     2673
+    ],
+    [
+     "2026-12-14",
+     2785
+    ]
+   ],
+   "source": {
+    "publisher": "World Health Organization",
+    "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+    "date": "2026-12-16"
+   },
+   "note": "Fighters and civilians, from WHO situation reports 9 to 16. Provisional. No data from Houthi-held areas. Reporting gaps on some days make it a minimum."
+  },
+  {
+   "id": "yemen-saudi-s06",
+   "label": "People displaced in Yemen since 1 August 2026, running total",
+   "unit": "people",
+   "points": [
+    [
+     "2026-11-07",
+     320849
+    ],
+    [
+     "2026-11-14",
+     347321
+    ],
+    [
+     "2026-11-21",
+     364264
+    ],
+    [
+     "2026-11-28",
+     382306
+    ],
+    [
+     "2026-12-05",
+     396514
+    ]
+   ],
+   "source": {
+    "publisher": "International Organization for Migration, in WHO situation reports 11 to 15",
+    "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-15.pdf",
+    "date": "2026-12-09"
+   },
+   "note": "Counts people forced to move at least once, in areas the UN agency can reach. The UN gave a wider figure of about 430,000 on 22 December on a different basis, so it is not added here."
+  },
+  {
+   "id": "yemen-saudi-s07",
+   "label": "Merchant ships attacked in the southern Red Sea and Gulf of Aden since the blockade",
+   "unit": "ships attacked",
+   "points": [
+    [
+     "2026-07",
+     2
+    ],
+    [
+     "2026-08",
+     4
+    ],
+    [
+     "2026-09",
+     0
+    ],
+    [
+     "2026-10",
+     0
+    ],
+    [
+     "2026-11",
+     0
+    ],
+    [
+     "2026-12",
+     1
+    ]
+   ],
+   "source": {
+    "publisher": "German Navy Shipping Centre",
+    "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+    "date": "2026-12-17"
+   },
+   "note": "From 20 July to 17 December. Confirmed attacks by anyone, not Houthi claims, which are higher. The tanker Daisy, reported near-missed on 5 August, is not on this list."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "How many people have been killed in Yemen since August?",
+   "positions": [
+    {
+     "who": "ACLED",
+     "says": "About 13,550 up to 18 December, fighters and civilians.",
+     "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data"
+    },
+    {
+     "who": "World Health Organization, from government-side hospitals",
+     "says": "2,785 deaths up to 14 December.",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf"
+    },
+    {
+     "who": "UN human rights office",
+     "says": "At least 45 civilians killed in Taiz governorate from August to November, counting only cases it has verified.",
+     "url": "https://www.nationaltribune.com.au/turk-raises-alarm-for-trapped-civilians-facing-catastrophic-plight-in-besieged-taiz-yemen"
+    }
+   ],
+   "whyTheyDiffer": "They count different things. ACLED gathers every reported battlefield death; the WHO figure covers those who reached hospitals on one side of the line; the UN rights office counts only civilians it can confirm. None is a full toll, and they should not be averaged."
+  },
+  {
+   "question": "Did the government retake Mokha in October?",
+   "positions": [
+    {
+     "who": "Yemeni government",
+     "says": "Yes. It announced on 5 October that the port had been recaptured.",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/15/southern-yemeni-forces-withdraw-from-area-near-bab-al-mandab/"
+    },
+    {
+     "who": "Reuters",
+     "says": "No. Government forces were unable to retake the city.",
+     "url": "https://kfgo.com/2026/11/16/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/"
+    },
+    {
+     "who": "INSS and ImageSat International",
+     "says": "Pictures from 28 October show the Houthis digging in around it.",
+     "url": "https://www.inss.org.il/publication/mokha-yemen/"
+    }
+   ],
+   "whyTheyDiffer": "The first claim came in the opening rush of the offensive, with unverified video. Everything later points the other way. Treat Mokha as Houthi-held."
+  },
+  {
+   "question": "Who has held Perim Island since October?",
+   "positions": [
+    {
+     "who": "Critical Threats Project and ISW",
+     "says": "Government forces reportedly captured it on 9 October; by 16 December it was listed among Houthi gains.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-9-2026"
+    },
+    {
+     "who": "Mohammed al-Basha, Basha Report",
+     "says": "The Houthis have held it since September, with fewer than 100 men.",
+     "url": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated"
+    }
+   ],
+   "whyTheyDiffer": "The October recapture rested on government reports. The mainland opposite has been in Houthi hands since 15 November, so a government garrison there today is unlikely. No recent picture settles it."
+  },
+  {
+   "question": "Was leaving Bab el-Mandeb a redeployment or a defeat?",
+   "positions": [
+    {
+     "who": "Yemeni government spokesman",
+     "says": "A planned redeployment to protect Aden.",
+     "url": "https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb"
+    },
+    {
+     "who": "Ali al-Dahab, Yemeni military analyst",
+     "says": "A retreat, because it left a vacuum the Houthis filled.",
+     "url": "https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb"
+    },
+    {
+     "who": "Reuters",
+     "says": "A major setback; Riyadh changed its commander the next day.",
+     "url": "https://kfgo.com/2026/11/16/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/"
+    }
+   ],
+   "whyTheyDiffer": "The words serve politics. The result is not in doubt: the coast was lost the same week."
+  },
+  {
+   "question": "How far does Iran control the Houthis?",
+   "positions": [
+    {
+     "who": "US officials, to CNN",
+     "says": "Hundreds of Revolutionary Guard officers are in Yemen working with them.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-10-2026"
+    },
+    {
+     "who": "Yemeni Interior Ministry",
+     "says": "It has named 14 Iranian officers and seven Hezbollah men as advisers.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-04-2026"
+    },
+    {
+     "who": "Iran",
+     "says": "It denies any role and has offered to mediate.",
+     "url": "https://www.hngn.com/articles/273541/20261018/uae-returns-yemen-war-under-saudi-air-cover.htm"
+    },
+    {
+     "who": "Critical Threats Project and ISW",
+     "says": "The Houthis take Iranian help but did not follow Iran's call in July to close the strait.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-21-2026"
+    }
+   ],
+   "whyTheyDiffer": "Governments fighting the Houthis gain by stressing Iran's hand, and Tehran gains by hiding it. Supply and advice are well documented. Command is not."
+  },
+  {
+   "question": "How many people are trapped in Taiz?",
+   "positions": [
+    {
+     "who": "UN human rights chief",
+     "says": "One million.",
+     "url": "https://www.nationaltribune.com.au/turk-raises-alarm-for-trapped-civilians-facing-catastrophic-plight-in-besieged-taiz-yemen"
+    },
+    {
+     "who": "FEWS NET",
+     "says": "600,000 to 750,000 in the city.",
+     "url": "https://fews.net/middle-east-and-europe/yemen/alert/november-2026"
+    },
+    {
+     "who": "Taiz governor",
+     "says": "1.6 million.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+    }
+   ],
+   "whyTheyDiffer": "There has been no census for decades, and hundreds of thousands have moved. The figures also draw the edge of the city in different places."
+  },
+  {
+   "question": "Who hit the Ahfad Bilal camp in Sanaa on 22 December?",
+   "positions": [
+    {
+     "who": "Houthi authorities",
+     "says": "A Saudi strike.",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
+    },
+    {
+     "who": "Yemeni government military spokesman",
+     "says": "A Houthi ballistic missile fired from Dhamar that fell short.",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
+    }
+   ],
+   "whyTheyDiffer": "Neither side has shown weapon fragments. Reuters could not establish the origin."
+  },
+  {
+   "question": "How did Syrian officers die at a Saudi base on 3 December?",
+   "positions": [
+    {
+     "who": "Saudi and Syrian defence ministries",
+     "says": "A training accident.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026"
+    },
+    {
+     "who": "Syrian and regional officials speaking privately",
+     "says": "A Houthi strike.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026"
+    }
+   ],
+   "whyTheyDiffer": "Admitting a Houthi hit would be embarrassing for both governments. The Houthis claimed strikes on two camps that day but did not mention Syrians."
+  },
+  {
+   "question": "Is the Houthi blockade working?",
+   "positions": [
+    {
+     "who": "Houthis",
+     "says": "They claim to be enforcing a siege for a siege, and by 24 August had claimed at least nine ships.",
+     "url": "https://www.hrw.org/news/2026/09/15/yemen-new-attacks-by-houthi-include-likely-war-crimes"
+    },
+    {
+     "who": "German Navy Shipping Centre",
+     "says": "Seven ships attacked in five months, six of them by 24 August.",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+    },
+    {
+     "who": "Suez Canal Authority",
+     "says": "Traffic and income are rising sharply.",
+     "url": "https://www.zawya.com/en/business/north-africa/suez-canal-revenues-surge-100.5-in-first-15-days-of-december-2960565"
+    }
+   ],
+   "whyTheyDiffer": "The threat raises costs for Saudi-linked ships and ports. It has not stopped world trade using the route, partly because the Houthis have let most others through. The Lilac attack, if theirs, could change that."
+  },
+  {
+   "question": "What would end the war?",
+   "positions": [
+    {
+     "who": "Houthis",
+     "says": "A direct deal with Riyadh: ceasefire, open ports and airports, oil income for public salaries, prisoner release.",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+    },
+    {
+     "who": "Saudi-led coalition",
+     "says": "The Houthis must accept the UN roadmap and negotiate with Yemen's government. It says the war could then end \"tomorrow\".",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+    },
+    {
+     "who": "Yemen's president, Rashad al-Alimi",
+     "says": "Fighting on until the Houthis are defeated.",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+    }
+   ],
+   "whyTheyDiffer": "The Houthis want recognition as the power Riyadh must deal with. The government fears a deal made over its head, and it is losing ground in which to bargain."
+  }
+ ],
+ "gaps": [
+  "No independent count of military dead exists. The Yemeni army announces hundreds of Houthis \"neutralised\" almost daily; those figures cannot be checked and we have not used them as fact.",
+  "We found no recent hunger survey, cholera count or casualty register for Houthi-held areas, where most Yemenis live. The humanitarian picture is mainly that of the government side.",
+  "No independent picture of who holds Perim and the Hanish islands in December, or of the front line around Marib.",
+  "The size, task and arrival of Pakistani and Turkish forces in Saudi Arabia are not public.",
+  "Who attacked the tanker Lilac, how many of its crew died and what became of the ship after 18 December were not established in anything we found.",
+  "Saudi Arabia does not publish military losses, damage to oil plants or interceptor stocks. The state of the Jizan refinery is unknown.",
+  "Whether Riyadh is replying privately to the Houthi offer sent through Oman is not known."
+ ]
+}

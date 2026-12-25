@@ -173,3 +173,8 @@ cite{font-style:normal;display:block;font-size:15px;line-height:1.4;color:var(--
 .people{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:32px 0 28px}.people article{grid-column:span 2;background:var(--raise);border-radius:16px;padding:22px 24px 24px}.people article:nth-child(-n+2){grid-column:span 3}.people h3{font-size:22px;letter-spacing:-.018em}.people .role{color:var(--dim);font-size:16px;margin:2px 0 12px}.people p{font-size:17px;line-height:1.52}
 @media(max-width:900px){.two,.polls{grid-template-columns:1fr}.polls .q{min-height:0}.people{grid-template-columns:1fr}.people article,.people article:nth-child(-n+2){grid-column:auto}.tolls>div{grid-template-columns:1fr}.pay li{gap:12px}}
 :root[data-theme=light] .stack .lamp{--c:#b98a2f}.line .mk.t:first-of-type{transform:translate(-12px,calc(-100% - 20px))}
+.people.four{grid-template-columns:1fr 1fr}.people.four article,.people.four article:nth-child(-n+2){grid-column:auto}.people.four h3{margin-bottom:10px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px clamp(24px,3vw,44px);margin:28px 0 26px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,36px)}.pair figcaption{font-size:18px;font-weight:600;margin-bottom:18px}.wide{margin:30px 0 8px}
+@media(max-width:900px){.people.four{grid-template-columns:1fr}.grid4{grid-template-columns:1fr}}
+.grid4 .fact{margin:0!important;padding-top:0}
+.col b,.col em{white-space:nowrap}
+@media(max-width:560px){.pair{grid-template-columns:1fr;gap:34px}.wide .col:last-child b{transform:translateX(-14%)}}

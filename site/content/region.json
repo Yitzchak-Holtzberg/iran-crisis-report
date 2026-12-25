@@ -1,0 +1,1048 @@
+{
+ "headline": "The war has spread. Yemen is the worst of it.",
+ "lede": "The Houthis are winning. Since July they have taken Yemen’s Red Sea coast, surrounded the city of Taiz and hit Riyadh with missiles. Saudi Arabia flew more than 400 raids in November alone and did not stop them. A deal with Iran might not stop them either.",
+ "story": {
+  "title": "How Yemen fell apart again",
+  "cap": "Front lines are rough, drawn by us from public reports",
+  "steps": [
+   {
+    "d": "July 13",
+    "h": "One runway, and the truce is gone",
+    "p": [
+     "Four years of truce ended in a day. Yemen’s government, backed by Saudi Arabia, bombed the runway at Sanaa to stop an Iranian plane from landing. The Houthis fired missiles at the Saudi airport at Abha.",
+     "A week later they declared a blockade of Saudi ships."
+    ],
+    "src": [
+     "Al-Monitor / Reuters, Jul 14",
+     "https://www.al-monitor.com/originals/2026/07/houthis-accuse-saudi-arabia-striking-sanaa-airport-vow-retaliation"
+    ]
+   },
+   {
+    "d": "September 10 and 11",
+    "h": "The coast falls in a week",
+    "p": [
+     "Houthi columns came down the Red Sea shore and took Mokha, then Perim, the island in the middle of Bab el-Mandeb, then the Hanish islands.",
+     "The force that had held Mokha for years was effectively destroyed. AFP counted more than 500 dead in the week."
+    ],
+    "src": [
+     "Al-Monitor / AFP, Sep 10",
+     "https://www.al-monitor.com/originals/2026/09/yemens-houthis-seize-key-city-red-sea-military-source"
+    ]
+   },
+   {
+    "d": "October 4",
+    "h": "A comeback that wasn’t",
+    "p": [
+     "With more than 100 Saudi aircraft overhead, the government attacked up the coast. It announced that it had Mokha back. It did not.",
+     "Satellite pictures from October 28 show the Houthis digging trenches around the town. The offensive had stalled within days."
+    ],
+    "src": [
+     "CTP-ISW, Oct 5",
+     "https://www.criticalthreats.org/analysis/iran-update-october-5-2026"
+    ]
+   },
+   {
+    "d": "October 10",
+    "h": "Riyadh is hit",
+    "p": [
+     "A missile struck the capital’s main airport. By the Saudi count it killed 12 people and wounded 309. The airport closed for about two weeks, and several big airlines are still staying away.",
+     "Since November missiles and drones have hit tall buildings in Riyadh six times."
+    ],
+    "src": [
+     "Al Jazeera, Oct 10",
+     "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured"
+    ]
+   },
+   {
+    "d": "November 15",
+    "h": "The strait is given up",
+    "p": [
+     "To save Aden, their temporary capital, government troops walked away from the shore of Bab el-Mandeb. Officials called it a redeployment. A Yemeni military analyst called it a retreat.",
+     "The Houthis moved in the same week. By the government’s own estimate they are now about 60 kilometers from Aden."
+    ],
+    "src": [
+     "The National, Nov 15",
+     "https://www.thenationalnews.com/news/mena/2026/11/15/southern-yemeni-forces-withdraw-from-area-near-bab-al-mandab/"
+    ]
+   },
+   {
+    "d": "October 12 to today",
+    "h": "Taiz is surrounded",
+    "p": [
+     "Hundreds of thousands of people are trapped. The road from Aden took three hours and now takes 26. In October a can of gasoline cost $77. A UN food convoy that left on December 4 was still stuck on the road two weeks later.",
+     "On December 24 the Houthis took Jabal Arous, the mountain above the city, and told it to surrender. No help is close. A rescue would have to cross 90 kilometers of Houthi ground."
+    ],
+    "src": [
+     "CTP-ISW, Dec 24",
+     "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
+    ]
+   },
+   {
+    "d": "December 24",
+    "h": "Who holds what now",
+    "p": [
+     "The Houthis hold the capital, the crowded northwest, the main port at Hodeidah and now both shores of Yemen’s southwest corner. The government holds Aden, the gas fields at Marib and the empty east.",
+     "Nobody outside can say for certain who is on Perim and the Hanish islands today, or exactly where the line runs around Marib."
+    ],
+    "src": [
+     "Al Jazeera, Nov 30",
+     "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+    ]
+   }
+  ]
+ },
+ "map": {
+  "places": {
+   "san": {
+    "t": "Sanaa",
+    "at": [
+     44.2,
+     15.37
+    ],
+    "dot": 1
+   },
+   "abh": {
+    "t": "Abha",
+    "at": [
+     42.66,
+     18.24
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "mok": {
+    "t": "Mokha",
+    "at": [
+     43.25,
+     13.32
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "per": {
+    "t": "Perim",
+    "at": [
+     43.42,
+     12.66
+    ],
+    "dot": 1,
+    "side": "l",
+    "dy": 10
+   },
+   "han": {
+    "t": "Hanish islands",
+    "at": [
+     42.75,
+     13.72
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "dhu": {
+    "t": "Dhubab",
+    "at": [
+     43.41,
+     12.94
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "tai": {
+    "t": "Taiz",
+    "at": [
+     44.02,
+     13.58
+    ],
+    "dot": 1
+   },
+   "ade": {
+    "t": "Aden",
+    "at": [
+     45.03,
+     12.8
+    ],
+    "dot": 1
+   },
+   "riy": {
+    "t": "Riyadh airport",
+    "at": [
+     46.7,
+     24.96
+    ],
+    "dot": 1
+   },
+   "mar": {
+    "t": "Marib",
+    "at": [
+     45.33,
+     15.46
+    ],
+    "dot": 1
+   },
+   "hod": {
+    "t": "Hodeidah",
+    "at": [
+     42.95,
+     14.8
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "taw": {
+    "t": "Convoy stuck here",
+    "at": [
+     44.35,
+     13.18
+    ],
+    "dot": 1
+   },
+   "aro": {
+    "t": "Jabal Arous",
+    "at": [
+     44.03,
+     13.5
+    ],
+    "side": "l"
+   },
+   "khu": {
+    "t": "Khor Umairah",
+    "at": [
+     44.14,
+     12.64
+    ],
+    "dot": 1,
+    "dy": 12
+   },
+   "hou": {
+    "t": "Houthi-held",
+    "at": [
+     43.9,
+     16.1
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "gov": {
+    "t": "Government-held",
+    "at": [
+     47.2,
+     15.2
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "ksa": {
+    "t": "Saudi Arabia",
+    "at": [
+     45.4,
+     21.6
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "red": {
+    "t": "Red Sea",
+    "at": [
+     40.4,
+     17.4
+    ],
+    "side": "m"
+   },
+   "bab": {
+    "t": "Bab el-Mandeb",
+    "at": [
+     43.3,
+     12.5
+    ],
+    "side": "l",
+    "dy": 14
+   }
+  },
+  "steps": [
+   {
+    "view": {
+     "lon": 43.6,
+     "lat": 16.0,
+     "span": 11,
+     "pitch": 30
+    },
+    "phone": 0.72,
+    "show": [
+     "san",
+     "abh",
+     "mar",
+     "ade",
+     "red",
+     "gov"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        44.75,
+        17.35
+       ],
+       [
+        45.25,
+        16.6
+       ],
+       [
+        45.12,
+        15.75
+       ],
+       [
+        45.2,
+        15.1
+       ],
+       [
+        45.55,
+        14.5
+       ],
+       [
+        45.6,
+        13.85
+       ],
+       [
+        45.0,
+        13.95
+       ],
+       [
+        44.62,
+        13.72
+       ],
+       [
+        44.2,
+        13.62
+       ],
+       [
+        43.85,
+        13.5
+       ],
+       [
+        43.5,
+        13.62
+       ],
+       [
+        43.28,
+        13.75
+       ]
+      ],
+      "c": "hit",
+      "w": 3,
+      "dash": 0.12
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       44.2,
+       15.5
+      ],
+      "to": [
+       42.66,
+       18.24
+      ],
+      "c": "hit",
+      "lift": 0.4
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 43.5,
+     "lat": 13.7,
+     "span": 4.6,
+     "pitch": 36
+    },
+    "show": [
+     "mok",
+     "per",
+     "han",
+     "tai",
+     "ade"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        44.75,
+        17.35
+       ],
+       [
+        45.25,
+        16.6
+       ],
+       [
+        45.12,
+        15.75
+       ],
+       [
+        45.2,
+        15.1
+       ],
+       [
+        45.55,
+        14.5
+       ],
+       [
+        45.6,
+        13.85
+       ],
+       [
+        45.0,
+        13.95
+       ],
+       [
+        44.62,
+        13.72
+       ],
+       [
+        44.2,
+        13.62
+       ],
+       [
+        43.85,
+        13.5
+       ],
+       [
+        43.5,
+        13.62
+       ],
+       [
+        43.28,
+        13.75
+       ]
+      ],
+      "c": "dim",
+      "w": 2,
+      "dash": 0.06
+     },
+     {
+      "pts": [
+       [
+        43.27,
+        13.8
+       ],
+       [
+        43.3,
+        13.55
+       ],
+       [
+        43.27,
+        13.33
+       ],
+       [
+        43.36,
+        13.0
+       ],
+       [
+        43.45,
+        12.72
+       ]
+      ],
+      "c": "hit",
+      "w": 4,
+      "march": 0.4,
+      "dash": 0.08
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       43.42,
+       12.66
+      ],
+      "km": 9,
+      "c": "hit"
+     },
+     {
+      "at": [
+       42.75,
+       13.72
+      ],
+      "km": 14,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 43.7,
+     "lat": 13.2,
+     "span": 3.4,
+     "pitch": 38
+    },
+    "show": [
+     "mok",
+     "dhu",
+     "per",
+     "ade",
+     "tai"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        44.4,
+        12.75
+       ],
+       [
+        43.95,
+        12.72
+       ],
+       [
+        43.6,
+        12.75
+       ],
+       [
+        43.42,
+        12.94
+       ],
+       [
+        43.36,
+        13.06
+       ]
+      ],
+      "c": "lamp",
+      "w": 4,
+      "march": 0.4,
+      "dash": 0.08
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       43.25,
+       13.32
+      ],
+      "km": 9,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 45.2,
+     "lat": 20.8,
+     "span": 19,
+     "pitch": 28
+    },
+    "phone": 0.75,
+    "show": [
+     "riy",
+     "san",
+     "ksa",
+     "abh"
+    ],
+    "arcs": [
+     {
+      "from": [
+       44.2,
+       15.5
+      ],
+      "to": [
+       46.7,
+       24.96
+      ],
+      "c": "hit",
+      "lift": 0.35
+     },
+     {
+      "from": [
+       44.0,
+       15.7
+      ],
+      "to": [
+       42.66,
+       18.24
+      ],
+      "c": "hit",
+      "lift": 0.45,
+      "delay": 0.7
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       46.7,
+       24.96
+      ],
+      "km": 40,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 44.1,
+     "lat": 13.0,
+     "span": 3.8,
+     "pitch": 38
+    },
+    "show": [
+     "dhu",
+     "bab",
+     "khu",
+     "ade",
+     "tai"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        43.41,
+        12.94
+       ],
+       [
+        43.6,
+        12.72
+       ],
+       [
+        43.9,
+        12.62
+       ],
+       [
+        44.14,
+        12.64
+       ]
+      ],
+      "c": "hit",
+      "w": 4,
+      "march": 0.4,
+      "dash": 0.08
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       45.03,
+       12.8
+      ],
+      "km": 60,
+      "c": "lamp",
+      "dash": 0.06
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 44.2,
+     "lat": 13.45,
+     "span": 2.4,
+     "pitch": 46
+    },
+    "show": [
+     "tai",
+     "aro",
+     "taw",
+     "ade"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        44.75,
+        17.35
+       ],
+       [
+        45.25,
+        16.6
+       ],
+       [
+        45.12,
+        15.75
+       ],
+       [
+        45.2,
+        15.1
+       ],
+       [
+        45.55,
+        14.5
+       ],
+       [
+        45.6,
+        13.85
+       ],
+       [
+        45.0,
+        13.95
+       ],
+       [
+        44.62,
+        13.62
+       ],
+       [
+        44.42,
+        13.36
+       ],
+       [
+        44.24,
+        13.12
+       ],
+       [
+        44.2,
+        12.86
+       ],
+       [
+        44.14,
+        12.64
+       ]
+      ],
+      "c": "hit",
+      "w": 3,
+      "dash": 0.05
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       44.02,
+       13.58
+      ],
+      "km": 13,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 45.4,
+     "lat": 15.0,
+     "span": 11.5,
+     "pitch": 26
+    },
+    "phone": 0.66,
+    "show": [
+     "san",
+     "hod",
+     "mar",
+     "ade",
+     "tai",
+     "hou",
+     "gov"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        44.75,
+        17.35
+       ],
+       [
+        45.25,
+        16.6
+       ],
+       [
+        45.12,
+        15.75
+       ],
+       [
+        45.2,
+        15.1
+       ],
+       [
+        45.55,
+        14.5
+       ],
+       [
+        45.6,
+        13.85
+       ],
+       [
+        45.0,
+        13.95
+       ],
+       [
+        44.62,
+        13.62
+       ],
+       [
+        44.42,
+        13.36
+       ],
+       [
+        44.24,
+        13.12
+       ],
+       [
+        44.2,
+        12.86
+       ],
+       [
+        44.14,
+        12.64
+       ]
+      ],
+      "c": "hit",
+      "w": 3.4,
+      "dash": 0.12
+     }
+    ]
+   }
+  ]
+ },
+ "dead": {
+  "title": "The deadliest months on record",
+  "text": "People killed in Yemen’s fighting in 2026, soldiers and civilians together. October was the worst month since the ACLED monitoring group began counting in 2015.",
+  "points": [
+   [
+    "2026-01",
+    184
+   ],
+   [
+    "2026-02",
+    147
+   ],
+   [
+    "2026-03",
+    177
+   ],
+   [
+    "2026-04",
+    150
+   ],
+   [
+    "2026-05",
+    100
+   ],
+   [
+    "2026-06",
+    119
+   ],
+   [
+    "2026-07",
+    266
+   ],
+   [
+    "2026-08",
+    817
+   ],
+   [
+    "2026-09",
+    3304
+   ],
+   [
+    "2026-10",
+    4473
+   ],
+   [
+    "2026-11",
+    3144
+   ],
+   [
+    "2026-12",
+    1816
+   ]
+  ],
+  "note": "Built from news and local reports, some of them from the warring sides. December runs to the 18th. Hospitals on the government side alone counted 2,785 dead. The true number is not known.",
+  "src": [
+   "ACLED, Dec 23",
+   "https://data.humdata.org/dataset/yemen-acled-conflict-data"
+  ]
+ },
+ "raids": {
+  "title": "More bombs, more dead civilians, no change at the front",
+  "text": [
+   "Saudi raids leveled off after October. The number of civilians they killed nearly doubled. November was the worst month for civilians under the bombs since December 2017.",
+   "On November 7 a raid on a house near Sanaa killed 44 people, 21 of them children. CTP-ISW, whose analysts track the front daily, sees “no discernible impact” on the Houthi advance."
+  ],
+  "a": [
+   "Saudi air raids",
+   [
+    [
+     "2026-07",
+     4
+    ],
+    [
+     "2026-08",
+     0
+    ],
+    [
+     "2026-09",
+     253
+    ],
+    [
+     "2026-10",
+     437
+    ],
+    [
+     "2026-11",
+     433
+    ]
+   ]
+  ],
+  "b": [
+   "Civilians they killed",
+   [
+    [
+     "2026-07",
+     0
+    ],
+    [
+     "2026-08",
+     0
+    ],
+    [
+     "2026-09",
+     66
+    ],
+    [
+     "2026-10",
+     140
+    ],
+    [
+     "2026-11",
+     263
+    ]
+   ]
+  ],
+  "note": "One raid can be several bombs. Civilian deaths use the lowest credible count.",
+  "src": [
+   [
+    "Yemen Data Project, Dec 13",
+    "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898"
+   ],
+   [
+    "CTP-ISW, Dec 21",
+    "https://www.criticalthreats.org/analysis/iran-update-december-21-2026"
+   ]
+  ]
+ },
+ "why": {
+  "title": "Why the government side keeps losing",
+  "text": "It has Saudi money and Saudi aircraft. What it lacks is a common cause.",
+  "list": [
+   [
+    "Three armies, not one",
+    "Northern units want Sanaa back. Southern separatists want a country of their own and will not fight beyond the old southern border. Other brigades follow whoever pays them.",
+    [
+     "CTP-ISW, Oct 7",
+     "https://www.criticalthreats.org/analysis/iran-update-october-07-2026"
+    ]
+   ],
+   [
+    "A rift made in January",
+    "Saudi Arabia broke the strongest separatist force, which the Emirates had backed. Its leaders say that opened the door to the Houthis. They would say so, but independent analysts see a link too.",
+    [
+     "Al Jazeera, Nov 17",
+     "https://www.aljazeera.com/news/2026/11/17/houthi-advance-on-aden-sparks-resurgence-of-yemens-southern-separatists"
+    ]
+   ],
+   [
+    "Allies who guard, not fight",
+    "Egypt, Pakistan and Britain have sent or promised men and aircraft to protect Saudi Arabia. None has agreed to fight in Yemen, though Britain refuels Saudi jets that bomb there. Turkey has ruled out attacking it.",
+    [
+     "The National, Nov 11",
+     "https://www.thenationalnews.com/news/mena/2026/11/11/egypts-foreign-minister-says-countrys-military-is-helping-saudi-arabia-defend-sensitive-sites/"
+    ]
+   ],
+   [
+    "Washington stepped back",
+    "In September Trump had strikes on the Houthis prepared, then called them off as bombs were being loaded. The United States helps with intelligence and refuels Saudi jets.",
+    [
+     "New York Times, Sep 21",
+     "https://www.inquirer.com/news/nation-world/donald-trump-saudi-request-houthis-20260921.html"
+    ]
+   ]
+  ]
+ },
+ "myths": {
+  "title": "Four things people get wrong",
+  "list": [
+   [
+    "“The Red Sea is shut”",
+    "It isn’t. The Houthis named Saudi ships, not all ships. Seven merchant ships have been attacked since July, six of them before September. Suez carried 726 ships in early December, up from 531 a year before.",
+    [
+     "Zawya / Arab Finance, Dec 16",
+     "https://www.zawya.com/en/business/north-africa/suez-canal-revenues-surge-100.5-in-first-15-days-of-december-2960565"
+    ]
+   ],
+   [
+    "“Saudi oil is crippled”",
+    "October’s crude exports, 6.27 million barrels a day, were the highest since February. The worst blow to Saudi oil came from Iraq, when drones shut the East-West pipeline on September 10.",
+    [
+     "Reuters via BOE Report, Dec 21",
+     "https://boereport.com/2026/12/21/saudi-crude-oil-exports-hit-eight-month-high-in-october-data-shows/"
+    ]
+   ],
+   [
+    "“Iran gives the orders”",
+    "Iran sends weapons and advice. That is well documented. Command is not. In July the Houthis passed over an Iranian call to close Bab el-Mandeb and acted only when their own airport was bombed.",
+    [
+     "CTP-ISW, Jul 21",
+     "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-21-2026"
+    ]
+   ],
+   [
+    "“Aden is about to fall”",
+    "Most specialists doubt it. Cutting the city’s roads would cost the Houthis far less than storming it. Some, such as Baraa Shiban of RUSI, think the city is the goal.",
+    [
+     "The New Arab, Nov 25",
+     "https://www.newarab.com/analysis/houthi-gains-aden-sight-can-saudi-arabia-turn-tide"
+    ]
+   ]
+  ]
+ },
+ "people": {
+  "title": "What it is doing to Yemenis",
+  "facts": [
+   [
+    "More than 400,000",
+    "people have fled their homes since August.",
+    [
+     "UN News, Dec 22",
+     "https://news.un.org/en/story/2026/12/1169058"
+    ]
+   ],
+   [
+    "23.5 percent",
+    "of the money the UN asked for this year had arrived by December 6.",
+    [
+     "Al Jazeera, Dec 12",
+     "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war"
+    ]
+   ],
+   [
+    "Famine by February?",
+    "None has been declared. Specialists call it a credible risk in Taiz from February if the siege lasts and tightens.",
+    [
+     "FEWS NET, Nov 17",
+     "https://fews.net/middle-east-and-europe/yemen/alert/november-2026"
+    ]
+   ],
+   [
+    "Food, but no money",
+    "In the Houthi-held north the shops have food. Umm Sami, a widow in Hodeidah, buys flour a day at a time.",
+    [
+     "Al Jazeera, Nov 27",
+     "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale"
+    ]
+   ]
+  ],
+  "blind": "We know far less about the north, where most Yemenis live. The World Food Programme no longer works there, and the Houthis were holding 73 UN staff this fall."
+ },
+ "end": {
+  "title": "What would end it",
+  "text": "There is no ceasefire and no confirmed negotiation. The two sides don’t even agree on who should be in the room.",
+  "list": [
+   [
+    "The Houthis",
+    "want a deal with Riyadh alone: a ceasefire, open ports and airports, oil money for public salaries, and a prisoner release."
+   ],
+   [
+    "Saudi Arabia",
+    "says they must settle with Yemen’s government under the UN’s plan."
+   ],
+   [
+    "Yemen’s president",
+    "says he will fight until the Houthis are beaten. His side is losing the ground it would bargain with."
+   ]
+  ],
+  "read": "Our reading: the side that is winning has little reason to hurry, and Riyadh may be tempted to buy quiet for itself and leave Yemen’s government to manage.",
+  "src": [
+   "Al Jazeera, Nov 30",
+   "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes"
+  ]
+ }
+}
