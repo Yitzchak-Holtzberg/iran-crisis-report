@@ -1,0 +1,3125 @@
+{
+ "slug": "inside-iran",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Iran in the first week of winter is cold, short of money and tense, and it is not in revolt. Between 9 and 22 December the government closed the whole country three times to save gas and slow influenza. Schools shut entirely on 22 December. Tehran has scheduled power cuts, some industrial parks lose up to three days' electricity a week, and in a village near Sari a woman of 57 goes to relatives in town to wash because the gas has been too weak for 40 days.\n\nThe deeper trouble is prices. The state's own statisticians put them 91 percent higher in November than a year before, and food 114 percent higher. The rial passed three million to the dollar on 29 November and has steadied just below that. The minimum wage buys between $55 and $70 a month. The blockade and the bombing did much of this, but so did the state: inflation, winter gas shortages and pay that trails prices all came before the war.\n\nWhat people feel is harder to know than either side pretends. Gallup, by telephone in late summer, found 34 percent approving of the leadership, its lowest reading, and majorities reporting worry, stress, sadness and anger. Volunteer online polls show far more hostility; the state shows its marches. No wartime survey can measure fear, and none covers this winter. The fair reading is that most Iranians are angry with their rulers, that many are also proud of their country and resent being bombed, and that few see a way out. Voices from inside speak less of revolution than of waiting.\n\nThey have reason to stay indoors. In January security forces killed thousands of protesters; the state admits 3,117 deaths in all, and rights groups have documented between 4,219 and 7,068. Since March it has executed 41 protesters, and at least 136 more are under sentence of death. The foreign minister says Iran would do it again. Protest continues, over pensions, petrol and dormitories, but it is scattered. A video passed around this month as a rising in Tehran was filmed last January. The first anniversary of the killings, on 8 and 9 January, is the next real test.\n\nWho governs is partly hidden. Mojtaba Khamenei has not been seen or heard live since 28 February. Officials say they meet him, and orders go out in his name, but no outsider can say how much he decides. What can be seen is where power has gone. A small group of Guard commanders and security officials appears to settle questions of war, and since August Mohsen Rezaei, at the Supreme National Security Council, has pulled economic policy the same way. President Pezeshkian answers for the blackouts without commanding the armed forces or having the last word on the talks. The rivalries are real: on 16 December the General Staff issued a public statement contradicting the speaker of parliament over who gives it orders. But they are arguments over method within one system, and none has visibly split the men with guns.\n\nThat is the reality behind the forecasts. Collapse has been predicted since spring and has not come. Nor has recovery. By the best survey available the state has lost the approval of most of its people, but it has kept its means of coercion, while the money that pays for both fuel and force is running down. That can last for some time. It can also break quickly, and nobody, in Tehran or Washington, can honestly give a date.",
+ "facts": [
+  {
+   "id": "inside-iran-f01",
+   "claim": "Prices in Iran were 91% higher in the month to 21 November than a year earlier; averaged over twelve months the rise was about 80%.",
+   "value": "91",
+   "unit": "percent, year on year",
+   "trueFor": "2026-11-21",
+   "status": "established",
+   "attribution": "Statistical Centre of Iran",
+   "caveat": "The 91% and 80% figures measure different things and are often confused. The central bank's own figures for the same month are lower, 85.8% and 74.5%. No December figure had been found by 24 December.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran's year-on-year inflation hits 91%, food prices more than double",
+     "url": "https://www.iranintl.com/en/202612021048",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "Iran's year-on-year inflation rose to 91% in the Iranian month of Aban"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation",
+     "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "In November, Iran's Statistical Centre put point-to-point inflation at 91% and annual inflation at 80%"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f02",
+   "claim": "Food cost 114.1% more in the month to 21 November than a year before, the tenth month running above 100%.",
+   "value": "114.1",
+   "unit": "percent, year on year",
+   "trueFor": "2026-11-21",
+   "status": "established",
+   "attribution": "Statistical Centre of Iran, analysed by Factnameh",
+   "caveat": "Group covers food, drinks and tobacco. Monthly food inflation doubled to 5.1% from 2.4%.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Food inflation and the food voucher, Aban 1405 (گزارش تورم غذا در آبان ۱۴۰۵؛ افزایش شیب تورمی)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-09-iran-food-inflation-kalabarg-1405-08",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "به این ترتیب، این نرخ برای دهمین ماه متوالی بالای ۱۰۰ درصد و سه‌رقمی ماند"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran's year-on-year inflation hits 91%, food prices more than double",
+     "url": "https://www.iranintl.com/en/202612021048",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "prices of food, beverages and tobacco rising by 114.1%"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f03",
+   "claim": "Rice went from 3.75 million to 6.4 million rials a kilo in a year, and a 1.8-litre bottle of cooking oil from 1.95 million to 8 million.",
+   "value": "8,000,000",
+   "unit": "rials for 1.8 litres of cooking oil",
+   "trueFor": "2026-12-23",
+   "status": "established",
+   "attribution": "AFP",
+   "caveat": "Shop prices gathered by a news agency in Tehran, not an index.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via Gulf News",
+     "title": "Cost of living crisis deepens in Iran, year on from protests",
+     "url": "https://gulfnews.com/world/mena/cost-of-living-crisis-deepens-in-iran-year-on-from-protests-2-1.500793958",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Cooking oil, meanwhile has gone up from 1,950,000 to 8,000,000 rials for a common retail bottle size of 1.8 litres."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f04",
+   "claim": "The rial fell past 3 million to the dollar for the first time on 29 November, touching about 3.05 million, and has since traded near 2.9 million.",
+   "value": "3,050,000",
+   "unit": "rials per US dollar, open market",
+   "trueFor": "2026-11-29",
+   "status": "established",
+   "attribution": "Market trackers and Iranian media",
+   "caveat": "Open-market rate. The central bank steadied it by intervening on 30 November; on 22 December Iranian press put it at about 2.9 million.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Jerusalem Post, citing Reuters and Alhurra",
+     "title": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "the exchange rate stood at approximately 3.05 million rials to the dollar by midday"
+    },
+    {
+     "publisher": "Donya-e-Eqtesad",
+     "title": "Dollar, euro and dirham rates, 1 Dey 1405",
+     "url": "https://donya-e-eqtesad.com/fa/tiny/news-4316244",
+     "date": "2026-12-22",
+     "opened": false,
+     "quote": "قیمت دلار، یورو و درهم امروز سه شنبه ۱ دی ۱۴۰۵"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f05",
+   "claim": "The rial has lost about 57% of its value against the dollar in a year.",
+   "value": "57",
+   "unit": "percent",
+   "trueFor": "2026-12-10",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "Year to early December; other trackers say about 60%.",
+   "pages": [
+    "inside-iran",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-12-10",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The Iranian rial has separately lost approximately 57 percent of its value against the US dollar over the past year"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f06",
+   "claim": "The monthly minimum wage, worth about $117 a year ago, is now worth between $55 and $70.",
+   "value": "55-70",
+   "unit": "US dollars a month",
+   "trueFor": "2026-12-23",
+   "status": "disputed",
+   "attribution": "AFP ($70); Iran International via Jerusalem Post ($55)",
+   "caveat": "The gap is mostly definition: basic pay of 166 million rials gives $55 at the street rate, while the higher figure appears to include allowances or use another rate.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via Gulf News",
+     "title": "Cost of living crisis deepens in Iran, year on from protests",
+     "url": "https://gulfnews.com/world/mena/cost-of-living-crisis-deepens-in-iran-year-on-from-protests-2-1.500793958",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "The minimum wage, which was equivalent to around $117 last December, is now worth about $70."
+    },
+    {
+     "publisher": "Jerusalem Post, citing Reuters and Alhurra",
+     "title": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Iran's monthly minimum wage stands at approximately 166 million rials"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f07",
+   "claim": "A family of three on the minimum wage would spend about 70% of its income on just the eleven staples in the state food voucher basket.",
+   "value": "70",
+   "unit": "percent of income",
+   "trueFor": "2026-11-21",
+   "status": "attributed",
+   "attribution": "Factnameh calculation",
+   "caveat": "The basket costs about 18 million toman a month for three people, 77% more than when vouchers began in January.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Food inflation and the food voucher, Aban 1405 (گزارش تورم غذا در آبان ۱۴۰۵؛ افزایش شیب تورمی)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-09-iran-food-inflation-kalabarg-1405-08",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "یک خانوار کارگری حداقل‌بگیر سه‌نفره باید حدود ۷۰ درصد از درآمد خود را صرف خرید همین ۱۱ قلم کالا کند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f08",
+   "claim": "The government proposes to raise state pay by an average of 60% from March, less than prices are rising.",
+   "value": "60",
+   "unit": "percent",
+   "trueFor": "2026-12-22",
+   "status": "established",
+   "attribution": "Draft budget for 1406, checked by Factnameh",
+   "caveat": "Parliament has not passed it. The budget counts on selling 600,000 barrels of oil a day at $85, while tanker trackers have seen no crude loaded for export since August.",
+   "pages": [
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Budget 1406: state salaries and inflation (آیا افزایش حقوق کارکنان دولت در بودجه ۱۴۰۶ به تورم می‌رسد؟)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-22-iran-budget-1406-government-salaries-inflation",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "دولت روی صادرات روزانه ۶۰۰ هزار بشکه نفت حساب کرده، در حالی که داده‌های شرکت کپلر از توقف بارگیری نفت خام صادراتی ایران خبر می‌دهد"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f09",
+   "claim": "Iran's economy was 10.8% smaller in the six months to September than a year earlier, or 4% smaller leaving out oil.",
+   "value": "-10.8",
+   "unit": "percent",
+   "trueFor": "2026-03 to 2026-09",
+   "status": "established",
+   "attribution": "Statistical Centre of Iran (Farshad Roshan)",
+   "caveat": "Official and preliminary. Oil and gas extraction alone accounts for 7.7 points of the fall.",
+   "pages": [
+    "inside-iran",
+    "now",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International, citing Shargh and the Statistical Centre",
+     "title": "Iran's economy shrank 10.8% in the first half of the year (اقتصاد ایران در نیمه نخست امسال ۱۰.۸ درصد کوچک‌تر شد)",
+     "url": "https://www.iranintl.com/202612197653",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "حجم اقتصاد ایران در نیمه نخست امسال نسبت به مدت مشابه سال گذشته ۱۰.۸ درصد کاهش یافته است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f10",
+   "claim": "The state has stopped publishing a poverty line, citing 'security issues'; experts' estimates run from 32 million to 170 million toman a month.",
+   "value": "32-170 million",
+   "unit": "toman a month per household",
+   "trueFor": "2026-12-10",
+   "status": "established",
+   "attribution": "Factnameh",
+   "caveat": "A widely shared figure of 120 million toman cannot be proved. In January the head of the welfare organisation said 34 million people were below the absolute line, up from 16 million.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Claim of a 120 million toman poverty line (ادعای غیر قابل اثبات درباره خط فقر در ایران)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-10-iran-poverty-line-120-milion-toman-claim",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "اما دولت فعلی بنا به آنچه «مسائل امنیتی» خوانده، آن را اعلام نکرده است"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation",
+     "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "The number of people living below the absolute poverty line in Iran has risen from 16 million to 34 million."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f11",
+   "claim": "In November the cabinet took about one million households, some three million people, off the food voucher scheme while raising payments for the poorest by half.",
+   "value": "3,000,000",
+   "unit": "people removed",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Kayhan Valadbaygi, Al Jazeera opinion",
+   "caveat": "Opinion article; the cabinet decision itself was not opened.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (opinion, Kayhan Valadbaygi)",
+     "title": "Iran's security establishment is taking over rationing and losing cover",
+     "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "removed about one million households, roughly three million people, from the food voucher scheme."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f12",
+   "claim": "Tehran shopkeepers now price by the next delivery: a 700-gram packet of pasta sold for 78,000 toman from old stock will cost 180,000 from the new.",
+   "value": "78,000 to 180,000",
+   "unit": "toman",
+   "trueFor": "2026-12-14",
+   "status": "attributed",
+   "attribution": "Abbas, shopkeeper, south Tehran, to Euronews",
+   "caveat": "One shop.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation",
+     "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "this 700 gram packet of pasta in my shop costs 78,000 tomans because it is from my previous order"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f13",
+   "claim": "A strike on 18 March destroyed 28% of Iran's gas output in three minutes, and the winter shortage follows from it.",
+   "value": "28",
+   "unit": "percent of gas output",
+   "trueFor": "2026-03-18",
+   "status": "attributed",
+   "attribution": "Saeed Tavakoli, head of the National Iranian Gas Company",
+   "caveat": "Official claim. Other Iranian officials' estimates of wartime loss run from 18.5% to a third, and at least part has been restored.",
+   "pages": [
+    "inside-iran",
+    "background",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Iran's winter 1405 gas shortage (کسری گاز ایران در زمستان ۱۴۰۵ چقدر است؟)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-winter-1405-gas-shortage",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "در سه دقیقه با اصابت ۲۶ پرتابه، ۲۸ درصد از گاز تولیدی کشور از بین رفت"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f14",
+   "claim": "Homes and small users burned 614 million cubic metres of gas in the day to 12 December, about 80% of all the gas Iran produced.",
+   "value": "614",
+   "unit": "million cubic metres a day",
+   "trueFor": "2026-12-12",
+   "status": "established",
+   "attribution": "National Iranian Gas Company via Reuters",
+   "caveat": "A month earlier the figure was 481 million. The shortfall was 250 to 300 million in past winters; officials now warn of up to 430 million on the coldest days.",
+   "pages": [
+    "inside-iran",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Asharq Al-Awsat",
+     "title": "Iran gas shortage hits industrial users as winter home heating demand rises",
+     "url": "https://english.aawsat.com/business/5353049-iran-gas-shortage-hits-industrial-users-winter-home-heating-demand-rises",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "Such users consumed 614 million cubic metres of gas in the 24 hours to December 12"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f15",
+   "claim": "Tehran has had scheduled two-hour power cuts since late November, and industrial parks are losing up to three days' power a week.",
+   "value": "3",
+   "unit": "days a week, industrial parks",
+   "trueFor": "2026-12-15",
+   "status": "established",
+   "attribution": "Tehran distributor; Mehdi Masaeli of the electricity industry syndicate, via Reuters",
+   "caveat": "Schedules vary by district. Readers told Independent Persian of home cuts of up to four hours a day in some areas.",
+   "pages": [
+    "inside-iran",
+    "now",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Asharq Al-Awsat",
+     "title": "Iran gas shortage hits industrial users as winter home heating demand rises",
+     "url": "https://english.aawsat.com/business/5353049-iran-gas-shortage-hits-industrial-users-winter-home-heating-demand-rises",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "Some industrial parks in Iran are facing electricity cuts of up to three days a week due to gas shortages at power plants"
+    },
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives",
+     "url": "https://www.pbs.org/newshour/world/iranians-feel-the-pain-of-the-u-s-military-blockade-enduring-electricity-cuts-as-winter-arrives",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "Weekly power outages have begun in the capital, Tehran — two hours, three times a week"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f16",
+   "claim": "The government closed the whole country three times in two weeks, on 9, 12 and 22 December.",
+   "value": "3",
+   "unit": "nationwide closures",
+   "trueFor": "2026-12-09 to 2026-12-22",
+   "status": "established",
+   "attribution": "Cabinet decisions, reported by Independent Persian and Iran International",
+   "caveat": "Officials gave influenza as the main reason on 9 December and energy saving on 22 December.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Independent Persian",
+     "title": "Iran caught in serial shutdowns (ایران گرفتار بحران؛ سومین تعطیلی سراسری در کمتر از دو هفته)",
+     "url": "https://www.independentpersian.com/node/423703",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "ایران در دو هفته اخیر دو بار دیگر در ۱۸ و ۲۱ آذر تعطیل شده است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f17",
+   "claim": "All schools shut on 22 December with no online lessons and were due to reopen in person on 26 December; universities stay online until the end of term.",
+   "value": "22 December",
+   "unit": "school closure",
+   "trueFor": "2026-12-20",
+   "status": "established",
+   "attribution": "Ali Farhadi, education ministry spokesman",
+   "caveat": "The ministry presented the day as a rest for Yalda and a religious holiday. Provinces open and shut separately.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Education ministry announces nationwide school closure (وزارت آموزش‌وپرورش از تعطیلی سراسری مدارس از یکم تا پنجم دی خبر داد)",
+     "url": "https://www.iranintl.com/202612205665",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "مدارس از شنبه پنجم دی فعالیت حضوری خود را از سر خواهند گرفت"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "How severe is Iran's energy crisis as winter sets in?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "universities nationwide would continue holding classes online until the end of the semester"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f18",
+   "claim": "This December's school closures are about as wide as those of the past two winters, so they do not by themselves show a new collapse.",
+   "value": "25",
+   "unit": "provinces, 10 December",
+   "trueFor": "2026-12-10",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "CTP compares 26 provinces in December 2024 and 25 in February 2025. What is new is the wartime loss of gas output and the lack of money to repair it.",
+   "pages": [
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-12-10",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "broadly consistent with previous winters and is thus not a direct indicator that Iran's energy crisis has worsened"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f19",
+   "claim": "In a village near Sari, Nayereh, 57, travels to relatives in town to bathe because gas pressure has been too low for about 40 days.",
+   "value": "40",
+   "unit": "days of low gas pressure",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Independent Persian, from interviews in Mazandaran",
+   "caveat": "Individual testimony. When the power goes, she says, the water stops too.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Independent Persian",
+     "title": "Winter without gas in Mazandaran (زمستان با قطعی گاز آغاز شد؛ خانه‌های سرد و کارخانه‌های تعطیل در مازندران)",
+     "url": "https://www.independentpersian.com/node/423725",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "نزدیک ۴۰ روز است فشار گاز در روستا به‌شدت افت کرده است و با قطع برق، آب هم قطع می‌شود"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f20",
+   "claim": "The state has handed out 39 million litres of kerosene in three northern provinces so that homes can be heated if the gas fails.",
+   "value": "39",
+   "unit": "million litres",
+   "trueFor": "2026-12-23",
+   "status": "attributed",
+   "attribution": "Nematollah Najafi, national oil products distributor",
+   "caveat": "Official claim. Smaller amounts were set aside for Sabzevar, Kerman and Miandoab.",
+   "pages": [
+    "inside-iran",
+    "now",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Radio Farda",
+     "title": "Gas shortage: kerosene distributed in six provinces (بحران کمبود گاز در ایران؛ مقام وزارت نفت از توزیع نفت سفید در شش استان خبر داد)",
+     "url": "https://www.radiofarda.com/a/iran-kerosene-distribution-six-provinces-gas-shortage/33926715.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "در استان‌های خراسان شمالی، گلستان و مازندران مجموعاً ۳۹ میلیون لیتر نفت سفید میان خانوارها توزیع شده است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f21",
+   "claim": "Petrol is rationed in three price steps, and motorists who run out pay 1.03 million rials a litre for premium, 69 times the first-step price.",
+   "value": "1,030,000",
+   "unit": "rials a litre, premium",
+   "trueFor": "2026-11-15",
+   "status": "established",
+   "attribution": "Officials cited by Iran International",
+   "caveat": "Steps are 60 litres at 15,000 rials, 50 at 30,000 and 50 at 100,000. Shared station cards were withdrawn in 11 provinces. The multiple is our arithmetic.",
+   "pages": [
+    "inside-iran",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Petrol restrictions spark public anger, fears of rising prices in Iran",
+     "url": "https://www.iranintl.com/en/202611156939",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "may have to purchase premium petrol costing 1.03 million rials per liter"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f22",
+   "claim": "In late August long queues formed at petrol stations across Tehran even as a record 26 million litres were sold in a day.",
+   "value": "26",
+   "unit": "million litres in a day, Tehran",
+   "trueFor": "2026-08-24",
+   "status": "established",
+   "attribution": "The National, citing officials",
+   "caveat": "We found no reliable measure of queues in late December.",
+   "pages": [
+    "inside-iran",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Petrol queues deepen across Iran as fuel shortages hit Tehran",
+     "url": "https://www.thenationalnews.com/news/mena/2026/08/25/petrol-queues-deepen-across-iran-as-fuel-shortages-hit-tehran/",
+     "date": "2026-08-25",
+     "opened": true,
+     "quote": "Long queues were forming at petrol stations across Tehran on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f23",
+   "claim": "Flatbread was selling for 110,000 rials at the end of November, up from 80,000 in October.",
+   "value": "110,000",
+   "unit": "rials",
+   "trueFor": "2026-11-30",
+   "status": "established",
+   "attribution": "AP",
+   "caveat": "One type of bread, unsubsidised. State television has said bread purchases will be capped.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives",
+     "url": "https://www.pbs.org/newshour/world/iranians-feel-the-pain-of-the-u-s-military-blockade-enduring-electricity-cuts-as-winter-arrives",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "Flatbread that sold for 80,000 rials in October now sells for 110,000 rials."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f24",
+   "claim": "The UN says shortages of medicines for infectious diseases affected 1.6 million people in Iran in October.",
+   "value": "1,600,000",
+   "unit": "people",
+   "trueFor": "2026-10",
+   "status": "attributed",
+   "attribution": "United Nations, via NPR",
+   "caveat": "Covers infectious-disease medicines only. NPR did not say how the UN arrived at it.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "NPR via Utah Public Radio",
+     "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
+     "url": "https://www.upr.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "shortages of medicines for infectious diseases"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f25",
+   "claim": "Pharmacists and the health ministry disagree on the scale of the shortage: about 70 vital medicines missing in late August by one count, 32 in mid-September by the other.",
+   "value": "32 to 70",
+   "unit": "essential medicines",
+   "trueFor": "2026-08-26 to 2026-09-14",
+   "status": "disputed",
+   "attribution": "Shahram Kalantari, pharmacists' association; health minister Zafarghandi",
+   "caveat": "The ministry's narrower list is of 'essential' drugs. Pharmacists count about 400 products as hard to find.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Amwaj.media",
+     "title": "War and sanctions squeeze Iran's medicine supply by sea and air",
+     "url": "https://amwaj.media/en/article/war-and-sanctions-squeeze-irans-medicine-supply-by-sea-and-air",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "about 70 vital medicines were short out of about 3,000 formulations"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f26",
+   "claim": "A Tehran pharmacist, Sara, 32, says the hardest part of the job is telling patients their medicine is not there.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-21",
+   "status": "attributed",
+   "attribution": "Sara, 32, to NPR",
+   "caveat": "NPR also reports patients skipping chemotherapy for lack of money.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "NPR via Utah Public Radio",
+     "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
+     "url": "https://www.upr.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "The hardest part is having to explain to patients that their medicine isn't available."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f27",
+   "claim": "The state cut Iranians off from the global internet for 88 days from the first day of the war, and most foreign platforms are still blocked.",
+   "value": "88",
+   "unit": "days",
+   "trueFor": "2026-02-28 to 2026-05-26",
+   "status": "established",
+   "attribution": "NetBlocks; NPR",
+   "caveat": "NetBlocks counted about 86% of networks reachable after restoration, but Kentik measured only about 40% of normal traffic. We found no independent December measurement.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "NPR via OPB",
+     "title": "Iranians are back online after a monthslong shutdown",
+     "url": "https://www.opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown/",
+     "date": "2026-05-28",
+     "opened": true,
+     "quote": "Iranians began to regain internet access on Wednesday after authorities ended a monthslong shutdown."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f28",
+   "claim": "In December the Guardian Council's jurists struck down the president's new body for running the internet as contrary to Islamic law.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12",
+   "status": "established",
+   "attribution": "Factnameh",
+   "caveat": "A clear recent case of the elected government losing an argument.",
+   "pages": [
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "The national information network (روایت‌های متناقض از پیشرفت شبکه ملی اطلاعات)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-16-Iran-national-information-network",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "فقهای شورای نگهبان در آذر ۱۴۰۵ تشکیل ستاد و سازوکار پیشنهادی آن برای راهبری شبکه ملی اطلاعات را خلاف شرع دانستند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f29",
+   "claim": "One Iranian adult in three, 34%, approved of the country's leadership in Gallup's late-summer survey, the lowest it has recorded.",
+   "value": "34",
+   "unit": "percent approving",
+   "trueFor": "2026-08-17 to 2026-09-08",
+   "status": "established",
+   "attribution": "Gallup",
+   "caveat": "Phone poll of 1,009 adults, margin 4.6 points, taken before the winter cuts and the November slide of the rial. 57% disapproved; a record 9% refused or did not know, which hints at fear.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Gallup",
+     "title": "Iran's Public Mood Darkens Amid War and Unrest",
+     "url": "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "About one in three Iranians (34%) approve of the job performance of their country's leadership"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f30",
+   "claim": "In the same survey a record 72% said their local economy was getting worse, and 34% rated their lives badly enough to count as suffering, up from 15% in 2024.",
+   "value": "72",
+   "unit": "percent",
+   "trueFor": "2026-08-17 to 2026-09-08",
+   "status": "established",
+   "attribution": "Gallup",
+   "caveat": "Daily worry 71%, stress 70%, sadness 57%, anger 54%, all records.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Gallup",
+     "title": "Iran's Public Mood Darkens Amid War and Unrest",
+     "url": "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "a record-high 72% of adults in Iran say their local economy is getting worse, while 24% say it is getting better."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f31",
+   "claim": "An online survey in June found 34% preferring some form of monarchy, 28% a republic and 13% the Islamic Republic.",
+   "value": "34 / 28 / 13",
+   "unit": "percent",
+   "trueFor": "2026-06-20 to 2026-06-27",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "31,450 weighted responses recruited through VPN apps from literate people aged 15 and over. Volunteers who use VPNs are likely to be more critical of the state; treat it as a signal, not a vote count.",
+   "pages": [
+    "inside-iran",
+    "opposition",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 34% of society preferred some form of monarchy"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f32",
+   "claim": "The same survey found Iranians split on the war itself: 38% backed foreign military intervention before and after the fighting, 27% opposed it throughout.",
+   "value": "38 / 27",
+   "unit": "percent",
+   "trueFor": "2026-06-20 to 2026-06-27",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "Same limits. In the same survey 42% called the war aggression. Neither camp is a majority, which should give pause to anyone claiming to speak for 'the Iranian people'.",
+   "pages": [
+    "inside-iran",
+    "opposition",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 38% of society reported that they had supported military intervention both before and after the 39-day war."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f33",
+   "claim": "A Tehran polling centre found that 63% felt considerable anger in daily life and that 86% were proud to be Iranian.",
+   "value": "63 / 85.6",
+   "unit": "percent",
+   "trueFor": "2026-04 to 2026-05",
+   "status": "attributed",
+   "attribution": "Ara Center, reported by a presidential aide, via INSS",
+   "caveat": "No sample size was given, and it was released by an official. The two findings fit together: pride in the country is not support for the state.",
+   "pages": [
+    "inside-iran",
+    "analysis",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Raz Zimmt)",
+     "title": "Iranian Society After the War: Between National Resilience, Social Erosion, and a Crisis of Trust",
+     "url": "https://www.inss.org.il/publication/iran-society-2026/",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "more than 63 percent of citizens reported experiencing considerable anger and rage in their daily lives"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f34",
+   "claim": "At rallies on 18 October pensioners chanted that the enemy was at home, not in America.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-18",
+   "status": "attributed",
+   "attribution": "Videos obtained by Iran International",
+   "caveat": "An opposition-funded exile channel; the article does not say in which of six cities it was chanted.",
+   "pages": [
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Retirees protest across Iran over economic hardship, repression",
+     "url": "https://www.iranintl.com/en/202610181933",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "Our enemy is right here, they lie when they say it's America"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f35",
+   "claim": "Hundreds of thousands marched in Tehran on 18 September in a state-organised show of readiness to fight.",
+   "value": "300,000+",
+   "unit": "people, state television estimate",
+   "trueFor": "2026-09-18",
+   "status": "attributed",
+   "attribution": "Iranian state television; AP",
+   "caveat": "The figure could not be independently verified. The state has a real base, but turnout it organises does not measure its size.",
+   "pages": [
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Jerusalem Post, citing AP and state TV",
+     "title": "Thousands of Iranians rally against US, Israel in 'Janfada Iran' initiative",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-909151",
+     "date": "2026-09-20",
+     "opened": true,
+     "quote": "Hundreds of thousands of Iranians participated on Friday in a rally organized by the regime in Tehran."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f36",
+   "claim": "Mahmoud, 44, a civil servant in Isfahan, says his salary lasts ten days.",
+   "value": "10",
+   "unit": "days",
+   "trueFor": "2026-11-29",
+   "status": "attributed",
+   "attribution": "Mahmoud to Reuters, via Jerusalem Post",
+   "caveat": "One voice.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Jerusalem Post, citing Reuters and Alhurra",
+     "title": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "With my salary, less than $100, I can only survive for 10 days."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f37",
+   "claim": "Fariba, 40, who works for a trading company in Tehran, says no country can endure this suspense for long.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-14",
+   "status": "attributed",
+   "attribution": "Fariba to Euronews",
+   "caveat": "One voice, but limbo is the word that recurs in reporting from inside the country.",
+   "pages": [
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation",
+     "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "I do not think any country can endure this state of suspension and waiting in the long term."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f38",
+   "claim": "Some 393,000 Iranians entered Turkey between the start of the war and 7 June and about 342,000 went back, so there was no mass flight.",
+   "value": "393,000 in / 342,000 out",
+   "unit": "border crossings",
+   "trueFor": "2026-02-28 to 2026-06-07",
+   "status": "attributed",
+   "attribution": "UNHCR",
+   "caveat": "Read in a search extract. We found no count for the autumn. In June 43% told GAMAAN they wished to leave.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "UNHCR",
+     "title": "UNHCR Middle East Situation: Emergency Update #20 as of 9 June 2026",
+     "url": "https://data.unhcr.org/en/documents/download/122795",
+     "date": "2026-06-09",
+     "opened": false,
+     "quote": "no mass irregular movement"
+    },
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 43% indicated some form of desire to leave."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f39",
+   "claim": "There has been no nationwide uprising since January; protest since the summer has been local and mostly about pay, pensions, fuel and dormitories.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "CTP/ISW, Factnameh, HRANA",
+   "caveat": "HRANA counted 102 workers' and pensioners' gatherings and 17 strikes in the month to 21 December, against 146 and 7 in the month to 22 September.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "opposition",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Video of night protests in Tehran (ویدیوی قدیمی منتسب به تظاهرات شبانه تهران در روزهای اخیر)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "در روزهای اخیر هیچ رسانه و یا منبع معتبری خبری مبنی بر تظاهرات گسترده در تهران منتشر نکرده است"
+    },
+    {
+     "publisher": "HRANA",
+     "title": "Monthly rights report, Azar 1405 (گزارش ماهانه؛ نگاهی اجمالی به وضعیت حقوق بشر – آذر ماه 1405)",
+     "url": "https://www.hra-news.org/periodical/a-231/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "۱۰۲ مورد تجمع و ۱۷ مورد اعتصاب"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f40",
+   "claim": "A video shared as a night uprising in Tehran on 3 December was footage from 8 January.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-07",
+   "status": "established",
+   "attribution": "Factnameh",
+   "caveat": "Factnameh found no credible report of mass protest in Tehran that week.",
+   "pages": [
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Video of night protests in Tehran (ویدیوی قدیمی منتسب به تظاهرات شبانه تهران در روزهای اخیر)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "این ادعا نادرست است و ویدیو قدیمی و مربوط به اعتراض‌های دی ماه ۱۴۰۴ است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f41",
+   "claim": "In Abdanan on 17 November mourners for dead gas workers did chant for the Pahlavis and against the leader, and both sides misreported it.",
+   "value": "1 of 20",
+   "unit": "videos proven dubbed",
+   "trueFor": "2026-11-17",
+   "status": "established",
+   "attribution": "Factnameh, from 20 videos",
+   "caveat": "State media said there were no anti-government slogans, which is false; critics said the monarchist chants were dubbed in, which was true of one clip.",
+   "pages": [
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Abdanan protests: the slogans and the videos (از صدای ویدیوهای اعتراضات آبدانان چه می‌دانیم؟)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-abdanan-protests-slogans-videoes-factcheck",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "تنها در مورد یک ویدیو"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f42",
+   "claim": "Students at at least seven universities protested on 10 and 11 December against being turned out of their dormitories.",
+   "value": "7",
+   "unit": "universities",
+   "trueFor": "2026-12-11",
+   "status": "established",
+   "attribution": "CTP/ISW; Euronews",
+   "caveat": "The chants were about closures, not the system, by CTP's account. Some students suspect the state wanted campuses empty before the January anniversary; no proof has been published.",
+   "pages": [
+    "inside-iran",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-12-11",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "The students' chants at the December 10 and 11 protests focused on the closure of schools and dormitories"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Protests spread across Iranian universities over dormitory eviction orders",
+     "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "No independent evidence has been published of a coordinated security directive or policy."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f43",
+   "claim": "Retirees rallied in seven cities on 20 December, some chanting against executions and warmongering as well as low pensions.",
+   "value": "7",
+   "unit": "cities",
+   "trueFor": "2026-12-20",
+   "status": "attributed",
+   "attribution": "Independent unions, rights groups and the ILNA agency, via Iran International",
+   "caveat": "Crowd sizes were not given.",
+   "pages": [
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Pensioners rally in at least seven cities (بازنشستگان در دست‌کم ۷ شهر با مطالبات معیشتی و در اعتراض به اعدام و سرکوب تجمع کردند)",
+     "url": "https://www.iranintl.com/202612204814",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "بازنشستگان یکشنبه ۲۹ آذر در شهرهای اهواز، تبریز، تهران، دزفول، رشت، شوش و قزوین تجمع‌های اعتراضی برگزار کردند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f44",
+   "claim": "The state openly expects trouble around the 8 January anniversary and says it would use force again.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-16",
+   "status": "established",
+   "attribution": "Abbas Araghchi; Morteza Ghorbani, adviser to the Guard commander",
+   "caveat": "Araghchi spoke in Doha on 5 December. Ghorbani's claim of 650 battalions ready to act is unverified.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "scenarios",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Iranian analysts say new protests are possible as living costs soar",
+     "url": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "If necessary, we will do this again."
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Iranian analysts say new protests are possible as living costs soar",
+     "url": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "We will strangle it in the cradle."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f45",
+   "claim": "Rights monitors documented 66 executions in November; the state announced 13 of them.",
+   "value": "66",
+   "unit": "executions",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Hengaw",
+   "caveat": "Six were political prisoners. Most executions in Iran are for murder and drug offences.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Hengaw",
+     "title": "Hengaw documents at least 66 executions across Iran during November 2026",
+     "url": "https://hengaw.org/en/content/report-execution-2026-12-01-18349",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "At least 66 executions, including those of six political prisoners, were documented in Iran during November 2026."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f46",
+   "claim": "HRANA counted at least 2,003 executions in the year to 8 October, 29% more than the year before and the most in its ten reports.",
+   "value": "2,003",
+   "unit": "executions",
+   "trueFor": "2025-10-10 to 2026-10-08",
+   "status": "attributed",
+   "attribution": "HRANA",
+   "caveat": "About 95% were never announced by the state. Hengaw and IHRNGO count about 750 for January to November 2026; the periods and methods differ.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "HRANA",
+     "title": "Annual report on the death penalty, October 2025 to October 2026 (به مناسبت روز جهانی مبارزه با مجازات اعدام؛ گزارش یک‌ساله اعدام در ایران)",
+     "url": "https://www.hra-news.org/periodical/a-225/",
+     "date": "2026-10-09",
+     "opened": true,
+     "quote": "هرانا بر پایه ۱٬۸۵۷ گزارش، اعدام دست‌کم ۲٬۰۰۳ نفر را در نقاط مختلف ایران ثبت کرده است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f47",
+   "claim": "Since 18 March Iran has executed 41 protesters, 39 of them arrested over the January unrest, and 17 people on spying charges.",
+   "value": "41",
+   "unit": "protesters executed",
+   "trueFor": "2026-03-18 to 2026-12-23",
+   "status": "attributed",
+   "attribution": "Iran Human Rights (IHRNGO)",
+   "caveat": "The group says nothing on this scale in so short a time has been seen since the 1980s.",
+   "pages": [
+    "inside-iran",
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran Human Rights (IHRNGO)",
+     "title": "Eleven more people at risk of execution (تشدید صدور احکام اعدام برای خاموش‌کردن صدای مخالفان در ایران؛ ۱۱ تن دیگر در معرض خطر اعدام)",
+     "url": "https://iranhr.net/fa/articles/9257/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "۴۱ معترض (۳۹ تن از بازداشت‌شدگان اعتراضات دی‌ماه و دو معترض «زن، زندگی، آزادی»)"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f48",
+   "claim": "At least 136 people arrested over the January protests are under sentence of death, five of them for acts allegedly committed as minors.",
+   "value": "136",
+   "unit": "people",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Iran Human Rights (IHRNGO); UN fact-finding mission says more than 130",
+   "caveat": "Counts only cases with at least a first-instance death sentence in 15 provinces.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran Human Rights (IHRNGO)",
+     "title": "More than 135 January protesters at risk of execution (بیش از ۱۳۵ معترض دی‌ماه در معرض اعدام؛ هشدار سازمان حقوق بشر ایران درباره خطر اجرای احکام اعدام در تعطیلات کریسمس)",
+     "url": "https://iranhr.net/fa/articles/9255/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "دست‌کم ۱۳۶ نفر در ارتباط با اعتراضات سراسری دی ۱۴۰۴ به اعدام محکوم شده‌اند"
+    },
+    {
+     "publisher": "UN News",
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "url": "https://news.un.org/en/story/2026/12/1169062",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "at least six women and three boys"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f49",
+   "claim": "HRANA logged 131 arrests over speech or belief in the month to 21 December and prison terms totalling 3,165 months for 50 people.",
+   "value": "131",
+   "unit": "arrests",
+   "trueFor": "2026-11-22 to 2026-12-21",
+   "status": "attributed",
+   "attribution": "HRANA",
+   "caveat": "Only cases it could document. Its peak this year was 809 in the month to 21 June. No one has published a reliable total of people held since the war began.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "HRANA",
+     "title": "Monthly rights report, Azar 1405 (گزارش ماهانه؛ نگاهی اجمالی به وضعیت حقوق بشر – آذر ماه 1405)",
+     "url": "https://www.hra-news.org/periodical/a-231/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "۱۳۱ مورد بازداشت، صدور ۳۱۶۵ ماه حبس"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f50",
+   "claim": "The government says 3,117 people died in the January crackdown; rights groups have confirmed at least 4,219 and 7,068 by name or evidence.",
+   "value": "3,117 / 4,219 / 7,068",
+   "unit": "deaths",
+   "trueFor": "2026-09",
+   "status": "disputed",
+   "attribution": "Martyrs Foundation; IHRNGO; HRANA",
+   "caveat": "The official list has 3,039 names and omits hundreds that journalists have verified. Claims of 36,500 or more rest on unpublished evidence.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "human-cost",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Araghchi's claim on the January death toll (ادعای شاخ‌دار عراقچی درباره کامل بودن فهرست دولت از جان‌باختگان اعتراضات دی‌ماه)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "سازمان حقوق بشر ایران دست‌کم ۴٬۲۱۹ و هرانا دست‌کم ۷٬۰۶۸ جان‌باخته تاییدشده ثبت کرده‌اند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f51",
+   "claim": "Nearly 700 lawyers have faced legal action over the January protests, the head of Tehran's bar said.",
+   "value": "700",
+   "unit": "lawyers",
+   "trueFor": "2026-12-23",
+   "status": "attributed",
+   "attribution": "Head of the Central Bar Association, cited by IHRNGO",
+   "caveat": "'Nearly 700' faced possible proceedings; not all were charged.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran Human Rights (IHRNGO)",
+     "title": "Human rights defenders in Iran 2026 (گزارش مدافعان حقوق بشر ایران ۲۰۲۶؛ بیش از ۳۵۰ سال حبس و ۶۶۶ ضربه شلاق، تاوان دفاع از حقوق بشر)",
+     "url": "https://iranhr.net/fa/articles/9256/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "نزدیک به ۷۰۰ وکیل در ارتباط با اعتراضات دی‌ماه در معرض برخورد قانونی قرار گرفته‌اند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f52",
+   "claim": "In the south-east a low-level insurgency has killed about six members of the security forces a month.",
+   "value": "55",
+   "unit": "people killed in Sistan and Baluchistan",
+   "trueFor": "2026-02-28 to 2026-11-30",
+   "status": "attributed",
+   "attribution": "Ali Alfoneh, AGSI",
+   "caveat": "HRANA, which also counts Kerman province, logged 63 armed incidents and 87 to 94 dead between 31 March and 10 October. Alfoneh does not see it threatening the state.",
+   "pages": [
+    "inside-iran",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "AGSI (Ali Alfoneh)",
+     "title": "Tehran's Other War: The Low-Intensity Insurgency in Sistan and Baluchistan",
+     "url": "https://agsi.org/analysis/tehrans-other-war-the-low-intensity-insurgency-in-sistan-and-baluchistan/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "An insurgency that kills roughly six members of the security services a month will not topple the Islamic Republic."
+    },
+    {
+     "publisher": "HRANA",
+     "title": "At least 63 armed incidents in six months in the south-east (حداقل ۶۳ رویداد مسلحانه در شش ماه؛ تشدید خشونت‌‌های مسلحانه در جنوب‌شرق ایران)",
+     "url": "https://www.hra-news.org/periodical/a-226/",
+     "date": "2026-10-12",
+     "opened": true,
+     "quote": "دست‌کم ۶۳ رویداد مسلحانه در استان‌های سیستان و بلوچستان و کرمان ثبت شده است"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f53",
+   "claim": "Mojtaba Khamenei has not been seen or heard live by the public since 28 February; his decisions arrive as written messages.",
+   "value": "300",
+   "unit": "days",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "Iran International; Washington Institute",
+   "caveat": "A 12-second silent, undated clip appeared on 8 August. Officials say he is well and unseen for security reasons; US officials have said he was wounded. Neither is proven.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Who really rules Iran, the Supreme Leader or the Revolutionary Guards?",
+     "url": "https://www.iranintl.com/en/202612243101",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Mojtaba Khamenei has not been seen or heard in public since US and Israeli strikes killed his father, Ali Khamenei, on February 28."
+    },
+    {
+     "publisher": "Washington Institute (Patrick Clawson)",
+     "title": "Who's in Charge in Iran?",
+     "url": "https://www.washingtoninstitute.org/policy-analysis/whos-charge-iran",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "his son and successor Mojtaba has yet to be seen or heard."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f54",
+   "claim": "Officials do say they meet him: his office announced meetings with the president, speaker, judiciary chief, Rezaei and the commanders between August and October.",
+   "value": "5",
+   "unit": "announced meetings",
+   "trueFor": "2026-08-09 to 2026-10-31",
+   "status": "attributed",
+   "attribution": "Office of the supreme leader, texts kept by an unofficial archive",
+   "caveat": "No dated photographs accompanied them in the archive we read.",
+   "pages": [
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Unofficial archive of Mojtaba Khamenei's messages",
+     "title": "Messages and meetings",
+     "url": "https://mojtabakhamenei.world/fa/messages/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "فرماندهان ارشد نیروهای مسلّح با حضرت آیت‌الله سیّدمجتبی خامنه‌ای، فرمانده معظّم کل قوا، دیدار کردند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f55",
+   "claim": "In June he let a deal with Washington go ahead while writing that he disagreed with it, after 12 of 13 members of the security council voted yes.",
+   "value": "12 of 13",
+   "unit": "council votes",
+   "trueFor": "2026-06-18",
+   "status": "attributed",
+   "attribution": "Hamidreza Azizi in Time; Iran International",
+   "caveat": "The best evidence of how he ruled at first: endorsing more than directing. The deal collapsed within weeks.",
+   "pages": [
+    "inside-iran",
+    "analysis",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Time (Hamidreza Azizi)",
+     "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
+     "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "Twelve of the council's 13 members voted for it."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Who really rules Iran, the Supreme Leader or the Revolutionary Guards?",
+     "url": "https://www.iranintl.com/en/202612243101",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "may at first have been endorsing decisions more than directing them"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f56",
+   "claim": "In August he put Mohsen Rezaei in charge of the security council and signed new commanders into six posts, with Ahmad Vahidi confirmed at the head of the Guard.",
+   "value": "6",
+   "unit": "military posts",
+   "trueFor": "2026-08-09 to 2026-08-10",
+   "status": "established",
+   "attribution": "Decrees reported by Iran International",
+   "caveat": "Hossein Taeb, former head of Guard intelligence, took the Basij militia.",
+   "pages": [
+    "inside-iran",
+    "iran-military",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Khamenei names six top commanders, brings ex-spy chief Taeb back to power",
+     "url": "https://www.iranintl.com/en/202608100826",
+     "date": "2026-08-10",
+     "opened": true,
+     "quote": "Ahmad Vahidi was formally appointed IRGC commander-in-chief and promoted to major general."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f57",
+   "claim": "Decisions on war and talks are prepared by a six-man committee of officials and commanders, but how it works is not known.",
+   "value": "6",
+   "unit": "members",
+   "trueFor": "2026-10-16",
+   "status": "attributed",
+   "attribution": "Ali Alfoneh, AGSI",
+   "caveat": "No membership list has been published. Pezeshkian, Araghchi, Ghalibaf, Rezaei and Abdollahi are named; the sixth is Ejei or Vahidi.",
+   "pages": [
+    "inside-iran",
+    "analysis",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "AGSI (Ali Alfoneh)",
+     "title": "The Committee of Six and strategic decision-making in Iran",
+     "url": "https://agsi.org/analysis/the-committee-of-six-and-strategic-decision-making-in-iran/",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "the committee proposes and the collective leadership decides – in the supreme leader's name."
+    },
+    {
+     "publisher": "AGSI (Ali Alfoneh)",
+     "title": "The Committee of Six and strategic decision-making in Iran",
+     "url": "https://agsi.org/analysis/the-committee-of-six-and-strategic-decision-making-in-iran/",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "How the committee works is not known, and any answer remains speculative."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f58",
+   "claim": "Rezaei is winning the argument at home: his council has issued hundreds of rulings on the economy and now wants its own economic body over the cabinet.",
+   "value": "300+",
+   "unit": "rulings in five or six months",
+   "trueFor": "2026-12-15",
+   "status": "attributed",
+   "attribution": "MP Mohsen Zanganeh via Al Jazeera; CTP/ISW",
+   "caveat": "CTP reads it as an effort to sideline the president. Rezaei says he only wants faster decisions.",
+   "pages": [
+    "inside-iran",
+    "analysis",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-12-15",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "proposed the establishment of an Economic Security Council subordinate to the SNSC to expedite economic decisionmaking"
+    },
+    {
+     "publisher": "Al Jazeera (opinion, Kayhan Valadbaygi)",
+     "title": "Iran's security establishment is taking over rationing and losing cover",
+     "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "issued more than 300 rulings and resolutions in five or six months"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f59",
+   "claim": "On 16 December the General Staff publicly contradicted the speaker, Ghalibaf, who had said he ordered an attack on a US warship during the spring talks.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-16",
+   "status": "established",
+   "attribution": "Armed Forces General Staff, via Asharq Al-Awsat",
+   "caveat": "The statement did not name him. Washington has not confirmed the episode.",
+   "pages": [
+    "inside-iran",
+    "analysis",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Asharq Al-Awsat",
+     "title": "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader's Orders",
+     "url": "https://english.aawsat.com/world/5353835-iranian-army-preparing-war-beyond-region-supreme-leader%E2%80%99s-orders",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "receives orders only from the commander-in-chief of the armed forces"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f60",
+   "claim": "President Pezeshkian takes the blame without the power: parliament's bid to remove his labour minister failed by 144 to 116, and he has said Iranians may hold him to account for the blackouts.",
+   "value": "144-116",
+   "unit": "votes",
+   "trueFor": "2026-12-13",
+   "status": "attributed",
+   "attribution": "Kayhan Valadbaygi, Al Jazeera opinion",
+   "caveat": "A motion against the president himself had 7 signatures of the 97 needed.",
+   "pages": [
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (opinion, Kayhan Valadbaygi)",
+     "title": "Iran's security establishment is taking over rationing and losing cover",
+     "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "survived by 144 votes to 116"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f61",
+   "claim": "On 12 December a message in Mojtaba Khamenei's name turned down calls for him to become a source of emulation, the highest rank for a Shia cleric.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-12",
+   "status": "attributed",
+   "attribution": "Message published in his name",
+   "caveat": "He holds his father's office without his father's religious standing, and says so.",
+   "pages": [
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Unofficial archive of Mojtaba Khamenei's messages",
+     "title": "Reply to scholars on accepting the marjaiyya",
+     "url": "https://mojtabakhamenei.world/fa/messages/message-response-request-scholars-accept-marjaiyya/",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "طرح مطلب مذکور را صلاح نمی‌دانم"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f62",
+   "claim": "Officially 7.8% of the workforce was jobless last summer, but only 41% of adults are working or looking for work.",
+   "value": "7.8",
+   "unit": "percent unemployed",
+   "trueFor": "2026-06-22 to 2026-09-22",
+   "status": "attributed",
+   "attribution": "Statistical Centre of Iran, via Iranian press",
+   "caveat": "Read in search extracts; the pages refused our reader. The rate for ages 15 to 24 was 20.2%. People who stop looking are not counted, so the rate understates lost work.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Hamshahri and other Iranian press, citing the Statistical Centre",
+     "title": "Summer 1405 labour figures",
+     "url": "https://www.hamshahrionline.ir/news/1091655/",
+     "date": "2026-11",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f63",
+   "claim": "A senior member of parliament says power shortages alone cost 600,000 jobs in six months.",
+   "value": "600,000",
+   "unit": "jobs",
+   "trueFor": "2026-12-07",
+   "status": "attributed",
+   "attribution": "Nasrollah Pejmanfar, member of parliament",
+   "caveat": "A politician's figure with no published method; he warned that more than a million could go.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "Iran's winter crisis: Factories shut as one million jobs hang in the balance",
+     "url": "https://gulfnews.com/world/mena/iran-s-winter-crisis-factories-shut-as-one-million-jobs-hang-in-the-balance-1.500774129",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "electricity shortages had already contributed to the loss of 600,000 jobs over the previous six months"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f64",
+   "claim": "The five dams that supply Tehran were about 19% full in mid-December, low but roughly double the disastrous level of a year before.",
+   "value": "360",
+   "unit": "million cubic metres",
+   "trueFor": "2026-12-19",
+   "status": "attributed",
+   "attribution": "Iran Water Resources Management Company, via Iranian press",
+   "caveat": "Read in search extracts; the pages refused our reader. Capacity is 1,930 million cubic metres. Lar, the largest, holds 2%. We found no announced water rationing, though some press warn of it.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Taadol, citing the Iran Water Resources Management Company",
+     "title": "Risk of winter water cuts in Tehran",
+     "url": "https://www.taadolnewspaper.ir/fa/news/415943/",
+     "date": "2026-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f65",
+   "claim": "Reza Pahlavi is the best known opposition figure and a divisive one: 45% of GAMAAN's online respondents viewed him favourably throughout, 28% unfavourably throughout.",
+   "value": "45 / 28",
+   "unit": "percent",
+   "trueFor": "2026-06-20 to 2026-06-27",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "Same recruitment limits as the group's other findings. Chants for his family are heard in protests inside Iran, but liking is not organisation, and he has none that has been tested there.",
+   "pages": [
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 28% held a consistently negative view."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-f66",
+   "claim": "In the first two months of the war the UN counted more than 4,000 people detained on national security charges and at least 21 executed.",
+   "value": "4,000+",
+   "unit": "people detained",
+   "trueFor": "2026-03-09 to 2026-04-29",
+   "status": "attributed",
+   "attribution": "UN Human Rights Office",
+   "caveat": "No body has published a comparable total since. That silence is a gap, not a sign that arrests stopped.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Iran executed 21 people and arrested thousands since start of war, UN warns",
+     "url": "https://www.euronews.com/2026/04/29/iran-executed-21-and-arrested-thousands-since-start-of-war-un-warns",
+     "date": "2026-04-29",
+     "opened": true,
+     "quote": "The office said more than 4,000 people had been detained on national security charges since 9 March."
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "inside-iran-e01",
+   "date": "2025-12-28",
+   "title": "Traders' strike in Tehran starts the winter uprising",
+   "what": "Phone sellers at the Aladdin mall shut their shops over the falling rial. By 9 January protests had reached all 31 provinces.",
+   "why": "It was a price protest first and a political revolt second, which is why this winter's prices worry the state.",
+   "category": "internal",
+   "actors": [
+    "Iranian traders",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AFP via Gulf News",
+     "title": "Cost of living crisis deepens in Iran, year on from protests",
+     "url": "https://gulfnews.com/world/mena/cost-of-living-crisis-deepens-in-iran-year-on-from-protests-2-1.500793958",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "According to Iranian officials, the unrest left at least 3,000 people dead."
+    },
+    {
+     "publisher": "Factnameh",
+     "title": "Video of night protests in Tehran (ویدیوی قدیمی منتسب به تظاهرات شبانه تهران در روزهای اخیر)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "اعتراضات دی‌ماه ۱۴۰۴ ایران در عرض ۴۸ ساعت به هر ۳۱ استان کشور رسید"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e02",
+   "date": "2026-01-08",
+   "title": "Security forces shoot thousands of protesters over two nights",
+   "what": "Most of the dead of the January uprising fell on 8 and 9 January. The state counts 3,117 dead in all; IHRNGO has documented at least 4,219 and HRANA 7,068.",
+   "why": "The memory of these two nights is the main reason streets have stayed quiet since.",
+   "category": "internal",
+   "actors": [
+    "Iranian security forces",
+    "Protesters"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Araghchi's claim on the January death toll (ادعای شاخ‌دار عراقچی درباره کامل بودن فهرست دولت از جان‌باختگان اعتراضات دی‌ماه)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "دست‌کم ۳٬۳۵۶ نفر در روزهای ۱۸ و ۱۹ دی کشته شده‌اند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e03",
+   "date": "2026-02-28",
+   "title": "Iran goes dark as the war begins",
+   "what": "The government cut almost all access to the global internet on the first day of US and Israeli strikes and kept it cut for 88 days.",
+   "why": "It hid the war's effects, silenced witnesses and cost many online workers their living.",
+   "category": "internal",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "NPR via OPB",
+     "title": "Iranians are back online after a monthslong shutdown",
+     "url": "https://www.opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown/",
+     "date": "2026-05-28",
+     "opened": true,
+     "quote": "the government imposed a complete internet blackout after the start of the war"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e04",
+   "date": "2026-03-08",
+   "title": "Mojtaba Khamenei succeeds his father as leader",
+   "what": "The Assembly of Experts chose Ali Khamenei's second son, eight days after the father was killed.",
+   "why": "Power passed within the family and with the Guard's blessing, but to a man the public has not seen since.",
+   "category": "leadership",
+   "actors": [
+    "Mojtaba Khamenei",
+    "Assembly of Experts"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran names new supreme leader, Mojtaba Khamenei, Iranian state media reports",
+     "url": "https://www.cbsnews.com/news/mojtaba-khamenei-iran-new-supreme-leader/",
+     "date": "2026-03-09",
+     "opened": true,
+     "quote": "Mojtaba Khamenei was selected by Iran's Assembly of Experts"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e05",
+   "date": "2026-03-18",
+   "title": "Strike knocks out part of Iran's gas supply",
+   "what": "The head of the national gas company says 26 projectiles removed 28% of the country's output in three minutes.",
+   "why": "This winter's cold homes and dark factories trace back to it.",
+   "category": "strike",
+   "actors": [
+    "Israel",
+    "Iran"
+   ],
+   "place": "Asaluyeh and South Pars",
+   "lat": 27.476,
+   "lon": 52.607,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Iran's winter 1405 gas shortage (کسری گاز ایران در زمستان ۱۴۰۵ چقدر است؟)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-winter-1405-gas-shortage",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "در سه دقیقه با اصابت ۲۶ پرتابه، ۲۸ درصد از گاز تولیدی کشور از بین رفت"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e06",
+   "date": "2026-05-27",
+   "title": "Internet returns after 88 days",
+   "what": "Access was restored on the president's order, slowly and with YouTube, Instagram and WhatsApp still restricted.",
+   "why": "It was the longest national shutdown on record, and the filters stayed.",
+   "category": "internal",
+   "actors": [
+    "Masoud Pezeshkian",
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "NPR via OPB",
+     "title": "Iranians are back online after a monthslong shutdown",
+     "url": "https://www.opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown/",
+     "date": "2026-05-28",
+     "opened": true,
+     "quote": "Iranians began to regain internet access on Wednesday after authorities ended a monthslong shutdown."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e07",
+   "date": "2026-06-18",
+   "title": "Leader says he disagreed with the June deal",
+   "what": "A written message in Mojtaba Khamenei's name said he had held a different view of the memorandum with Washington but let it proceed on the president's assurance.",
+   "why": "It showed a leader overruled or covering himself, and left the president to own the failure.",
+   "category": "leadership",
+   "actors": [
+    "Mojtaba Khamenei",
+    "Masoud Pezeshkian"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Time (Hamidreza Azizi)",
+     "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
+     "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "Twelve of the council's 13 members voted for it."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Who really rules Iran, the Supreme Leader or the Revolutionary Guards?",
+     "url": "https://www.iranintl.com/en/202612243101",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "may at first have been endorsing decisions more than directing them"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e08",
+   "date": "2026-08-09",
+   "title": "Rezaei takes over the security council",
+   "what": "Mojtaba Khamenei made Mohsen Rezaei, a former Guard commander, secretary of the Supreme National Security Council.",
+   "why": "The hard line on Hormuz and talks gained its most powerful official desk.",
+   "category": "leadership",
+   "actors": [
+    "Mohsen Rezaei",
+    "Mojtaba Khamenei"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Time (Hamidreza Azizi)",
+     "title": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
+     "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "Rezaei's appointment effectively made him the supreme leader's representative on matters of war and peace."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e09",
+   "date": "2026-08-10",
+   "title": "Decrees fill six senior military posts",
+   "what": "Ali Abdollahi became chief of staff, Ahmad Vahidi was confirmed as Guard commander and Hossein Taeb took the Basij.",
+   "why": "It settled on paper who commands, after months of wartime stand-ins.",
+   "category": "leadership",
+   "actors": [
+    "Ali Abdollahi",
+    "Ahmad Vahidi",
+    "Hossein Taeb"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Khamenei names six top commanders, brings ex-spy chief Taeb back to power",
+     "url": "https://www.iranintl.com/en/202608100826",
+     "date": "2026-08-10",
+     "opened": true,
+     "quote": "Ahmad Vahidi was formally appointed IRGC commander-in-chief and promoted to major general."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e10",
+   "date": "2026-08-25",
+   "title": "Petrol queues spread across Tehran",
+   "what": "Long lines formed at stations after a day of record sales, and some stations in the east and south closed.",
+   "why": "The blockade had reached the ordinary motorist.",
+   "category": "economy",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Petrol queues deepen across Iran as fuel shortages hit Tehran",
+     "url": "https://www.thenationalnews.com/news/mena/2026/08/25/petrol-queues-deepen-across-iran-as-fuel-shortages-hit-tehran/",
+     "date": "2026-08-25",
+     "opened": true,
+     "quote": "Long queues were forming at petrol stations across Tehran on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e11",
+   "date": "2026-09-18",
+   "title": "State stages mass 'Janfada' march in Tehran",
+   "what": "State television claimed more than 300,000 marchers; the number was not verified. The Guard said 600,000 had registered for training.",
+   "why": "It showed the state can still fill streets. The campaign also feeds recruitment to the Basij, the militia used against protesters.",
+   "category": "internal",
+   "actors": [
+    "IRGC",
+    "Basij"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Jerusalem Post, citing AP and state TV",
+     "title": "Thousands of Iranians rally against US, Israel in 'Janfada Iran' initiative",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-909151",
+     "date": "2026-09-20",
+     "opened": true,
+     "quote": "the figures could not be independently verified"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e12",
+   "date": "2026-10-09",
+   "title": "HRANA reports 2,003 executions in a year",
+   "what": "The group's annual count to 8 October was the highest in its ten reports and 29% above the year before.",
+   "why": "Execution is used far more widely than in the political cases that make the news.",
+   "category": "internal",
+   "actors": [
+    "HRANA",
+    "Iranian judiciary"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "HRANA",
+     "title": "Annual report on the death penalty, October 2025 to October 2026 (به مناسبت روز جهانی مبارزه با مجازات اعدام؛ گزارش یک‌ساله اعدام در ایران)",
+     "url": "https://www.hra-news.org/periodical/a-225/",
+     "date": "2026-10-09",
+     "opened": true,
+     "quote": "تعداد ۲٬۰۰۳ اعدام ثبت‌شده در دوره جاری، بالاترین رقم ثبت‌شده در ده دوره گزارش‌دهی"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e13",
+   "date": "2026-10-18",
+   "title": "Pensioners chant 'our enemy is right here'",
+   "what": "Retirees rallied in Tehran, Rasht, Kermanshah, Isfahan, Shush and Ahvaz over pensions and repression.",
+   "why": "It is a blunt rejection of the official line that hardship is America's doing.",
+   "category": "internal",
+   "actors": [
+    "Retirees"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Retirees protest across Iran over economic hardship, repression",
+     "url": "https://www.iranintl.com/en/202610181933",
+     "date": "2026-10-18",
+     "opened": true,
+     "quote": "Our enemy is right here, they lie when they say it's America"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e14",
+   "date": "2026-10-31",
+   "title": "Leader's office announces meeting with commanders",
+   "what": "The text says he ordered immediate replies to any threat. No dated picture came with the text in the archive we read.",
+   "why": "Each such notice tells the public he rules without showing that he does.",
+   "category": "leadership",
+   "actors": [
+    "Mojtaba Khamenei",
+    "Ali Abdollahi",
+    "Ahmad Vahidi"
+   ],
+   "place": "undisclosed",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Unofficial archive of Mojtaba Khamenei's messages",
+     "title": "Senior armed forces commanders meet the commander-in-chief",
+     "url": "https://mojtabakhamenei.world/fa/messages/senior-armed-forces-commanders-meet-commander-in-chief/",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "هر سطح و نوعی از تهدید باید با پاسخ فوری و اثرگذار و بدون محدودیت جغرافیایی روبه‌رو شود"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e15",
+   "date": "2026-11-12",
+   "title": "Drivers block a Bandar Abbas road over petrol",
+   "what": "Residents used their cars to close a road near a station in the Rajaei district after long lines and empty pumps.",
+   "why": "Fuel anger surfaced in the port city at the heart of the Hormuz standoff.",
+   "category": "internal",
+   "actors": [
+    "Residents of Bandar Abbas"
+   ],
+   "place": "Bandar Abbas",
+   "lat": 27.1832,
+   "lon": 56.2666,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Petrol restrictions spark public anger, fears of rising prices in Iran",
+     "url": "https://www.iranintl.com/en/202611156939",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "blocked a road near a fuel station in the city's Rajaei district with their cars"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e16",
+   "date": "2026-11-17",
+   "title": "Mourning for gas workers turns political in Abdanan",
+   "what": "Three days after a bus crash killed about a dozen workers of the Dehloran gas plant, crowds chanted against the leader and for the Pahlavis. At least six people were reported arrested.",
+   "why": "It was one of the clearest anti-government protests since the war, and it stayed local.",
+   "category": "internal",
+   "actors": [
+    "Residents of Abdanan",
+    "Police"
+   ],
+   "place": "Abdanan, Ilam",
+   "lat": 32.9926,
+   "lon": 47.4198,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Abdanan protests: the slogans and the videos (از صدای ویدیوهای اعتراضات آبدانان چه می‌دانیم؟)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-abdanan-protests-slogans-videoes-factcheck",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "«جاوید شاه»، «پهلوی برمی‌گرده»، «مرگ بر دیکتاتور»"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-11-17",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-17-2026",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Anti-regime media reported on November 17 that Iranian LEC units arrested at least six people at the protests"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e17",
+   "date": "2026-11-25",
+   "title": "Oscar-nominated screenwriter Mehdi Mahmoudian is arrested",
+   "what": "Witnesses said more than a dozen armed agents took him from his Tehran home. He was charged with propaganda and spreading false information.",
+   "why": "It came a day after he warned that two prisoners faced execution.",
+   "category": "internal",
+   "actors": [
+    "Mehdi Mahmoudian",
+    "Iranian security forces"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AP via Boston Globe",
+     "title": "Iranian activist and Oscar-nominated screenwriter Mehdi Mahmoudian arrested in Tehran",
+     "url": "https://www.bostonglobe.com/2026/11/26/world/iranian-activist-oscar-nominated-screenwriter-mehdi-mahmoudian-arrested-tehran/",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "more than a dozen armed agents"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e18",
+   "date": "2026-11-29",
+   "title": "The rial passes 3 million to the dollar",
+   "what": "The open-market rate touched about 3.05 million before the central bank stepped in the next day.",
+   "why": "For most families the rate is the daily measure of how the war is going.",
+   "category": "economy",
+   "actors": [
+    "Central Bank of Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Jerusalem Post, citing Reuters and Alhurra",
+     "title": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Iranian media described the figures as a \"historic record.\""
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e19",
+   "date": "2026-12-02",
+   "title": "Official inflation reaches 91%",
+   "what": "The Statistical Centre put prices 91% higher than a year before, and food 114% higher.",
+   "why": "These are the state's own numbers, published by a government with every reason to play them down.",
+   "category": "economy",
+   "actors": [
+    "Statistical Centre of Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran's year-on-year inflation hits 91%, food prices more than double",
+     "url": "https://www.iranintl.com/en/202612021048",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "Iran's year-on-year inflation rose to 91% in the Iranian month of Aban"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e20",
+   "date": "2026-12-05",
+   "title": "Araghchi says Iran would repeat January's crackdown",
+   "what": "Defending the crackdown at an event in Doha, the foreign minister said that if necessary 'we will do this again'. He had said much the same on 6 November.",
+   "why": "The government's most presentable face abroad said it, not a hardliner.",
+   "category": "internal",
+   "actors": [
+    "Abbas Araghchi"
+   ],
+   "place": "Doha",
+   "lat": 25.2854,
+   "lon": 51.531,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Iranian analysts say new protests are possible as living costs soar",
+     "url": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "If necessary, we will do this again."
+    },
+    {
+     "publisher": "The Iranist (Holly Dagres)",
+     "title": "Next massacre already announced",
+     "url": "https://www.theiranist.com/p/next-massacre-already-announced",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "we will do it again if needed."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e21",
+   "date": "2026-12-07",
+   "title": "Students mark their day with anti-government chants",
+   "what": "Demonstrations took place at Tehran and Amirkabir universities. President Pezeshkian warned the same day that shortages could bring people back to the streets.",
+   "why": "The president and the protesters were describing the same danger.",
+   "category": "internal",
+   "actors": [
+    "Students",
+    "Masoud Pezeshkian"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International, citing ISW/CTP",
+     "title": "Iran increasingly fears renewed nationwide protests, think tanks say",
+     "url": "https://www.iranintl.com/en/202612089216",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "These statements from senior officials and nationwide deployments highlight the depth of the regime's concerns."
+    },
+    {
+     "publisher": "The Iranist (Holly Dagres)",
+     "title": "Next massacre already announced",
+     "url": "https://www.theiranist.com/p/next-massacre-already-announced",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "By the blood of our comrades, we will stand until the end."
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e22",
+   "date": "2026-12-09",
+   "title": "Iran shuts for a day over flu and fuel",
+   "what": "Offices and public venues closed nationwide and lessons moved online. Officials named flu, with at least 11 deaths this winter, as the main reason.",
+   "why": "Critics read it as a power cut by another name; the flu was real too.",
+   "category": "humanitarian",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "all government offices and public venues would be closed nationwide on Wednesday"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e23",
+   "date": "2026-12-11",
+   "title": "Students protest eviction from dormitories",
+   "what": "Protests ran for two days at at least seven universities. The science minister promised to seek permission for undergraduates to stay.",
+   "why": "Students say dormitories use little energy and suspect the state wants campuses empty before the January anniversary.",
+   "category": "internal",
+   "actors": [
+    "Students",
+    "Hossein Simaei Sarraf"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Protests spread across Iranian universities over dormitory eviction orders",
+     "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "fears that campuses could again become centres of protest may have influenced the decision"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e24",
+   "date": "2026-12-12",
+   "title": "Leader declines highest clerical rank",
+   "what": "A message in his name said he did not think it right to accept calls to become a source of emulation.",
+   "why": "He holds his father's office without his father's clerical standing.",
+   "category": "leadership",
+   "actors": [
+    "Mojtaba Khamenei"
+   ],
+   "place": "Qom / undisclosed",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Unofficial archive of Mojtaba Khamenei's messages",
+     "title": "Reply to scholars on accepting the marjaiyya",
+     "url": "https://mojtabakhamenei.world/fa/messages/message-response-request-scholars-accept-marjaiyya/",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "طرح مطلب مذکور را صلاح نمی‌دانم"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e25",
+   "date": "2026-12-13",
+   "title": "Labour minister survives impeachment by 28 votes",
+   "what": "Parliament kept Ahmad Meydari in office by 144 votes to 116.",
+   "why": "Deputies aim their anger over prices at the cabinet, which does not control the war or the oil money.",
+   "category": "internal",
+   "actors": [
+    "Ahmad Meydari",
+    "Iranian parliament"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera (opinion, Kayhan Valadbaygi)",
+     "title": "Iran's security establishment is taking over rationing and losing cover",
+     "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "survived by 144 votes to 116"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e26",
+   "date": "2026-12-14",
+   "title": "Rezaei proposes an economic council of his own",
+   "what": "He said an Economic Security Council under his secretariat would speed decisions, and that every ministry had been sent a 112-point plan.",
+   "why": "Economic power is moving from elected ministers to the security state.",
+   "category": "leadership",
+   "actors": [
+    "Mohsen Rezaei",
+    "Masoud Pezeshkian"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, 2026-12-15",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-15-2026",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "proposed the establishment of an Economic Security Council subordinate to the SNSC to expedite economic decisionmaking"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e27",
+   "date": "2026-12-16",
+   "title": "General Staff contradicts Ghalibaf in public",
+   "what": "It said its chief takes orders only from the commander-in-chief, eight days after Ghalibaf claimed to have ordered an attack on a US warship.",
+   "why": "Leaders who normally hide disputes let one show.",
+   "category": "leadership",
+   "actors": [
+    "Mohammad Bagher Ghalibaf",
+    "Armed Forces General Staff"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Asharq Al-Awsat",
+     "title": "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader's Orders",
+     "url": "https://english.aawsat.com/world/5353835-iranian-army-preparing-war-beyond-region-supreme-leader%E2%80%99s-orders",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "receives orders only from the commander-in-chief of the armed forces"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e28",
+   "date": "2026-12-19",
+   "title": "Teachers' leader Rasoul Bodaghi is arrested again",
+   "what": "Security forces raided his home and took his devices. No charge was given. Pensioners called for his release the next day.",
+   "why": "Teachers and pensioners are the best organised protesters left, and the state is working through their leaders.",
+   "category": "internal",
+   "actors": [
+    "Rasoul Bodaghi",
+    "Iranian security forces"
+   ],
+   "place": "Eslamshahr / Tehran area",
+   "lat": 35.55,
+   "lon": 51.23,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Teachers' unions and pensioners condemn re-arrest of Rasoul Bodaghi (تشکل‌های صنفی معلمان و بازنشستگان معترض بازداشت دوباره رسول بداقی را محکوم کردند)",
+     "url": "https://www.iranintl.com/202612217551",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "نیروهای امنیتی ۲۸ آذر با یورش به منزل بداقی، او را بازداشت و وسایل الکترونیکی‌اش را ضبط کردند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e29",
+   "date": "2026-12-20",
+   "title": "Pensioners rally in seven cities",
+   "what": "They gathered in Ahvaz, Tabriz, Tehran, Dezful, Rasht, Shush and Qazvin, some chanting against executions and warmongering.",
+   "why": "Protest over pay now carries a message about the war.",
+   "category": "internal",
+   "actors": [
+    "Retirees"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Pensioners rally in at least seven cities (بازنشستگان در دست‌کم ۷ شهر با مطالبات معیشتی و در اعتراض به اعدام و سرکوب تجمع کردند)",
+     "url": "https://www.iranintl.com/202612204814",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "بازنشستگان یکشنبه ۲۹ آذر در شهرهای اهواز، تبریز، تهران، دزفول، رشت، شوش و قزوین تجمع‌های اعتراضی برگزار کردند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e30",
+   "date": "2026-12-22",
+   "title": "Third national shutdown in two weeks",
+   "what": "Government offices closed to save energy and every school shut without online lessons.",
+   "why": "A private-sector estimate puts the cost at $100 million a day, for a small saving in gas.",
+   "category": "economy",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Independent Persian",
+     "title": "Iran caught in serial shutdowns (ایران گرفتار بحران؛ سومین تعطیلی سراسری در کمتر از دو هفته)",
+     "url": "https://www.independentpersian.com/node/423703",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "برآوردهای بخش خصوصی از خسارت ۱۰۰ میلیون دلاری هر روز تعطیلی سراسری حکایت دارد"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Education ministry announces nationwide school closure (وزارت آموزش‌وپرورش از تعطیلی سراسری مدارس از یکم تا پنجم دی خبر داد)",
+     "url": "https://www.iranintl.com/202612205665",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "مدارس از شنبه پنجم دی فعالیت حضوری خود را از سر خواهند گرفت"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e31",
+   "date": "2026-12-22",
+   "title": "Prisoners strike in 67 jails against executions",
+   "what": "It was the 152nd week of the 'No to Execution Tuesdays' hunger strike.",
+   "why": "It has run every week for nearly three years, behind bars.",
+   "category": "internal",
+   "actors": [
+    "Prisoners"
+   ],
+   "place": "Iran",
+   "lat": 32.4279,
+   "lon": 53.688,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Radio Zamaneh",
+     "title": "No to Execution Tuesdays («سه‌شنبه‌های نه به اعدام»: از مهاجران افغانستانی تا معترضان دی‌ماه، در صف بلند چوبه‌های دار)",
+     "url": "https://www.radiozamaneh.com/909596",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "در صد و پنجاه‌ودومین هفته متوالی، در ۶۷ زندان سراسر ایران دست به اعتصاب غذا زدند"
+    }
+   ]
+  },
+  {
+   "id": "inside-iran-e32",
+   "date": "2026-12-23",
+   "title": "UN mission says Iran's repression has intensified",
+   "what": "The fact-finding mission said the authorities use the war as a pretext, and that more than 130 people are on death row over the January protests.",
+   "why": "It is the judgment of the UN's own investigators, two weeks before the anniversary.",
+   "category": "internal",
+   "actors": [
+    "UN fact-finding mission on Iran",
+    "Iran"
+   ],
+   "place": "Geneva",
+   "lat": 46.2044,
+   "lon": 6.1432,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "url": "https://news.un.org/en/story/2026/12/1169062",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "sweeping punitive laws"
+    },
+    {
+     "publisher": "Radio Farda",
+     "title": "UN fact-finding mission alarmed at worsening repression in Iran (ابراز نگرانی کمیته حقیقت‌یاب سازمان ملل از تشدید سرکوب‌ها در ایران)",
+     "url": "https://www.radiofarda.com/a/iran-un-human-rights-/33926451.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "در پی سرکوب ھرچه‌ بیشتر مخالفان خود ھستند"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "rial-open-market",
+   "label": "Rials per US dollar, open market",
+   "unit": "million rials",
+   "points": [
+    [
+     "2025-12",
+     1.45
+    ],
+    [
+     "2026-01",
+     1.5
+    ],
+    [
+     "2026-08",
+     2.02
+    ],
+    [
+     "2026-11-28",
+     2.99
+    ],
+    [
+     "2026-11-29",
+     3.05
+    ],
+    [
+     "2026-12-01",
+     2.96
+    ],
+    [
+     "2026-12-14",
+     2.88
+    ],
+    [
+     "2026-12-22",
+     2.9
+    ]
+   ],
+   "source": {
+    "publisher": "Jerusalem Post and Reuters (Nov), Euronews (14 Dec), Donya-e-Eqtesad (22 Dec), CBS News (Aug)",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+    "date": "2026-11-29"
+   },
+   "note": "Assembled from dated press reports of the street rate, not one continuous source. January is a late-month figure. Spacing between points is uneven: draw to scale by date."
+  },
+  {
+   "id": "inflation-yoy",
+   "label": "Consumer prices, change on a year earlier",
+   "unit": "percent",
+   "points": [
+    [
+     "2026-09",
+     89.8
+    ],
+    [
+     "2026-10",
+     88.7
+    ],
+    [
+     "2026-11",
+     91.0
+    ]
+   ],
+   "source": {
+    "publisher": "Statistical Centre of Iran via Jerusalem Post and Iran International",
+    "url": "https://www.iranintl.com/en/202612021048",
+    "date": "2026-12-02"
+   },
+   "note": "Iranian months, which end around the 21st or 22nd. The central bank's November figure is 85.8."
+  },
+  {
+   "id": "hrana-executions",
+   "label": "Executions recorded by HRANA, by Iranian month",
+   "unit": "executions",
+   "points": [
+    [
+     "2026-05",
+     47
+    ],
+    [
+     "2026-06",
+     127
+    ],
+    [
+     "2026-07",
+     45
+    ],
+    [
+     "2026-08",
+     60
+    ],
+    [
+     "2026-09",
+     75
+    ],
+    [
+     "2026-10",
+     79
+    ],
+    [
+     "2026-11",
+     75
+    ],
+    [
+     "2026-12",
+     65
+    ]
+   ],
+   "source": {
+    "publisher": "HRANA monthly reports, a-216 to a-231",
+    "url": "https://www.hra-news.org/periodical/a-231/",
+    "date": "2026-12-22"
+   },
+   "note": "Each point is the Iranian month ending about the 21st of the month shown. Minimum counts. June followed the return of the internet, so late reporting may have swelled it; HRANA does not say so."
+  },
+  {
+   "id": "hrana-arrests",
+   "label": "Arrests over speech and belief recorded by HRANA",
+   "unit": "arrests",
+   "points": [
+    [
+     "2026-05",
+     541
+    ],
+    [
+     "2026-06",
+     809
+    ],
+    [
+     "2026-07",
+     57
+    ],
+    [
+     "2026-08",
+     112
+    ],
+    [
+     "2026-09",
+     403
+    ],
+    [
+     "2026-10",
+     145
+    ],
+    [
+     "2026-11",
+     181
+    ],
+    [
+     "2026-12",
+     131
+    ]
+   ],
+   "source": {
+    "publisher": "HRANA monthly reports, a-216 to a-231",
+    "url": "https://www.hra-news.org/periodical/a-231/",
+    "date": "2026-12-22"
+   },
+   "note": "One category only, 'thought and expression'; arrests of minorities, workers and others are counted apart. Same month convention."
+  },
+  {
+   "id": "hrana-gatherings",
+   "label": "Workers' and pensioners' protest gatherings recorded by HRANA",
+   "unit": "gatherings",
+   "points": [
+    [
+     "2026-05",
+     24
+    ],
+    [
+     "2026-06",
+     27
+    ],
+    [
+     "2026-07",
+     66
+    ],
+    [
+     "2026-08",
+     133
+    ],
+    [
+     "2026-09",
+     146
+    ],
+    [
+     "2026-10",
+     53
+    ],
+    [
+     "2026-11",
+     90
+    ],
+    [
+     "2026-12",
+     102
+    ]
+   ],
+   "source": {
+    "publisher": "HRANA monthly reports, a-216 to a-231",
+    "url": "https://www.hra-news.org/periodical/a-231/",
+    "date": "2026-12-22"
+   },
+   "note": "Labour section of the reports. Counts events, not people."
+  },
+  {
+   "id": "hrana-strikes",
+   "label": "Strikes recorded by HRANA",
+   "unit": "strikes",
+   "points": [
+    [
+     "2026-05",
+     1
+    ],
+    [
+     "2026-06",
+     1
+    ],
+    [
+     "2026-07",
+     4
+    ],
+    [
+     "2026-08",
+     8
+    ],
+    [
+     "2026-09",
+     7
+    ],
+    [
+     "2026-10",
+     13
+    ],
+    [
+     "2026-11",
+     7
+    ],
+    [
+     "2026-12",
+     17
+    ]
+   ],
+   "source": {
+    "publisher": "HRANA monthly reports, a-216 to a-231",
+    "url": "https://www.hra-news.org/periodical/a-231/",
+    "date": "2026-12-22"
+   },
+   "note": "Same month convention."
+  },
+  {
+   "id": "hengaw-executions",
+   "label": "Executions recorded by Hengaw",
+   "unit": "executions",
+   "points": [
+    [
+     "2026-10",
+     85
+    ],
+    [
+     "2026-11",
+     66
+    ]
+   ],
+   "source": {
+    "publisher": "Hengaw",
+    "url": "https://hengaw.org/en/content/report-execution-2026-12-01-18349",
+    "date": "2026-12-01"
+   },
+   "note": "Calendar months. At least 755 for January to November 2026."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "How many people died in the January 2026 crackdown?",
+   "positions": [
+    {
+     "who": "Government of Iran (Martyrs Foundation)",
+     "says": "3,117 dead, of whom it calls 690 'terrorists and rioters'. Its published list has 3,039 names.",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    },
+    {
+     "who": "Iran Human Rights (IHRNGO)",
+     "says": "At least 4,219 documented, 3,356 of them on 8 and 9 January.",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    },
+    {
+     "who": "HRANA",
+     "says": "At least 7,068 confirmed.",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    },
+    {
+     "who": "Iran International",
+     "says": "More than 36,500, based on documents it says it has seen.",
+     "url": "https://www.iranintl.com/202612076935"
+    }
+   ],
+   "whyTheyDiffer": "The state counts who it chooses and its list omits names that journalists have verified. The two rights groups count documented cases to different standards and say theirs are minimums. The highest figure rests on material no one else has been able to check. The true number is above the state's and is not known."
+  },
+  {
+   "question": "How many people has Iran executed?",
+   "positions": [
+    {
+     "who": "HRANA",
+     "says": "At least 2,003 from 10 October 2025 to 8 October 2026.",
+     "url": "https://www.hra-news.org/periodical/a-225/"
+    },
+    {
+     "who": "Hengaw",
+     "says": "At least 755 from January to November 2026.",
+     "url": "https://hengaw.org/en/content/report-execution-2026-12-01-18349"
+    }
+   ],
+   "whyTheyDiffer": "The periods differ: HRANA's year takes in the last quarter of 2025, when executions peaked. The methods differ too, since some groups require two independent sources before counting a case. The state announces about one in twenty by HRANA's reckoning and one in five in Hengaw's November count. The totals must not be added or averaged."
+  },
+  {
+   "question": "Does Mojtaba Khamenei actually rule?",
+   "positions": [
+    {
+     "who": "Iranian officials",
+     "says": "He directs the war, the diplomacy and the home front; Ghalibaf credits everything to his 'management and leadership'.",
+     "url": "https://www.iranintl.com/en/202612243101"
+    },
+    {
+     "who": "Hamidreza Azizi, International Crisis Group",
+     "says": "He is consolidating his rule but has to work through institutions, and used Rezaei's appointment to reverse a policy he disliked.",
+     "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/"
+    },
+    {
+     "who": "Ali Alfoneh, AGSI",
+     "says": "A collective leadership decides 'in the supreme leader's name'.",
+     "url": "https://agsi.org/analysis/the-committee-of-six-and-strategic-decision-making-in-iran/"
+    },
+    {
+     "who": "Patrick Clawson, Washington Institute",
+     "says": "It is entirely unclear how much authority he wields.",
+     "url": "https://www.washingtoninstitute.org/policy-analysis/whos-charge-iran"
+    }
+   ],
+   "whyTheyDiffer": "Nobody outside has seen him. Every account rests on written messages, officials who gain from invoking him, or inference from who gets appointed. The appointments of August are the strongest sign that he, or someone acting for him, can move people."
+  },
+  {
+   "question": "Do Iranians want the system gone, and did they welcome the war?",
+   "positions": [
+    {
+     "who": "GAMAAN, online, June",
+     "says": "13% prefer the Islamic Republic; 38% backed foreign military intervention throughout and 27% opposed it throughout.",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/"
+    },
+    {
+     "who": "Gallup, telephone, August to September",
+     "says": "34% approve of the leadership, 57% disapprove.",
+     "url": "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx"
+    },
+    {
+     "who": "Ara Center, Tehran, via INSS",
+     "says": "63% report considerable anger; 86% are proud to be Iranian.",
+     "url": "https://www.inss.org.il/publication/iran-society-2026/"
+    },
+    {
+     "who": "Iranian state television",
+     "says": "More than 300,000 marched in Tehran on 18 September ready to defend the country.",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-909151"
+    }
+   ],
+   "whyTheyDiffer": "GAMAAN reaches volunteers through anti-censorship apps, which draws critics; telephone polls reach everyone but people hold back from a stranger on the line; the Ara poll gave no sample size and came through a presidential aide; the march was organised by the state. The surveys also ask different things. All agree that anger is widespread. None shows a majority for foreign attack."
+  },
+  {
+   "question": "Is the winter energy crisis new, or the usual one made worse?",
+   "positions": [
+    {
+     "who": "CTP/ISW",
+     "says": "The spread of school closures matches the last two winters and is not itself a sign of worsening.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7"
+    },
+    {
+     "who": "Reuters",
+     "says": "The daily gas gap was 250 to 300 million cubic metres in past winters and may reach 430 million now.",
+     "url": "https://english.aawsat.com/business/5353049-iran-gas-shortage-hits-industrial-users-winter-home-heating-demand-rises"
+    },
+    {
+     "who": "Government of Iran",
+     "says": "Its officials gave 400, 430 and 530 million cubic metres a day, two of them on consecutive days.",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-winter-1405-gas-shortage"
+    }
+   ],
+   "whyTheyDiffer": "Closures count provinces, not gas. Iran has shut schools in cold snaps for years. The gap behind them is larger because the war destroyed output, but the official figures contradict each other, so its size is uncertain."
+  },
+  {
+   "question": "How short of medicine is Iran?",
+   "positions": [
+    {
+     "who": "Health ministry",
+     "says": "32 essential medicines short in mid-September, down from 63.",
+     "url": "https://amwaj.media/en/article/war-and-sanctions-squeeze-irans-medicine-supply-by-sea-and-air"
+    },
+    {
+     "who": "Pharmacists' association",
+     "says": "About 70 vital medicines missing and some 400 products hard to find in late August.",
+     "url": "https://amwaj.media/en/article/war-and-sanctions-squeeze-irans-medicine-supply-by-sea-and-air"
+    },
+    {
+     "who": "United Nations, via NPR",
+     "says": "1.6 million people affected in October by shortages of medicines for infectious diseases.",
+     "url": "https://www.upr.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages"
+    }
+   ],
+   "whyTheyDiffer": "The ministry counts a short list of essential drugs, the pharmacists count what is missing from shelves, and the UN counts people. Price is a separate barrier: a drug can be in stock and still out of reach."
+  }
+ ],
+ "gaps": [
+  "No survey covers the winter: the latest Gallup fieldwork ended on 8 September, before the November fall of the rial, the blackouts and the school closures. Refusals are at a record, so even that may understate discontent.",
+  "Mojtaba Khamenei's health, whereabouts and daily part in decisions cannot be established from outside.",
+  "There is no reliable total of people arrested since the war began. The UN's early count of more than 4,000 stops in late April.",
+  "Official price figures for the month to 21 December had not been found by 24 December, and no independent measurement of internet traffic was found after May.",
+  "Unemployment is unclear. Officials report 7.8% for the summer, but that leaves out people who have stopped looking, and politicians' claims of 600,000 to two million jobs lost come without a method.",
+  "Reporting from villages, the Kurdish and Baluch provinces and the industrial south is thin. Most quoted voices are from Tehran and speak under partial names.",
+  "Several leading sources are not neutral: Iran International is an exile channel, HRANA, Hengaw and IHRNGO are advocacy groups, and Independent Persian is Saudi-linked. Their counts are used here with that stated.",
+  "The number of Iranians who have left for good in 2026 is unknown; border counts stop in early summer."
+ ]
+}

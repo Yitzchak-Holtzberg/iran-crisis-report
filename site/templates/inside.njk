@@ -1,0 +1,29 @@
+{% extends "base.njk" %}
+{% import "parts.njk" as parts %}{% from "parts.njk" import src %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+{{ parts.story(p.story, p.map) }}
+<section class="wrap block two">
+  <div><h2>{{ p.pay.title }}</h2><p class="ans">{{ p.pay.text }}</p><p class="fine">{{ p.pay.note }} {% for s in p.pay.src %}{{ src(s[0], s[1]) }}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
+  <div class="pay" data-pay data-wage="{{ p.pay.wage }}" data-rate="{{ p.pay.rate }}">
+    <div class="purse" aria-hidden="true"><i></i></div>
+    <p class="left" role="status"><b>{{ p.pay.wage }} million rials</b> for the month</p>
+    <ul>{% for i in p.pay.items %}<li data-name="{{ i[0] }}" data-price="{{ i[2] }}"><span><b>{{ i[0] }}</b> {{ i[1] }}</span><em>${{ (i[2] / p.pay.rate) | round(2) | money }}</em><span class="qty">A month’s pay buys {{ (p.pay.wage / i[2]) | round(0, 'floor') | thousands }}</span></li>{% endfor %}</ul>
+  </div>
+</section>
+<section class="wrap block"><h2>{{ p.rial.title }}</h2><p class="ans">{{ p.rial.text }} {{ src(p.rial.src[0], p.rial.src[1]) }}</p>{{ rial | safe }}<p class="fine">{{ p.rial.note }}</p><p class="ans">{{ p.cause[0] }} {{ src(p.cause[1][0], p.cause[1][1]) }}</p></section>
+<section class="wrap block"><h2>{{ p.mood.title }}</h2><p class="ans">{{ p.mood.text }}</p>
+  <div class="polls">{% for q in p.mood.polls %}<article><h3>{{ q.who }}</h3><p class="fine">{{ q.when }}</p><p class="q">{{ q.q }}</p>{% if q.bars %}{{ charts.stack(q.bars) | safe }}{% else %}{% for b in q.bars2 %}<div class="solo"><div class="meter" aria-hidden="true"><i style="width:{{ b[1] }}%"></i></div><p><b>{{ b[1] }}%</b> {{ b[0] }}</p></div>{% endfor %}{% endif %}<p class="fine">{{ q.note }} {{ src(q.src[0], q.src[1]) }}</p></article>{% endfor %}</div>
+  <p class="ans">{{ p.mood.war[0] }} {{ src(p.mood.war[1][0], p.mood.war[1][1]) }}</p></section>
+<section class="wrap block"><h2>{{ p.fear.title }}</h2><p class="ans">{{ p.fear.text }}</p>
+  <dl class="tolls">{% for c in p.fear.counts %}<div><dt>{{ c[0] }}</dt><dd><i style="width:{{ (c[1] / 70.68) | round(1) }}%"></i><b>{{ c[1] | thousands }}</b><span>{{ c[2] }}</span></dd></div>{% endfor %}</dl><p class="fine">{{ p.fear.after }} {{ src(p.fear.src[0], p.fear.src[1]) }}</p>
+  <div class="two exec"><div><h3>{{ p.fear.exec.title }}</h3><p>{{ p.fear.exec.text }} {{ src(p.fear.exec.src[0], p.fear.exec.src[1]) }}</p><div class="marks" role="img" aria-label="{{ p.fear.exec.n }} marks, {{ p.fear.exec.said }} of them lit">{% for i in range(0, p.fear.exec.n) %}<i{% if i < p.fear.exec.said %} class="on"{% endif %}></i>{% endfor %}</div></div>
+  <div class="facts">{% for f in p.fear.facts %}<div class="fact"><b>{{ f[0] }}</b><p>{{ f[1] }} {{ src(f[2][0], f[2][1]) }}</p></div>{% endfor %}</div></div>
+  <p class="ans">{{ p.protest[0] }} {{ src(p.protest[1][0], p.protest[1][1]) }}</p></section>
+<section class="wrap block"><h2>{{ p.power.title }}</h2><p class="ans">{{ p.power.text }}</p>
+  <div class="people">{% for x in p.power.people %}<article><h3>{{ x[0] }}</h3><p class="role">{{ x[1] }}</p><p>{{ x[2] }} {{ src(x[3][0], x[3][1]) }}</p></article>{% endfor %}</div>
+  <p class="ans">{{ p.power.read }}</p></section>
+<section class="wrap block"><h2>{{ p.opp.title }}</h2>{% for t in p.opp.text %}<p class="ans">{{ t }}{% if loop.first %} {{ src(p.opp.src[0], p.opp.src[1]) }}{% endif %}</p>{% endfor %}</section>
+<section class="wrap block breaks"><h2>{{ p.watch.title }}</h2><dl>{% for w in p.watch.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }}</dd></div>{% endfor %}</dl></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script><script type="module" src="{{ 'assets/js/story.js' | v }}"></script>{% endblock %}

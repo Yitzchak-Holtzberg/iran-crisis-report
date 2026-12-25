@@ -1,0 +1,692 @@
+{
+ "headline": "Angry, but not in revolt",
+ "lede": "Iranians have gone into winter with too little gas, prices that have nearly doubled in a year, and a leader nobody has seen in public since February. Most disapprove of the people who rule them. They are not rising up, and what happened in January is a large part of why.",
+ "story": {
+  "title": "One winter, seven places",
+  "cap": "Night lights are from 2016 and do not show this winter’s cuts",
+  "steps": [
+   {
+    "d": "Asaluyeh, on the Gulf",
+    "h": "It starts at the gas plant",
+    "p": [
+     "Iran heats its homes and makes its electricity with gas. On March 18 bombs hit the plants at South Pars. The head of the national gas company says 28 percent of the country’s output went in three minutes.",
+     "Other officials put the wartime loss anywhere from 18.5 percent to a third. Some has been repaired. Iran ran short every winter before the war, and this one began in a hole."
+    ],
+    "src": [
+     "Factnameh, Nov 20",
+     "https://factnameh.com/fa/fact-checks/2026-11-20-iran-winter-1405-gas-shortage"
+    ]
+   },
+   {
+    "d": "A village near Sari, by the Caspian",
+    "h": "Forty days without enough gas",
+    "p": [
+     "Nayereh is 57. The pressure has been too low to heat water for about 40 days, so she goes to relatives in town to wash. When the power fails, the taps stop too.",
+     "The state says it has handed out 39 million liters of kerosene in three northern provinces, in case the gas gives out altogether."
+    ],
+    "src": [
+     "Independent Persian, Dec 22",
+     "https://www.independentpersian.com/node/423725"
+    ]
+   },
+   {
+    "d": "Tehran",
+    "h": "The country closes to save fuel",
+    "p": [
+     "The capital has had two-hour power cuts, three times a week, since late November. Some industrial parks lose three days’ power a week. The government shut the whole country on December 9, 12 and 22, to save gas and to slow the flu.",
+     "Schools closed as widely in the last two winters, so the closures alone don’t prove a collapse. Bombed gas plants, and no money to fix them, are new."
+    ],
+    "src": [
+     "Reuters, Dec 15",
+     "https://english.aawsat.com/business/5353049-iran-gas-shortage-hits-industrial-users-winter-home-heating-demand-rises"
+    ]
+   },
+   {
+    "d": "Isfahan",
+    "h": "Ten days’ pay",
+    "p": [
+     "“With my salary, less than $100, I can only survive for 10 days,” says Mahmoud, a civil servant of 44.",
+     "The state plans to raise its workers’ pay by about 60 percent in March. Prices rose 91 percent in the year to November."
+    ],
+    "src": [
+     "Reuters via Jerusalem Post, Nov 29",
+     "https://www.jpost.com/middle-east/iran-news/article-916465"
+    ]
+   },
+   {
+    "d": "Bandar Abbas",
+    "h": "Drivers block the road",
+    "p": [
+     "Gasoline is rationed in three price steps. A driver who uses up the ration pays 1.03 million rials for a liter of premium, 69 times the first step.",
+     "On November 12, after long lines and empty pumps, people here closed a road with their own cars."
+    ],
+    "src": [
+     "Iran International, Nov 15",
+     "https://www.iranintl.com/en/202611156939"
+    ]
+   },
+   {
+    "d": "Abdanan, near Iraq",
+    "h": "What the crowd really said",
+    "p": [
+     "On November 17 mourners for gas workers killed in a bus crash chanted against the leader, and for the family of the old shah. State media said no one had. Others said the shah’s name had been dubbed in.",
+     "Fact-checkers went through the videos. The chants were real, and one clip had been doctored. Both sides had misled."
+    ],
+    "src": [
+     "Factnameh, Nov 20",
+     "https://factnameh.com/fa/fact-checks/2026-11-20-iran-abdanan-protests-slogans-videoes-factcheck"
+    ]
+   },
+   {
+    "d": "Sistan and Baluchistan",
+    "h": "A small war in the corner",
+    "p": [
+     "In the southeast, gunmen kill about six members of the security forces a month.",
+     "It “will not topple the Islamic Republic,” writes Ali Alfoneh of the Arab Gulf States Institute, who tracks the attacks. It does tie down troops."
+    ],
+    "src": [
+     "AGSI, Dec 11",
+     "https://agsi.org/analysis/tehrans-other-war-the-low-intensity-insurgency-in-sistan-and-baluchistan/"
+    ]
+   }
+  ]
+ },
+ "map": {
+  "places": {
+   "asa": {
+    "t": "Asaluyeh",
+    "at": [
+     52.61,
+     27.48
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "sar": {
+    "t": "Near Sari",
+    "at": [
+     53.06,
+     36.45
+    ],
+    "dot": 1
+   },
+   "teh": {
+    "t": "Tehran",
+    "at": [
+     51.39,
+     35.69
+    ],
+    "dot": 1
+   },
+   "isf": {
+    "t": "Isfahan",
+    "at": [
+     51.67,
+     32.65
+    ],
+    "dot": 1
+   },
+   "ban": {
+    "t": "Bandar Abbas",
+    "at": [
+     56.27,
+     27.18
+    ],
+    "dot": 1
+   },
+   "abd": {
+    "t": "Abdanan",
+    "at": [
+     47.42,
+     32.99
+    ],
+    "dot": 1
+   },
+   "zah": {
+    "t": "Zahedan",
+    "at": [
+     60.86,
+     29.5
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "irn": {
+    "t": "Iran",
+    "at": [
+     55.2,
+     32.2
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "irq": {
+    "t": "Iraq",
+    "at": [
+     44.2,
+     32.4
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "tur": {
+    "t": "Caspian Sea",
+    "at": [
+     51.2,
+     38.2
+    ],
+    "side": "m"
+   },
+   "pak": {
+    "t": "Pakistan",
+    "at": [
+     63.6,
+     28.6
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "qom": {
+    "t": "Qom",
+    "at": [
+     50.88,
+     34.64
+    ],
+    "dot": 1
+   }
+  },
+  "steps": [
+   {
+    "view": {
+     "lon": 52.6,
+     "lat": 28.6,
+     "span": 9,
+     "pitch": 36
+    },
+    "show": [
+     "asa",
+     "irn",
+     "isf"
+    ],
+    "rings": [
+     {
+      "at": [
+       52.61,
+       27.48
+      ],
+      "km": 38,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 52.6,
+     "lat": 36.2,
+     "span": 6.5,
+     "pitch": 38
+    },
+    "show": [
+     "sar",
+     "teh",
+     "tur"
+    ],
+    "rings": [
+     {
+      "at": [
+       53.06,
+       36.45
+      ],
+      "km": 20,
+      "c": "lamp"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 51.3,
+     "lat": 35.6,
+     "span": 3.6,
+     "pitch": 44
+    },
+    "show": [
+     "teh",
+     "qom"
+    ]
+   },
+   {
+    "view": {
+     "lon": 51.6,
+     "lat": 32.9,
+     "span": 6,
+     "pitch": 38
+    },
+    "show": [
+     "isf",
+     "qom"
+    ],
+    "rings": [
+     {
+      "at": [
+       51.67,
+       32.65
+      ],
+      "km": 22,
+      "c": "lamp"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 56.0,
+     "lat": 27.6,
+     "span": 6.5,
+     "pitch": 40
+    },
+    "show": [
+     "ban"
+    ],
+    "rings": [
+     {
+      "at": [
+       56.27,
+       27.18
+      ],
+      "km": 18,
+      "c": "lamp"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 47.8,
+     "lat": 33.1,
+     "span": 7.5,
+     "pitch": 36
+    },
+    "show": [
+     "abd",
+     "irq"
+    ],
+    "rings": [
+     {
+      "at": [
+       47.42,
+       32.99
+      ],
+      "km": 18,
+      "c": "lamp"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 59.6,
+     "lat": 29.4,
+     "span": 11,
+     "pitch": 34
+    },
+    "show": [
+     "zah",
+     "irn",
+     "pak",
+     "ban"
+    ],
+    "rings": [
+     {
+      "at": [
+       60.6,
+       28.6
+      ],
+      "km": 210,
+      "c": "hit",
+      "dash": 0.3
+     }
+    ]
+   }
+  ]
+ },
+ "pay": {
+  "title": "Try living on a month’s pay",
+  "text": "The basic minimum wage is 166 million rials a month, about $57 at this week’s street rate. These are prices from Tehran shops in November and December. Buy a month of food.",
+  "wage": 166,
+  "rate": 2.9,
+  "items": [
+   [
+    "Rice",
+    "a kilo",
+    6.4
+   ],
+   [
+    "Cooking oil",
+    "1.8-liter bottle",
+    8.0
+   ],
+   [
+    "Pasta",
+    "700-gram pack",
+    1.8
+   ],
+   [
+    "Flatbread",
+    "one",
+    0.11
+   ],
+   [
+    "Gasoline",
+    "a liter, past the ration",
+    1.03
+   ]
+  ],
+  "note": "Prices from AFP, Euronews, the AP and Iran International. Many workers also get allowances, which can lift the total to about $70. Rent is not in the list.",
+  "src": [
+   [
+    "AFP, Dec 23",
+    "https://gulfnews.com/world/mena/cost-of-living-crisis-deepens-in-iran-year-on-from-protests-2-1.500793958"
+   ],
+   [
+    "Euronews, Dec 14",
+    "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric"
+   ],
+   [
+    "AP, Nov 30",
+    "https://www.pbs.org/newshour/world/iranians-feel-the-pain-of-the-u-s-military-blockade-enduring-electricity-cuts-as-winter-arrives"
+   ]
+  ]
+ },
+ "rial": {
+  "title": "The rial has lost half its value in a year",
+  "text": "Rials to buy one dollar on the street, in millions. It passed three million for the first time on November 29. The central bank stepped in the next day.",
+  "points": [
+   [
+    "2025-12-15",
+    1.45
+   ],
+   [
+    "2026-01-28",
+    1.5
+   ],
+   [
+    "2026-08-25",
+    2.02
+   ],
+   [
+    "2026-11-28",
+    2.99
+   ],
+   [
+    "2026-11-29",
+    3.05
+   ],
+   [
+    "2026-12-01",
+    2.96
+   ],
+   [
+    "2026-12-14",
+    2.88
+   ],
+   [
+    "2026-12-22",
+    2.9
+   ]
+  ],
+  "note": "Pieced together from dated press reports, not one continuous source. The dashed stretch has no reports we could use.",
+  "src": [
+   "Reuters via Jerusalem Post, Nov 29",
+   "https://www.jpost.com/middle-east/iran-news/article-916465"
+  ]
+ },
+ "cause": [
+  "Was it the war? Partly. The bombing and the blockade cost Iran gas, oil sales and trade, and the economy was 10.8 percent smaller in the six months to September than a year before. Inflation, winter gas shortages and pay that trails prices were all there first.",
+  [
+   "Iran International, Dec 19",
+   "https://www.iranintl.com/202612197653"
+  ]
+ ],
+ "mood": {
+  "title": "What Iranians think, as far as anyone can tell",
+  "text": "Nobody has polled this winter. Three surveys from the summer and fall point the same way on the rulers. None of them can measure fear.",
+  "polls": [
+   {
+    "who": "Gallup, by phone",
+    "when": "August to September, 1,009 adults",
+    "q": "Do you approve of the country’s leadership?",
+    "bars": [
+     [
+      "Approve",
+      34,
+      "radar"
+     ],
+     [
+      "Disapprove",
+      57,
+      "hit"
+     ],
+     [
+      "Refused or unsure",
+      9,
+      "dim"
+     ]
+    ],
+    "note": "The lowest approval Gallup has recorded in Iran, and the most refusals.",
+    "src": [
+     "Gallup, Dec 7",
+     "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx"
+    ]
+   },
+   {
+    "who": "GAMAAN, online",
+    "when": "June, 31,450 answers",
+    "q": "What system would you prefer?",
+    "bars": [
+     [
+      "Some form of monarchy",
+      34,
+      "lamp"
+     ],
+     [
+      "A republic",
+      28,
+      "radar"
+     ],
+     [
+      "The Islamic Republic",
+      13,
+      "hit"
+     ],
+     [
+      "Other or unsure",
+      25,
+      "dim"
+     ]
+    ],
+    "note": "Volunteers found through apps that dodge the censors. They are likely to be angrier than most.",
+    "src": [
+     "GAMAAN, Jul 27",
+     "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/"
+    ]
+   },
+   {
+    "who": "Ara Center, in Tehran",
+    "when": "Reported in December",
+    "q": "Two answers from the same survey",
+    "bars2": [
+     [
+      "Feel considerable anger in daily life",
+      63
+     ],
+     [
+      "Are proud to be Iranian",
+      86
+     ]
+    ],
+    "note": "Released by an official, with no sample size. The two fit together: pride in the country is not support for the state.",
+    "src": [
+     "INSS, Dec 2",
+     "https://www.inss.org.il/publication/iran-society-2026/"
+    ]
+   }
+  ],
+  "war": [
+   "Did they welcome the war? GAMAAN found 38 percent who backed foreign military action both before and after the fighting, 27 percent who opposed it throughout, and 42 percent who called it aggression. No camp is a majority. Be careful of anyone, in Tehran or Washington, who says what “the Iranian people” want.",
+   [
+    "GAMAAN, Jul 27",
+    "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/"
+   ]
+  ]
+ },
+ "fear": {
+  "title": "Why the streets are quiet",
+  "text": "On the nights of January 8 and 9, before the war, security forces shot thousands of protesters. This is how many died in all of January’s unrest, by who counted.",
+  "counts": [
+   [
+    "The government",
+    3117,
+    "Its list has 3,039 names and leaves out hundreds that reporters have confirmed."
+   ],
+   [
+    "Iran Human Rights, in Oslo",
+    4219,
+    "Deaths it could document."
+   ],
+   [
+    "HRANA, in the U.S.",
+    7068,
+    "Deaths it could confirm."
+   ]
+  ],
+  "after": "Claims of 36,500 or more rest on papers nobody has published.",
+  "src": [
+   "Factnameh, Dec 8",
+   "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+  ],
+  "exec": {
+   "title": "What Iran admits",
+   "n": 66,
+   "said": 13,
+   "text": "Hengaw, a rights group, documented 66 executions in November. The state announced 13. Most executions in Iran are for murder or drugs. Six of these were political prisoners.",
+   "src": [
+    "Hengaw, Dec 1",
+    "https://hengaw.org/en/content/report-execution-2026-12-01-18349"
+   ]
+  },
+  "facts": [
+   [
+    "41 protesters",
+    "have been executed since March 18, 39 of them arrested over the January unrest.",
+    [
+     "Iran Human Rights, Dec 23",
+     "https://iranhr.net/fa/articles/9257/"
+    ]
+   ],
+   [
+    "At least 136 more",
+    "are under sentence of death over January, five of them for things they are said to have done as minors.",
+    [
+     "Iran Human Rights, Dec 22",
+     "https://iranhr.net/fa/articles/9255/"
+    ]
+   ],
+   [
+    "“We will do this again.”",
+    "Foreign Minister Araghchi, defending January’s crackdown in Doha on December 5. He added “if necessary.”",
+    [
+     "Euronews, Dec 16",
+     "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar"
+    ]
+   ]
+  ]
+ },
+ "protest": [
+  "People do still protest, over pay, pensions, fuel and dormitories. HRANA counted 102 rallies by workers and pensioners in the month to December 21. Pensioners have chanted that the enemy is at home, not in America. But it is local and scattered. A video shared this month as a night uprising in Tehran was filmed on January 8.",
+  [
+   "Factnameh, Dec 7",
+   "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video"
+  ]
+ ],
+ "power": {
+  "title": "Who decides",
+  "text": "The leader rules in writing. The people with guns are gaining on the people with votes.",
+  "people": [
+   [
+    "Mojtaba Khamenei",
+    "Supreme leader",
+    "Not seen or heard live since February 28. A silent 12-second clip, with no date, appeared in August. Officials say they meet him and that he is well. American officials have said he was wounded. Neither is proven. In June he let the deal with Washington go ahead while writing that he disagreed with it.",
+    [
+     "Iran International, Dec 24",
+     "https://www.iranintl.com/en/202612243101"
+    ]
+   ],
+   [
+    "Mohsen Rezaei",
+    "Head of the security council",
+    "The one to watch. A former Guard commander, he got the job in August and has issued hundreds of rulings on the economy. He now wants an economic council of his own, above the cabinet.",
+    [
+     "CTP-ISW, Dec 15",
+     "https://www.criticalthreats.org/analysis/iran-update-december-15-2026"
+    ]
+   ],
+   [
+    "The Guard",
+    "Ahmad Vahidi commands",
+    "Six senior posts were filled in August. War and talks go through a committee of six officials and commanders. No one outside knows how it works.",
+    [
+     "AGSI, Oct 16",
+     "https://agsi.org/analysis/the-committee-of-six-and-strategic-decision-making-in-iran/"
+    ]
+   ],
+   [
+    "Mohammad Bagher Ghalibaf",
+    "Speaker of parliament",
+    "Led the talks with Vance in April. On December 16 the General Staff, without naming him, contradicted his claim to have ordered an attack on an American warship.",
+    [
+     "Asharq Al-Awsat, Dec 17",
+     "https://english.aawsat.com/world/5353835-iranian-army-preparing-war-beyond-region-supreme-leader%E2%80%99s-orders"
+    ]
+   ],
+   [
+    "Masoud Pezeshkian",
+    "President",
+    "Takes the blame without the power. He answers for blackouts, commands no troops and has no last word on talks. In December jurists struck down his plan for running the internet.",
+    [
+     "Factnameh, Dec 16",
+     "https://factnameh.com/fa/fact-checks/2026-12-16-Iran-national-information-network"
+    ]
+   ]
+  ],
+  "read": "Our reading: these are fights over method inside one system. None has split the armed forces, and until one does the system can last while the country gets poorer."
+ },
+ "opp": {
+  "title": "And the opposition?",
+  "text": [
+   "Reza Pahlavi, son of the last shah, is the best-known name. In GAMAAN’s online survey 45 percent liked him before and after the war, and 28 percent disliked him throughout. His family’s name is heard in chants.",
+   "Liking is not organizing. We have found no evidence that any opposition group can run a national strike, hold a street or win over a unit of the armed forces inside Iran."
+  ],
+  "src": [
+   "GAMAAN, Jul 27",
+   "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/"
+  ]
+ },
+ "watch": {
+  "title": "What to watch",
+  "list": [
+   [
+    "January 8 and 9",
+    "The anniversary of the killings. The state says openly that it expects trouble."
+   ],
+   [
+    "The rial at three million",
+    "It has held just below since the central bank stepped in. A second break would push food up again."
+   ],
+   [
+    "The next cold spell",
+    "Homes burned about 80 percent of all the gas Iran produced on December 12. Industry gets what is left."
+   ],
+   [
+    "The armed forces",
+    "A visible split, or troops refusing orders, would matter more than any rally. We have found no report of one."
+   ]
+  ]
+ }
+}

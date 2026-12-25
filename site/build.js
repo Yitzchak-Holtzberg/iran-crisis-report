@@ -53,7 +53,7 @@ const thinkCtx = () => {
 env.addFilter('when', when); env.addFilter('by', byline); env.addFilter('short', h => house[h].short);
 
 // ---- The strait
-const charts = require('./charts'); env.addGlobal('charts', charts); env.addFilter('min', a => Math.min(...a)); env.addFilter('max', a => Math.max(...a));
+const charts = require('./charts'); env.addGlobal('charts', charts); env.addFilter('thousands', n => Number(n).toLocaleString('en-US')); env.addFilter('money', n => Number(n).toFixed(2)); env.addFilter('min', a => Math.min(...a)); env.addFilter('max', a => Math.max(...a));
 const month = m => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short' }), longMonth = m => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', year: 'numeric' });
 const straitCtx = () => {
   const p = json('site/content/strait.json'), B = json('research/2026-12-24/own-analysis/berth-watch.json').ports;
@@ -67,6 +67,7 @@ const PAGES = [{ slug: 'now', out: file('now', 'index'), tpl: 'now.njk', title: 
   { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() },
   { slug: 'strait', out: file('strait'), tpl: 'strait.njk', title: 'The Strait of Hormuz: how the oil gets out', description: 'Most of the oil still gets through the Strait of Hormuz, on tankers that switch off their signals. How it works, what it costs and where it could break.', ctx: straitCtx() },
   { slug: 'war', out: file('war'), tpl: 'war.njk', title: 'Three hundred days: how the Iran war got here', description: 'How a bombing campaign became a siege at sea and a second war in Yemen, chapter by chapter, with a dated log of every turning point.', ctx: { p: json('site/content/war.json'), months: json('site/content/events.json').slice().sort((a, b) => a.date.localeCompare(b.date)).reduce((m, e) => { const k = e.date.slice(0, 7), l = m.at(-1); (l && l.k === k ? l : (m.push({ k, name: longMonth(k).split(' ')[0], list: [] }), m.at(-1))).list.push({ ...e, kind: { regional: 'region', humanitarian: 'strike', internal: 'leadership', nuclear: 'diplomacy' }[e.category] || e.category }); return m; }, []) } }];
+PAGES.push({ slug: 'inside', out: file('inside-iran'), tpl: 'inside.njk', title: 'Inside Iran: angry, but not in revolt', description: 'What this winter is like inside Iran: cold homes, prices up 91 percent, a leader no one sees, and why the streets are quiet.', ctx: (p => ({ p, rial: charts.line({ points: p.rial.points, max: 3.4, from: '2025-12-01', to: '2026-12-31', gap: 1, fmt: v => `${v} million rials`, marks: [[0, '1.45 million', 't'], [4, '3.05', 't']], ticks: [['2025-12-15', 'Dec'], ['2026-02-28', 'War'], ['2026-05-01', 'May'], ['2026-08-25', 'Aug'], ['2026-12-10', 'Dec']] }) }))(json('site/content/inside.json')) });
 PAGES.push({ slug: 'sources', out: file('sources'), tpl: 'sources.njk', title: 'How we know: sources and methods', description: 'What we trust and how much, what we counted ourselves, and every link in the report.', ctx: { p: json('site/content/sources.json') } });
 
 // ---- Write the pages, give every heading an address, collect links for the sources page and text for search.

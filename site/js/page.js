@@ -17,3 +17,11 @@ if (log) {
   const draw = () => { items.forEach(l => { l.hidden = !(kind === 'all' || l.dataset.kind === kind) || (kind === 'all' && !full && +l.dataset.w < 3); }); log.querySelectorAll('.mon').forEach(m => { m.hidden = ![...m.querySelectorAll('li')].some(l => !l.hidden); }); more.hidden = kind !== 'all'; more.textContent = full ? 'Show only the turning points' : `Show all ${items.length} entries`; };
   pick.hidden = false; pick.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; kind = b.dataset.kind; pick.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }); more.addEventListener('click', () => { full = !full; draw(); if (!full) log.scrollIntoView(); }); draw();
 }
+
+// Spend a month's pay: every tap takes the price out of the purse.
+const pay = document.querySelector('[data-pay]');
+if (pay) {
+  const wage = +pay.dataset.wage, rate = +pay.dataset.rate, rows = [...pay.querySelectorAll('li')].map(el => ({ el, name: el.dataset.name, price: +el.dataset.price, n: 0 })), fill = pay.querySelector('.purse i'), left = pay.querySelector('.left');
+  const draw = () => { const rest = wage - rows.reduce((s, r) => s + r.n * r.price, 0), any = rows.some(r => r.n); fill.style.width = `${Math.max(0, rest / wage * 100)}%`; left.innerHTML = !any ? `<b>${wage} million rials</b> for the month` : rest < Math.min(...rows.map(r => r.price)) ? '<b>Nothing left.</b> Rent, medicine and the bus are not paid yet.' : `<b>${rest.toFixed(rest < 10 ? 1 : 0)} million rials left</b>, about $${(rest / rate).toFixed(0)}`; rows.forEach(r => { r.out.textContent = r.n; r.less.disabled = !r.n; r.more.disabled = r.price > rest + 1e-9; }); };
+  rows.forEach(r => { const q = r.el.querySelector('.qty'), b = (t, l, d) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = t; x.setAttribute('aria-label', `${l} ${r.name}`); x.addEventListener('click', () => { r.n += d; draw(); }); return x; }; r.out = document.createElement('output'); r.less = b('−', 'One less', -1); r.more = b('+', 'Buy', 1); q.replaceChildren(r.less, r.out, r.more); }); draw();
+}
