@@ -131,8 +131,9 @@ export async function createTheatre(host, opt = {}) {
   function project(lon, lat, h = 0) { tmp.set(X(lon), h, Z(lat)).project(cam); return [(tmp.x + 1) / 2 * W, (1 - tmp.y) / 2 * H, tmp.z < 1 && Math.abs(tmp.x) < 1.1 && Math.abs(tmp.y) < 1.1]; }
   const listeners = new Set(); let raf = 0, last = 0, visible = true, ambient = opt.ambient ?? true, dayGoal = U.mixDay.value, stopped = false;
   function resize() { const r = host.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height); gl.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.75 : 2)); gl.setSize(W, H, false); U.px.value.set(W / 2, H / 2); dirty = true; }
+  // Flights run on the clock, so a slow machine skips frames instead of crawling.
   function frame(now) {
-    raf = 0; if (stopped) return; const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; stepFly(dt); const live = stepRibs(dt); stepShips(dt, !ambient);
+    raf = 0; if (stopped) return; const gap = (now - last) / 1000 || .016, dt = Math.min(.05, gap); last = now; stepFly(Math.min(.3, gap)); const live = stepRibs(dt); stepShips(dt, !ambient);
     if (Math.abs(U.mixDay.value - dayGoal) > .002) { U.mixDay.value = mix(U.mixDay.value, dayGoal, Math.min(1, dt * 5)); U.ink.value.copy(INK.night).lerp(INK.day, U.mixDay.value); gl.setClearColor(U.ink.value); dirty = true; } else if (U.mixDay.value !== dayGoal) { U.mixDay.value = dayGoal; dirty = true; }
     if (ambient) U.time.value += dt; if (dirty || fly || live || ambient) { place(); gl.render(scene, cam); listeners.forEach(f => f(project, view)); dirty = !!fly; }
     if (visible && (ambient || live || fly || dirty || Math.abs(U.mixDay.value - dayGoal) > .002)) kick();

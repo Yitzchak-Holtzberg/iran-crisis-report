@@ -1,0 +1,1275 @@
+{
+ "headline": "How the oil gets out",
+ "lede": "The Strait of Hormuz is not shut. Most of the oil that used to pass through it still does, on tankers that switch off their signals and hug the coast of Oman under American protection. The price is high: 183 confirmed attacks and other war incidents, and 30 sailors dead. The country that gets the least through is Iran.",
+ "week": {
+  "title": "How many ships? It depends on who is counting",
+  "text": "In a normal week before the war, about 700 ships came through. For the week of December 10 to 16, four respected counts give four answers. They are counting different things.",
+  "total": 700,
+  "counts": [
+   {
+    "who": "Trackers",
+    "n": 13,
+    "why": "Ships with their signals on. The IMF’s PortWatch works from the public tracking system, so a tanker that goes silent drops out of it.",
+    "url": "https://portwatch.imf.org/pages/cc317ba850e34c4dadbead6f7b336fb1/"
+   },
+   {
+    "who": "Kpler",
+    "n": 142,
+    "why": "Ships Kpler could prove by December 21, from satellite pictures, hull depth and arrivals in port. It keeps adding as proof comes in, often 40 to 50 percent more.",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+   },
+   {
+    "who": "The British Navy",
+    "n": 174,
+    "on": true,
+    "why": "Crossings that its shipping office, UKMTO, could match to a signal or to a report from the ship. It calls the figure a minimum.",
+    "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e"
+   },
+   {
+    "who": "The U.S. Navy",
+    "n": 209,
+    "why": "Ships it says it helped through. The British could match 83 percent of them to another record.",
+    "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e"
+   }
+  ],
+  "ours": "We did our own count too. A European radar satellite sees big ships whether or not their signals are on. On its passes from October to December, traffic was about 26 percent of the pre-war level, give or take five points. That is close to what Kpler finds."
+ },
+ "story": {
+  "title": "Follow a tanker out of the Gulf",
+  "steps": [
+   {
+    "h": "It loads in silence",
+    "p": [
+     "At the oil docks of Saudi Arabia, Kuwait, Iraq and the Emirates, a tanker switches off its tracking signal before it fills up.",
+     "On September 21 radar saw five tankers loading at once at Iraq’s Basra terminal. The trackers showed none."
+    ],
+    "src": [
+     "Kpler, Sep 29",
+     "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels"
+    ]
+   },
+   {
+    "h": "It crosses at night, close to Oman",
+    "p": [
+     "The ship runs dark along the Omani shore, as far from Iran as the water allows. American forces watch over the lane. They say they helped 897 ships across in November.",
+     "Before the war everyone used the lanes in the middle. Iran may have mined them, and hardly anyone goes back."
+    ],
+    "src": [
+     "Windward, Dec 8",
+     "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+    ]
+   },
+   {
+    "h": "Iran wants it in another lane",
+    "p": [
+     "Tehran says no ship may cross without its permit, and points ships to a lane between its own islands. Its blacklist of ships that refused grew from 44 in August to 273 in early December.",
+     "Being listed doesn’t stop a ship. Being hit might. Thirteen were attacked in the week of December 14, matching the worst weeks of the war."
+    ],
+    "src": [
+     "Lloyd’s List Intelligence, Dec 3",
+     "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
+    ]
+   },
+   {
+    "h": "It hands over the oil and goes back",
+    "p": [
+     "Off Fujairah or Sohar the tanker ties up to a second ship and pumps its cargo across. The second ship sails for Asia. The first turns around for more.",
+     "Close to 230 tankers work this relay, most of them the largest kind. In August more than 70 percent of the crude that crossed the strait changed ships this way."
+    ],
+    "src": [
+     "Windward, Oct 28",
+     "https://windward.ai/blog/how-a-new-arab-dark-fleet-keeps-hormuz-oil-flowing/"
+    ]
+   },
+   {
+    "h": "Or it never enters the strait",
+    "p": [
+     "Four in ten barrels of the Gulf’s crude now go around, up from about one in six before the war. Saudi Arabia pumps oil across the desert to Yanbu. The Emirates pump it to Fujairah.",
+     "Neither road is safe. An attack on the Saudi pipeline on September 10 stopped loading at Yanbu, and ships leaving the Red Sea to the south pass the Houthis."
+    ],
+    "src": [
+     "Kpler, Sep 29",
+     "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels"
+    ]
+   },
+   {
+    "h": "Iran’s own oil goes nowhere",
+    "p": [
+     "The U.S. Navy holds a line from Oman to the edge of Pakistan and turns back ships that trade with Iran. It says it has turned back 175 since July and disabled eight.",
+     "Iran’s main oil port, Kharg Island, has been empty on every clear satellite picture we have read since September 3."
+    ],
+    "src": [
+     "Euronews, Dec 23",
+     "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    ]
+   }
+  ]
+ },
+ "tankers": {
+  "title": "Six supertankers a day, down from ten",
+  "text": "The biggest tankers carry about two million barrels each. Measured that way, here is all the oil that went through the strait on an average day, by the International Energy Agency’s count.",
+  "rows": [
+   [
+    "Before the war",
+    20.0
+   ],
+   [
+    "March",
+    2.3
+   ],
+   [
+    "June",
+    8.2
+   ],
+   [
+    "November",
+    11.8
+   ]
+  ],
+  "note": "Crude, fuels and cooking gas. March was mostly Iran’s own oil. By November almost none was.",
+  "src": [
+   "IEA, December",
+   "https://www.iea.org/reports/oil-market-report-december-2026"
+  ]
+ },
+ "shares": {
+  "title": "What gets out, and what doesn’t",
+  "text": "Crude recovered first, because a few very large ships can carry a lot of it. Gas needs special ships, and few owners will risk one. Where two good counts disagree, the bar shows both.",
+  "rows": [
+   {
+    "label": "Emirates gas",
+    "lo": 100,
+    "value": "About normal",
+    "note": "Eight loaded cargoes left Das Island in October. It is a small plant.",
+    "src": "Al-Monitor, Nov 10",
+    "url": "https://www.al-monitor.com/originals/2026/11/hormuz-lng-shipments-hit-wartime-high-qatar-lags"
+   },
+   {
+    "label": "Oil by every route",
+    "lo": 72,
+    "hi": 98,
+    "value": "72 to 98%",
+    "note": "The low figure is the IEA’s for November and includes blockaded Iran. The high one is Kpler’s for a strong week in December and leaves Iran out.",
+    "src": "Bloomberg, Dec 17",
+    "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/"
+   },
+   {
+    "label": "Gasoline, diesel, jet fuel and cooking gas",
+    "lo": 75,
+    "value": "75%",
+    "note": "December 1 to 19. Refineries were hit, so fuels trail crude.",
+    "src": "Vortexa, Dec 22",
+    "url": "https://www.vortexa.com/insights/mideast-gulf-clean-product-export"
+   },
+   {
+    "label": "Oil through the strait itself",
+    "lo": 59,
+    "hi": 68,
+    "value": "59 to 68%",
+    "note": "The IEA for November, then Kpler for the month to about December 20.",
+    "src": "BBC Verify, Dec 21",
+    "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
+   },
+   {
+    "label": "Qatar’s gas",
+    "lo": 51,
+    "hi": 67,
+    "value": "51 to 67%",
+    "note": "Half the normal tonnage in November. About two cargoes a day in early December, against three before.",
+    "src": "Euronews, Dec 16",
+    "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+   },
+   {
+    "label": "Iran’s crude",
+    "lo": 0,
+    "value": "Close to none",
+    "tone": "none",
+    "note": "Kpler counts no tanker loaded for export since late August. Another firm, FGE, thinks 200,000 to 300,000 barrels a day slipped out through Iraq in November. Neither has shown ship-by-ship proof.",
+    "src": "Oilprice.com, Dec 22",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html"
+   }
+  ]
+ },
+ "docks": {
+  "title": "The view from the docks",
+  "text": "We looked at every clear satellite picture of five oil and gas ports since November 2025 and counted the big ships tied up. Kharg emptied. Basra and Ras Laffan nearly emptied in the spring and filled up again. Yanbu, on the Red Sea, took some of the traffic the strait lost.",
+  "ports": [
+   [
+    "kharg",
+    "Kharg Island",
+    "Iran, crude"
+   ],
+   [
+    "basra",
+    "Basra",
+    "Iraq, crude"
+   ],
+   [
+    "rastanura",
+    "Ras Tanura",
+    "Saudi Arabia, crude"
+   ],
+   [
+    "raslaffan",
+    "Ras Laffan",
+    "Qatar, gas"
+   ],
+   [
+    "yanbu",
+    "Yanbu",
+    "Saudi Arabia, Red Sea"
+   ]
+  ],
+  "note": "Average ships at the berths on a clear picture, by month. An AI model did the counting, twice, with the dates hidden. A picture shows one moment on one day, and a ship at a dock isn’t proof that it is loading. Contains modified Copernicus Sentinel data 2025–2026."
+ },
+ "attacks": {
+  "title": "What it costs",
+  "text": "The UN’s shipping agency had confirmed 183 incidents by December 24, with 30 sailors killed and three merchant ships sunk. The British Navy’s shipping office says the true number is higher, because most ships that are hit don’t report it.",
+  "points": [
+   [
+    "Mar",
+    20
+   ],
+   [
+    "Apr",
+    9
+   ],
+   [
+    "May",
+    12
+   ],
+   [
+    "Jun",
+    8
+   ],
+   [
+    "Jul",
+    14
+   ],
+   [
+    "Aug",
+    13
+   ],
+   [
+    "Sep",
+    15
+   ],
+   [
+    "Oct",
+    35
+   ],
+   [
+    "Nov",
+    28
+   ],
+   [
+    "Dec",
+    29
+   ]
+  ],
+  "cap": "Confirmed incidents by month. December runs to the 24th. At least 17 were American forces enforcing the blockade.",
+  "src": [
+   "UN International Maritime Organization",
+   "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  ],
+  "facts": [
+   [
+    "6 to 10 percent",
+    "of a ship’s value is what war insurance now costs for one crossing. Before the war it was about a quarter of one percent.",
+    "Transport Intelligence, Dec 16",
+    "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/"
+   ],
+   [
+    "No mine strikes",
+    "in some 200 incident reports read by AFP, though Iran has blamed mines more than 40 times. That doesn’t prove the water is clear. The German Navy says nobody has confirmed the American claim that it is.",
+    "AFP, Dec 19",
+    "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+   ]
+  ]
+ },
+ "breaks": {
+  "title": "Where it could break",
+  "text": "This system was improvised in a summer. These are its weak points, in our reading.",
+  "list": [
+   [
+    "The handover",
+    "Iran has begun hitting ships that are standing still. The National counted 13 attacks on anchored ships in December, six of them off Fujairah, where the oil changes hands.",
+    "https://thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close",
+    "The National, Dec 24"
+   ],
+   [
+    "The gas ships",
+    "Only about 50 ships carry the Gulf’s liquefied gas now. At least five were attacked in December. Lose a few more owners and Qatar’s recovery stops.",
+    "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+    "Bloomberg via gCaptain"
+   ],
+   [
+    "The Red Sea",
+    "The Saudi detour works only while Yanbu can load. The Houthis have told ships to leave Jeddah, down the same coast.",
+    "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+    "Windward, Dec 16"
+   ],
+   [
+    "The American guard",
+    "Iran does not have to win a battle at sea. It only has to outlast the U.S. Navy’s willingness to stand there every night."
+   ]
+  ],
+  "plan": "There is a plan to lower the risk. The UN wants to register, clear and monitor ships, starting with fertilizer, and reported clear progress in Tehran on December 22. It says five ships a day could move within ten days of a yes. It needs that yes from both Iran and the United States, and has neither."
+ },
+ "map": {
+  "places": {
+   "ras": {
+    "t": "Ras Tanura",
+    "at": [
+     50.16,
+     26.64
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "bas": {
+    "t": "Basra terminal",
+    "at": [
+     48.8,
+     29.68
+    ],
+    "dot": 1
+   },
+   "kuw": {
+    "t": "Kuwait",
+    "at": [
+     48.16,
+     29.07
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "das": {
+    "t": "Das Island",
+    "at": [
+     52.87,
+     25.15
+    ],
+    "dot": 1
+   },
+   "rl": {
+    "t": "Ras Laffan",
+    "at": [
+     51.6,
+     25.9
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "irn": {
+    "t": "Iran",
+    "at": [
+     54.6,
+     29.2
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "omn": {
+    "t": "Oman",
+    "at": [
+     57.2,
+     23.2
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "uae": {
+    "t": "U.A.E.",
+    "at": [
+     54.7,
+     24.0
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "ksa": {
+    "t": "Saudi Arabia",
+    "at": [
+     44.6,
+     23.2
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "yem": {
+    "t": "Yemen",
+    "at": [
+     46.4,
+     15.6
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "pak": {
+    "t": "Pakistan",
+    "at": [
+     63.6,
+     26.4
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "mus": {
+    "t": "Musandam, Oman",
+    "at": [
+     56.22,
+     26.1
+    ],
+    "side": "l",
+    "dy": 8
+   },
+   "lar": {
+    "t": "Larak",
+    "at": [
+     56.36,
+     26.86
+    ],
+    "dot": 1,
+    "dy": -14
+   },
+   "qes": {
+    "t": "Qeshm",
+    "at": [
+     55.9,
+     26.82
+    ],
+    "side": "l"
+   },
+   "old": {
+    "t": "Pre-war lanes",
+    "at": [
+     56.62,
+     26.44
+    ],
+    "dy": -4
+   },
+   "fuj": {
+    "t": "Fujairah",
+    "at": [
+     56.36,
+     25.17
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "soh": {
+    "t": "Sohar",
+    "at": [
+     56.74,
+     24.36
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "sts": {
+    "t": "Oil changes ships here",
+    "at": [
+     56.95,
+     24.95
+    ]
+   },
+   "asia": {
+    "t": "To Asia",
+    "at": [
+     60.4,
+     23.15
+    ]
+   },
+   "yan": {
+    "t": "Yanbu",
+    "at": [
+     38.06,
+     24.09
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "abq": {
+    "t": "Abqaiq",
+    "at": [
+     49.68,
+     25.94
+    ],
+    "dot": 1,
+    "dy": 14
+   },
+   "jed": {
+    "t": "Jeddah",
+    "at": [
+     39.17,
+     21.48
+    ],
+    "dot": 1
+   },
+   "bab": {
+    "t": "Bab el-Mandeb",
+    "at": [
+     43.35,
+     12.6
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "kha": {
+    "t": "Kharg Island",
+    "at": [
+     50.32,
+     29.23
+    ],
+    "dot": 1
+   },
+   "blk": {
+    "t": "U.S. blockade line",
+    "at": [
+     60.9,
+     24.15
+    ]
+   }
+  },
+  "steps": [
+   {
+    "view": {
+     "lon": 51.1,
+     "lat": 27.0,
+     "span": 9.5,
+     "pitch": 30
+    },
+    "show": [
+     "ras",
+     "bas",
+     "kuw",
+     "das",
+     "rl",
+     "irn"
+    ],
+    "rings": [
+     {
+      "at": [
+       48.8,
+       29.68
+      ],
+      "km": 26,
+      "c": "lamp"
+     },
+     {
+      "at": [
+       50.16,
+       26.64
+      ],
+      "km": 26,
+      "c": "lamp"
+     },
+     {
+      "at": [
+       52.87,
+       25.15
+      ],
+      "km": 26,
+      "c": "lamp"
+     },
+     {
+      "at": [
+       48.16,
+       29.07
+      ],
+      "km": 26,
+      "c": "lamp"
+     }
+    ],
+    "ships": {}
+   },
+   {
+    "view": {
+     "lon": 55.9,
+     "lat": 26.05,
+     "span": 4.6,
+     "pitch": 44,
+     "bearing": -14
+    },
+    "show": [
+     "mus",
+     "old",
+     "irn",
+     "omn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        50.6,
+        27.0
+       ],
+       [
+        51.8,
+        26.45
+       ],
+       [
+        52.9,
+        26.0
+       ],
+       [
+        54.0,
+        25.75
+       ],
+       [
+        55.1,
+        25.88
+       ],
+       [
+        55.95,
+        26.24
+       ],
+       [
+        56.42,
+        26.44
+       ],
+       [
+        56.66,
+        26.12
+       ],
+       [
+        56.72,
+        25.6
+       ],
+       [
+        56.62,
+        25.25
+       ]
+      ],
+      "w": 3
+     },
+     {
+      "pts": [
+       [
+        54.2,
+        26.1
+       ],
+       [
+        55.1,
+        26.1
+       ],
+       [
+        55.9,
+        26.42
+       ],
+       [
+        56.45,
+        26.58
+       ],
+       [
+        56.8,
+        26.25
+       ],
+       [
+        57.1,
+        25.6
+       ],
+       [
+        57.9,
+        24.95
+       ]
+      ],
+      "c": "dim",
+      "w": 1.6,
+      "dash": 0.12,
+      "a": 0.8
+     }
+    ],
+    "ships": {
+     "lit": 0,
+     "dark": 16,
+     "lanes": [
+      {
+       "pts": [
+        [
+         50.6,
+         27.0
+        ],
+        [
+         51.8,
+         26.45
+        ],
+        [
+         52.9,
+         26.0
+        ],
+        [
+         54.0,
+         25.75
+        ],
+        [
+         55.1,
+         25.88
+        ],
+        [
+         55.95,
+         26.24
+        ],
+        [
+         56.42,
+         26.44
+        ],
+        [
+         56.66,
+         26.12
+        ],
+        [
+         56.72,
+         25.6
+        ],
+        [
+         56.62,
+         25.25
+        ]
+       ],
+       "w": 1,
+       "wide": 0.05
+      }
+     ]
+    }
+   },
+   {
+    "view": {
+     "lon": 56.1,
+     "lat": 26.5,
+     "span": 3.4,
+     "pitch": 40,
+     "bearing": 8
+    },
+    "show": [
+     "lar",
+     "qes",
+     "mus",
+     "old"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        53.6,
+        26.1
+       ],
+       [
+        54.8,
+        26.35
+       ],
+       [
+        55.7,
+        26.72
+       ],
+       [
+        56.15,
+        26.92
+       ],
+       [
+        56.5,
+        26.78
+       ],
+       [
+        56.9,
+        26.3
+       ],
+       [
+        57.6,
+        25.6
+       ],
+       [
+        58.8,
+        25.2
+       ]
+      ],
+      "c": "hit",
+      "w": 3
+     },
+     {
+      "pts": [
+       [
+        50.6,
+        27.0
+       ],
+       [
+        51.8,
+        26.45
+       ],
+       [
+        52.9,
+        26.0
+       ],
+       [
+        54.0,
+        25.75
+       ],
+       [
+        55.1,
+        25.88
+       ],
+       [
+        55.95,
+        26.24
+       ],
+       [
+        56.42,
+        26.44
+       ],
+       [
+        56.66,
+        26.12
+       ],
+       [
+        56.72,
+        25.6
+       ],
+       [
+        56.62,
+        25.25
+       ]
+      ],
+      "w": 1.8,
+      "a": 0.55
+     },
+     {
+      "pts": [
+       [
+        54.2,
+        26.1
+       ],
+       [
+        55.1,
+        26.1
+       ],
+       [
+        55.9,
+        26.42
+       ],
+       [
+        56.45,
+        26.58
+       ],
+       [
+        56.8,
+        26.25
+       ],
+       [
+        57.1,
+        25.6
+       ],
+       [
+        57.9,
+        24.95
+       ]
+      ],
+      "c": "dim",
+      "w": 1.6,
+      "dash": 0.1,
+      "a": 0.8
+     }
+    ],
+    "ships": {
+     "lit": 4,
+     "dark": 0,
+     "lanes": [
+      {
+       "pts": [
+        [
+         53.6,
+         26.1
+        ],
+        [
+         54.8,
+         26.35
+        ],
+        [
+         55.7,
+         26.72
+        ],
+        [
+         56.15,
+         26.92
+        ],
+        [
+         56.5,
+         26.78
+        ],
+        [
+         56.9,
+         26.3
+        ],
+        [
+         57.6,
+         25.6
+        ],
+        [
+         58.8,
+         25.2
+        ]
+       ],
+       "w": 1,
+       "wide": 0.04
+      }
+     ]
+    }
+   },
+   {
+    "view": {
+     "lon": 57.5,
+     "lat": 24.7,
+     "span": 5.4,
+     "pitch": 38,
+     "bearing": 0
+    },
+    "show": [
+     "fuj",
+     "soh",
+     "sts",
+     "asia",
+     "omn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        50.6,
+        27.0
+       ],
+       [
+        51.8,
+        26.45
+       ],
+       [
+        52.9,
+        26.0
+       ],
+       [
+        54.0,
+        25.75
+       ],
+       [
+        55.1,
+        25.88
+       ],
+       [
+        55.95,
+        26.24
+       ],
+       [
+        56.42,
+        26.44
+       ],
+       [
+        56.66,
+        26.12
+       ],
+       [
+        56.72,
+        25.6
+       ],
+       [
+        56.62,
+        25.25
+       ]
+      ],
+      "w": 3
+     },
+     {
+      "pts": [
+       [
+        56.72,
+        25.3
+       ],
+       [
+        57.3,
+        24.95
+       ],
+       [
+        58.4,
+        24.5
+       ],
+       [
+        60.0,
+        23.4
+       ],
+       [
+        62.4,
+        22.2
+       ],
+       [
+        65.6,
+        21.0
+       ]
+      ],
+      "w": 2.4,
+      "dash": 0.22,
+      "march": 0.5
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       56.7,
+       25.2
+      ],
+      "km": 24,
+      "c": "lamp"
+     },
+     {
+      "at": [
+       57.0,
+       24.5
+      ],
+      "km": 24,
+      "c": "lamp"
+     }
+    ],
+    "ships": {
+     "lit": 6,
+     "dark": 0,
+     "lanes": [
+      {
+       "pts": [
+        [
+         56.72,
+         25.3
+        ],
+        [
+         57.3,
+         24.95
+        ],
+        [
+         58.4,
+         24.5
+        ],
+        [
+         60.0,
+         23.4
+        ],
+        [
+         62.4,
+         22.2
+        ],
+        [
+         65.6,
+         21.0
+        ]
+       ],
+       "w": 1,
+       "wide": 0.12
+      }
+     ]
+    }
+   },
+   {
+    "view": {
+     "lon": 46.6,
+     "lat": 20.6,
+     "span": 24,
+     "pitch": 26
+    },
+    "phone": 0.95,
+    "show": [
+     "yan",
+     "abq",
+     "fuj",
+     "jed",
+     "bab",
+     "ksa",
+     "yem",
+     "irn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        49.68,
+        25.94
+       ],
+       [
+        47.6,
+        25.35
+       ],
+       [
+        45.2,
+        24.75
+       ],
+       [
+        42.6,
+        24.45
+       ],
+       [
+        40.2,
+        24.2
+       ],
+       [
+        38.06,
+        24.09
+       ]
+      ],
+      "w": 3.4,
+      "dash": 0.6,
+      "march": 1.1
+     },
+     {
+      "pts": [
+       [
+        53.6,
+        23.85
+       ],
+       [
+        54.7,
+        24.15
+       ],
+       [
+        55.6,
+        24.75
+       ],
+       [
+        56.35,
+        25.15
+       ]
+      ],
+      "w": 3.4,
+      "dash": 0.6,
+      "march": 1.1
+     },
+     {
+      "pts": [
+       [
+        38.0,
+        24.0
+       ],
+       [
+        37.9,
+        22.4
+       ],
+       [
+        39.0,
+        19.2
+       ],
+       [
+        41.0,
+        15.8
+       ],
+       [
+        42.9,
+        13.3
+       ],
+       [
+        43.35,
+        12.5
+       ],
+       [
+        45.5,
+        11.9
+       ],
+       [
+        49.0,
+        12.6
+       ]
+      ],
+      "w": 1.8,
+      "a": 0.7
+     }
+    ],
+    "ships": {}
+   },
+   {
+    "view": {
+     "lon": 57.2,
+     "lat": 25.9,
+     "span": 15.5,
+     "pitch": 32
+    },
+    "show": [
+     "kha",
+     "blk",
+     "irn",
+     "omn",
+     "pak"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        59.85,
+        22.55
+       ],
+       [
+        60.4,
+        23.4
+       ],
+       [
+        61.0,
+        24.3
+       ],
+       [
+        61.6,
+        25.05
+       ]
+      ],
+      "c": "radar",
+      "w": 4
+     },
+     {
+      "pts": [
+       [
+        50.32,
+        29.23
+       ],
+       [
+        51.0,
+        28.0
+       ],
+       [
+        52.4,
+        26.7
+       ],
+       [
+        54.0,
+        26.15
+       ],
+       [
+        55.7,
+        26.6
+       ],
+       [
+        56.6,
+        26.6
+       ],
+       [
+        57.0,
+        25.8
+       ],
+       [
+        58.6,
+        24.9
+       ],
+       [
+        60.5,
+        23.95
+       ]
+      ],
+      "c": "hit",
+      "w": 2,
+      "dash": 0.35
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       50.32,
+       29.23
+      ],
+      "km": 40,
+      "c": "hit"
+     }
+    ],
+    "ships": {}
+   }
+  ]
+ }
+}

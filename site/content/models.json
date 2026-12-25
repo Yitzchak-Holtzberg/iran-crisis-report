@@ -308,7 +308,10 @@
 "off": {
 "length": 0.0,
 "width": 0.0
-}
+},
+"above": 1.74,
+"below": 2.04,
+"height": 3.78
 },
 "nimitz": {
 "length": 332.8,
@@ -421,7 +424,10 @@
 "az": 140,
 "el": 16,
 "triangles": 27632,
-"off": {}
+"off": {},
+"above": 8.969,
+"below": 0,
+"height": 8.969
 },
 "samad3": {
 "length": 2.8,
@@ -432,7 +438,10 @@
 "off": {
 "length": 2.3,
 "width": 0.0
-}
+},
+"above": 0.466,
+"below": 0.136,
+"height": 0.602
 },
 "sejjil": {
 "length": 18.0,
@@ -442,7 +451,10 @@
 "triangles": 4856,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.893,
+"below": 0.893,
+"height": 1.785
 },
 "shahed136": {
 "length": 3.5,
@@ -467,7 +479,10 @@
 "off": {
 "length": 0.0,
 "width": -0.5
-}
+},
+"above": 0.4,
+"below": 0.3,
+"height": 0.7
 },
 "thaad": {
 "length": 12.0,
@@ -477,7 +492,10 @@
 "triangles": 21308,
 "off": {
 "length": 0.0
-}
+},
+"above": 8.119,
+"below": 0,
+"height": 8.116
 },
 "tomahawk": {
 "length": 5.55,
@@ -488,7 +506,10 @@
 "off": {
 "length": -0.0,
 "width": 0.0
-}
+},
+"above": 0.399,
+"below": 0.399,
+"height": 0.798
 },
 "toofan-boat": {
 "length": 5.28,
@@ -499,7 +520,10 @@
 "off": {
 "length": -0.0,
 "width": -2.3
-}
+},
+"above": 2.32,
+"below": 0.531,
+"height": 2.851
 },
 "typhoon": {
 "length": 15.96,
@@ -510,7 +534,10 @@
 "off": {
 "length": 0.0,
 "width": -0.3
-}
+},
+"above": 3.55,
+"below": 1.353,
+"height": 4.903
 },
 "vlcc": {
 "length": 333,
@@ -521,7 +548,10 @@
 "off": {
 "length": 1.2,
 "width": 0.0
-}
+},
+"above": 41.0,
+"below": 21.0,
+"height": 62.0
 },
 "zulfiqar": {
 "length": 11.0,
@@ -531,6 +561,9 @@
 "triangles": 3272,
 "off": {
 "length": 0.0
-}
+},
+"above": 0.48,
+"below": 0.442,
+"height": 0.922
 }
 }

@@ -52,9 +52,19 @@ const thinkCtx = () => {
 };
 env.addFilter('when', when); env.addFilter('by', byline); env.addFilter('short', h => house[h].short);
 
+// ---- The strait
+const charts = require('./charts'); env.addGlobal('charts', charts); env.addFilter('min', a => Math.min(...a)); env.addFilter('max', a => Math.max(...a));
+const month = m => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short' }), longMonth = m => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', year: 'numeric' });
+const straitCtx = () => {
+  const p = json('site/content/strait.json'), B = json('research/2026-12-24/own-analysis/berth-watch.json').ports;
+  const docks = p.docks.ports.map(([id, name, what]) => ({ name, what, chart: charts.cols({ cls: 'mini', digits: 1, max: 7.8, show: (v => [v.indexOf(Math.max(...v)), v.length - 1])(Object.values(B[id].monthlyMean).map(x => x[0])), points: Object.entries(B[id].monthlyMean).map(([m, [v, n]]) => [month(m), v, `${longMonth(m)}: ${v.toFixed(1)} ships, from ${n} ${n === 1 ? 'picture' : 'pictures'}`]) }) }));
+  return { p, docks, attacks: charts.cols({ cls: 'hits', max: 40, points: p.attacks.points.map(([m, v]) => [m, v, `${m}: ${v} incidents`]) }) };
+};
+
 const file = (name, live) => process.env.SITE_LIVE ? `${live || name}.html` : `${name}-preview.html`;
 const PAGES = [{ slug: 'now', out: file('now', 'index'), tpl: 'now.njk', title: 'Iran Crisis Report', description: now.standfirst.replace(/<[^>]+>/g, ''), ctx: { now, nowData, feed } },
   { slug: 'forces', out: file('forces'), tpl: 'forces.njk', title: 'The machines of the Iran war, in 3D', description: 'Turn 43 aircraft, ships, missiles and launchers by hand, and see each next to a person.', ctx: { groups: arsenal, first: machines.find(m => m.slug === 'b2'), arsenalData } },
-  { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() }];
+  { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() },
+  { slug: 'strait', out: file('strait'), tpl: 'strait.njk', title: 'The Strait of Hormuz: how the oil gets out', description: 'Most of the oil still gets through the Strait of Hormuz, on tankers that switch off their signals. How it works, what it costs and where it could break.', ctx: straitCtx() }];
 let n = 0; for (const p of PAGES) { fs.writeFileSync(path.join(ROOT, p.out), env.render(p.tpl, { page: p, nav, today, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx })); n++; }
 console.log(`Built ${n} page${n === 1 ? '' : 's'} for ${iso} (day ${warDay}).`);

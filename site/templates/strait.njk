@@ -1,0 +1,58 @@
+{% extends "base.njk" %}
+{% macro src(s, u) %}<a class="s" href="{{ u }}" target="_blank" rel="noopener">{{ s }}</a>{% endmacro %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+
+<section class="wrap" data-week>
+  <h2>{{ p.week.title }}</h2>
+  <p class="ans">{{ p.week.text }}</p>
+  <div class="counts">{% for c in p.week.counts %}<button type="button" data-n="{{ c.n }}" data-why="{{ c.why }}" aria-pressed="{{ 'true' if c.on else 'false' }}"><span>{{ c.who }}</span><b>{{ c.n }}</b></button>{% endfor %}</div>
+  <div class="field" data-total="{{ p.week.total }}" aria-hidden="true" hidden></div>
+  <p class="why" aria-live="polite">{% for c in p.week.counts if c.on %}{{ c.why }}{% endfor %}</p>
+  <p class="after">{{ p.week.ours }}</p>
+  <p class="note">Each mark is one ship in a normal week. Sources: {% for c in p.week.counts %}{{ src(c.who, c.url) }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+</section>
+
+<section class="story" data-story aria-label="{{ p.story.title }}">
+  <div class="view"><div class="stage"><img class="d" src="assets/img/hero-night.webp" loading="lazy" alt=""><img class="l" src="assets/img/hero-day.webp" loading="lazy" alt=""></div><div class="pins" aria-hidden="true"></div><p class="cap">Routes are drawn by us, not live positions</p></div>
+  <div class="steps"><h2>{{ p.story.title }}</h2>
+{% for s in p.story.steps %}    <div class="step"><div class="txt"><h3>{{ s.h }}</h3>{% for t in s.p %}<p>{{ t }}</p>{% endfor %}{{ src(s.src[0], s.src[1]) }}</div></div>
+{% endfor %}  </div>
+  <script type="application/json">{{ p.map | dump | safe }}</script>
+</section>
+
+<section class="wrap tankers">
+  <h2>{{ p.tankers.title }}</h2>
+  <p class="ans">{{ p.tankers.text }}</p>
+  <dl>{% for r in p.tankers.rows %}<div><dt>{{ r[0] }}</dt><dd><span class="hulls" aria-hidden="true"><i style="--v:{{ [r[1] / 2, 5] | min }}"></i><i style="--v:{{ [r[1] / 2 - 5, 0] | max }}"></i></span><span class="val"><b>{{ r[1] }}</b> million barrels a day</span></dd></div>{% endfor %}</dl>
+  <p class="note">{{ p.tankers.note }} {{ src(p.tankers.src[0], p.tankers.src[1]) }}. <a href="forces.html#vlcc">See the ship in 3D</a>.</p>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>{{ p.shares.title }}</h2>
+  <p class="ans">{{ p.shares.text }}</p>
+  {{ charts.shares(p.shares) | safe }}
+</div></section>
+
+<section class="wrap">
+  <h2>{{ p.docks.title }}</h2>
+  <p class="ans">{{ p.docks.text }}</p>
+  <div class="docks">{% for d in docks %}<figure><figcaption><b>{{ d.name }}</b> {{ d.what }}</figcaption>{{ d.chart | safe }}</figure>{% endfor %}</div>
+  <p class="note">{{ p.docks.note }}</p>
+</section>
+
+<section class="band"><div class="wrap cost">
+  <h2>{{ p.attacks.title }}</h2>
+  <p class="ans">{{ p.attacks.text }}</p>
+  <div class="split"><figure>{{ attacks | safe }}<figcaption>{{ p.attacks.cap }} {{ src(p.attacks.src[0], p.attacks.src[1]) }}</figcaption></figure>
+  <div>{% for f in p.attacks.facts %}<p class="fact"><b>{{ f[0] }}</b> {{ f[1] }} {{ src(f[2], f[3]) }}</p>{% endfor %}</div></div>
+</div></section>
+
+<section class="wrap breaks">
+  <h2>{{ p.breaks.title }}</h2>
+  <p class="ans">{{ p.breaks.text }}</p>
+  <dl>{% for b in p.breaks.list %}<div><dt>{{ b[0] }}</dt><dd>{{ b[1] }}{% if b[3] %} {{ src(b[3], b[2]) }}{% endif %}</dd></div>{% endfor %}</dl>
+  <p class="ans">{{ p.breaks.plan }} {{ src('Iran International, Dec 22', 'https://www.iranintl.com/en/202612220186') }}</p>
+</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script><script type="module" src="{{ 'assets/js/story.js' | v }}"></script>{% endblock %}
