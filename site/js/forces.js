@@ -1,5 +1,6 @@
 // Forces page: the hangar and the ruler.
 import { clamp, mix } from './geo.js';
+const ASSETS = new URL('../', import.meta.url).href;  // works from any folder
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], D = JSON.parse($('#arsenal').textContent), M = Object.fromEntries(D.machines.map(m => [m.slug, m]));
 const phone = () => innerWidth <= 860, calm = matchMedia('(prefers-reduced-motion: reduce)').matches, esc = s => String(s ?? '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
 
@@ -12,7 +13,7 @@ function words(m) {
 async function pick(slug, move = true) {
   const m = M[slug]; if (!m) return; at = slug; words(m); $$('.thumb').forEach(t => { const on = t.dataset.slug === slug; t.setAttribute('aria-pressed', on); if (on && move) strip.scrollTo({ left: t.offsetLeft - strip.clientWidth / 2 + t.offsetWidth / 2, behavior: calm ? 'auto' : 'smooth' }); });
   $$('.tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.group === m.group)); if (move) history.replaceState(null, '', '#' + slug);
-  if (!ready) { still.src = `assets/img/machines/${slug}.webp`; still.alt = m.name; } if (hangar) { try { await hangar.show(`assets/models/${slug}.glb`, { name: m.name, az: m.az, el: m.el }); ready = true; bay.classList.add('live'); } catch (e) { console.warn(e); bay.classList.remove('live'); still.src = `assets/img/machines/${slug}.webp`; } }
+  if (!ready) { still.src = `${ASSETS}img/machines/${slug}.webp`; still.alt = m.name; } if (hangar) { try { await hangar.show(`${ASSETS}models/${slug}.glb`, { name: m.name, az: m.az, el: m.el }); ready = true; bay.classList.add('live'); } catch (e) { console.warn(e); bay.classList.remove('live'); still.src = `${ASSETS}img/machines/${slug}.webp`; } }
 }
 strip.addEventListener('click', e => { const t = e.target.closest('.thumb'); if (t) pick(t.dataset.slug); });
 $('.tabs').addEventListener('click', e => { const b = e.target.closest('[data-group]'); if (b) pick(D.machines.find(m => m.group === b.dataset.group).slug); });
@@ -27,7 +28,7 @@ R.forEach((r, i) => {
   const L = r.length, gap = i ? Math.max(2.2, R[i - 1].length * .13 + L * .2) : 0; x += i ? gap + L / 2 : 0; r.c = x; x += L / 2; r.man = r.c - L / 2 - Math.max(.8, L * .05);
   r.up = r.afloat ? r.above : r.above + r.below + r.lift; r.tall = r.above + r.below;                 // ships float at the line, everything else stands or flies above it
   r.im = new Image(); r.im.alt = ''; r.im.decoding = 'async'; r.p = new Image(); r.p.className = 'man'; r.p.alt = ''; r.tag = document.createElement('span'); r.tag.textContent = r.short; field.append(r.im, r.p, r.tag); });
-let loaded = false; const load = () => { if (loaded) return; loaded = true; R.forEach(r => { r.im.src = `assets/img/machines/${r.slug}-side.webp`; r.p.src = 'assets/img/machines/person.webp'; r.im.onload = () => wake(); }); }; new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { load(); o.disconnect(); } }, { rootMargin: '900px' }).observe(sect);
+let loaded = false; const load = () => { if (loaded) return; loaded = true; R.forEach(r => { r.im.src = `${ASSETS}img/machines/${r.slug}-side.webp`; r.p.src = `${ASSETS}img/machines/person.webp`; r.im.onload = () => wake(); }); }; new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { load(); o.disconnect(); } }, { rootMargin: '900px' }).observe(sect);
 let shown = -1, goal = 0, pos = 0, raf = 0;
 function draw() {
   const W = field.clientWidth, H = field.clientHeight, i = clamp(Math.floor(pos), 0, R.length - 2), t = clamp(pos - i, 0, 1), e = t * t * (3 - 2 * t), a = R[i], b = R[i + 1], ph = phone(), ground = H * (ph ? .72 : .78);

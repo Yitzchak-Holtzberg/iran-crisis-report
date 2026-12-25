@@ -1,6 +1,7 @@
 // Home page: one timeline drives the map, the ships, the headline and the event beside it.
 import { LANES } from './lanes.js';
 import { clamp } from './geo.js';
+const ASSETS = new URL('../', import.meta.url).href;  // works from any folder
 const $ = s => document.querySelector(s), D = JSON.parse($('#now-data').textContent), NS = 'http://www.w3.org/2000/svg';
 const el = (p, n, a = {}, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; p.appendChild(e); return e; };
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = () => innerWidth <= 760;
@@ -81,7 +82,7 @@ function overlay(project, view) {
 async function boot() {
   try {
     const { createTheatre } = await import(new URL('./theatre.js', import.meta.url)); const stage = $('#stage');
-    map = await createTheatre(stage, { base: 'assets/map/', theme: document.documentElement.dataset.theme === 'light' ? 'day' : 'night', view: home(), ambient: !calm }); map.setShips({ lit: 0, dark: 0, reveal: see === 'radar' ? 1 : 0, lanes: LANES }, true); map.onFrame(overlay); ships(true); if (day !== N) aim(cur); requestAnimationFrame(() => stage.classList.add('live'));
+    map = await createTheatre(stage, { base: ASSETS + 'map/', theme: document.documentElement.dataset.theme === 'light' ? 'day' : 'night', view: home(), ambient: !calm }); map.setShips({ lit: 0, dark: 0, reveal: see === 'radar' ? 1 : 0, lanes: LANES }, true); map.onFrame(overlay); ships(true); if (day !== N) aim(cur); requestAnimationFrame(() => stage.classList.add('live'));
     addEventListener('themechange', async e => { await map.setTheme(e.detail === 'light' ? 'day' : 'night'); });
     if (!calm && matchMedia('(pointer: fine)').matches) { let tx = 0, ty = 0, x = 0, y = 0, on = false; const roll = () => { x += (tx - x) * .06; y += (ty - y) * .06; map.nudge(x, y); if (Math.abs(tx - x) + Math.abs(ty - y) > .01) requestAnimationFrame(roll); else on = false; }; $('#hero').addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5) * 5; ty = (e.clientY / innerHeight - .5) * -4; if (!on) { on = true; roll(); } }); }
     window.__map = map;

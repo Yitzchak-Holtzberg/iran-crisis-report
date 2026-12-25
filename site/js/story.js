@@ -1,5 +1,6 @@
 // A map that moves as the reader scrolls. The words are on the page already; this only drives the picture behind them.
 import { createTheatre } from './theatre.js';
+const ASSETS = new URL('../', import.meta.url).href;  // works from any folder
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = () => innerWidth <= 860;
 const INK = { lamp: ['#ffdba6', '#a8451f'], hit: ['#ff6a55', '#b3261e'], radar: ['#b8c0ff', '#2f4170'], dim: ['#8f93b5', '#6a6455'] };
 document.querySelectorAll('[data-story]').forEach(async box => {
@@ -17,7 +18,7 @@ document.querySelectorAll('[data-story]').forEach(async box => {
   const pick = () => { const mid = innerHeight * (phone() ? .78 : .55); let k = 0; steps.forEach((s, i) => { if (s.getBoundingClientRect().top < mid) k = i; }); steps.forEach((s, i) => s.classList.toggle('now', i === k)); paint(k); };
   new IntersectionObserver(async (e, o) => {
     if (!e[0].isIntersecting) return; o.disconnect();
-    try { map = await createTheatre(stage, { base: 'assets/map/', theme: light() ? 'day' : 'night', view: view(D.steps[0]), ambient: !calm }); map.onFrame(overlay); pick(); requestAnimationFrame(() => stage.classList.add('live')); (window.__maps ||= []).push(map); addEventListener('themechange', async ev => { await map.setTheme(ev.detail === 'light' ? 'day' : 'night'); const k = at; at = -1; paint(k, true); }); }
+    try { map = await createTheatre(stage, { base: ASSETS + 'map/', theme: light() ? 'day' : 'night', view: view(D.steps[0]), ambient: !calm }); map.onFrame(overlay); pick(); requestAnimationFrame(() => stage.classList.add('live')); (window.__maps ||= []).push(map); addEventListener('themechange', async ev => { await map.setTheme(ev.detail === 'light' ? 'day' : 'night'); const k = at; at = -1; paint(k, true); }); }
     catch (err) { console.warn('The map could not start; the words carry the story.', err); }
   }, { rootMargin: '1200px' }).observe(box);
   addEventListener('scroll', () => requestAnimationFrame(pick), { passive: true }); addEventListener('resize', () => { const k = at; at = -1; paint(k, true); }); pick();

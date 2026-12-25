@@ -3,6 +3,7 @@ import { WebGLRenderer, Scene, PerspectiveCamera, ShaderMaterial, TextureLoader,
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { X, Z, merc, BOX, curve, clamp, mix, ease, seeded } from './geo.js';
+const ASSETS = new URL('../', import.meta.url).href;  // works from any folder
 
 // Every colour below is written exactly as it should look, with no conversion on the way to the screen.
 const raw = c => typeof c === 'number' ? new Color().setHex(c, LinearSRGBColorSpace) : new Color().setStyle(c, LinearSRGBColorSpace);
@@ -58,7 +59,7 @@ const quad = () => { const g = new InstancedBufferGeometry(); g.setAttribute('po
 
 export async function createTheatre(host, opt = {}) {
   const small = opt.small ?? Math.min(screen.width, screen.height) < 700;
-  const base = opt.base || 'assets/map/';
+  const base = opt.base || ASSETS + 'map/';
   const canvas = document.createElement('canvas'); canvas.className = 'theatre-canvas'; canvas.setAttribute('aria-hidden', 'true'); host.prepend(canvas);
   const gl = new WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
   const scene = new Scene(), cam = new PerspectiveCamera(FOV, 1, .01, 200); let theme = opt.theme || 'night';

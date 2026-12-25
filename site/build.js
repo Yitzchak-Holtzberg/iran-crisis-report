@@ -61,7 +61,8 @@ const straitCtx = () => {
   return { p, docks, attacks: charts.cols({ cls: 'hits', max: 40, points: p.attacks.points.map(([m, v]) => [m, v, `${m}: ${v} incidents`]) }) };
 };
 
-const file = (name, live) => process.env.SITE_LIVE ? `${live || name}.html` : `${name}-preview.html`;
+// Pages go to preview/ until SITE_LIVE=1 puts them at the root. Both share the same assets folder.
+const LIVE = !!process.env.SITE_LIVE, OUT = path.join(ROOT, LIVE ? '' : 'preview'), file = (name, live) => `${live || name}.html`; fs.mkdirSync(OUT, { recursive: true });
 const PAGES = [{ slug: 'now', out: file('now', 'index'), tpl: 'now.njk', title: 'Iran Crisis Report', description: now.standfirst.replace(/<[^>]+>/g, ''), ctx: { now, nowData, feed } },
   { slug: 'forces', out: file('forces'), tpl: 'forces.njk', title: 'The machines of the Iran war, in 3D', description: 'Turn 43 aircraft, ships, missiles and launchers by hand, and see each next to a person.', ctx: { groups: arsenal, first: machines.find(m => m.slug === 'b2'), arsenalData } },
   { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() },
@@ -74,12 +75,12 @@ PAGES.push({ slug: 'sources', out: file('sources'), tpl: 'sources.njk', title: '
 // ---- Write the pages, give every heading an address, collect links for the sources page and text for search.
 const plain = h => h.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, '’').replace(/\s+/g, ' ').replace(/ ([.,;:?!])/g, '$1').trim();
 const slug = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
-const label = Object.fromEntries(nav.map(n => [n.slug, n.label])), search = [], links = [];
+const menu = nav.filter(n => PAGES.some(p => p.slug === n.slug)), label = Object.fromEntries(nav.map(n => [n.slug, n.label])), search = [], links = [];
 for (const p of PAGES) {
-  let html = env.render(p.tpl, { page: p, nav, today, links, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx });
+  let html = env.render(p.tpl, { page: p, nav: menu, preview: !LIVE, today, links, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx });
   const used = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
   html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (all, n, t) => { let id = slug(plain(t)), k = 2; if (!id) return all; while (used.has(id)) id = `${slug(plain(t))}-${k++}`; used.add(id); return `<h${n} id="${id}">${t}</h${n}>`; });
-  fs.writeFileSync(path.join(ROOT, p.out), html);
+  fs.writeFileSync(path.join(OUT, p.out), LIVE ? html : html.replace(/(["'(\s,])assets\//g, '$1../assets/'));
   const main = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<script[\s\S]*?<\/script>/g, '');
   search.push(['page', label[p.slug] || 'Sources', p.description, p.out]);
   if (p.slug !== 'sources') {
