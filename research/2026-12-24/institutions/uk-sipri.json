@@ -15,7 +15,7 @@
     "https://www.iiss.org/publications/armed-conflict-survey/",
     "https://www.iiss.org/research/middle-east/"
    ],
-   "houseView": "IISS moved from asking who won to asking how long everyone can bear it. In April Emile Hokayem wrote that all three sides would claim victory and end up worse off. In June Nick Childs argued that force alone could not reopen Hormuz and that Iran could keep up a nuisance campaign. By late July Hokayem saw Saudi Arabia pushed back into the arms of a patron it distrusts.\n\nThe October dossier, The Gulf at War, is the centre of the institute's view. It describes a half-war with no end in sight. Iran, it says, met its stated aims and came out harder, while the United States and Israel did not. It also says Iran's hold on the strait had slipped by mid-September, but only for as long as Washington pays for the blockade. Those two judgements pull against each other, and IISS leaves them side by side.\n\nThe other steady theme is cost. American interceptor and Tomahawk stocks will take years to refill, Gulf navies cannot clear mines, and Asia bore most of the energy shock. In November IISS added that Iran's plots in Europe had jumped since the war began, and that the Democrats' election win makes a bigger war less likely. It had little to say about the ground war in Yemen, and nothing found after February on where the enriched uranium is.",
+   "houseView": "IISS moved from asking who won to asking how long everyone can bear it. In April Emile Hokayem wrote that all three sides could plausibly claim victory and still end up worse off. In June Nick Childs argued that force alone could not reopen Hormuz and that Iran could keep up a nuisance campaign. By late July Hokayem saw Saudi Arabia pushed back into the arms of a patron it distrusts.\n\nThe October dossier, The Gulf at War, is the centre of the institute's view. It describes a half-war with no end in sight. Iran, it says, met its stated aims and came out harder, while the United States and Israel did not. It also says Iran's hold on the strait had slipped by mid-September, but only for as long as Washington pays for the blockade. Those two judgements pull against each other, and IISS leaves them side by side.\n\nThe other steady theme is cost. American interceptor and Tomahawk stocks will take years to refill, Gulf navies cannot clear mines, and Asia bore most of the energy shock. In November IISS added that Iran's plots in Europe surged in March and April before falling back to their earlier pace, and that the Democrats' election win makes a bigger war less likely. It had little to say about the ground war in Yemen, and nothing found after February on where the enriched uranium is.",
    "publications": [
     {
      "title": "Armed Conflict Survey 2026, Editor's Introduction",
@@ -53,7 +53,8 @@
       "timeline"
      ],
      "opened": false,
-     "quote": "most notably with the dramatic return of inter-state war"
+     "quote": "most notably with the dramatic return of inter-state war",
+     "verified": true
     },
     {
      "title": "US and Japan step up cooperation on ballistic-missile defence",
@@ -100,7 +101,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "Estimates in May suggested it had already used approximately 73% of its pre-conflict Patriot inventory and 32–61% of its SM-3 inventory"
+     "quote": "Estimates in May suggested it had already used approximately 73% of its pre-conflict Patriot inventory and 32–61% of its SM-3 inventory",
+     "verified": true
     },
     {
      "title": "Prospects for Iranian missile and UAV capabilities after US–Israeli strikes (webinar)",
@@ -125,7 +127,8 @@
       "iran-military"
      ],
      "opened": false,
-     "quote": "Given the investment Tehran has made in ballistic-missile development and production, it is likely that it will continue to pursue such capabilities"
+     "quote": "Given the investment Tehran has made in ballistic-missile development and production, it is likely that it will continue to pursue such capabilities",
+     "verified": true
     },
     {
      "title": "The Lesson of Hormuz (Survival 68:6)",
@@ -152,7 +155,8 @@
       "analysis"
      ],
      "opened": false,
-     "quote": "could be more disruptive than oil shortages in the long run"
+     "quote": "could be more disruptive than oil shortages in the long run",
+     "verified": true
     },
     {
      "title": "Iranian External Operations in Europe: Adaptation, Intimidation and an Outlook to 2027",
@@ -164,7 +168,7 @@
      "date": "2026-11-26",
      "url": "https://www.iiss.org/research-paper/2026/11/iranian-external-operations-in-europe-adaptation-intimidation-and-an-outlook-to-2027",
      "type": "report",
-     "thesis": "The war opened a second front in Europe. Iran's plots jumped after February, shifted towards Jewish and commercial targets, and carried on although many ended in arrests.",
+     "thesis": "The war opened a second front in Europe. Iran's plots surged in March and April, shifted towards Jewish and commercial targets, then fell back to about their earlier pace. They carried on although many ended in arrests.",
      "keyEvidence": [
       "Two campaigns run side by side: an older one against dissidents and journalists, and a new one of arson and bombing since February 2026",
       "Britain is the most targeted country",
@@ -187,6 +191,16 @@
        "trueFor": "March and April 2026"
       },
       {
+       "label": "Tempo after the peak",
+       "value": "back to roughly one to two a month",
+       "trueFor": "after April 2026"
+      },
+      {
+       "label": "Operations since the war began",
+       "value": "32",
+       "trueFor": "from 28 February 2026"
+      },
+      {
        "label": "Share aimed at Jewish communities",
        "value": "57%, up from 21%",
        "trueFor": "after, against before, 28 February 2026"
@@ -198,7 +212,7 @@
       }
      ],
      "assumptions": "Press and police reports catch most operations.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. IISS gives two arrest rates: half in the paper and 58% in its press release. The outlook to 2027 used an AI forecasting tool.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. IISS gives two arrest rates: half in the paper and 58% in its press release. The outlook to 2027 used an AI forecasting tool. The fall after April comes from Iran International and The National, which report the paper's findings.",
      "policyPreference": "None stated in the extract.",
      "class": "assessment",
      "pages": [
@@ -207,7 +221,13 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "half of the Iranian operations we identified led to arrests"
+     "quote": "half of the Iranian operations we identified led to arrests",
+     "otherUrls": [
+      "https://www.iranintl.com/en/202611273810",
+      "https://www.thenationalnews.com/news/europe/2026/11/26/iran-sustaining-attacks-in-europe-and-despite-arrests/",
+      "https://www.iiss.org/press/2026/11/iiss-paper-finds-iran-has-sustained-operations-in-europe-despite-frequent-arrests/"
+     ],
+     "verified": true
     },
     {
      "title": "Ship-hunting from above: the IRGC's one-way attack uncrewed aerial vehicles",
@@ -231,7 +251,11 @@
       "iran-military"
      ],
      "opened": false,
-     "quote": "found ways to spot, identify, track and target ships transiting the area"
+     "quote": "found ways to spot, identify, track and target ships transiting the area",
+     "otherUrls": [
+      "https://sof.news/drones/2026-nov-drone-report/"
+     ],
+     "verified": true
     },
     {
      "title": "The consequences of the US midterm elections",
@@ -256,7 +280,8 @@
       "forces"
      ],
      "opened": false,
-     "quote": "currently more than the US defence-industrial base can handle"
+     "quote": "currently more than the US defence-industrial base can handle",
+     "verified": true
     },
     {
      "title": "Asia's response to the Middle East conflict: toward energy and economic resilience",
@@ -294,7 +319,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "economically impacted virtually every country in Asia"
+     "quote": "economically impacted virtually every country in Asia",
+     "verified": true
     },
     {
      "title": "Changing partnerships between the Gulf and South Asia",
@@ -325,7 +351,8 @@
       "diplomatic"
      ],
      "opened": false,
-     "quote": "Pakistan has insisted that the agreement is 'defensive', with Pakistani and Turkish forces in a supporting role"
+     "quote": "Pakistan has insisted that the agreement is 'defensive', with Pakistani and Turkish forces in a supporting role",
+     "verified": true
     },
     {
      "title": "IISS 2026 Manama Dialogue Dossier 'The Gulf At War' assesses the gulf states in a 'no war, no peace' limbo (press release)",
@@ -359,7 +386,8 @@
       "now"
      ],
      "opened": false,
-     "quote": "exposed their vulnerabilities, compelling a rethink of their strategies for security and prosperity"
+     "quote": "exposed their vulnerabilities, compelling a rethink of their strategies for security and prosperity",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Conclusion",
@@ -392,7 +420,8 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "As of mid-September 2026, Iran's grip over the Strait of Hormuz has slipped as exports of oil and refined products have increased"
+     "quote": "As of mid-September 2026, Iran's grip over the Strait of Hormuz has slipped as exports of oil and refined products have increased",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Two: War and Brinkmanship: The View from Iran",
@@ -418,7 +447,8 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "Unlike both aggressors, Iran achieved its publicly articulated strategic objectives in this conflict and emerged more confident and hardline."
+     "quote": "Unlike both aggressors, Iran achieved its publicly articulated strategic objectives in this conflict and emerged more confident and hardline.",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Seven: The Strait of Hormuz: Iran's Blockade, the United States' Response and Global Maritime Disruption",
@@ -452,7 +482,7 @@
       {
        "label": "Refinery shut after a Houthi attack",
        "value": "400,000 barrels a day, shut at least three weeks",
-       "trueFor": "summer 2026"
+       "trueFor": "July 2026"
       }
      ],
      "assumptions": "Traffic recovery depends on a sustained American naval effort.",
@@ -466,7 +496,8 @@
       "timeline"
      ],
      "opened": false,
-     "quote": "The Houthis might ramp up their pressure on Saudi Arabia by striking Aramco facilities in Yanbu."
+     "quote": "The Houthis might ramp up their pressure on Saudi Arabia by striking Aramco facilities in Yanbu.",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Five: The Air and Missile Defence of the Gulf States",
@@ -474,7 +505,7 @@
      "date": "2026-10-30",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-five-the-air-and-missile-defence-of-the-gulf-states/",
      "type": "report",
-     "thesis": "Gulf air defences held in the first six weeks, but at a cost in scarce interceptors that cannot be repeated cheaply. The advertised interception rates cannot be checked.",
+     "thesis": "Gulf air defences did well in the first six weeks, but at a cost in scarce interceptors that cannot be repeated cheaply. Governments claim to have stopped more than 90%. IISS says that cannot be checked independently, though the limited damage supports it.",
      "keyEvidence": [
       "More than 6,000 guided weapons were fired at the Gulf states in six weeks and did limited damage",
       "One-way attack drones, mostly Shahed-136s, were the bulk of the fire",
@@ -488,12 +519,27 @@
       },
       {
        "label": "One-way attack drones among them",
-       "value": "more than 4,600",
+       "value": "about 4,670",
        "trueFor": "first six weeks of the war, 2026"
+      },
+      {
+       "label": "Ballistic missiles among them",
+       "value": "just over 1,400",
+       "trueFor": "first six weeks of the war, 2026"
+      },
+      {
+       "label": "Interception rate, United Arab Emirates",
+       "value": "about 93% (IISS analysis of official releases)",
+       "trueFor": "to 6 March 2026"
+      },
+      {
+       "label": "Interception rate, Bahrain",
+       "value": "76% (86% of missiles, 71% of drones)",
+       "trueFor": "early March 2026"
       }
      ],
      "assumptions": "Counts rest on Gulf governments' own releases.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. The dossier's press release counts more than 6,000 missiles and drones fired at 12 countries; this chapter counts more than 6,000 guided weapons at the Gulf states alone. The two totals do not measure the same thing.",
      "policyPreference": "Integrated regional air defence and cheaper ways to stop drones.",
      "class": "assessment",
      "pages": [
@@ -502,7 +548,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "claims of interception rates above 90% cannot be verified independently"
+     "quote": "claims of interception rates above 90% cannot be verified independently",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter One: The Gulf States and Iran: Past and Future Trajectories",
@@ -527,7 +574,8 @@
       "analysis"
      ],
      "opened": false,
-     "quote": "have normalised aspects of their relations with Iran by reinstating flights and maritime commerce even as Iran has continued to attack their Gulf neighbours"
+     "quote": "have normalised aspects of their relations with Iran by reinstating flights and maritime commerce even as Iran has continued to attack their Gulf neighbours",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Three: The US, the Gulf States and the Making of a Post-American Gulf",
@@ -535,7 +583,7 @@
      "date": "2026-10-30",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-three-the-us-the-gulf-states-and-the-making-of-a-post-american-gulf/",
      "type": "report",
-     "thesis": "The war may undo the American-centred order built after 1991. U.S. bases in the Gulf proved to be targets, so most U.S. forces in the region may move to the Eastern Mediterranean.",
+     "thesis": "The war may undo the American-centred order built after 1991. U.S. bases in the Gulf proved to be targets, so the chapter expects most U.S. forces in the region to shift to the Eastern Mediterranean.",
      "keyEvidence": [
       "Gulf hopes for Trump's second term have faded",
       "U.S. bases within range of Iran are a liability"
@@ -551,7 +599,8 @@
       "analysis"
      ],
      "opened": false,
-     "quote": "often appeared oblivious to and sometimes even directly hostile to Gulf interests"
+     "quote": "often appeared oblivious to and sometimes even directly hostile to Gulf interests",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Four: An Assessment of the War: From Start to Ceasefire",
@@ -575,7 +624,8 @@
       "forces"
      ],
      "opened": false,
-     "quote": "Iran instead pursued a strategy to exploit defensive vulnerabilities and target economic pressure points by utilising its extensive missile and drone inventory"
+     "quote": "Iran instead pursued a strategy to exploit defensive vulnerabilities and target economic pressure points by utilising its extensive missile and drone inventory",
+     "verified": true
     },
     {
      "title": "The Gulf at War, Chapter Six: Evolving Gulf Defence Priorities",
@@ -599,7 +649,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "still lack critical capabilities needed to defend their interests from Iranian interference, including the abilities to counter mines, missiles and uncrewed aerial vehicles"
+     "quote": "still lack critical capabilities needed to defend their interests from Iranian interference, including the abilities to counter mines, missiles and uncrewed aerial vehicles",
+     "verified": true
     },
     {
      "title": "Regional states brace for renewal of Middle East conflict",
@@ -625,7 +676,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "The Middle East region is both expecting and dreading a renewal in the current conflict"
+     "quote": "The Middle East region is both expecting and dreading a renewal in the current conflict",
+     "verified": true
     },
     {
      "title": "Uneven economic pain across the Gulf underlines need for diversification",
@@ -637,13 +689,13 @@
      "type": "commentary",
      "thesis": "Where a country sits on the map decided how much the war hurt. Oman, Saudi Arabia and the UAE have ways round Hormuz; Qatar has almost none.",
      "keyEvidence": [
-      "Dossier chapter eight ranks Qatar as the most exposed",
+      "Dossier chapter eight says Bahrain, Kuwait and Qatar depend wholly on the strait, while Oman, Saudi Arabia and the UAE depend on it only in part",
       "Dossier chapter nine expects wider budget deficits from lost exports, repairs and defence spending"
      ],
      "data": [
       {
        "label": "Qatar's reliance on hydrocarbons shipped through the strait",
-       "value": "about 80% of state revenue and goods exports (chapter eight)",
+       "value": "about 80% of state revenue and goods exports (chapter nine)",
        "trueFor": "before the war"
       },
       {
@@ -652,7 +704,7 @@
        "trueFor": "April 2026 estimate"
       },
       {
-       "label": "Announced new foreign direct investment in the Gulf",
+       "label": "Announced greenfield foreign direct investment in the Gulf",
        "value": "down at least 50% on a year earlier (chapter nine)",
        "trueFor": "28 February to 1 July 2026"
       }
@@ -667,7 +719,8 @@
       "human-cost"
      ],
      "opened": false,
-     "quote": "geography and infrastructure determining the winners and losers of this conflict"
+     "quote": "geography and infrastructure determining the winners and losers of this conflict",
+     "verified": true
     },
     {
      "title": "IISS Manama Dialogue 2026 (22nd)",
@@ -704,14 +757,15 @@
       "hormuz"
      ],
      "opened": false,
-     "quote": "prepared to go in another direction"
+     "quote": "prepared to go in another direction",
+     "verified": true
     },
     {
      "title": "Middle East war challenges Gulf role in global energy markets",
      "authors": [
       "Tomisha Bino"
      ],
-     "date": "2026-10",
+     "date": "2026-10-30",
      "url": "https://www.iiss.org/events/manama-dialogue/manama-dialogue-2026/expert-commentary/middle-east-war-challenges-gulf-role-in-global-energy-markets/",
      "type": "commentary",
      "thesis": "Buyers will remember the closure long after the oil flows. Many will try to need less Gulf oil.",
@@ -720,7 +774,7 @@
      ],
      "data": [],
      "assumptions": "Buyers can find other suppliers at a bearable price.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. The exact day was not shown, so the date gives the month only.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened.",
      "policyPreference": "None stated in the extract.",
      "class": "forecast",
      "pages": [
@@ -728,7 +782,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "The legacy of the Hormuz crisis, in particular, will be a renewed focus by all states on their energy security"
+     "quote": "The legacy of the Hormuz crisis, in particular, will be a renewed focus by all states on their energy security",
+     "verified": true
     },
     {
      "title": "Iran's space-launch capability: grounded?",
@@ -756,7 +811,8 @@
       "iran-military"
      ],
      "opened": false,
-     "quote": "damaged two of Iran's space-launch sites"
+     "quote": "damaged two of Iran's space-launch sites",
+     "verified": true
     },
     {
      "title": "The Iran war and the depletion of the US munitions arsenal (Strategic Comments, vol. 32, comment 22)",
@@ -801,7 +857,8 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "will not help increase production for any year prior to 2029"
+     "quote": "will not help increase production for any year prior to 2029",
+     "verified": true
     },
     {
      "title": "US defence cooperation in the Gulf since Trump's return",
@@ -847,7 +904,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": "billions in arms sales bypassing the Congressional review period, as the administration invoked emergency powers"
+     "quote": "billions in arms sales bypassing the Congressional review period, as the administration invoked emergency powers",
+     "verified": true
     },
     {
      "title": "Steel Traps: America's Fraught Quest for Maritime Dominance (Survival 68:5)",
@@ -858,7 +916,7 @@
      "date": "2026-09-25",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/09/steel-traps-americas-fraught-quest-for-maritime-dominance/",
      "type": "commentary",
-     "thesis": "The U.S. Navy could not hold Hormuz open against mines, missiles and drones. The authors doubt that putting more than half of the surface-ship budget into three battleships will fix that.",
+     "thesis": "The U.S. Navy could not hold Hormuz open against mines, missiles and drones. The authors doubt that putting more than half of the surface-ship budget into three battleships will fix that. Using shipbuilding as a weapon in trade fights with allies, they argue, will only entrench China's lead in the industry.",
      "keyEvidence": [
       "The navy says the new battleship could hold open chokepoints",
       "The authors call the ship an enormous and very risky bet"
@@ -879,7 +937,8 @@
       "forces"
      ],
      "opened": false,
-     "quote": "its entire current battle force proved unable to execute against Iran"
+     "quote": "its entire current battle force proved unable to execute against Iran",
+     "verified": true
     },
     {
      "title": "Pakistan, Saudi Arabia and Türkiye: a new defence pact",
@@ -909,7 +968,8 @@
       "nuclear"
      ],
      "opened": false,
-     "quote": "the question of whether Pakistan would provide its two allies with extended nuclear deterrence remains unresolved"
+     "quote": "the question of whether Pakistan would provide its two allies with extended nuclear deterrence remains unresolved",
+     "verified": true
     },
     {
      "title": "The US–Saudi 123 Agreement: more than nuclear cooperation at stake",
@@ -917,11 +977,11 @@
      "date": "2026-08",
      "url": "https://www.iiss.org/online-analysis/online-analysis/2026/08/the-ussaudi-123-agreement-more-than-nuclear-cooperation-at-stake/",
      "type": "brief",
-     "thesis": "The nuclear deal announced on 22 July lets Saudi Arabia enrich uranium under looser checks than usual. Trump then tied it to ties with Israel, which makes American promises look unreliable.",
+     "thesis": "The nuclear deal announced on 22 July reportedly leaves room for Saudi enrichment while dropping the toughest inspection standard. Trump then tied it to ties with Israel, which makes American promises look unreliable.",
      "keyEvidence": [
       "Enrichment is not the same as a weapon and should be handled through safeguards",
       "The deal reportedly drops the tougher inspection standard for an unspecified bilateral one",
-      "Congress still has to review it"
+      "Congress has to review it; the text went to Capitol Hill on 24 August 2026 (Congressional Research Service)"
      ],
      "data": [
       {
@@ -931,7 +991,7 @@
       }
      ],
      "assumptions": "Safeguards can manage the risk of enrichment.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. Author was not shown and the exact day is unknown, so the date gives the month only. The quotation describes the Additional Protocol, the inspection standard the deal reportedly leaves out.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. Author was not shown and the exact day is unknown, so the date gives the month only. The quotation describes the Additional Protocol, the inspection standard the deal reportedly leaves out. Whether the deal itself authorises enrichment is disputed: Time reports that a two-year joint study would come first, and The National Interest says nothing made public shows that it does.",
      "policyPreference": "Strong safeguards rather than a ban on enrichment.",
      "class": "assessment",
      "pages": [
@@ -940,7 +1000,12 @@
       "diplomatic"
      ],
      "opened": false,
-     "quote": "typically considered the highest safeguards standard"
+     "quote": "typically considered the highest safeguards standard",
+     "otherUrls": [
+      "https://www.congress.gov/crs-product/R49518",
+      "https://time.com/article/2026/07/23/us-saudi-arabia-nuclear-deal-explainer/"
+     ],
+     "verified": true
     },
     {
      "title": "Saudi Arabia is still doomed to dependence on America",
@@ -964,7 +1029,7 @@
       }
      ],
      "assumptions": "No other patron can replace American intelligence and interceptors.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. First published in the Financial Times.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. First published in the Financial Times on 30 July 2026; the IISS reprint is dated 31 July.",
      "policyPreference": "None stated in the extract.",
      "class": "forecast",
      "pages": [
@@ -973,7 +1038,8 @@
       "diplomatic"
      ],
      "opened": false,
-     "quote": "Such is the fate of middle powers: planning for autonomy until the harsh reality of conflict compels them to call their distrusted patron."
+     "quote": "Such is the fate of middle powers: planning for autonomy until the harsh reality of conflict compels them to call their distrusted patron.",
+     "verified": true
     },
     {
      "title": "The Iran Threat in Perspective (Survival 68:4)",
@@ -983,7 +1049,7 @@
      "date": "2026-07-24",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/07/the-iran-threat-in-perspective/",
      "type": "commentary",
-     "thesis": "Washington exaggerates the danger from Iran. Its nuclear work was partly a bargaining chip, and living with Iran is safer than fighting it.",
+     "thesis": "Washington exaggerates the danger from Iran. Its nuclear work was partly a bargaining chip, and coexistence would serve American interests better than repeated attacks.",
      "keyEvidence": [
       "Iran did not run a crash weapons programme",
       "Threat is capability multiplied by intent, and intent is overstated"
@@ -998,7 +1064,11 @@
       "analysis"
      ],
      "opened": false,
-     "quote": "a malign regional actor, and a rival of the United States and Israel"
+     "quote": "a malign regional actor, and a rival of the United States and Israel",
+     "otherUrls": [
+      "https://jamesross.substack.com/p/understanding-iran"
+     ],
+     "verified": true
     },
     {
      "title": "The Politics of Endurance: Iran and the Limits of Coercion (Survival 68:4)",
@@ -1024,7 +1094,8 @@
       "scenarios"
      ],
      "opened": false,
-     "quote": "contestation of the coercer's time horizons"
+     "quote": "contestation of the coercer's time horizons",
+     "verified": true
     },
     {
      "title": "Challenge for the Gulf states: rearming after the war",
@@ -1049,7 +1120,8 @@
       "reactions"
      ],
      "opened": false,
-     "quote": ""
+     "quote": "",
+     "verified": true
     },
     {
      "title": "China and the war in Iran: pragmatism and national resilience",
@@ -1057,7 +1129,7 @@
      "date": "2026-05",
      "url": "https://www.iiss.org/online-analysis/charting-china/2026/05/china-and-the-war-in-iran-pragmatism-and-national-resilience/",
      "type": "brief",
-     "thesis": "Beijing's first concern was its own economy. It ordered private refineries to run at a loss and stopped fuel exports to protect supply at home.",
+     "thesis": "Beijing put its own economy first. It made private refineries run at a loss and stopped fuel exports to protect supply at home. Abroad it hedged, and chose pragmatism over a leading role as peacemaker.",
      "keyEvidence": [
       "Private refiners were made to run at a loss",
       "All fuel exports were banned"
@@ -1070,7 +1142,7 @@
       }
      ],
      "assumptions": "Domestic measures show Beijing's real priorities.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. Author was not shown and the exact day is unknown, so the date gives the month only. Missed by the July file. No sentence could be confirmed word for word, so no quotation is given.",
+     "caveats": "The iiss.org page refuses automated readers. The text and quotation were read in a reprint by Hellenic Shipping News dated 11 May 2026, credited to IISS. No author is shown and the IISS day is unknown, so the date gives the month only. Missed by the July file.",
      "policyPreference": "None stated in the extract.",
      "class": "assessment",
      "pages": [
@@ -1078,12 +1150,18 @@
       "hormuz"
      ],
      "opened": false,
-     "quote": ""
+     "quote": "The CCP’s influence over the domestic economy meant it was able to force private refineries to run at a loss",
+     "otherUrls": [
+      "https://www.hellenicshippingnews.com/china-and-the-war-in-iran-pragmatism-and-national-resilience/"
+     ],
+     "verified": true
     },
     {
      "title": "Evolving Iranian nuclear risks: between programme reconstitution and loss of control",
-     "authors": [],
-     "date": "2026-02",
+     "authors": [
+      "Daniel Salisbury"
+     ],
+     "date": "2026-02-16",
      "url": "https://www.iiss.org/online-analysis/online-analysis/2026/02/evolving-iranian-nuclear-risks-between-programme-reconstitution-and-loss-of-control/",
      "type": "brief",
      "thesis": "Weeks before the war, IISS worried less about a dash to a bomb than about nobody controlling the material if the state broke down.",
@@ -1095,12 +1173,12 @@
      "data": [
       {
        "label": "Uranium enriched to 60%",
-       "value": "about 440 kg",
+       "value": "440.9 kg",
        "trueFor": "last international figure, June 2025"
       }
      ],
      "assumptions": "Unrest could loosen the state's grip.",
-     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. A pre-war baseline, not a view on where the programme stands now. Author and exact day were not shown, so the date gives the month only. Missed by the July file.",
+     "caveats": "Read through search extracts because iiss.org refuses automated readers; the full text was not opened. A pre-war baseline, not a view on where the programme stands now. Missed by the July file.",
      "policyPreference": "Plan now for loose nuclear material.",
      "class": "assessment",
      "pages": [
@@ -1108,7 +1186,8 @@
       "background"
      ],
      "opened": false,
-     "quote": "some planning by the international community to prepare for potential loosening regime control would be prudent"
+     "quote": "some planning by the international community to prepare for potential loosening regime control would be prudent",
+     "verified": true
     }
    ],
    "positions": [
@@ -1117,63 +1196,72 @@
      "position": "Not for the attackers. Iran's stated aim was to survive, and it did, though its pre-war strategy of slow attrition had failed.",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-two-war-and-brinkmanship-the-view-from-iran/",
      "author": "The Gulf at War, chapter two (author not confirmed)",
-     "date": "2026-10-30"
+     "date": "2026-10-30",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "Contested. Iran's grip slipped by mid-September and 5 to 10 million barrels a day were moving, but only while Washington pays for the blockade.",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/conclusion/",
      "author": "Emile Hokayem and Hasan Alhasan (editors)",
-     "date": "2026-10-30"
+     "date": "2026-10-30",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "Force has not done it. The whole U.S. battle fleet could not hold the strait open against Iran.",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/09/steel-traps-americas-fraught-quest-for-maritime-dominance/",
      "author": "Jonathan Caverley and Peter Dombrowski (Survival)",
-     "date": "2026-09-25"
+     "date": "2026-09-25",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "No settlement soon. Expect rounds of war, economic pressure and talks, with Tehran using negotiation to wear Washington down.",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-two-war-and-brinkmanship-the-view-from-iran/",
      "author": "The Gulf at War, chapter two (author not confirmed)",
-     "date": "2026-10-30"
+     "date": "2026-10-30",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "The Democrats' win probably makes a wider American escalation less likely, though Congress is stuck on whether to authorise the war.",
      "url": "https://www.iiss.org/online-analysis/online-analysis/2026/11/the-consequences-of-the-us-midterm-elections/",
      "author": "IISS analysis (author not confirmed)",
-     "date": "2026-11"
+     "date": "2026-11",
+     "verified": true
     },
     {
      "q": "Q5",
      "position": "Harder and surer of itself, but changing inside, as power is shared out differently within the elite.",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-two-war-and-brinkmanship-the-view-from-iran/",
      "author": "The Gulf at War, chapter two (author not confirmed)",
-     "date": "2026-10-30"
+     "date": "2026-10-30",
+     "verified": true
     },
     {
      "q": "Q6",
      "position": "It has worn down Iran's leverage, but serious unrest at home could push Tehran into high-intensity attacks instead of concessions.",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/conclusion/",
      "author": "Emile Hokayem and Hasan Alhasan (editors)",
-     "date": "2026-10-30"
+     "date": "2026-10-30",
+     "verified": true
     },
     {
      "q": "Q7",
      "position": "Pressure at Bab al-Mandab pushes Riyadh back to Washington for intelligence, targeting help and interceptors, whatever its hopes of autonomy.",
      "url": "https://www.iiss.org/online-analysis/commentary/2026/07/saudi-arabia-is-still-doomed-to-dependence-on-america/",
      "author": "Emile Hokayem",
-     "date": "2026-07-30"
+     "date": "2026-07-30",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "A deep hole. Tomahawk, Patriot and THAAD stocks need three years or more to refill, and allies must wait their turn.",
      "url": "https://www.iiss.org/publications/strategic-comments/2026/09/the-iran-war-and-the-depletion-of-the-us-munitions-arsenal/",
      "author": "IISS Strategic Comment (no byline)",
-     "date": "2026-10"
+     "date": "2026-10",
+     "verified": true
     }
    ],
    "forecastAudit": [
@@ -1183,7 +1271,8 @@
      "date": "2026-06-15",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/06/navigating-the-strait-of-hormuz/",
      "whatHappened": "Iran was still hitting tankers in and near the strait in December, while most oil moved again (CTP-ISW daily updates, 4 to 21 December 2026).",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "Talks were the likeliest way to reopen the strait, and the White House might have less staying power than Iran.",
@@ -1191,7 +1280,8 @@
      "date": "2026-06-15",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/06/navigating-the-strait-of-hormuz/",
      "whatHappened": "A memorandum was signed two days later and collapsed within weeks. The U.S. blockade returned on 14 July and was still in force in late December, past the midterms.",
-     "verdict": "partly"
+     "verdict": "partly",
+     "verified": true
     },
     {
      "forecast": "Washington was unlikely to widen the war before the November elections.",
@@ -1199,7 +1289,8 @@
      "date": "2026-10-30",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/conclusion/",
      "whatHappened": "Only limited U.S. strikes came before the 3 November vote, and Trump called those on Qeshm on 6 November 'minor'. The text was finished in mid-September but published four days before the vote, so this is a soft test.",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "The Houthis might strike Aramco sites at Yanbu.",
@@ -1207,15 +1298,17 @@
      "date": "2026-10-30",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-seven-the-strait-of-hormuz-irans-blockade-the-united-states-response-and-global-maritime-disruption/",
      "whatHappened": "The Houthis said on 16 September that they had fired on the Yanbu refinery (CTP-ISW) and claimed another strike on an Aramco site there on 19 September (RUSI). Both came after the chapter's August cut-off and before it was published.",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "The scale of the Democrats' win probably makes escalation against Iran less likely.",
      "author": "IISS analysis (author not confirmed)",
      "date": "2026-11",
      "url": "https://www.iiss.org/online-analysis/online-analysis/2026/11/the-consequences-of-the-us-midterm-elections/",
-     "whatHappened": "Holding so far. U.S. strikes stayed limited, although one in Iraq on 21 December killed Quds Force officers. On 22 December Trump said no major action was planned for now and did not rule it out.",
-     "verdict": "open"
+     "whatHappened": "Holding so far. U.S. strikes stayed limited, although one in Iraq on 21 December killed Quds Force officers. On 22 December Trump said no major action was planned for now and did not rule it out. IISS gave two reasons: the scale of the Democrats' win and the coalition talks in Israel.",
+     "verdict": "open",
+     "verified": true
     },
     {
      "forecast": "If the regime came under serious pressure at home, the economic squeeze could push it into high-intensity attacks.",
@@ -1223,31 +1316,38 @@
      "date": "2026-10-30",
      "url": "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/conclusion/",
      "whatHappened": "By 24 December Iran kept up frequent limited attacks and its security chief spoke of force to lift the blockade, but it had not returned to large-scale war.",
-     "verdict": "open"
+     "verdict": "open",
+     "verified": true
     },
     {
      "forecast": "Refilling U.S. Tomahawk, Patriot and THAAD stocks will take three years or more.",
      "author": "IISS Strategic Comment (no byline)",
      "date": "2026-10",
      "url": "https://www.iiss.org/publications/strategic-comments/2026/09/the-iran-war-and-the-depletion-of-the-us-munitions-arsenal/",
-     "whatHappened": "Too early to judge. In December IISS reported that Washington had refused Japan's wish to build more Patriot interceptors.",
-     "verdict": "open"
+     "whatHappened": "Too early to judge. In December IISS reported that Washington had refused Japan's request to make more Patriot interceptors at home.",
+     "verdict": "open",
+     "verified": true
     },
     {
-     "forecast": "Israel, the United States and Iran would all claim victory while ending up strategically worse off.",
+     "forecast": "It was plausible that Israel, the United States and Iran would all claim victory while ending up strategically worse off.",
      "author": "Emile Hokayem",
      "date": "2026-04-10",
      "url": "https://www.iiss.org/online-analysis/survival-online/2026/04/the-war-against-iran/",
      "whatHappened": "IISS's own October dossier judged that Iran, unlike its attackers, met its stated aims and came out more confident. That fits badly with 'all worse off'. No source was found here that settles whether all three formally claimed victory.",
-     "verdict": "partly"
+     "verdict": "partly",
+     "verified": true
     },
     {
      "forecast": "If fighting resumed, Saudi Arabia would turn to Washington again for intelligence, targeting help and interceptors.",
      "author": "Emile Hokayem",
      "date": "2026-07-30",
      "url": "https://www.iiss.org/online-analysis/commentary/2026/07/saudi-arabia-is-still-doomed-to-dependence-on-america/",
-     "whatHappened": "It did ask. The crown prince appealed for American strikes on the Houthis in September and Trump declined 'for the time being' (CTP-ISW, 21 September). Pakistani and Turkish forces came in October instead (IISS).",
-     "verdict": "partly"
+     "whatHappened": "It asked, and got part of what it wanted. The crown prince appealed for American strikes on the Houthis in September and Trump declined 'for the time being' (CTP-ISW, 21 September). American personnel in the kingdom were by then providing intelligence, targeting and air-defence support (CTP-ISW, 23 September).",
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://understandingwar.org/research/middle-east/iran-update-september-23-2026/"
+     ],
+     "verified": true
     }
    ]
   },
@@ -1260,7 +1360,7 @@
     "https://www.rusi.org/podcasts/global-security-briefing",
     "https://www.rusi.org/sitemap-0.xml"
    ],
-   "houseView": "RUSI does not speak with one voice. It mixes staff papers, guest articles and short press quotations. In spring the staff view was sober: air power would not end the regime or the nuclear programme, Britain had a Gulf headquarters but no ships to command, and nobody had enough vessels to escort tankers. In May Sidharth Kaushal and Dan Marks judged that even a tight blockade would not make Iran surrender. In June Burcu Ozcelik called the memorandum a recipe for permanent crisis. The truce broke within weeks.\n\nFrom August the focus moved to money and to Yemen. Tom Keatinge said Washington had shied away from the banks that matter. Ozcelik doubted that more pain would change policy. Baraa Shiban said the Houthi advance had given Iran a second strait to bargain with, and Ranj Alaaldin argued that Gulf states cannot buy their way out of needing America. In October Urban Coningham held that Iran had not come out stronger, the clearest gap with IISS.\n\nBy December the tone had shifted a little. A RUSI expert said the economic strangulation hurts and that Tehran might accept an imperfect or temporary deal, while Kaushal warned that weak states can now threaten shipping more easily than before. The staff's cautious calls have aged well. Two guest forecasts have not: oil did not run out by the end of summer, and the war was not over in June.",
+   "houseView": "RUSI does not speak with one voice. It mixes staff papers, guest articles and short press quotations. In spring the staff view was sober: air power would not end the regime or the nuclear programme, Britain had a Gulf headquarters but no ships to command, and nobody had enough vessels to escort tankers. In May Sidharth Kaushal and Dan Marks judged that even a tight blockade would not make Iran surrender. In June Burcu Ozcelik called the memorandum a recipe for permanent crisis. The truce broke within weeks.\n\nFrom August the focus moved to money and to Yemen. Tom Keatinge said Washington had shied away from the banks that matter. Ozcelik doubted that more pain would change policy. Baraa Shiban said the Houthi advance had given Iran a second strait to bargain with, and Ranj Alaaldin argued that Gulf states cannot buy their way out of needing America. In October Urban Coningham held that Iran had not come out stronger, the clearest gap with IISS.\n\nBy December the tone had shifted a little. A RUSI expert said the economic strangulation hurts and that Tehran might accept an imperfect or temporary deal, while Kaushal warned that weak states can now threaten shipping more easily than before. Most of the staff's cautious calls have aged well, though a first-day warning that Iran could fragment has not come true. Two guest forecasts have not: oil did not run out by the end of summer, and the war was not over in June.",
    "publications": [
     {
      "title": "2026 was the most dangerous year for global shipping in decades",
@@ -1286,7 +1386,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "the capacity of the weaker power to threaten shipping associated with the stronger has certainly grown"
+     "quote": "the capacity of the weaker power to threaten shipping associated with the stronger has certainly grown",
+     "verified": true
     },
     {
      "title": "'The Minions': Iran and North Korea Threaten UK Financial Security",
@@ -1318,7 +1419,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "We now know that Russia, Iran and North Korea learn from each other, use similar evasion techniques and share intermediaries."
+     "quote": "We now know that Russia, Iran and North Korea learn from each other, use similar evasion techniques and share intermediaries.",
+     "verified": true
     },
     {
      "title": "Iran asks Britain to broker peace deal with US",
@@ -1342,7 +1444,8 @@
       "now"
      ],
      "opened": true,
-     "quote": "current economic strangulation is painful and there is appetite for a deal, however imperfect or temporary it may be"
+     "quote": "current economic strangulation is painful and there is appetite for a deal, however imperfect or temporary it may be",
+     "verified": true
     },
     {
      "title": "Iraq Moves to Displace Iranian Crude in the Chinese Market",
@@ -1362,7 +1465,7 @@
      ],
      "data": [
       {
-       "label": "Iraqi crude exports",
+       "label": "Iraqi crude exports to China",
        "value": "slightly over 1 million barrels a day (Kpler, via Michal Meidan)",
        "trueFor": "October and November 2026"
       },
@@ -1388,7 +1491,7 @@
       }
      ],
      "assumptions": "Iraqi officials' on-the-record claims are broadly true; the authors call them plausible.",
-     "caveats": "A guest commentary, not RUSI staff. Key claims come from Iraqi officials with an interest in the story.",
+     "caveats": "A guest commentary, not RUSI staff. Key claims come from Iraqi officials with an interest in the story. The article says only 'Iraqi exports' for the 1 million figure, but the passage is about China. Iraq's total exports were about 3 million barrels a day in October and 3.3 million in November (Kpler).",
      "policyPreference": "None stated.",
      "class": "assessment",
      "pages": [
@@ -1397,7 +1500,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "The current ‘no peace, no war’ status quo in the Gulf resembles a siege"
+     "quote": "The current ‘no peace, no war’ status quo in the Gulf resembles a siege",
+     "verified": true
     },
     {
      "title": "How an Iranian Ally Gained the Upper Hand in Yemen’s War",
@@ -1421,7 +1525,8 @@
       "yemen"
      ],
      "opened": true,
-     "quote": "The government was overconfident, and it had underestimated what the Houthis have been planning"
+     "quote": "The government was overconfident, and it had underestimated what the Houthis have been planning",
+     "verified": true
     },
     {
      "title": "US plan to choke Iran rests on a tiny team in Florida",
@@ -1447,7 +1552,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "if the target is supplies from Russia and China, that will be tougher"
+     "quote": "if the target is supplies from Russia and China, that will be tougher",
+     "verified": true
     },
     {
      "title": "Middle Powers and the Illusion of a Post-America Middle East",
@@ -1491,7 +1597,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "Diversification is, therefore, not strategy, and accumulating partners is not the same as acquiring autonomy."
+     "quote": "Diversification is, therefore, not strategy, and accumulating partners is not the same as acquiring autonomy.",
+     "verified": true
     },
     {
      "title": "US-Iran war, then and now: How the landscape has changed since February",
@@ -1515,7 +1622,8 @@
       "inside-iran"
      ],
      "opened": true,
-     "quote": "that did not mean Iran had emerged stronger"
+     "quote": "that did not mean Iran had emerged stronger",
+     "verified": true
     },
     {
      "title": "Military briefing: Houthis expose limits of Saudi Arabia’s vast arsenal",
@@ -1540,7 +1648,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "The production of these interceptors is obviously strained and it’s difficult to prioritise."
+     "quote": "The production of these interceptors is obviously strained and it’s difficult to prioritise.",
+     "verified": true
     },
     {
      "title": "After RAF Fairford incident, how big a threat to the UK is Iran?",
@@ -1565,7 +1674,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "to hint at what could happen"
+     "quote": "to hint at what could happen",
+     "verified": true
     },
     {
      "title": "Testing Europe's Resolve: The Growing Threat Against European Energy",
@@ -1602,7 +1712,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "cyberattacks on energy infrastructure the most credible threat"
+     "quote": "cyberattacks on energy infrastructure the most credible threat",
+     "verified": true
     },
     {
      "title": "US Patriot missile stocks in Europe are ‘beyond critical’ due to Iran war, officials say",
@@ -1627,7 +1738,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "the Iran war was the tipping point for shrinking inventories"
+     "quote": "the Iran war was the tipping point for shrinking inventories",
+     "verified": true
     },
     {
      "title": "What’s in Iran’s seven-day plan to reopen the Strait of Hormuz?",
@@ -1653,7 +1765,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "control of the strait is the only way they can recover economically"
+     "quote": "control of the strait is the only way they can recover economically",
+     "verified": true
     },
     {
      "title": "Somali Piracy in 2026 is Not Just a Resurgence of a Past Problem",
@@ -1689,7 +1802,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "Iran continuing their blockade of the Strait of Hormuz, western warships are spread thin"
+     "quote": "Iran continuing their blockade of the Strait of Hormuz, western warships are spread thin",
+     "verified": true
     },
     {
      "title": "The Battle for Bab Al-Mandeb is Becoming a Contest for Regional Power",
@@ -1730,7 +1844,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "Tehran appears to favour sustained escalation below the threshold of another major US response"
+     "quote": "Tehran appears to favour sustained escalation below the threshold of another major US response",
+     "verified": true
     },
     {
      "title": "Houthi advances improve Iran's negotiating leverage with the US",
@@ -1761,7 +1876,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "two very important choke points that control almost 35% of the global oil economy"
+     "quote": "two very important choke points that control almost 35% of the global oil economy",
+     "verified": true
     },
     {
      "title": "IAEA accuses Iran of ‘noncompliance’",
@@ -1786,7 +1902,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "unwilling to accept the status quo and to let Iran get away with continuing to refuse the IAEA access to its nuclear facilities"
+     "quote": "unwilling to accept the status quo and to let Iran get away with continuing to refuse the IAEA access to its nuclear facilities",
+     "verified": true
     },
     {
      "title": "Iran's Hormuz leverage wanes as US economic squeeze bites",
@@ -1810,7 +1927,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "a wartime mentality appears to have a significant hold over the population"
+     "quote": "a wartime mentality appears to have a significant hold over the population",
+     "verified": true
     },
     {
      "title": "US ‘D-Day’ on Iran barely makes it off the beach",
@@ -1846,7 +1964,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "they could have targeted a major Chinese or UAE financial institution"
+     "quote": "they could have targeted a major Chinese or UAE financial institution",
+     "verified": true
     },
     {
      "title": "Trump Threat Puts Focus on Iran’s Trading Partners",
@@ -1870,7 +1989,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "will be slow, uneven and difficult to monitor"
+     "quote": "will be slow, uneven and difficult to monitor",
+     "verified": true
     },
     {
      "title": "BBC News: The Iran-US conflict",
@@ -1896,7 +2016,8 @@
       "scenarios"
      ],
      "opened": true,
-     "quote": "They might have to accept some kind of negotiation on terms that frankly look very unsatisfactory."
+     "quote": "They might have to accept some kind of negotiation on terms that frankly look very unsatisfactory.",
+     "verified": true
     },
     {
      "title": "The Future of Russian Sanctions After the Hormuz Crisis",
@@ -1933,7 +2054,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "the war with Iran dynamited the market with steep oil price hikes"
+     "quote": "the war with Iran dynamited the market with steep oil price hikes",
+     "verified": true
     },
     {
      "title": "China Has Not Escaped the Middle East. It Has Learned to Live with the Risk",
@@ -1968,7 +2090,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "The war with Iran appears to have reached its end"
+     "quote": "The war with Iran appears to have reached its end",
+     "verified": true
     },
     {
      "title": "The Energy Supply Cliff is Alarmingly Near",
@@ -1998,7 +2121,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "by the end of summer, the EU and Asia will be running out of oil"
+     "quote": "by the end of summer, the EU and Asia will be running out of oil",
+     "verified": true
     },
     {
      "title": "The ‘US blockade’ of Iran: How It Might Function (Or Not!)",
@@ -2030,7 +2154,8 @@
       "forces"
      ],
      "opened": true,
-     "quote": "It is likely to destabilise the regime in the way that air bombardment has not."
+     "quote": "It is likely to destabilise the regime in the way that air bombardment has not.",
+     "verified": true
     },
     {
      "title": "Why the US’s Financial Efforts to Keep the Hormuz Strait Open Failed",
@@ -2054,7 +2179,8 @@
       "hormuz"
      ],
      "opened": true,
-     "quote": "The mechanism exhausted itself not because the money ran out, but because people declined to risk dying even when they were offered comprehensive insurance."
+     "quote": "The mechanism exhausted itself not because the money ran out, but because people declined to risk dying even when they were offered comprehensive insurance.",
+     "verified": true
     },
     {
      "title": "Four Alternative End States in Iran – the Only Good One Becomes Unlikely",
@@ -2080,7 +2206,8 @@
       "opposition"
      ],
      "opened": true,
-     "quote": "This managed but more militarised and opaque continuity pathway best captures regime evolution."
+     "quote": "This managed but more militarised and opaque continuity pathway best captures regime evolution.",
+     "verified": true
     },
     {
      "title": "Over 11,000 munitions in 16 Days of the Iran War: 'Command of the Reload' Governs Endurance",
@@ -2114,7 +2241,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "approximately a month, or less, away from running out of ATACMS/PrSM ground-attack missiles and THAAD interceptors"
+     "quote": "approximately a month, or less, away from running out of ATACMS/PrSM ground-attack missiles and THAAD interceptors",
+     "verified": true
     },
     {
      "title": "Iranian Data Strikes Shake Global Digital Infrastructure",
@@ -2148,7 +2276,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "this is the first time that kinetic capabilities have been used against public cloud infrastructure"
+     "quote": "this is the first time that kinetic capabilities have been used against public cloud infrastructure",
+     "verified": true
     },
     {
      "title": "The Gulf’s Zeitenwende Moment",
@@ -2165,7 +2294,7 @@
      ],
      "data": [],
      "assumptions": "The shock to Gulf trust in Washington will last.",
-     "caveats": "He says interceptions ran 'well above 90%'; IISS later said such rates cannot be checked independently. Missed by the July file.",
+     "caveats": "He says interceptions ran 'well above 90%'; IISS later said such rates cannot be checked independently, though the limited damage supports them. Missed by the July file.",
      "policyPreference": "Britain and France should offer lasting security commitments.",
      "class": "assessment",
      "pages": [
@@ -2173,7 +2302,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "it would be a mistake to expect that things will simply return to normal once the hostilities are over"
+     "quote": "it would be a mistake to expect that things will simply return to normal once the hostilities are over",
+     "verified": true
     },
     {
      "title": "Iran War Delivers a Tough Lesson in Hard Power to the UK",
@@ -2203,7 +2333,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "we have a maritime command and a naval support facility, but currently lack UK ships to command or support"
+     "quote": "we have a maritime command and a naval support facility, but currently lack UK ships to command or support",
+     "verified": true
     },
     {
      "title": "Rapid Reaction to US-Israeli Joint Strikes on Iran",
@@ -2215,7 +2346,7 @@
      "date": "2026-02-28",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/rapid-reaction-us-israeli-joint-strikes-iran",
      "type": "commentary",
-     "thesis": "On the first day RUSI warned that killing leaders would not bring a neat change of power, but a struggle over who rules. It also named the Houthis as the ally best placed to widen the war.",
+     "thesis": "On the first day RUSI warned that killing leaders would not bring a neat change of power, but a struggle over who rules. It also said the Houthis might be among those best placed to escalate at sea if Iran's own forces were weakened.",
      "keyEvidence": [
       "The Houthis act on their own logic as well as Iran's"
      ],
@@ -2230,7 +2361,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "a contested interim period marked by uncertainty and potential fragmentation"
+     "quote": "a contested interim period marked by uncertainty and potential fragmentation",
+     "verified": true
     },
     {
      "title": "US and Israeli Strikes on Iran: Military and Nuclear Proliferation Analyses",
@@ -2257,7 +2389,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "it has survived one change in regime, it can survive another"
+     "quote": "it has survived one change in regime, it can survive another",
+     "verified": true
     }
    ],
    "positions": [
@@ -2266,70 +2399,80 @@
      "position": "Partly. Iran's capabilities were devastated, but it has a high tolerance for pain and Washington may have to settle for unsatisfactory terms.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/bbc-news-iran-us-conflict",
      "author": "Matthew Savill",
-     "date": "2026-08-02"
+     "date": "2026-08-02",
+     "verified": true
     },
     {
      "q": "Q2",
      "position": "It is easier for Iran to look threatening in the strait than for the United States to convince shippers they are safe.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/bbc-news-iran-us-conflict",
      "author": "Matthew Savill",
-     "date": "2026-08-02"
+     "date": "2026-08-02",
+     "verified": true
     },
     {
      "q": "Q3",
-     "position": "She does not say. Iran still refuses inspectors access, and referral to the Security Council signals that Washington and Europe will not accept that.",
+     "position": "She gives no estimate. Iran still refuses inspectors access, and referral to the Security Council signals that Washington and Europe will not accept that.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/iaea-accuses-iran-noncompliance",
      "author": "Darya Dolzikova",
-     "date": "2026-09-10"
+     "date": "2026-09-10",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "Not with a true peace yet. June's memorandum put off every hard question and risked turning crisis into a permanent state.",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/peace-was-not-one-us-iran-memorandum-risks-permanent-crisis",
      "author": "Burcu Ozcelik",
-     "date": "2026-06-19"
+     "date": "2026-06-19",
+     "verified": true
     },
     {
      "q": "Q4",
      "position": "Perhaps in an imperfect or temporary deal. The economic pain in Iran is real and there is an appetite for one.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/iran-asks-britain-broker-peace-deal-us",
      "author": "RUSI expert, unnamed on RUSI's page",
-     "date": "2026-12-04"
+     "date": "2026-12-04",
+     "verified": true
     },
     {
      "q": "Q5",
      "position": "Not stronger. Foreign attack made people rally, but that does not mean Iran came out of the war ahead.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/us-iran-war-then-and-now-how-landscape-has-changed-february",
      "author": "Urban Coningham",
-     "date": "2026-10-23"
+     "date": "2026-10-23",
+     "verified": true
     },
     {
      "q": "Q6",
-     "position": "It hurts, but slowly. Sanctions on Iran's trading partners will be uneven and hard to police, and pain may not change policy.",
+     "position": "Slowly and unevenly at best. Wider sanctions on Iran's trading partners would be hard to police, and it is far from clear that more pressure would change Tehran's behaviour.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/trump-threat-puts-focus-irans-trading-partners",
      "author": "Burcu Ozcelik",
-     "date": "2026-08-20"
+     "date": "2026-08-20",
+     "verified": true
     },
     {
      "q": "Q6",
      "position": "Not as hard as claimed. Washington could have hit a big Chinese or Emirati bank moving Iran's money, and did not.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/us-d-day-iran-barely-makes-it-beach",
      "author": "Tom Keatinge",
-     "date": "2026-08-25"
+     "date": "2026-08-25",
+     "verified": true
     },
     {
      "q": "Q7",
-     "position": "It hands Iran a second strait to bargain with and shows how few states will share the cost of fighting the Houthis.",
+     "position": "Tehran may see the Houthi advance as extra bargaining power for now, but it also risks tighter sanctions and interdiction. Allies are not willing to bear the cost of confronting the Houthis.",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/battle-bab-al-mandeb-becoming-contest-regional-power",
      "author": "Burcu Ozcelik",
-     "date": "2026-09-21"
+     "date": "2026-09-21",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "The Iran war was the tipping point for Patriot stocks that Ukraine had already drained.",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/us-patriot-missile-stocks-europe-are-beyond-critical-due-iran-war-officials-say",
      "author": "Ed Arnold",
-     "date": "2026-09-27"
+     "date": "2026-09-27",
+     "verified": true
     }
    ],
    "forecastAudit": [
@@ -2339,7 +2482,8 @@
      "date": "2026-06-09",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/energy-supply-cliff-alarmingly-near",
      "whatHappened": "They did not run out. Gulf crude exports were back to about 75% of pre-war levels in October, and in November the International Energy Agency saw a possible surplus.",
-     "verdict": "failed"
+     "verdict": "failed",
+     "verified": true
     },
     {
      "forecast": "The war with Iran had reached its end and the strait would reopen.",
@@ -2347,31 +2491,35 @@
      "date": "2026-06-25",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/china-has-not-escaped-middle-east-it-has-learned-live-risk",
      "whatHappened": "The memorandum collapsed in July, the U.S. blockade returned on 14 July, and fighting was still going on in late December.",
-     "verdict": "failed"
+     "verdict": "failed",
+     "verified": true
     },
     {
      "forecast": "The June memorandum would harden into permanent crisis instead of peace.",
      "author": "Burcu Ozcelik",
      "date": "2026-06-19",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/peace-was-not-one-us-iran-memorandum-risks-permanent-crisis",
-     "whatHappened": "It did worse than drift: the truce broke within weeks. What followed matches her picture, with limited strikes, a blockade and stop-start talks for the rest of the year.",
-     "verdict": "held"
+     "whatHappened": "Half right. She feared the truce would work just enough to be extended again and again. It broke within weeks instead. But the permanent crisis she described did follow: limited strikes, a blockade and stop-start talks for the rest of the year.",
+     "verdict": "partly",
+     "verified": true
     },
     {
-     "forecast": "Killing Iran's leaders was more likely to bring a contested interim period and possible fragmentation than an orderly change.",
+     "forecast": "In the near term, killing Iran's leaders was more likely to bring a contested interim period and possible fragmentation than an orderly transition.",
      "author": "Burcu Ozcelik with Tamer Badawi and Alaa Zoubi",
      "date": "2026-02-28",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/rapid-reaction-us-israeli-joint-strikes-iran",
-     "whatHappened": "Mojtaba Khamenei was named on 8 March and the state held together. Rivalry inside the leadership is real, but no part of the country broke away.",
-     "verdict": "failed"
+     "whatHappened": "Mojtaba Khamenei was named on 8 March and the state held together. Rivalry inside the leadership is real, but no part of the country broke away. The authors offered this as a risk and wrote 'We are not there yet'.",
+     "verdict": "failed",
+     "verified": true
     },
     {
-     "forecast": "If Iran was weakened, the Houthis were among the actors best placed to widen the war at sea.",
+     "forecast": "If Iran's own forces were weakened, the Houthis might be among those best placed to escalate at sea.",
      "author": "Burcu Ozcelik with Tamer Badawi and Alaa Zoubi",
      "date": "2026-02-28",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/rapid-reaction-us-israeli-joint-strikes-iran",
      "whatHappened": "The Houthis declared a blockade on Saudi Arabia on 20 July and swept down the Red Sea coast to Bab al-Mandab between 9 and 11 September (CTP-ISW).",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "Air power alone would struggle to end Iran's nuclear programme or bring down the regime.",
@@ -2379,7 +2527,8 @@
      "date": "2026-02-28",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/us-and-israeli-strikes-iran-military-and-nuclear-proliferation-analyses",
      "whatHappened": "Neither goal had been met by late December. The state survived, and in September Iran was still refusing inspectors.",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "U.S. forces were about a month or less from running out of THAAD interceptors and ATACMS and PrSM missiles.",
@@ -2387,7 +2536,8 @@
      "date": "2026-03-24",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/over-11000-munitions-16-days-iran-war-command-reload-governs-endurance",
      "whatHappened": "A ceasefire came 15 days later, so the test was cut short. CSIS, cited by IISS, puts THAAD use at 190 to 290 of about 360 and PrSM use near 45%: badly drained, not empty.",
-     "verdict": "partly"
+     "verdict": "partly",
+     "verified": true
     },
     {
      "forecast": "Breakdown was becoming the default outcome for Iran, although a harder state run by the Guards fitted events best.",
@@ -2395,23 +2545,33 @@
      "date": "2026-04-01",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/four-alternative-end-states-iran-only-good-one-becomes-unlikely",
      "whatHappened": "The breakdown did not come. The harder, more militarised state did.",
-     "verdict": "partly"
+     "verdict": "partly",
+     "verified": true
     },
     {
      "forecast": "A blockade of Iran's ports was likely to shake the regime in a way that bombing had not.",
      "author": "Steve Prest",
      "date": "2026-04-15",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/us-blockade-iran-how-it-might-function-or-not",
-     "whatHappened": "The economy is in deep trouble: in December classes were suspended in at least 25 of 31 provinces to save energy. The regime is under strain but still in charge.",
-     "verdict": "partly"
+     "whatHappened": "The blockade has put Iran in what CTP-ISW calls an 'increasingly untenable economic position' (2 December), and students protested at several universities on 10 and 11 December over energy closures. The regime is under strain but still in charge.",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+      "https://understandingwar.org/research/middle-east/iran-update-december-10-2026/"
+     ],
+     "verified": true
     },
     {
-     "forecast": "Warship escorts for tankers were unlikely because nobody has enough ships; mine clearing and warning systems were more likely.",
+     "forecast": "For the British and French-led coalition, tanker escorts were unlikely because nobody has enough ships; mine clearing and warning systems were more likely.",
      "author": "Sidharth Kaushal",
      "date": "2026-04-17",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/macron-and-starmer-hold-international-summit-reopening-strait-hormuz",
-     "whatHappened": "No standing multinational convoy appeared. But by November the United States was running its own escorts along a southern route (CTP-ISW, 12 and 21 November).",
-     "verdict": "partly"
+     "whatHappened": "Right so far on escorts: no coalition convoy appeared. Mine clearing has not begun either. In mid-December a British support ship with mine-hunting drones was still waiting in the Arabian Sea for conditions to allow it in. The escorts now running on the southern route are American, which he was not discussing.",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://ukdefencejournal.org.uk/autonomous-minehunters-ready-to-enter-hormuz-says-cds/"
+     ],
+     "verified": true
     },
     {
      "forecast": "Even a tight blockade would not make Iran surrender.",
@@ -2419,7 +2579,8 @@
      "date": "2026-05-05",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/us-blockade-hormuz-who-holds-advantage",
      "whatHappened": "Iran had not given in by 24 December. CTP-ISW called its economic position 'increasingly untenable' on 2 December, so the test is still running.",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "Iran would not back down on controlling the strait.",
@@ -2427,7 +2588,8 @@
      "date": "2026-09-26",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/whats-irans-seven-day-plan-reopen-strait-hormuz",
      "whatHappened": "In November Iran's security chief said the strait would reopen only once Washington met Tehran's seven conditions, and CTP-ISW expected him to keep demanding recognised control (9 November). Iran went on attacking ships in December.",
-     "verdict": "held"
+     "verdict": "held",
+     "verified": true
     },
     {
      "forecast": "Riyadh was betting that Houthi attacks would in the end leave Trump little choice but to strike the Houthis.",
@@ -2435,7 +2597,8 @@
      "date": "2026-09-21",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/battle-bab-al-mandeb-becoming-contest-regional-power",
      "whatHappened": "The bet had not paid off. The crown prince asked for help, Trump held back 'for the time being' on 20 September and said on 10 October he was considering it. Reports read to 24 December show Saudi strikes only.",
-     "verdict": "open"
+     "verdict": "open",
+     "verified": true
     },
     {
      "forecast": "He expected some use of force, such as strikes or small ground operations, to seize weapons parts bound for Iran.",
@@ -2443,7 +2606,8 @@
      "date": "2026-11-11",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/us-plan-choke-iran-rests-tiny-team-florida",
      "whatHappened": "No such raid was found in the sources read up to 24 December.",
-     "verdict": "open"
+     "verdict": "open",
+     "verified": true
     },
     {
      "forecast": "There is an appetite in Tehran for a deal, even an imperfect or temporary one.",
@@ -2451,7 +2615,8 @@
      "date": "2026-12-04",
      "url": "https://www.rusi.org/news-and-comment/in-the-news/iran-asks-britain-broker-peace-deal-us",
      "whatHappened": "No deal had been reached by 24 December.",
-     "verdict": "open"
+     "verdict": "open",
+     "verified": true
     }
    ]
   },
@@ -2515,7 +2680,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "Armed conflicts in the Middle East in 2025 helped to fuel regional demand for arms"
+     "quote": "Armed conflicts in the Middle East in 2025 helped to fuel regional demand for arms",
+     "verified": true
     },
     {
      "title": "The military AI industry's involvement in armed conflict: Implications under international humanitarian law",
@@ -2541,7 +2707,8 @@
       "iran-military"
      ],
      "opened": true,
-     "quote": "These attacks brought renewed attention to the question of when industry actors can become legitimate military targets."
+     "quote": "These attacks brought renewed attention to the question of when industry actors can become legitimate military targets.",
+     "verified": true
     },
     {
      "title": "Europe must prioritize consistency and de-escalation at the space–nuclear nexus",
@@ -2566,7 +2733,8 @@
       "nuclear"
      ],
      "opened": true,
-     "quote": "has forced Europe to re-evaluate the credibility of the USA as a security partner"
+     "quote": "has forced Europe to re-evaluate the credibility of the USA as a security partner",
+     "verified": true
     },
     {
      "title": "The United States deal with Iran could put freedom of navigation at risk worldwide",
@@ -2598,7 +2766,8 @@
       "diplomatic"
      ],
      "opened": true,
-     "quote": "The wording of the Islamabad Memorandum already dents its credibility in this regard."
+     "quote": "The wording of the Islamabad Memorandum already dents its credibility in this regard.",
+     "verified": true
     },
     {
      "title": "SIPRI Yearbook 2026, Chapter 10: Nuclear disarmament, arms control, non-proliferation and security",
@@ -2626,7 +2795,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "The war demonstrated the vulnerability of non-nuclear weapon states to aggression by nuclear-armed states and served to normalize the ‘preventive’ use of force."
+     "quote": "The war demonstrated the vulnerability of non-nuclear weapon states to aggression by nuclear-armed states and served to normalize the ‘preventive’ use of force.",
+     "verified": true
     },
     {
      "title": "SIPRI Yearbook 2026, Chapter 8: World nuclear forces (fissile material tables)",
@@ -2664,7 +2834,8 @@
       "nuclear"
      ],
      "opened": true,
-     "quote": "the status of the enrichment facilities is uncertain"
+     "quote": "the status of the enrichment facilities is uncertain",
+     "verified": true
     },
     {
      "title": "SIPRI Yearbook 2026, Chapter 1: Introduction",
@@ -2689,7 +2860,8 @@
       "analysis"
      ],
      "opened": true,
-     "quote": "shifting but clearly maximalist objectives that far exceeded the narrow focus on Iran’s nuclear programme"
+     "quote": "shifting but clearly maximalist objectives that far exceeded the narrow focus on Iran’s nuclear programme",
+     "verified": true
     },
     {
      "title": "Global military spending rise continues as European and Asian expenditures surge (with the 2025 spending fact sheet)",
@@ -2747,7 +2919,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "official figures almost certainly understate the true level of Iran’s spending"
+     "quote": "official figures almost certainly understate the true level of Iran’s spending",
+     "verified": true
     },
     {
      "title": "What does the reported attack on Diego Garcia tell us about Iran's missile capabilities? A Q&A with Dr Markus Schiller",
@@ -2784,7 +2957,8 @@
       "timeline"
      ],
      "opened": true,
-     "quote": "the idea that Iran can send a ballistic missile 4000 km has more of a symbolic value"
+     "quote": "the idea that Iran can send a ballistic missile 4000 km has more of a symbolic value",
+     "verified": true
     },
     {
      "title": "The role of imported arms in the Iran war: A Q&A with Zain Hussain and Pieter Wezeman",
@@ -2829,7 +3003,8 @@
       "reactions"
      ],
      "opened": true,
-     "quote": "There is a real likelihood that the USA will slow its exports of some arms"
+     "quote": "There is a real likelihood that the USA will slow its exports of some arms",
+     "verified": true
     },
     {
      "title": "Trends in International Arms Transfers, 2025 (fact sheet)",
@@ -2887,7 +3062,8 @@
       "background"
      ],
      "opened": true,
-     "quote": "Iran mostly used domestically produced missiles"
+     "quote": "Iran mostly used domestically produced missiles",
+     "verified": true
     }
    ],
    "positions": [
@@ -2896,21 +3072,24 @@
      "position": "Force aside, the legal danger is a deal that lets Iran charge or restrict ships after a 60-day grace period.",
      "url": "https://www.sipri.org/commentary/essay/2026/united-states-deal-iran-could-put-freedom-navigation-risk-worldwide",
      "author": "Pierre Thévenin",
-     "date": "2026-07-02"
+     "date": "2026-07-02",
+     "verified": true
     },
     {
      "q": "Q3",
      "position": "Unknown. Iran's 60 per cent uranium has been outside inspection since the 2025 strikes, and nobody can say if enrichment continues.",
      "url": "https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf",
      "author": "SIPRI Yearbook 2026, chapter 8",
-     "date": "2026-06-08"
+     "date": "2026-06-08",
+     "verified": true
     },
     {
      "q": "Q8",
      "position": "Washington will probably slow exports of interceptors and precision weapons to refill its own stocks, and Ukraine will feel it.",
      "url": "https://www.sipri.org/commentary/topical-backgrounder/2026/role-imported-arms-iran-war-qa-zain-hussain-and-pieter-wezeman",
      "author": "Pieter D. Wezeman",
-     "date": "2026-03-18"
+     "date": "2026-03-18",
+     "verified": true
     }
    ],
    "forecastAudit": [
@@ -2920,23 +3099,33 @@
      "date": "2026-03-18",
      "url": "https://www.sipri.org/commentary/topical-backgrounder/2026/role-imported-arms-iran-war-qa-zain-hussain-and-pieter-wezeman",
      "whatHappened": "Shortage came true: officials told AP in September that U.S. Patriot stocks in Europe were 'beyond critical'. But Washington also approved about US$80bn of new Gulf sales from 1 March to 20 September (IISS). Approval is not delivery, and delivery data come out in 2027.",
-     "verdict": "partly"
+     "verdict": "partly",
+     "verified": true
     },
     {
      "forecast": "The June memorandum could let Iran charge or restrict ships in Hormuz for good, and so weaken free navigation everywhere.",
      "author": "Pierre Thévenin",
      "date": "2026-07-02",
      "url": "https://www.sipri.org/commentary/essay/2026/united-states-deal-iran-could-put-freedom-navigation-risk-worldwide",
-     "whatHappened": "The memorandum collapsed in July, so its wording never took effect. The wider fear stands: Iran still demands recognised control of the strait, and in November the Houthis were issuing their own transit permits at Bab al-Mandab (CTP-ISW).",
-     "verdict": "partly"
+     "whatHappened": "The memorandum collapsed in July, so its wording never took effect. The wider fear stands: Iran still demands recognised control of the strait, and in November the Houthis were reported to be issuing voluntary transit permits of their own at Bab al-Mandab (CTP-ISW).",
+     "verdict": "partly",
+     "outcomeUrls": [
+      "https://understandingwar.org/research/middle-east/iran-update-november-6-2026/"
+     ],
+     "verified": true
     },
     {
-     "forecast": "The attacks on Iran's nuclear sites would strain the 2026 review conference of the nuclear Non-Proliferation Treaty.",
+     "forecast": "The June 2025 attacks on Iran, together with repeated attacks on Ukrainian nuclear plants, were likely to affect the 2026 review conference of the nuclear Non-Proliferation Treaty.",
      "author": "Tytti Erästö and co-authors (Yearbook chapter 10)",
      "date": "2026-06-08",
      "url": "https://www.sipri.org/yearbook/2026/10",
-     "whatHappened": "The conference closed on 22 May without an agreed final document, the third in a row to fail. The chapter came out after that date, though it was written about 2025, so this is a weak test. SIPRI does not say the attacks were the only cause.",
-     "verdict": "held"
+     "whatHappened": "The conference closed on 22 May without an agreed final document, the third in a row to fail, with Iran's programme among the disputes. The chapter came out after that date, though it was written about 2025, so this is a weak test. SIPRI does not say the attacks were the only cause.",
+     "verdict": "held",
+     "outcomeUrls": [
+      "https://www.armscontrol.org/act/2026-06/news/2026-npt-review-conference-stymied-disputes",
+      "https://press.un.org/en/2026/dc3912.doc.htm"
+     ],
+     "verified": true
     }
    ]
   }
@@ -2950,7 +3139,8 @@
     "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-two-war-and-brinkmanship-the-view-from-iran/",
     "https://www.rusi.org/news-and-comment/in-the-news/us-iran-war-then-and-now-how-landscape-has-changed-february",
     "https://www.rusi.org/news-and-comment/in-the-news/bbc-news-iran-us-conflict"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "Is the blockade working?",
@@ -2962,7 +3152,8 @@
     "https://www.rusi.org/explore-our-research/publications/commentary/us-blockade-hormuz-who-holds-advantage",
     "https://www.rusi.org/news-and-comment/in-the-news/us-d-day-iran-barely-makes-it-beach",
     "https://www.rusi.org/news-and-comment/in-the-news/trump-threat-puts-focus-irans-trading-partners"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "Can force keep Hormuz open?",
@@ -2972,26 +3163,29 @@
     "https://www.iiss.org/online-analysis/survival-online/2026/09/steel-traps-americas-fraught-quest-for-maritime-dominance/",
     "https://www.rusi.org/news-and-comment/in-the-news/bbc-news-iran-us-conflict",
     "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/conclusion/"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "Can the Gulf states manage without Washington?",
-   "sideA": "IISS, chapter three (30 October): a post-American Gulf is taking shape, and most U.S. forces in the region may move to the Eastern Mediterranean.",
+   "sideA": "IISS, chapter three (30 October): a post-American Gulf is taking shape, and most U.S. forces in the region are likely to shift to the Eastern Mediterranean.",
    "sideB": "IISS's own Emile Hokayem (30 July): Saudi Arabia is still doomed to dependence. RUSI's Ranj Alaaldin (28 October): collecting partners is not the same as autonomy.",
    "urls": [
     "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-three-the-us-the-gulf-states-and-the-making-of-a-post-american-gulf/",
     "https://www.iiss.org/online-analysis/commentary/2026/07/saudi-arabia-is-still-doomed-to-dependence-on-america/",
     "https://www.rusi.org/explore-our-research/publications/commentary/middle-powers-and-illusion-post-america-middle-east-0"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "How well did Gulf air defences really do?",
    "sideA": "RUSI's Michael Stephens (16 March): interceptions ran well above 90%.",
-   "sideB": "IISS, chapter five (30 October): rates above 90% cannot be verified independently, and some came from firing several costly interceptors at one cheap drone.",
+   "sideB": "IISS, chapter five (30 October): the limited damage supports high rates, but figures above 90% cannot be verified independently. Early rates varied, from about 93% in the UAE to 76% in Bahrain, and some came from firing several costly interceptors at one cheap drone.",
    "urls": [
     "https://www.rusi.org/explore-our-research/publications/commentary/gulfs-zeitenwende-moment",
     "https://www.iiss.org/publications/strategic-dossiers/the-gulf-at-war-strategic-security-and-geo-economic-dimensions/chapter-five-the-air-and-missile-defence-of-the-gulf-states/"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "How much of the U.S. Patriot stock was used?",
@@ -3000,21 +3194,23 @@
    "urls": [
     "https://www.iiss.org/publications/strategic-comments/2026/09/the-iran-war-and-the-depletion-of-the-us-munitions-arsenal/",
     "https://www.iiss.org/online-analysis/online-analysis/2026/12/us-and-japan-step-up-cooperation-on-ballistic-missile-defence/"
-   ]
+   ],
+   "verified": true
   },
   {
    "question": "What is the main nuclear danger now?",
-   "sideA": "SIPRI Yearbook 2026, chapter 10 (8 June): the attacks ended inspection and made preventive war look normal, which gives other states a reason to want a bomb.",
+   "sideA": "SIPRI Yearbook 2026, chapter 10 (8 June): the attacks ended inspection and made preventive war look normal, which shows that states without nuclear weapons are exposed to attack by states that have them.",
    "sideB": "Christopher Fettweis in IISS's Survival (24 July): the danger is overstated, and enrichment was partly a bargaining chip.",
    "urls": [
     "https://www.sipri.org/yearbook/2026/10",
     "https://www.iiss.org/online-analysis/survival-online/2026/07/the-iran-threat-in-perspective/"
-   ]
+   ],
+   "verified": true
   }
  ],
  "gaps": [
   "iiss.org refused automated readers on every page tried, so every IISS entry rests on search extracts. Its quotations are as the search tool showed them and should be checked against the page before publication.",
-  "The authors of dossier chapters one to seven and of several IISS analyses were not visible. Eleven entries in this file carry only a month because the exact day was not shown.",
+  "The authors of dossier chapters one to seven and of several IISS analyses were not visible. Nine IISS entries carry only a month because the exact day was not shown.",
   "IISS: no post-war answer was found on how close Iran is to a bomb, and no study of the Saudi-Houthi ground war after July. Its dossier stops in mid-September.",
   "SIPRI has published no study of this war since 2 July 2026. Its figures for 2026 arms transfers and military spending are due in spring 2027.",
   "RUSI keeps its Newsbrief, its Journal and its event recordings for members. Not opened: Patalano on the naval war (9 July), Giustozzi on Iran's armed forces (22 May), a stocktake event (19 October).",

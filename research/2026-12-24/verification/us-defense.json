@@ -1,0 +1,2609 @@
+{
+ "slug": "us-defense",
+ "items": [
+  {
+   "id": "P0.0",
+   "title": "America's Least Bad Option in Iran",
+   "verdict": "confirmed",
+   "note": "Title, both bylines, date and all seven numbers match the RAND page; a separate search found the Foreign Policy original of October 26.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "P0.1",
+   "title": "Never Underestimate the Houthis",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.rand.org/pubs/commentary/2026/09/never-underestimate-the-houthis.html"
+  },
+  {
+   "id": "P0.2",
+   "title": "Clearing Mines in the Strait of Hormuz: Q&A with Scott Savitz",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.rand.org/pubs/commentary/2026/05/demining-the-strait-of-hormuz-qa-with-scott-savitz.html"
+  },
+  {
+   "id": "P0.3",
+   "title": "Who—or What—Will Replace Iran's Supreme Leader Ali Khamenei?",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.rand.org/pubs/commentary/2026/03/who-or-what-will-replace-irans-supreme-leader-ali-khamenei.html"
+  },
+  {
+   "id": "P0.4",
+   "title": "The Israel-Iran Détente Won't Last",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.rand.org/pubs/commentary/2026/01/the-israel-iran-detente-wont-last.html"
+  },
+  {
+   "id": "P1.0",
+   "title": "Partners in Proliferation",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/reports/partners-in-proliferation"
+  },
+  {
+   "id": "P1.1",
+   "title": "The Upside of an American Pullback in the Middle East",
+   "verdict": "corrected",
+   "note": "Removed two claims not in the open text: that bases were exposed and that Gulf partners now question hosting them.",
+   "url": "https://www.cnas.org/publications/commentary/the-upside-of-an-american-pullback-in-the-middle-east"
+  },
+  {
+   "id": "P1.2",
+   "title": "CNAS Insights | National Security Agenda in the New Congress: A 10-Item To-Do List",
+   "verdict": "confirmed",
+   "note": "Page read. He asks Congress not to defund at once but to shape the ending. Quote exact.",
+   "url": "https://www.cnas.org/publications/cnas-insights/cnas-insights-national-security-agenda-in-the-new-congress-a-10-item-to-do-list"
+  },
+  {
+   "id": "P1.3",
+   "title": "The Axis of Upheaval Goes to War",
+   "verdict": "corrected",
+   "note": "The caveat understated the text: the authors say U.S. officials concluded Moscow did pass satellite intelligence. Policy line was not in the open text.",
+   "url": "https://www.cnas.org/publications/commentary/the-axis-of-upheaval-goes-to-war"
+  },
+  {
+   "id": "P1.4",
+   "title": "Could the Iran War Spread to Europe?",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/podcast/could-the-iran-war-spread-to-europe"
+  },
+  {
+   "id": "P1.5",
+   "title": "Munitions Procurement and the Fiscal Year 2027 Defense Budget",
+   "verdict": "confirmed",
+   "note": "Report page read: $49.5 billion, 82 percent and the April ranges are all there.",
+   "url": "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget"
+  },
+  {
+   "id": "P1.6",
+   "title": "How to Avoid Disaster in the Next Iran War",
+   "verdict": "confirmed",
+   "note": "Opening read, and a separate search extract of the Foreign Policy text confirmed the war games and the daily fire rate.",
+   "url": "https://www.cnas.org/publications/commentary/how-to-avoid-disaster-in-the-next-iran-war"
+  },
+  {
+   "id": "P1.7",
+   "title": "Drones, Missiles, and the U.S. Munitions Shortage",
+   "verdict": "corrected",
+   "note": "Figures and quote hold. The report also asks for larger stocks of the cheap weapons, to add to and not replace the costly ones; advice line sharpened.",
+   "url": "https://www.cnas.org/publications/reports/drones-missiles-and-the-u-s-munitions-shortage"
+  },
+  {
+   "id": "P1.8",
+   "title": "Iran Blockade Costs Are Draining America's Global Military Power",
+   "verdict": "confirmed",
+   "note": "Page read. 28 ships, $2 billion and $7.1 billion match, and the costs cover ship operations only.",
+   "url": "https://www.cnas.org/publications/commentary/iran-blockade-costs-are-draining-americas-global-military-power"
+  },
+  {
+   "id": "P1.9",
+   "title": "The Impossible Middle East",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/commentary/the-impossible-middle-east"
+  },
+  {
+   "id": "P1.10",
+   "title": "Why Washington's 'Toughest Sanctions in History' Won't Stop Iran",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/video/why-washingtons-toughest-sanctions-in-history-wont-stop-iran"
+  },
+  {
+   "id": "P1.11",
+   "title": "From Hormuz to the Indo-Pacific: Richard Fontaine",
+   "verdict": "corrected",
+   "note": "Summary confirms the argument, the zero carriers and the quote. Advice line removed: the summary gives none.",
+   "url": "https://www.cnas.org/publications/podcast/from-hormuz-to-the-indo-pacific-richard-fontaine"
+  },
+  {
+   "id": "P1.12",
+   "title": "U.S.-Iran War Risks Repeated Cycles of Fighting",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/video/us-iran-war-risks-repeated-cycles-of-fighting"
+  },
+  {
+   "id": "P1.13",
+   "title": "Iran and the U.S. Are Trapped In a War Neither Knows How to Win",
+   "verdict": "corrected",
+   "note": "Trimmed to the open text. Shifting aims, rearming in pauses and direct talks come from her August 15 television interview, not this article.",
+   "url": "https://www.cnas.org/publications/commentary/iran-and-the-u-s-are-trapped-in-a-war-neither-knows-how-to-win"
+  },
+  {
+   "id": "P1.14",
+   "title": "The Ambiguity Spiral in Iran",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.cnas.org/publications/commentary/the-ambiguity-spiral-in-iran"
+  },
+  {
+   "id": "P1.15",
+   "title": "To Understand the Middle East's Future, Follow the Cranes",
+   "verdict": "corrected",
+   "note": "Second author, Josh Kram, was missing from the byline.",
+   "url": "https://www.cnas.org/publications/commentary/to-understand-the-middle-easts-future-follow-the-cranes"
+  },
+  {
+   "id": "P1.16",
+   "title": "How the War with Iran Is Shaping U.S.-Chinese Competition",
+   "verdict": "corrected",
+   "note": "Opening read; quote exact. Advice line removed: the opening gives none.",
+   "url": "https://www.cnas.org/publications/commentary/how-the-war-with-iran-is-shaping-u-s-chinese-competition"
+  },
+  {
+   "id": "P1.17",
+   "title": "Five \"Blockades\" and One Legal Problem: Naval Enforcement in the U.S.-Iran Conflict",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.cnas.org/publications/commentary/five-blockades-and-one-legal-problem-naval-enforcement-in-the-u-s-iran-conflict"
+  },
+  {
+   "id": "P1.18",
+   "title": "The Russia-Iran Partnership",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.cnas.org/publications/commentary/the-russia-iran-partnership"
+  },
+  {
+   "id": "P1.19",
+   "title": "Mined and Blockaded: Iran's Unlawful Mining and the U.S. Port Blockade",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/commentary/mined-and-blockaded-irans-unlawful-mining-and-the-u-s-port-blockade"
+  },
+  {
+   "id": "P1.20",
+   "title": "Continuing Crisis in Strait of Hormuz: Why Iran's Hold is Illegal and U.S. Military Force Alone Fails",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/commentary/continuing-crisis-in-strait-of-hormuz-why-irans-hold-is-illegal-and-u-s-military-force-alone-fails"
+  },
+  {
+   "id": "P1.21",
+   "title": "What It Would Take to Reopen the Strait of Hormuz",
+   "verdict": "corrected",
+   "note": "Quote, date and author right. The policy line (escorts plus a political deal) is not in the open text and was removed.",
+   "url": "https://www.cnas.org/publications/commentary/what-it-would-take-to-reopen-the-strait-of-hormuz"
+  },
+  {
+   "id": "P1.22",
+   "title": "CNAS Insights | Can the United States Sustain Its War Against Iran?",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/cnas-insights/insights-sustaining-war-in-iran"
+  },
+  {
+   "id": "P1.23",
+   "title": "Iran, Israel, and the U.S. Are Racing the Clock",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.cnas.org/publications/commentary/iran-israel-and-the-u-s-are-racing-the-clock"
+  },
+  {
+   "id": "P2.0",
+   "title": "Middle East Dialogue October 2026 Report",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/middle-east-dialogue-october-2026-report/"
+  },
+  {
+   "id": "P2.1",
+   "title": "Democrats Cave, Fund The Iran War For Another 100 Days",
+   "verdict": "confirmed",
+   "note": "Title, author, date and address confirmed by an independent search only. The page itself was not opened, and the entry says so.",
+   "url": "https://www.forbes.com/sites/juliagledhill/2026/12/11/democrats-cave-fund-the-iran-war-for-another-100-days/"
+  },
+  {
+   "id": "P2.2",
+   "title": "Negotiating Across Asymmetric Risk Between Saudi Arabia and the Houthis",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/negotiating-across-asymmetric-risk-between-saudi-arabia-and-the-houthis/"
+  },
+  {
+   "id": "P2.3",
+   "title": "The Iran War and US-China Strategic Competition",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/the-iran-war-and-us-china-strategic-competition/"
+  },
+  {
+   "id": "P2.4",
+   "title": "A Post-Netanyahu Israel Might Not Look So Different",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/a-post-netanyahu-israel-might-not-look-so-different/"
+  },
+  {
+   "id": "P2.5",
+   "title": "Don't Rebuild America's Gulf Bases",
+   "verdict": "corrected",
+   "note": "The text says Riyadh refused airspace for one escort operation, not use of its bases in general.",
+   "url": "https://www.stimson.org/2026/dont-rebuild-americas-gulf-bases/"
+  },
+  {
+   "id": "P2.6",
+   "title": "The Lame-Duck Period is Full of Peril in the War on Iran",
+   "verdict": "confirmed",
+   "note": "Page read; quote and uranium figure match.",
+   "url": "https://www.stimson.org/2026/the-lame-duck-period-is-full-of-peril-in-the-war-on-iran/"
+  },
+  {
+   "id": "P2.7",
+   "title": "Why Saudi Military Superiority Has Not Defeated the Houthis",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/why-saudi-military-superiority-has-not-defeated-the-houthis/"
+  },
+  {
+   "id": "P2.8",
+   "title": "Made in the Gulf, Designed in America: How the Iran War Has Incentivized Drone Production in the GCC",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/made-in-the-gulf-designed-in-america-how-the-iran-war-has-incentivized-drone-production-in-the-gcc/"
+  },
+  {
+   "id": "P2.9",
+   "title": "Kabuki Diplomacy Between US and Iran at UNGA",
+   "verdict": "corrected",
+   "note": "Quote, seven-day offer and the talks via Qatar hold. The piece never tells Washington to accept the offer; that line was removed.",
+   "url": "https://www.stimson.org/2026/kabuki-diplomacy-between-us-and-iran-at-unga/"
+  },
+  {
+   "id": "P2.10",
+   "title": "Is the Iran War Worth It? Six Months Later, Still No",
+   "verdict": "confirmed",
+   "note": "Page read; the totals and dates match.",
+   "url": "https://www.stimson.org/2026/is-the-iran-war-worth-it-six-months-later-still-no/"
+  },
+  {
+   "id": "P2.11",
+   "title": "Why Iran-Backed Iraqi Armed Groups Are Hedging on Disarmament",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/why-iran-backed-iraqi-armed-groups-are-hedging-on-disarmament/"
+  },
+  {
+   "id": "P2.12",
+   "title": "Why the Houthi Capture of Mocha Matters Far Beyond Yemen",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/why-the-houthi-capture-of-mocha-matters-far-beyond-yemen/"
+  },
+  {
+   "id": "P2.13",
+   "title": "Nuclear Disruption: The US-Saudi 123 Agreement and the Future of Nuclear Cooperation in the Middle East",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/nuclear-disruption-the-us-saudi-123-agreement-and-the-future-of-nuclear-cooperation-in-the-middle-east/"
+  },
+  {
+   "id": "P2.14",
+   "title": "What if the US Had Made Peace With Iran After 9/11?",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/what-if-the-us-had-made-peace-with-iran-after-9-11/"
+  },
+  {
+   "id": "P2.15",
+   "title": "The Future of US Basing in the Gulf After the 2026 Iran War",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/the-future-of-us-basing-in-the-gulf-after-the-2026-iran-war/"
+  },
+  {
+   "id": "P2.16",
+   "title": "The Caspianization of Iran's Security Environment",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/the-caspianization-of-irans-security-environment/"
+  },
+  {
+   "id": "P2.17",
+   "title": "Beyond Hormuz: Iraq's Bid to Reach the Mediterranean",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/beyond-hormuz-iraqs-bid-to-reach-the-mediterranean/"
+  },
+  {
+   "id": "P2.18",
+   "title": "Assumption Testing: The Iran War Is a Case of Alliance Entanglement",
+   "verdict": "confirmed",
+   "note": "Page read; the authors do conclude allies were a but-for cause.",
+   "url": "https://www.stimson.org/2026/assumption-testing-the-iran-war-is-a-case-of-alliance-entanglement/"
+  },
+  {
+   "id": "P2.19",
+   "title": "Iran's Political System After the War",
+   "verdict": "confirmed",
+   "note": "Page read; quote exact.",
+   "url": "https://www.stimson.org/2026/irans-political-system-after-the-war/"
+  },
+  {
+   "id": "P2.20",
+   "title": "How Trump Can Get Out of the Iran Trap",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/how-trump-can-get-out-of-the-iran-trap/"
+  },
+  {
+   "id": "P2.21",
+   "title": "What the US-Saudi Nuclear Agreement May Change and What it May Defer",
+   "verdict": "corrected",
+   "note": "Figures and quote hold; the 30 years come from the Wall Street Journal, as the entry says. The authors raise concerns but do not set a condition; advice line fixed.",
+   "url": "https://www.stimson.org/2026/what-the-us-saudi-nuclear-agreement-may-change-and-what-it-may-defer/"
+  },
+  {
+   "id": "P2.22",
+   "title": "Beyond Hormuz: The Sanaa Airport Strike and the Architecture of Iranian Proxy Power",
+   "verdict": "corrected",
+   "note": "Flight, Abha strike and quote hold. Advice line reworded: she explains why inspection matters but gives no instruction.",
+   "url": "https://www.stimson.org/2026/beyond-hormuz-the-sanaa-airport-strike-and-the-architecture-of-iranian-proxy-power/"
+  },
+  {
+   "id": "P2.23",
+   "title": "Iran Uses Diplomacy and Coercion to Perpetuate Control of the Strait of Hormuz",
+   "verdict": "corrected",
+   "note": "Numbers right. The author's \"four days\" and his own dates do not match, so the label now says so.",
+   "url": "https://www.stimson.org/2026/iran-uses-diplomacy-and-coercion-to-perpetuate-control-of-the-strait-of-hormuz/"
+  },
+  {
+   "id": "P2.24",
+   "title": "Postwar, Iran Is at a Crossroads",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/postwar-iran-is-at-a-crossroads/"
+  },
+  {
+   "id": "P2.25",
+   "title": "The Next Iran Nuclear Deal: Lessons from Iran, Iraq, Libya, Syria, and North Korea",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/the-next-iran-nuclear-deal-lessons-from-iran-iraq-libya-syria-and-north-korea/"
+  },
+  {
+   "id": "P2.26",
+   "title": "What The Iran War Reveals About Airpower",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/what-the-iran-war-reveals-about-airpower/"
+  },
+  {
+   "id": "P2.27",
+   "title": "A Lesson on Maximalism from the War with Iran",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/a-lesson-on-maximalism-from-the-war-with-iran/"
+  },
+  {
+   "id": "P2.28",
+   "title": "Trump Takes the Deal and Claims Victory in the Iran War",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/trump-takes-the-deal-and-claims-victory-in-the-iran-war/"
+  },
+  {
+   "id": "P2.29",
+   "title": "The Post-War Gulf: Arms Competition, Nuclear Latency, and Regional Security",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/the-post-war-gulf-arms-competition-nuclear-latency-and-regional-security/"
+  },
+  {
+   "id": "P2.30",
+   "title": "The Silent Infrastructure of Survival in Iran",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/the-silent-infrastructure-of-survival-in-iran/"
+  },
+  {
+   "id": "P2.31",
+   "title": "Is the Iran War Worth It?",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/is-the-iran-war-worth-it/"
+  },
+  {
+   "id": "P2.32",
+   "title": "Iran Applies Different Postwar Approaches to the Persian Gulf Arab States",
+   "verdict": "confirmed",
+   "note": "Read against the saved page. Oman’s refusal of joint patrols and fees is there. Quote exact.",
+   "url": "https://www.stimson.org/2026/iran-applies-different-postwar-approaches-to-the-persian-gulf-arab-states/"
+  },
+  {
+   "id": "P2.33",
+   "title": "How to Read the Houthis' Late Entry Into the Iran War",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/how-to-read-the-houthis-late-entry-into-the-iran-war/"
+  },
+  {
+   "id": "P2.34",
+   "title": "Iran's Not So New Leaders May Strike a Hard Bargain",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/irans-not-so-new-leaders-may-strike-a-hard-bargain/"
+  },
+  {
+   "id": "P2.35",
+   "title": "Five Things to Know About Iranian Minelaying",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/five-things-to-know-about-iranian-minelaying/"
+  },
+  {
+   "id": "P2.36",
+   "title": "Flip the Script in the Strait: How a Unilateral Ceasefire Could Pressure Tehran to Restore Navigation",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/flip-the-script-in-the-strait-how-a-unilateral-ceasefire-could-pressure-tehran-to-restore-navigation/"
+  },
+  {
+   "id": "P2.37",
+   "title": "Iran Isn't 'Flailing' — It's Executing a Coercive Risk Strategy",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/iran-isnt-flailing-its-executing-a-coercive-risk-strategy/"
+  },
+  {
+   "id": "P2.38",
+   "title": "How Will Mojtaba Khamenei Rule Iran - and for How Long?",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/how-will-mojtaba-khamenei-rule-iran-and-for-how-long/"
+  },
+  {
+   "id": "P2.39",
+   "title": "After Operation Epic Fury: Debating the Future of Iran's Nuclear Project",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/after-operation-epic-fury-debating-the-future-of-irans-nuclear-project/"
+  },
+  {
+   "id": "P2.40",
+   "title": "What Would Be Indicators of Regime Collapse in Iran?",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/what-would-be-indicators-of-regime-collapse-in-iran/"
+  },
+  {
+   "id": "P2.41",
+   "title": "Start Planning Now to Secure CBRN Materials in Iran",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.stimson.org/2026/start-planning-now-to-secure-cbrn-materials-in-iran/"
+  },
+  {
+   "id": "P2.42",
+   "title": "Experts React: What the Epic Fury Iran Strikes Signal to the World",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.stimson.org/2026/experts-react-what-the-epic-fury-iran-strikes-signal-to-the-world/"
+  },
+  {
+   "id": "P2.43",
+   "title": "Israel's Strategic Consensus on Iran - and Its Risks",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.stimson.org/2026/israels-strategic-consensus-on-iran-and-its-risks/"
+  },
+  {
+   "id": "P3.0",
+   "title": "US-Israel shift to assassinations would put Iran at disadvantage (Responsible Statecraft)",
+   "verdict": "corrected",
+   "note": "Text and quote right. \"Negotiate\" is not argued in this piece, so the policy line was softened.",
+   "url": "https://responsiblestatecraft.org/israel-us-assasinations-iran/"
+  },
+  {
+   "id": "P3.1",
+   "title": "The eight worst Iran war predictions of 2026 (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/iran-war-predictions/"
+  },
+  {
+   "id": "P3.2",
+   "title": "Attacks in the strait are spiking. So why are US gas prices dropping? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/oil-prices-iran-war/"
+  },
+  {
+   "id": "P3.3",
+   "title": "Saudi Arabia Is Trying Shock Therapy With Iran",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/2026/12/11/saudi-arabia-is-trying-shock-therapy-with-iran/"
+  },
+  {
+   "id": "P3.4",
+   "title": "Defying voters, Congress fails to block Iran war funding (Responsible Statecraft)",
+   "verdict": "corrected",
+   "note": "Votes right (85-14 to advance, House 344-74). Added the final outcome the entry left out: passed 82-14, signed December 12, runs through March 19.",
+   "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+  },
+  {
+   "id": "P3.5",
+   "title": "Downed F-16 adds to more than 80 US aircraft damaged, destroyed (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page read. 81 is the Congressional Research Service count and 119 includes unconfirmed losses, as the entry says.",
+   "url": "https://responsiblestatecraft.org/f-16-us-aircraft-desroyed-iran/"
+  },
+  {
+   "id": "P3.6",
+   "title": "High on victories, Houthis have Aden in their crosshairs (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/houthis-aden/"
+  },
+  {
+   "id": "P3.7",
+   "title": "Dismal THAAD, Patriot intercept rates are Army's worst kept secret (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page read, and a separate search confirmed the claim is a preliminary estimate reported second-hand. It stays marked disputed.",
+   "url": "https://responsiblestatecraft.org/patriot-and-thaad-iran-war/"
+  },
+  {
+   "id": "P3.8",
+   "title": "Why the Houthis are always winning (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/us-war-yemen-sheline/"
+  },
+  {
+   "id": "P3.9",
+   "title": "Next Year in Tehran: Predictions of the Islamic Republic's Collapse and US Foreign Policy",
+   "verdict": "confirmed",
+   "note": "Page read; 381 and the five subtotals match and add up.",
+   "url": "https://quincyinst.org/research/next-year-in-tehran-predictions-of-the-islamic-republics-collapse-and-us-foreign-policy/"
+  },
+  {
+   "id": "P3.10",
+   "title": "US keeps punishing Iraq to get at Iran (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/iran-border-crossings-closed/"
+  },
+  {
+   "id": "P3.11",
+   "title": "What Democrats Should Do Now: From Anti-War Wave to Pro-America Future",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/2026/11/11/what-democrats-should-do-now-from-anti-war-wave-to-pro-america-future/"
+  },
+  {
+   "id": "P3.12",
+   "title": "Rebuilding and Restraint: The DFC and the Global Energy System after the Iran War",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/research/rebuilding-and-restraint-the-dfc-and-the-global-energy-system-after-the-iran-war/"
+  },
+  {
+   "id": "P3.13",
+   "title": "The Gulf Isn't Ready for a Renewed Iran War",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://quincyinst.org/2026/10/30/the-gulf-isnt-ready-for-a-renewed-iran-war/"
+  },
+  {
+   "id": "P3.14",
+   "title": "Was the MOU meant to be trashed? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/mou-trump-iran/"
+  },
+  {
+   "id": "P3.15",
+   "title": "The Cost of the Iran War to American Farmers",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/research/the-cost-of-the-iran-war-to-american-farmers/"
+  },
+  {
+   "id": "P3.16",
+   "title": "A new 'Danube' approach to the Hormuz Strait is in order (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://responsiblestatecraft.org/hormuz-strait-iran-tolls/"
+  },
+  {
+   "id": "P3.17",
+   "title": "By pursuing a big 'win' in Iran, Trump is destined to lose (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/did-trump-lose-iran-war/"
+  },
+  {
+   "id": "P3.18",
+   "title": "Why Saudi Arabia has returned to war in Yemen (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://responsiblestatecraft.org/saudi-arabia-yemen-war/"
+  },
+  {
+   "id": "P3.19",
+   "title": "Is Iran poised to withdraw from the Non-Proliferation Treaty? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/iran-non-proliferation-treaty/"
+  },
+  {
+   "id": "P3.20",
+   "title": "Increase in Hormuz oil traffic is papering over a darker reality (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/hormuz-oil-transits-war/"
+  },
+  {
+   "id": "P3.21",
+   "title": "Is China Trump's only hope for ending the Iran war? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/china-iran-war/"
+  },
+  {
+   "id": "P3.22",
+   "title": "The US kill count in Iran makes the phrase 'precision strikes' absurd (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page. The page says \"independent, international fact-finding mission\"; figures and quote hold.",
+   "url": "https://responsiblestatecraft.org/precision-strikes-iran-civilians/"
+  },
+  {
+   "id": "P3.23",
+   "title": "From Strategic Patience to Persistent Counter-Escalation: Iran's Emerging Theory of Deterrence",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/research/from-strategic-patience-to-persistent-counter-escalation-irans-emerging-theory-of-deterrence/"
+  },
+  {
+   "id": "P3.24",
+   "title": "Trump's govt makes 'treasonous' claim of weapons shortages (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/cost-of-iran-war/"
+  },
+  {
+   "id": "P3.25",
+   "title": "Only China, India, and Russia Can End the Iran War",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/2026/09/15/only-china-india-and-russia-can-end-the-iran-war/"
+  },
+  {
+   "id": "P3.26",
+   "title": "A New Government in Israel: What the Future Might Hold",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/research/a-new-government-in-israel-what-the-future-might-hold/"
+  },
+  {
+   "id": "P3.27",
+   "title": "No war? 377 US forces injured since July, 36 in last 2 weeks (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/updated-us-casualties-iran/"
+  },
+  {
+   "id": "P3.28",
+   "title": "Gulf states struggle to recover economically after 6 months of war (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/gulf-states-economy/"
+  },
+  {
+   "id": "P3.29",
+   "title": "New US strikes on Iran may restart war Trump wants to freeze (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://responsiblestatecraft.org/larak-island-iran-strikes/"
+  },
+  {
+   "id": "P3.30",
+   "title": "Iran's Economy May Outlast Trump's Presidency",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/2026/08/25/irans-economy-may-outlast-trumps-presidency/"
+  },
+  {
+   "id": "P3.31",
+   "title": "After 6 months of war, why aren't oil prices even higher? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/iran-war-oil-prices/"
+  },
+  {
+   "id": "P3.32",
+   "title": "How Iran has staved off economic collapse despite the US-Israeli war (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://responsiblestatecraft.org/iran-economy-war/"
+  },
+  {
+   "id": "P3.33",
+   "title": "Pentagon says it killed at least 150 Yemeni civilians in strikes (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/us-strikes-yemen/"
+  },
+  {
+   "id": "P3.34",
+   "title": "Why the Trump administration will have to accept a Hormuz toll (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/straight-of-hormuz-toll/"
+  },
+  {
+   "id": "P3.35",
+   "title": "Will Trump meet his Suez moment & seize Hormuz deal on the table? (Responsible Statecraft)",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://responsiblestatecraft.org/iran-oman-deal-hormuz/"
+  },
+  {
+   "id": "P3.36",
+   "title": "Containment, Resistance, and the MOU: The US-Iran Negotiations in Historical Context",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/research/containment-resistance-and-the-mou-the-us-iran-negotiations-in-historical-context/"
+  },
+  {
+   "id": "P3.37",
+   "title": "The United States Is Now a Guarantor of Last Resort",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/2026/06/26/the-united-states-is-now-a-guarantor-of-last-resort/"
+  },
+  {
+   "id": "P3.38",
+   "title": "The Iran War Has Remade the Gulf",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/2026/05/26/the-iran-war-has-remade-the-gulf/"
+  },
+  {
+   "id": "P3.39",
+   "title": "The Price of Peace With Iran",
+   "verdict": "corrected",
+   "note": "Added the key limit he sets: no Iranian fee for passage. The page gives his name as Tom Pickering.",
+   "url": "https://quincyinst.org/2026/05/01/the-price-of-peace-with-iran/"
+  },
+  {
+   "id": "P3.40",
+   "title": "Iran's Next Transformation: How War Could Shift Power from Clerics to the Military",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://quincyinst.org/research/irans-next-transformation-how-war-could-shift-power-from-clerics-to-the-military/"
+  },
+  {
+   "id": "P3.41",
+   "title": "The War Will End With a Hormuz Toll Booth",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/2026/04/07/the-war-will-end-with-a-hormuz-toll-booth/"
+  },
+  {
+   "id": "P3.42",
+   "title": "Iran War Costs: What We Know and Where We Might Be Headed",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://quincyinst.org/research/iran-war-costs-what-we-know-and-where-we-might-be-headed/"
+  },
+  {
+   "id": "P3.43",
+   "title": "Limited US Ground Operations in Iran Will Not Shift the War's Balance",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://quincyinst.org/research/limited-us-ground-operations-in-iran-will-not-shift-the-wars-balance/"
+  },
+  {
+   "id": "P3.44",
+   "title": "An Iran Exit Plan",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://quincyinst.org/2026/03/26/an-iran-exit-plan/"
+  },
+  {
+   "id": "P4.0",
+   "title": "What's next for the U.S. in the Gulf?",
+   "verdict": "corrected",
+   "note": "The troop figure describes earlier Iranian strikes, not December 2026.",
+   "url": "https://www.defensepriorities.org/qa/whats-next-for-the-us-in-the-gulf/"
+  },
+  {
+   "id": "P4.1",
+   "title": "Iran won't surrender to Trump's new maximum pressure strategy",
+   "verdict": "confirmed",
+   "note": "Page read; date is the one printed on the article.",
+   "url": "https://www.defensepriorities.org/opinion/iran-wont-surrender-to-trumps-new-maximum-pressure-strategy/"
+  },
+  {
+   "id": "P4.2",
+   "title": "Will Congress allow Trump to maintain a 'defensive' war with Iran?",
+   "verdict": "corrected",
+   "note": "Quote and figures hold. The advice line gave the Democrats’ demand as the author’s own view; the excerpt only reports it.",
+   "url": "https://www.defensepriorities.org/opinion/will-congress-allow-trump-to-maintain-a-defensive-war-with-iran/"
+  },
+  {
+   "id": "P4.3",
+   "title": "Actually, we can just leave the Iran war",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.defensepriorities.org/opinion/actually-we-can-just-leave-the-iran-war/"
+  },
+  {
+   "id": "P4.4",
+   "title": "The new Congress can't get outflanked on Iran",
+   "verdict": "corrected",
+   "note": "Date changed to December 2, as printed. Thesis softened: he sees an opening for Republicans, not a certainty. Exit-poll figures match.",
+   "url": "https://www.defensepriorities.org/opinion/democrats-cant-get-outflanked-on-iran/"
+  },
+  {
+   "id": "P4.5",
+   "title": "The big question in the Middle East will come after the war ends",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-12-02 (site posting) to 2026-12-01, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/the-big-question-in-the-middle-east-will-come-after-the-war-ends/"
+  },
+  {
+   "id": "P4.6",
+   "title": "The power of the purse can help Congress end the Iran War",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-11-30 (site posting) to 2026-11-28, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/the-power-of-the-purse-can-help-congressend-the-iran-war/"
+  },
+  {
+   "id": "P4.7",
+   "title": "Targeting Iran's leaders will create a more dangerous regime",
+   "verdict": "corrected",
+   "note": "The open text argues against killing leaders; it does not argue for talks, so that was removed.",
+   "url": "https://www.defensepriorities.org/opinion/targeting-irans-leaders-will-create-a-more-dangerous-regime/"
+  },
+  {
+   "id": "P4.8",
+   "title": "Ending the Iran war is Donald Trump's least worst option. Here's why.",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.defensepriorities.org/opinion/ending-the-iran-war-is-donald-trumps-least-worst-option-heres-why/"
+  },
+  {
+   "id": "P4.9",
+   "title": "Reorienting U.S.-Gulf security ties and military posture",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.defensepriorities.org/explainers/reorienting-us-gulf-security-ties-and-military-posture/"
+  },
+  {
+   "id": "P4.10",
+   "title": "The U.S. Should Stay Out of Another Saudi War Against the Houthis",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-11-04 (site posting) to 2026-11-03, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/the-u-s-should-stay-out-of-another-saudi-war-against-the-houthis/"
+  },
+  {
+   "id": "P4.11",
+   "title": "Could the new Congress bring an end to the Iran war?",
+   "verdict": "corrected",
+   "note": "Poll figure and quote hold. Advice line removed: the opening paragraph gives none.",
+   "url": "https://www.defensepriorities.org/opinion/could-the-new-congress-bring-an-end-to-the-iran-war/"
+  },
+  {
+   "id": "P4.12",
+   "title": "Washington's foreign policy scramble to lower fuel prices",
+   "verdict": "confirmed",
+   "note": "Interview read; every figure matches.",
+   "url": "https://www.defensepriorities.org/qa/washingtons-foreign-policy-scramble-to-lower-fuel-prices/"
+  },
+  {
+   "id": "P4.13",
+   "title": "An access-only posture for the Middle East",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-10-22 (site posting) to 2026-10-26, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/explainers/an-access-only-posture-for-the-middle-east/"
+  },
+  {
+   "id": "P4.14",
+   "title": "Why the Iran war hasn't deterred China in East Asia",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-10-20 (site posting) to 2026-10-18, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/why-the-iran-war-hasnt-deterred-china-in-east-asia/"
+  },
+  {
+   "id": "P4.15",
+   "title": "Myths of battlefield triumph are destroying the U.S. military",
+   "verdict": "corrected",
+   "note": "Quote, General Keane’s words and the comparison hold. Advice line removed: the opening gives none.",
+   "url": "https://www.defensepriorities.org/opinion/myths-of-battlefield-triumph-are-destroying-the-us-military/"
+  },
+  {
+   "id": "P4.16",
+   "title": "Iran war shows U.S. bases overseas are a liability",
+   "verdict": "confirmed",
+   "note": "Read against the saved excerpt. The page prints October 18, the date of the newspaper original; it was posted on October 20. Counts and quote hold.",
+   "url": "https://www.defensepriorities.org/opinion/iran-war-shows-u-s-bases-overseas-are-a-liability/"
+  },
+  {
+   "id": "P4.17",
+   "title": "Reopening the Strait of Hormuz leaves US with mixed success",
+   "verdict": "confirmed",
+   "note": "Opening read; quote exact.",
+   "url": "https://www.defensepriorities.org/opinion/reopening-the-strait-of-hormuz-leaves-us-with-mixed-success/"
+  },
+  {
+   "id": "P4.18",
+   "title": "The proliferation of accuracy and vulnerability of military bases",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.defensepriorities.org/explainers/the-proliferation-of-accuracy-and-vulnerability-of-military-bases/"
+  },
+  {
+   "id": "P4.19",
+   "title": "Trump is right to avoid a war with the Houthis",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.defensepriorities.org/opinion/trump-is-right-to-avoid-a-war-with-the-houthis/"
+  },
+  {
+   "id": "P4.20",
+   "title": "Will Iran become a two-front war?",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-09-17 (site posting) to 2026-09-15, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/will-iran-become-a-two-front-war/"
+  },
+  {
+   "id": "P4.21",
+   "title": "Trump's Wars Have Created a Disturbing Military Readiness Crisis",
+   "verdict": "confirmed",
+   "note": "Opening read; the 25 percent and 50,000 figures match.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-wars-have-created-a-disturbing-military-readiness-crisis/"
+  },
+  {
+   "id": "P4.22",
+   "title": "At 6 months, there is no clear winner in the Iran war",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-09-02 (site posting) to 2026-09-01, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/at-6-months-there-is-no-clear-winner-in-the-iran-war/"
+  },
+  {
+   "id": "P4.23",
+   "title": "Trump's \"Economic D-Day\" is a Huge Flop",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-09-02 (site posting) to 2026-08-31, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-economic-d-day-is-a-huge-flop/"
+  },
+  {
+   "id": "P4.24",
+   "title": "Why 'Mowing the Lawn' Isn't a Winning Strategy for the Iran War",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-09-02 (site posting) to 2026-08-31, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/why-mowing-the-lawn-isnt-a-winning-strategy-for-the-iran-war/"
+  },
+  {
+   "id": "P4.25",
+   "title": "The Iran war is unsustainable",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-09-02 (site posting) to 2026-09-01, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/dan-driscoll-resignation-shows-iran-war-is-unsustainable/"
+  },
+  {
+   "id": "P4.26",
+   "title": "Saudi Arabia's New Maritime Coalition Is a Warning for the U.S.",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-08-25 (site posting) to 2026-08-21, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/saudi-arabias-new-maritime-coalition-is-a-warning-for-the-us/"
+  },
+  {
+   "id": "P4.27",
+   "title": "The U.S.-Iran security dilemma deepens",
+   "verdict": "corrected",
+   "note": "Kept August 24. The page prints July 6, which is impossible for an interview about an August 5 paper; now noted.",
+   "url": "https://www.defensepriorities.org/qa/the-u-s-iran-security-dilemma-deepens/"
+  },
+  {
+   "id": "P4.28",
+   "title": "Trump's Iran Economic D-Day is delusional",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-iran-economic-d-day-is-delusional/"
+  },
+  {
+   "id": "P4.29",
+   "title": "The Mecca pact could be a gift to Trump",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-08-11 (site posting) to 2026-08-08, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/the-mecca-pact-could-be-a-gift-to-trump/"
+  },
+  {
+   "id": "P4.30",
+   "title": "Poor strategy doomed U.S. in the war with Iran",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-08-07 (site posting) to 2026-08-05, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/poor-strategy-doomed-us-in-the-war-with-iran/"
+  },
+  {
+   "id": "P4.31",
+   "title": "A security dilemma made worse: How war with Iran backfired",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.defensepriorities.org/explainers/a-security-dilemma-made-worse-how-war-with-iran-backfired/"
+  },
+  {
+   "id": "P4.32",
+   "title": "The Real Munitions Shortage Transcends the Iran War",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.defensepriorities.org/opinion/the-real-munitions-shortage-transcends-the-iran-war/"
+  },
+  {
+   "id": "P4.33",
+   "title": "Trump can't afford to stay in Iran for much longer",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-07-30 (site posting) to 2026-07-27, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/trump-cant-afford-to-stay-in-iran-for-much-longer/"
+  },
+  {
+   "id": "P4.34",
+   "title": "Trump Has 4 Ways To End Strait of Hormuz Crisis: They're All Bad",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-07-27 (site posting) to 2026-07-24, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/trump-has-4-ways-to-end-strait-of-hormuz-crisis-theyre-all-bad/"
+  },
+  {
+   "id": "P4.35",
+   "title": "In Defense of Détente with Iran",
+   "verdict": "corrected",
+   "note": "Date changed from 2026-07-23 (site posting) to 2026-07-22, the date printed on the article, as the rest of this file does. Title, byline and quote match the page.",
+   "url": "https://www.defensepriorities.org/opinion/in-defense-of-detente-with-iran/"
+  },
+  {
+   "id": "P4.36",
+   "title": "The End of the Non-Proliferation Paradigm",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.defensepriorities.org/opinion/the-end-of-the-non-proliferation-paradigm/"
+  },
+  {
+   "id": "P4.37",
+   "title": "Escalation against Iran increases risks to U.S. troops",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.defensepriorities.org/press-releases/escalation-against-iran-increases-risks-to-us-troops/"
+  },
+  {
+   "id": "P4.38",
+   "title": "How the U.S. can end the Iran war now",
+   "verdict": "confirmed",
+   "note": "Read against the saved page. He says a charge on ships \"is not ideal, but we can live with it\". Quote exact.",
+   "url": "https://www.defensepriorities.org/qa/how-the-us-can-end-the-iran-war-now/"
+  },
+  {
+   "id": "P5.0",
+   "title": "Democrats Are Inheriting an Absolute Mess in Iran",
+   "verdict": "confirmed",
+   "note": "Page read; quote exact and the position is his.",
+   "url": "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
+  },
+  {
+   "id": "P5.1",
+   "title": "Military Deployments in the Middle East and the Defense Budget",
+   "verdict": "confirmed",
+   "note": "Page read; every figure matches.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/military-deployments-in-the-middle-east-and-the-defense-budget/"
+  },
+  {
+   "id": "P5.2",
+   "title": "No Work-Around: The Navy's Yearslong Recovery and the Choices It Demands",
+   "verdict": "confirmed",
+   "note": "Page read; every figure checked is there.",
+   "url": "https://www.aei.org/research-products/report/no-workaround-the-navys-yearslong-recovery-and-the-choices-it-demands/"
+  },
+  {
+   "id": "P5.3",
+   "title": "China & Taiwan Update, December 11, 2026",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/china-taiwan-update-december-11-2026/"
+  },
+  {
+   "id": "P5.4",
+   "title": "Civilian Failure in the War Effort",
+   "verdict": "confirmed",
+   "note": "Page read; the memo quotes match her account of CNN and the New York Times.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/civilian-failure-in-the-war-effort/"
+  },
+  {
+   "id": "P5.5",
+   "title": "Democrats May Win the Fight over Iran and Lose the Fight for America's Military",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/democrats-may-win-the-fight-over-iran-and-lose-the-fight-for-americas-military/"
+  },
+  {
+   "id": "P5.6",
+   "title": "Do MAGA Voters Back Trump on Iran? This Poll Might Surprise You.",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/do-maga-voters-back-trump-on-iran-this-poll-might-surprise-you/"
+  },
+  {
+   "id": "P5.7",
+   "title": "The Blue Wave Started in the Strait of Hormuz",
+   "verdict": "corrected",
+   "note": "All poll figures hold. He says he opposed the war but does not state what to do now; advice line fixed.",
+   "url": "https://www.aei.org/commentary/the-blue-wave-started-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "P5.8",
+   "title": "244 Structures and $10 Billion: Recalculating Damage to US Middle East Bases as a Result of Operation Epic Fury",
+   "verdict": "confirmed",
+   "note": "Page read. A November 9 WBUR interview with Eaglen gives the same rounded totals.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/244-structures-and-10-billion-recalculating-damage-to-us-middle-east-bases-as-a-result-of-operation-epic-fury/"
+  },
+  {
+   "id": "P5.9",
+   "title": "The Gasoline Tax Yo-Yo and the International Market for Crude Oil",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/domestic-policy/the-gasoline-tax-yo-yo-and-the-international-market-for-crude-oil/"
+  },
+  {
+   "id": "P5.10",
+   "title": "Trump's Legacy-Defining Decision on Iran",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/trumps-legacy-defining-decision-on-iran/"
+  },
+  {
+   "id": "P5.11",
+   "title": "Africa Is the New Front in the Middle East's Wars",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/africa-is-the-new-front-in-the-middle-easts-wars/"
+  },
+  {
+   "id": "P5.12",
+   "title": "How to Think About Trump and Iran",
+   "verdict": "confirmed",
+   "note": "Page read; quote exact.",
+   "url": "https://www.aei.org/economics/international-economics/how-to-think-about-trump-and-iran/"
+  },
+  {
+   "id": "P5.13",
+   "title": "Trump's UN Bluster Didn't Impress Xi, Putin or Iran",
+   "verdict": "corrected",
+   "note": "Quote and list of Iranian responses hold. The column ends without advice; the advice line was removed.",
+   "url": "https://www.aei.org/commentary/trumps-un-bluster-didnt-impress-xi-putin-or-iran/"
+  },
+  {
+   "id": "P5.14",
+   "title": "Saudi Arabia Can't Trust the US but Has No Other Options",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/saudi-arabia-cant-trust-the-us-but-has-no-other-options/"
+  },
+  {
+   "id": "P5.15",
+   "title": "#WTH Trump Has Made a Mess in the Middle East",
+   "verdict": "corrected",
+   "note": "Quote and list of open questions hold. Two lines about credibility and finishing the job were not on the page and were removed.",
+   "url": "https://www.aei.org/commentary/wth-trump-has-made-a-mess-in-the-middle-east/"
+  },
+  {
+   "id": "P5.16",
+   "title": "The Economic Costs of the Iran War: THB Sept Update",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/commentary/the-economic-costs-of-the-iran-war-thb-sept-update/"
+  },
+  {
+   "id": "P5.17",
+   "title": "Military Munitions and Money",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/military-munitions-and-money/"
+  },
+  {
+   "id": "P5.18",
+   "title": "How Trump Can Solve His Yemen Problem",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/how-trump-can-solve-his-yemen-problem/"
+  },
+  {
+   "id": "P5.19",
+   "title": "What the Disloyal Leaks About Iran Prove About Trump",
+   "verdict": "corrected",
+   "note": "Quote and the newspaper report hold. Advice line removed: the opening gives none.",
+   "url": "https://www.aei.org/commentary/what-the-disloyal-leaks-about-iran-prove-about-trump/"
+  },
+  {
+   "id": "P5.20",
+   "title": "Money, Munitions and Momentum",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/money-munitions-and-momentum/"
+  },
+  {
+   "id": "P5.21",
+   "title": "Could Iran Try a Midterms October Surprise?",
+   "verdict": "confirmed",
+   "note": "Opening read; quote exact and the missing source is flagged.",
+   "url": "https://www.aei.org/commentary/could-iran-try-a-midterms-october-surprise/"
+  },
+  {
+   "id": "P5.22",
+   "title": "How Congress Is Aggravating the Munitions Crisis",
+   "verdict": "corrected",
+   "note": "All figures and the quote hold. \"Different stopgap bills\" and \"multiyear contracts\" were not on the page; fixed.",
+   "url": "https://www.aei.org/commentary/how-congress-is-aggravating-the-munitions-crisis/"
+  },
+  {
+   "id": "P5.23",
+   "title": "Trump's Iran Strategy Is Working. His Vice President's Isn't.",
+   "verdict": "confirmed",
+   "note": "Opening read; quote exact and the missing source is flagged.",
+   "url": "https://www.aei.org/commentary/trumps-iran-strategy-is-working-his-vice-presidents-isnt/"
+  },
+  {
+   "id": "P5.24",
+   "title": "Munitions Misconceptions & Operation Epic Fury",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/munitions-misconceptions-operation-epic-fury/"
+  },
+  {
+   "id": "P5.25",
+   "title": "The US Navy Is Officially Stretched Beyond Its Limits",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/the-us-navy-is-officially-stretched-beyond-its-limits/"
+  },
+  {
+   "id": "P5.26",
+   "title": "Iran's Regime Is the Problem",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/irans-regime-is-the-problem/"
+  },
+  {
+   "id": "P5.27",
+   "title": "Iran's Strikes on US Bases Reveal a Global Vulnerability",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/irans-strikes-on-us-bases-reveal-a-global-vulnerability/"
+  },
+  {
+   "id": "P5.28",
+   "title": "Trump's Iran Blunder Shows Strategy Can Defeat Firepower",
+   "verdict": "confirmed",
+   "note": "Page read; quote exact and the verdict is marked provisional, as he does.",
+   "url": "https://www.aei.org/commentary/trumps-iran-blunder-shows-strategy-can-defeat-firepower/"
+  },
+  {
+   "id": "P5.29",
+   "title": "Can War Beat Sanctions in Limiting Iranian Nuclear Arms?",
+   "verdict": "corrected",
+   "note": "Second author, Sarah C. M. Paine, was missing from the byline.",
+   "url": "https://www.aei.org/commentary/can-war-beat-sanctions-in-limiting-iranian-nuclear-arms/"
+  },
+  {
+   "id": "P5.30",
+   "title": "Trump Achieved a Historic Victory in Iran. His Deal Risks Squandering It.",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/trump-achieved-a-historic-victory-in-iran-his-deal-risks-squandering-it/"
+  },
+  {
+   "id": "P5.31",
+   "title": "Who Is Responsible for the Iran Debacle?",
+   "verdict": "confirmed",
+   "note": "Page read; quote exact.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/who-is-responsible-for-the-iran-debacle/"
+  },
+  {
+   "id": "P5.32",
+   "title": "Peace with Iran Won't End Conflict in the Gulf",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/peace-with-iran-wont-end-conflict-in-the-gulf/"
+  },
+  {
+   "id": "P5.33",
+   "title": "Trump Is 14 Days From Decisive Victory in Iran",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/commentary/trump-is-14-days-from-decisive-victory-in-iran/"
+  },
+  {
+   "id": "P5.34",
+   "title": "Time to Force Open the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.aei.org/commentary/time-to-force-open-the-strait-of-hormuz/"
+  },
+  {
+   "id": "P5.35",
+   "title": "The Strait of Hormuz Will Be Closed as Soon as the U.S. Navy Leaves",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/commentary/the-strait-of-hormuz-will-be-closed-as-soon-as-the-u-s-navy-leaves/"
+  },
+  {
+   "id": "P5.36",
+   "title": "Iran Can't Make Its Own Gasoline. A U.S. Naval Blockade Exploits That and Will Be Painful.",
+   "verdict": "confirmed",
+   "note": "Read against the saved page. The Serbian comparison and the $1.2 trillion figure are there. Quote exact.",
+   "url": "https://www.aei.org/commentary/iran-cant-make-its-own-gasoline-a-u-s-naval-blockade-exploits-that-and-will-be-painful/"
+  },
+  {
+   "id": "P5.37",
+   "title": "Dire Straits: Mines, Missiles, Drones, and the Autonomy Gap",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/commentary/dire-straits-mines-missiles-drones-and-the-autonomy-gap/"
+  },
+  {
+   "id": "P5.38",
+   "title": "Finish the Job in Iran",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/finish-the-job-in-iran/"
+  },
+  {
+   "id": "P5.39",
+   "title": "Running on Empty: America's Depleted Weapons Stocks in the Iran War Are a Strategic Red Flag",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.aei.org/commentary/running-on-empty-americas-depleted-weapons-stocks-in-the-iran-war-are-a-strategic-red-flag/"
+  },
+  {
+   "id": "P5.40",
+   "title": "Iran's Blockade of the Strait of Hormuz Is Destined to Fail",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.aei.org/commentary/irans-blockade-of-the-strait-of-hormuz-is-destined-to-fail/"
+  },
+  {
+   "id": "P6.0",
+   "title": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them",
+   "verdict": "confirmed",
+   "note": "Page read, and a separate search found the same piece. The entry says he shows no sign of a transfer.",
+   "url": "https://www.hudson.org/national-security-defense/how-iran-can-rapidly-acquire-nuclear-weapons-without-developing-them-william-schneider"
+  },
+  {
+   "id": "P6.1",
+   "title": "US National Security and Antisemitism, Issue 3: Iran's Cyberattacks, Tehran's Campaign Against Bahrain, and More",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/national-security-defense/us-national-security-antisemitism-issue-3-iran-cyberattacks-tehran-michael-doran-ludovic-hood-zineb-riboua-natalie-arbatman"
+  },
+  {
+   "id": "P6.2",
+   "title": "Beyond the Middle East: Iran's Emerging Strategic Missile Threat to NATO",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/national-security-defense/beyond-middle-east-iran-emerging-strategic-missile-threat-nato-can-kasapoglu"
+  },
+  {
+   "id": "P6.3",
+   "title": "How the US and Europe Could Reach a Ukraine-Iran Compromise at the G20",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/foreign-policy/how-us-europe-could-reach-ukraine-iran-compromise-g20-ludovic-hood"
+  },
+  {
+   "id": "P6.4",
+   "title": "We Can't Think Straight about Iran. We Must.",
+   "verdict": "corrected",
+   "note": "Figures right, labels wrong: neither the missile count nor the inflation rate is the author's own estimate.",
+   "url": "https://www.hudson.org/national-security-defense/we-cant-think-straight-about-iran-we-must-ludovic-hood"
+  },
+  {
+   "id": "P6.5",
+   "title": "The US Must End the War in Iran and \"Finish It Right\"",
+   "verdict": "confirmed",
+   "note": "Page is a one-line summary of a television interview; its wording matches. The Jerusalem Post reports the same remarks.",
+   "url": "https://www.hudson.org/national-security-defense/us-must-end-war-iran-finish-it-right-nikki-haley"
+  },
+  {
+   "id": "P6.6",
+   "title": "Iran's Maritime Threat and the Conflict in Yemen",
+   "verdict": "confirmed",
+   "note": "Page reopened: quote exact; 23 attacks, 120 and 135 incidents, over 30 large tankers (11 in October) and 86 percent of flights all match.",
+   "url": "https://www.hudson.org/national-security-defense/irans-maritime-threat-conflict-yemen-can-kasapoglu"
+  },
+  {
+   "id": "P6.7",
+   "title": "How Donald Trump Can Still Intensify the Pressure on Iran",
+   "verdict": "corrected",
+   "note": "Quote and the September offer hold. The page lists no steps against buyers, banks and shippers; that line was replaced with what it does say.",
+   "url": "https://www.hudson.org/national-security-defense/how-donald-trump-can-still-intensify-pressure-iran-ludovic-hood"
+  },
+  {
+   "id": "P6.8",
+   "title": "Iran and Its Houthi Proxies Target Saudi Airports and Gulf Shipping",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/national-security-defense/iran-its-houthi-proxies-target-saudi-airports-gulf-shipping-can-kasapoglu"
+  },
+  {
+   "id": "P6.9",
+   "title": "The Iran War and the US Navy's Future",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/national-security-defense/iran-war-us-navys-future-bryan-clark"
+  },
+  {
+   "id": "P6.10",
+   "title": "Beyond Hormuz: Yemen's Saudi-Backed Campaign Against Iran's Houthi Proxies Intensifies",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/national-security-defense/beyond-hormuz-yemens-saudi-backed-campaign-against-irans-houthi-proxies-can-kasapoglu"
+  },
+  {
+   "id": "P6.11",
+   "title": "Where Does the Iran War Go Next?",
+   "verdict": "corrected",
+   "note": "Separated three sources the entry ran together: CENTCOM (oil), Jordan (18 stopped) and U.S. officials (interceptors fired).",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "P6.12",
+   "title": "Multiple Trade Routes Help Iran Evade Sanctions",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.hudson.org/foreign-policy/multiple-trade-routes-help-iran-evade-sanctions-husain-haqqani"
+  },
+  {
+   "id": "P6.13",
+   "title": "Trump's Iran Strategy Is Working: The Ayatollah Suffers as Oil Flows Again",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.hudson.org/foreign-policy/trumps-iran-strategy-working-ayatollah-suffers-oil-flows-again-zineb-riboua"
+  },
+  {
+   "id": "P6.14",
+   "title": "Houthi Defeat Is Closer Than We Think",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/national-security-defense/houthi-defeat-closer-we-think-zineb-riboua"
+  },
+  {
+   "id": "P6.15",
+   "title": "The Hormuz Shock: Japan's Energy Security under Strain",
+   "verdict": "confirmed",
+   "note": "Read against the saved page, including all three recommendations. Quote exact.",
+   "url": "https://www.hudson.org/energy/hormuz-shock-japans-energy-security-under-strain-iku-tsujihiro-riley-walters"
+  },
+  {
+   "id": "P6.16",
+   "title": "Between Attrition and Adaptation: Assessing Iran's Missile- and Drone-Warfare Capabilities",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/foreign-policy/between-attrition-adaptation-assessing-irans-missile-drone-warfare-capabilities-can-kasapoglu"
+  },
+  {
+   "id": "P6.17",
+   "title": "A Realistic Look at the Iran War",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/national-security-defense/realistic-look-iran-war-walter-russell-mead"
+  },
+  {
+   "id": "P6.18",
+   "title": "America's Systemic Munitions Shortfall",
+   "verdict": "corrected",
+   "note": "Second author, David A. Deptula, was missing. Contract figures match the page.",
+   "url": "https://www.hudson.org/national-security-defense/americas-systemic-munitions-shortfall-william-schneider"
+  },
+  {
+   "id": "P6.19",
+   "title": "Trump's 'American Territory' Plan for Hormuz Is a Maximalist Demand",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/national-security-defense/trumps-american-territory-plan-hormuz-maximalist-demand-bryan-clark"
+  },
+  {
+   "id": "P6.20",
+   "title": "Trump's Iran War Gordian Knot",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.hudson.org/global-economy/trumps-iran-war-gordian-knot-ludovic-hood"
+  },
+  {
+   "id": "P6.21",
+   "title": "The Emerging Saudi-Pakistan-Turkiye Nexus",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani"
+  },
+  {
+   "id": "P6.22",
+   "title": "Is It Really So Bad?",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/foreign-policy/us-iran-deal-it-really-so-bad-michael-doran"
+  },
+  {
+   "id": "P6.23",
+   "title": "This Is How the Iran War Ends",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/foreign-policy/how-iran-war-ends-michael-doran"
+  },
+  {
+   "id": "P6.24",
+   "title": "Seven Myths About the Iran War",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/foreign-policy/seven-myths-about-iran-war-michael-doran"
+  },
+  {
+   "id": "P6.25",
+   "title": "The Regime Is Unraveling: Iran's Military Defeat Is in Plain Sight",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/foreign-policy/regime-unraveling-irans-military-defeat-plain-sight-zineb-riboua"
+  },
+  {
+   "id": "P6.26",
+   "title": "How America Broke the Iranian Regime",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/defense-strategy/how-america-broke-iranian-regime-zineb-riboua"
+  },
+  {
+   "id": "P6.27",
+   "title": "All the Pieces Are Lining Up for Regime Change in Iran",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/defense-strategy/all-pieces-are-lining-regime-change-iran-zineb-riboua"
+  },
+  {
+   "id": "P6.28",
+   "title": "Examining US Military Options for Kharg Island and the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/defense-strategy/cutting-gordian-knot-us-military-options-kharg-island-strait-hormuz-can-kasapoglu"
+  },
+  {
+   "id": "P6.29",
+   "title": "Trump Can Deliver a Lasting Victory in Iran. Here's How.",
+   "verdict": "confirmed",
+   "note": "Page text read: author, date, thesis, quote and figures match.",
+   "url": "https://www.hudson.org/foreign-policy/trump-can-deliver-lasting-victory-iran-heres-how-michael-doran"
+  },
+  {
+   "id": "P6.30",
+   "title": "A Coalition Is Needed To Lift Hormuz Blockade On Its Own",
+   "verdict": "confirmed",
+   "note": "Read against the saved page: author, date, figures and argument hold, and the quote is exact.",
+   "url": "https://www.hudson.org/defense-strategy/a-coalition-is-needed-protect-hormuz-blockade-its-own-bryan-clark"
+  },
+  {
+   "id": "P6.31",
+   "title": "Operation Epic Fury Situation Report: Battlefield Effects and Early Strategic Signals",
+   "verdict": "confirmed",
+   "note": "Title, author, date, quote and stance checked against the page around the quote; minor supporting details not each re-read.",
+   "url": "https://www.hudson.org/missile-defense/operation-epic-fury-situation-report-battlefield-effects-strategic-outcomes-can-kasapoglu"
+  },
+  {
+   "id": "Q0.0",
+   "title": "Raphael S. Cohen and Howard J. Shatz: The bombing set Iran back but did not end the threat: Iran can still m",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "Q0.1",
+   "title": "Raphael S. Cohen and Howard J. Shatz: Neither side fully. Ending the blockade with no deal would leave the s",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "Q0.2",
+   "title": "Raphael S. Cohen and Howard J. Shatz: Slowly, through economic exhaustion and talks. No quick or clean end, ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "Q0.3",
+   "title": "Raphael S. Cohen and Howard J. Shatz: Yes, it is biting: 2.5 million rials to the dollar, inflation near 90 ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "Q0.4",
+   "title": "Alexandra Stark: The Houthis fight for their own goals, so an Iran deal will not bind t",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.rand.org/pubs/commentary/2026/09/never-underestimate-the-houthis.html"
+  },
+  {
+   "id": "Q1.0",
+   "title": "Stacie Pettyjohn and Philip Sheers: A battlefield success paid for with strategic risk (March). By October",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.cnas.org/publications/commentary/how-to-avoid-disaster-in-the-next-iran-war"
+  },
+  {
+   "id": "Q1.1",
+   "title": "Mark Nevitt: Not by force alone: no plausible U.S. military option can reliably bre",
+   "verdict": "corrected",
+   "note": "\"Force alone\" is Nevitt's argument (April 8), not Wasser's (March 25). Reattributed.",
+   "url": "https://www.cnas.org/publications/commentary/continuing-crisis-in-strait-of-hormuz-why-irans-hold-is-illegal-and-u-s-military-force-alone-fails"
+  },
+  {
+   "id": "Q1.2",
+   "title": "Becca Wasser: Not by victory. Expect repeated rounds of fighting unless Washington a",
+   "verdict": "corrected",
+   "note": "Moved to the August 15 interview page, which does say it; the August 14 open text does not mention talks.",
+   "url": "https://www.cnas.org/publications/video/us-iran-war-risks-repeated-cycles-of-fighting"
+  },
+  {
+   "id": "Q1.3",
+   "title": "Becca Wasser: More entrenched: the war hardened the Islamic Republic's leadership.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.cnas.org/publications/commentary/the-upside-of-an-american-pullback-in-the-middle-east"
+  },
+  {
+   "id": "Q1.4",
+   "title": "Emily Kilcrease: Only partly. Without hitting Chinese banks and refineries, sanctions w",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.cnas.org/publications/video/why-washingtons-toughest-sanctions-in-history-wont-stop-iran"
+  },
+  {
+   "id": "Q1.5",
+   "title": "Becca Wasser: A great deal: scarce interceptors spent, crews exhausted, no carrier i",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.cnas.org/publications/commentary/iran-blockade-costs-are-draining-americas-global-military-power"
+  },
+  {
+   "id": "Q2.0",
+   "title": "Michael Cohen: No. The nuclear, missile and proxy goals are unmet, and the mission ha",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/is-the-iran-war-worth-it-six-months-later-still-no/"
+  },
+  {
+   "id": "Q2.1",
+   "title": "Leonardo Jacopo Maria Mazzucco: Iran seeks a lasting say. The old rules are unlikely to return; a fee ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/iran-uses-diplomacy-and-coercion-to-perpetuate-control-of-the-strait-of-hormuz/"
+  },
+  {
+   "id": "Q2.2",
+   "title": "Peter Slezkine and Jennifer Kavanagh: Force would probably fail to reopen it, at great cost.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/flip-the-script-in-the-strait-how-a-unilateral-ceasefire-could-pressure-tehran-to-restore-navigation/"
+  },
+  {
+   "id": "Q2.3",
+   "title": "Barbara Slavin: Unresolved. Iran will not give up its buried uranium, and influential ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/the-lame-duck-period-is-full-of-peril-in-the-war-on-iran/"
+  },
+  {
+   "id": "Q2.4",
+   "title": "Barbara Slavin: By a clear, fair agreement that starts with a shared way to run the st",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/how-trump-can-get-out-of-the-iran-trap/"
+  },
+  {
+   "id": "Q2.5",
+   "title": "Javad Heiran-Nia: Narrower and harder. The Guards hold more power than ever, and a longe",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/irans-political-system-after-the-war/"
+  },
+  {
+   "id": "Q2.6",
+   "title": "Barbara Slavin: It has not broken Tehran, which has withstood months of attacks and bl",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/the-lame-duck-period-is-full-of-peril-in-the-war-on-iran/"
+  },
+  {
+   "id": "Q2.7",
+   "title": "Kristian Alexander: It ties Saudi Arabia down: Riyadh must defend everywhere, while the Ho",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/why-saudi-military-superiority-has-not-defeated-the-houthis/"
+  },
+  {
+   "id": "Q2.8",
+   "title": "Michael Cohen: Heavily. Interceptors and long-range missiles were drained, and refill",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.stimson.org/2026/is-the-iran-war-worth-it-six-months-later-still-no/"
+  },
+  {
+   "id": "Q3.0",
+   "title": "Amir Handjani: No. Iran took heavy losses but was not beaten in any strategic sense.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://quincyinst.org/2026/05/26/the-iran-war-has-remade-the-gulf/"
+  },
+  {
+   "id": "Q3.1",
+   "title": "Trita Parsi: Iran will keep leverage over Hormuz; open passage matters more than wh",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://responsiblestatecraft.org/iran-oman-deal-hormuz/"
+  },
+  {
+   "id": "Q3.2",
+   "title": "Sina Toossi: Iran talks more openly about weapons, but nothing shows a decision to ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://quincyinst.org/research/from-strategic-patience-to-persistent-counter-escalation-irans-emerging-theory-of-deterrence/"
+  },
+  {
+   "id": "Q3.3",
+   "title": "Paul R. Pillar: Through a bare ceasefire that leaves most issues to later talks.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://responsiblestatecraft.org/did-trump-lose-iran-war/"
+  },
+  {
+   "id": "Q3.4",
+   "title": "Amir Handjani: With Iran running the strait for a fee, in partnership with Oman.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://quincyinst.org/2026/04/07/the-war-will-end-with-a-hormuz-toll-booth/"
+  },
+  {
+   "id": "Q3.5",
+   "title": "Peyman Asadzade: Hardened. The regime outlived the war's first nine months and a long r",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://quincyinst.org/research/next-year-in-tehran-predictions-of-the-islamic-republics-collapse-and-us-foreign-policy/"
+  },
+  {
+   "id": "Q3.6",
+   "title": "Hadi Kahalzadeh: It hurts Iranians, but even severe breakdown will not necessarily forc",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://quincyinst.org/2026/08/25/irans-economy-may-outlast-trumps-presidency/"
+  },
+  {
+   "id": "Q3.7",
+   "title": "Amir Handjani: Saudi Arabia appears to have concluded that it cannot sustain a direct",
+   "verdict": "corrected",
+   "note": "He says Riyadh \"appears to have concluded\" this; the entry stated it as fact.",
+   "url": "https://quincyinst.org/2026/12/11/saudi-arabia-is-trying-shock-therapy-with-iran/"
+  },
+  {
+   "id": "Q3.8",
+   "title": "Trita Parsi: Not by covert killings: if the blockade stays, escalation is the likel",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://responsiblestatecraft.org/israel-us-assasinations-iran/"
+  },
+  {
+   "id": "Q3.9",
+   "title": "Annelle Sheline: It is a separate war with its own causes, and it would go on even if W",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://responsiblestatecraft.org/saudi-arabia-yemen-war/"
+  },
+  {
+   "id": "Q4.0",
+   "title": "Rosemary Kelanic: No. It failed all four of Trump's stated aims and strengthened Iran's ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/explainers/a-security-dilemma-made-worse-how-war-with-iran-backfired/"
+  },
+  {
+   "id": "Q4.1",
+   "title": "Rosemary Kelanic: Iran has leverage that will last. Tanker traffic matched prewar levels",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/qa/washingtons-foreign-policy-scramble-to-lower-fuel-prices/"
+  },
+  {
+   "id": "Q4.2",
+   "title": "Jennifer Kavanagh: Closer in intent: the war makes a bomb look like Iran's only real secu",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/opinion/the-end-of-the-non-proliferation-paradigm/"
+  },
+  {
+   "id": "Q4.3",
+   "title": "Rosemary Kelanic: By a deal that reopens the strait even if Iran collects tolls, or by w",
+   "verdict": "corrected",
+   "note": "Was credited to DePetris (December 8), whose open text says neither thing. Both options are Kelanic's, October 30.",
+   "url": "https://www.defensepriorities.org/qa/washingtons-foreign-policy-scramble-to-lower-fuel-prices/"
+  },
+  {
+   "id": "Q4.4",
+   "title": "Daniel DePetris: Shown to be resilient; killing more leaders would bring harder men to ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/opinion/targeting-irans-leaders-will-create-a-more-dangerous-regime/"
+  },
+  {
+   "id": "Q4.5",
+   "title": "Daniel DePetris: It hurts Iran but will not make Iran surrender the strait; chances of ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-iran-economic-d-day-is-delusional/"
+  },
+  {
+   "id": "Q4.6",
+   "title": "Daniel DePetris: It is a second front the United States should stay out of.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.defensepriorities.org/opinion/trump-is-right-to-avoid-a-war-with-the-houthis/"
+  },
+  {
+   "id": "Q4.7",
+   "title": "Jennifer Kavanagh: A readiness crisis: at least 50,000 troops kept deployed, a quarter of",
+   "verdict": "corrected",
+   "note": "\"A third of deployable ships\" is Kelanic's figure, not Kavanagh's. Rewritten from Kavanagh's own text.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-wars-have-created-a-disturbing-military-readiness-crisis/"
+  },
+  {
+   "id": "Q5.0",
+   "title": "Hal Brands: Military success, strategic failure: Iran lost the fight between force",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/trumps-iran-blunder-shows-strategy-can-defeat-firepower/"
+  },
+  {
+   "id": "Q5.1",
+   "title": "Marc A. Thiessen: Yes: nuclear material entombed, navy sunk, over 85 percent of the arms",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/trumps-iran-strategy-is-working-his-vice-presidents-isnt/"
+  },
+  {
+   "id": "Q5.2",
+   "title": "Jonah Goldberg: No. Iran was badly beaten militarily, yet the war so far is a politica",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
+  },
+  {
+   "id": "Q5.3",
+   "title": "John G. Ferrari and Dillon Prochnicki: The Navy could not force it open in March; even best-case convoys woul",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/dire-straits-mines-missiles-drones-and-the-autonomy-gap/"
+  },
+  {
+   "id": "Q5.4",
+   "title": "Marc A. Thiessen: The United States has quietly taken control, escorting about 10 millio",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/could-iran-try-a-midterms-october-surprise/"
+  },
+  {
+   "id": "Q5.5",
+   "title": "Kori Schake: Closer in intent: the war put Guards who want a bomb fully in power, a",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/who-is-responsible-for-the-iran-debacle/"
+  },
+  {
+   "id": "Q5.6",
+   "title": "Matthew Continetti: By returning to major combat against the Guards' leadership and Iran's",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/irans-regime-is-the-problem/"
+  },
+  {
+   "id": "Q5.7",
+   "title": "Peter J. Wallison: By patience: steady military and economic pressure until the system br",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/economics/international-economics/how-to-think-about-trump-and-iran/"
+  },
+  {
+   "id": "Q5.8",
+   "title": "Jonah Goldberg: Not by a funding cutoff, which would humiliate Washington and let Iran",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
+  },
+  {
+   "id": "Q5.9",
+   "title": "Hal Brands: Hardened: killing Ali Khamenei empowered more radical, risk-taking men",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/trumps-iran-blunder-shows-strategy-can-defeat-firepower/"
+  },
+  {
+   "id": "Q5.10",
+   "title": "Jonah Goldberg: Yes: Iran is starved of oil revenue and its currency is nearly worthle",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
+  },
+  {
+   "id": "Q5.11",
+   "title": "Dan Blumenthal, Alexis Turek, Julia Irvin and colleagues: It stopped China's purchases of Iranian oil, but China now gets other ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/china-taiwan-update-december-11-2026/"
+  },
+  {
+   "id": "Q5.12",
+   "title": "Hal Brands: It shows Riyadh that Washington is overstretched and unreliable, yet l",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/commentary/saudi-arabia-cant-trust-the-us-but-has-no-other-options/"
+  },
+  {
+   "id": "Q5.13",
+   "title": "Anand Toprani and John G. Ferrari: A years-long Navy recovery. Money cannot buy back the time lost in shi",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.aei.org/research-products/report/no-workaround-the-navys-yearslong-recovery-and-the-choices-it-demands/"
+  },
+  {
+   "id": "Q6.0",
+   "title": "Michael Doran: Iran's nuclear program is buried and its navy sunk; the campaign was a",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/foreign-policy/seven-myths-about-iran-war-michael-doran"
+  },
+  {
+   "id": "Q6.1",
+   "title": "Can Kasapoğlu: Iran's missile and drone forces took heavy losses but still function a",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/foreign-policy/between-attrition-adaptation-assessing-irans-missile-drone-warfare-capabilities-can-kasapoglu"
+  },
+  {
+   "id": "Q6.2",
+   "title": "Bryan Clark: The blockade has not made Iran yield; the likely end is a strait run b",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/trumps-american-territory-plan-hormuz-maximalist-demand-bryan-clark"
+  },
+  {
+   "id": "Q6.3",
+   "title": "Michael Doran: Trump has the stronger case: the U.S. military says it has helped move",
+   "verdict": "corrected",
+   "note": "The billion barrels is a CENTCOM claim, now labelled.",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "Q6.4",
+   "title": "Michael Doran: Further away: Iran is poorer, isolated and further from breakout than ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/foreign-policy/how-iran-war-ends-michael-doran"
+  },
+  {
+   "id": "Q6.5",
+   "title": "William Schneider Jr.: The uranium is unaccounted for and Iran could skip development by impo",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/how-iran-can-rapidly-acquire-nuclear-weapons-without-developing-them-william-schneider"
+  },
+  {
+   "id": "Q6.6",
+   "title": "Ludovic Hood: Through long economic containment backed by force, not regime change b",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/we-cant-think-straight-about-iran-we-must-ludovic-hood"
+  },
+  {
+   "id": "Q6.7",
+   "title": "Nikki R. Haley: By finishing the war, not by negotiating with Tehran.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/us-must-end-war-iran-finish-it-right-nikki-haley"
+  },
+  {
+   "id": "Q6.8",
+   "title": "Michael Doran: Clerical rule is giving way to a military dictatorship run by the Revo",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "Q6.9",
+   "title": "Ludovic Hood: Yes: new Iranian oil loadings have been close to zero since August.",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/we-cant-think-straight-about-iran-we-must-ludovic-hood"
+  },
+  {
+   "id": "Q6.10",
+   "title": "Husain Haqqani: Only in part: trade routes over land keep Iran going, and there is no ",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/foreign-policy/multiple-trade-routes-help-iran-evade-sanctions-husain-haqqani"
+  },
+  {
+   "id": "Q6.11",
+   "title": "Zineb Riboua: A strained Iran gives Riyadh its best chance yet, though no guarantee,",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/houthi-defeat-closer-we-think-zineb-riboua"
+  },
+  {
+   "id": "Q6.12",
+   "title": "William Schneider Jr.: Munitions are being used faster than industry can replace them, and mo",
+   "verdict": "confirmed",
+   "note": "Matches the author's argument on the cited page.",
+   "url": "https://www.hudson.org/national-security-defense/americas-systemic-munitions-shortfall-william-schneider"
+  },
+  {
+   "id": "F0.0",
+   "title": "Raphael S. Cohen: Iran's strategy of striking its neighbors \"will almost certainly backf",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.rand.org/pubs/commentary/2026/03/irans-escalation-strategy-wont-work.html"
+  },
+  {
+   "id": "F0.1",
+   "title": "Raphael S. Cohen: Iran would \"eventually struggle to sustain even its current rate of mi",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.rand.org/pubs/commentary/2026/04/trumps-iran-war-is-a-dilemma-not-a-debacle.html"
+  },
+  {
+   "id": "F0.2",
+   "title": "Alexandra Stark: No one should assume an Iran deal will bind the Houthis, who could rei",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.rand.org/pubs/commentary/2026/09/never-underestimate-the-houthis.html"
+  },
+  {
+   "id": "F0.3",
+   "title": "Raphael S. Cohen: The Israel-Iran quiet would not last and the next round would be bigge",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.rand.org/pubs/commentary/2026/01/the-israel-iran-detente-wont-last.html"
+  },
+  {
+   "id": "F0.4",
+   "title": "Michael Stephens and John Kennedy: A Revolutionary Guard-led \"suppression and succession\" path could yiel",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.rand.org/pubs/commentary/2026/03/who-or-what-will-replace-irans-supreme-leader-ali-khamenei.html"
+  },
+  {
+   "id": "F0.5",
+   "title": "Raphael S. Cohen and Howard J. Shatz: Time is on Washington's side: unless Iran steadies its economy, it wil",
+   "verdict": "corrected",
+   "note": "Outcome was out of date: the stopgap passed the Senate 82-14 and was signed December 12.",
+   "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+  },
+  {
+   "id": "F1.0",
+   "title": "Stacie Pettyjohn and Philip Sheers: Every extra week at high tempo would leave a munitions deficit industr",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/cnas-insights/insights-sustaining-war-in-iran"
+  },
+  {
+   "id": "F1.1",
+   "title": "Becca Wasser: Normal traffic through the strait was unlikely while war raged.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/commentary/what-it-would-take-to-reopen-the-strait-of-hormuz"
+  },
+  {
+   "id": "F1.2",
+   "title": "Becca Wasser: Tehran and Washington would \"keep fighting on and off\" to wear each ot",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/commentary/the-impossible-middle-east"
+  },
+  {
+   "id": "F1.3",
+   "title": "Stacie Pettyjohn and Philip Sheers: If full-scale fighting resumes, interceptors run out in days, not week",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/commentary/how-to-avoid-disaster-in-the-next-iran-war"
+  },
+  {
+   "id": "F1.4",
+   "title": "Franz-Stefan Gady: The attackers risked a war of attrition that would exhaust their best ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/commentary/iran-israel-and-the-u-s-are-racing-the-clock"
+  },
+  {
+   "id": "F1.5",
+   "title": "Mark Nevitt: No single nation could reopen the strait \"on any meaningful timeline.\"",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/commentary/mined-and-blockaded-irans-unlawful-mining-and-the-u-s-port-blockade"
+  },
+  {
+   "id": "F1.6",
+   "title": "Becca Wasser: Repeated pauses would let both sides rearm and could widen the war.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/video/us-iran-war-risks-repeated-cycles-of-fighting"
+  },
+  {
+   "id": "F1.7",
+   "title": "Carlton Haelig: Paying for missiles through reconciliation is risky, because it needs ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget"
+  },
+  {
+   "id": "F2.0",
+   "title": "Kelly A. Grieco: Air strikes alone would not topple the government; Iran would emerge b",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/experts-react-what-the-epic-fury-iran-strikes-signal-to-the-world/"
+  },
+  {
+   "id": "F2.1",
+   "title": "Robert Ford: The regime could last a long time without a united opposition that has",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/what-would-be-indicators-of-regime-collapse-in-iran/"
+  },
+  {
+   "id": "F2.2",
+   "title": "Peter Slezkine and Jennifer Kavanagh: Military force would probably fail to reopen the strait.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/flip-the-script-in-the-strait-how-a-unilateral-ceasefire-could-pressure-tehran-to-restore-navigation/"
+  },
+  {
+   "id": "F2.3",
+   "title": "Evan Cooper and Will A. Smith: Unless Washington asked for less, the June ceasefire would be only an ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/a-lesson-on-maximalism-from-the-war-with-iran/"
+  },
+  {
+   "id": "F2.4",
+   "title": "Leonardo Jacopo Maria Mazzucco: The strait would not go back to its pre-war rules.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/iran-uses-diplomacy-and-coercion-to-perpetuate-control-of-the-strait-of-hormuz/"
+  },
+  {
+   "id": "F2.5",
+   "title": "Fatima Abo Alasrar: Mocha would not be the end of the Houthi campaign.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/why-the-houthi-capture-of-mocha-matters-far-beyond-yemen/"
+  },
+  {
+   "id": "F2.6",
+   "title": "Javad Heiran-Nia: September 30 would open a longer negotiation over militia weapons in I",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/why-iran-backed-iraqi-armed-groups-are-hedging-on-disarmament/"
+  },
+  {
+   "id": "F2.7",
+   "title": "Barbara Slavin: Trump might launch a massive new assault between the midterms and Janu",
+   "verdict": "corrected",
+   "note": "The \"no immediate plan\" remark was on December 22, not December 23.",
+   "url": "https://www.stimson.org/2026/the-lame-duck-period-is-full-of-peril-in-the-war-on-iran/"
+  },
+  {
+   "id": "F2.8",
+   "title": "Barbara Slavin: Iran's new leaders were \"unlikely to steer Iran on a more conciliatory",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/irans-not-so-new-leaders-may-strike-a-hard-bargain/"
+  },
+  {
+   "id": "F2.9",
+   "title": "Fatima Abo Alasrar: The Houthis could not sustain anything like their 2024 missile tempo; ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.stimson.org/2026/how-to-read-the-houthis-late-entry-into-the-iran-war/"
+  },
+  {
+   "id": "F2.10",
+   "title": "Danny Citrinowicz: Outside military pressure \"has often reinforced, rather than weakened,",
+   "verdict": "corrected",
+   "note": "He wrote of a pattern (\"has often reinforced\"), not a flat prediction. Now quoted.",
+   "url": "https://www.stimson.org/2026/israels-strategic-consensus-on-iran-and-its-risks/"
+  },
+  {
+   "id": "F3.0",
+   "title": "George Beebe and Trita Parsi: Air power alone would not bring regime change.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/2026/03/26/an-iran-exit-plan/"
+  },
+  {
+   "id": "F3.1",
+   "title": "Steven Kosiak: The war would not reach $200 billion for the Pentagon by September 30 ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/research/iran-war-costs-what-we-know-and-where-we-might-be-headed/"
+  },
+  {
+   "id": "F3.2",
+   "title": "Hadi Kahalzadeh: The memorandum was a narrow chance; without a real trade the two sides",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/research/containment-resistance-and-the-mou-the-us-iran-negotiations-in-historical-context/"
+  },
+  {
+   "id": "F3.3",
+   "title": "Trita Parsi: The strike on Larak Island would very likely bring an Iranian answer.",
+   "verdict": "corrected",
+   "note": "\"The same day\" changed to \"within hours, overnight to August 31\". Verdict held is fair.",
+   "url": "https://www.aljazeera.com/news/2026/8/31/iran-attacks-jordan-uae-after-us-bombs-larak-island-whats-the-latest"
+  },
+  {
+   "id": "F3.4",
+   "title": "Steven Simon: A new Israeli government would keep confronting Iran.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/research/a-new-government-in-israel-what-the-future-might-hold/"
+  },
+  {
+   "id": "F3.5",
+   "title": "Amir Handjani: The war would end with Iran operating Hormuz as a tolled waterway with",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/2026/04/07/the-war-will-end-with-a-hormuz-toll-booth/"
+  },
+  {
+   "id": "F3.6",
+   "title": "Hadi Kahalzadeh: Iran's economy may outlast Trump's presidency; hardship will not force",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/2026/08/25/irans-economy-may-outlast-trumps-presidency/"
+  },
+  {
+   "id": "F3.7",
+   "title": "Amir Handjani and Sarang Shidore: China, India and Russia might hold the key to ending the war.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/2026/09/15/only-china-india-and-russia-can-end-the-iran-war/"
+  },
+  {
+   "id": "F3.8",
+   "title": "Amir Handjani: Gulf states, Turkey and Pakistan could carry the diplomacy and a share",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://quincyinst.org/2026/06/26/the-united-states-is-now-a-guarantor-of-last-resort/"
+  },
+  {
+   "id": "F4.0",
+   "title": "Daniel DePetris: The chance that \"Economic D-Day\" makes Iran give up the strait is \"nea",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/opinion/trumps-iran-economic-d-day-is-delusional/"
+  },
+  {
+   "id": "F4.1",
+   "title": "Daniel DePetris: Iran would \"most certainly\" keep more power over strait traffic than b",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/opinion/why-the-trump-administration-will-have-to-accept-a-hormuz-toll/"
+  },
+  {
+   "id": "F4.2",
+   "title": "Jennifer Kavanagh: The war would convince Tehran that a bomb is the only path to security",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/opinion/the-end-of-the-non-proliferation-paradigm/"
+  },
+  {
+   "id": "F4.3",
+   "title": "Jennifer Kavanagh: Escalating in July would only make the outcome worse and force could n",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/press-releases/escalation-against-iran-increases-risks-to-us-troops/"
+  },
+  {
+   "id": "F4.4",
+   "title": "Victoria Flick: If the Houthis closed the Bab al-Mandab as well, ships would have to g",
+   "verdict": "downgraded",
+   "note": "Verdict cut from held to partly. The Bab al-Mandab was not closed: Lloyd's List counted 1,380 passages in November, the most since December 2023. Forecast reworded to the open text.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
+  },
+  {
+   "id": "F4.5",
+   "title": "Daniel DePetris: Iran would not sit still under the blockade; Saudi Arabia faced a two-",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/opinion/will-iran-become-a-two-front-war/"
+  },
+  {
+   "id": "F4.6",
+   "title": "Alexander Langlois: The Red Sea alliance was unlikely to stop the Houthis from disrupting ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.defensepriorities.org/opinion/saudi-arabias-new-maritime-coalition-is-a-warning-for-the-us/"
+  },
+  {
+   "id": "F5.0",
+   "title": "Marc A. Thiessen: There was \"no downside to striking the regime,\" and before the year wa",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://responsiblestatecraft.org/iran-war-predictions/"
+  },
+  {
+   "id": "F5.1",
+   "title": "Michael Rubin: Iran could keep the strait closed only for a short time, because it la",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/irans-blockade-of-the-strait-of-hormuz-is-destined-to-fail/"
+  },
+  {
+   "id": "F5.2",
+   "title": "John G. Ferrari and Dillon Prochnicki: Even a best-case convoy plan would restore only about 10 percent of no",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/dire-straits-mines-missiles-drones-and-the-autonomy-gap/"
+  },
+  {
+   "id": "F5.3",
+   "title": "Roger Pielke Jr.: The war would cost the average U.S. household about $1,035 in extra fu",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/the-economic-costs-of-the-iran-war-thb-sept-update/"
+  },
+  {
+   "id": "F5.4",
+   "title": "Michael Rubin: Iran would close the strait again once U.S. pressure eased.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/the-strait-of-hormuz-will-be-closed-as-soon-as-the-u-s-navy-leaves/"
+  },
+  {
+   "id": "F5.5",
+   "title": "Marc A. Thiessen: Two more weeks of major combat would bring decisive victory.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/trump-is-14-days-from-decisive-victory-in-iran/"
+  },
+  {
+   "id": "F5.6",
+   "title": "Hal Brands: The June deal would be \"more of an intermission than a conclusion,\" an",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/commentary/peace-with-iran-wont-end-conflict-in-the-gulf/"
+  },
+  {
+   "id": "F5.7",
+   "title": "Kori Schake: \"So the war is evidently over.\"",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/who-is-responsible-for-the-iran-debacle/"
+  },
+  {
+   "id": "F5.8",
+   "title": "Dustin Walker: More air and missile strikes might not make Iran settle on American te",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/munitions-misconceptions-operation-epic-fury/"
+  },
+  {
+   "id": "F5.9",
+   "title": "Benjamin Zycher: Fuel prices will not return to their February level, because the dange",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.aei.org/domestic-policy/the-gasoline-tax-yo-yo-and-the-international-market-for-crude-oil/"
+  },
+  {
+   "id": "F6.0",
+   "title": "Zineb Riboua: The Revolutionary Guards were approaching their \"terminal phase\" as a ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/defense-strategy/how-america-broke-iranian-regime-zineb-riboua"
+  },
+  {
+   "id": "F6.1",
+   "title": "Zineb Riboua: The pieces were in place for the Islamic Republic to fall without U.S.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/defense-strategy/all-pieces-are-lining-regime-change-iran-zineb-riboua"
+  },
+  {
+   "id": "F6.2",
+   "title": "Michael Doran: A quick ceasefire would only be a pause.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/foreign-policy/trump-can-deliver-lasting-victory-iran-heres-how-michael-doran"
+  },
+  {
+   "id": "F6.3",
+   "title": "Michael Doran: The memorandum was a tactical retreat and hostilities would resume.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/foreign-policy/us-iran-deal-it-really-so-bad-michael-doran"
+  },
+  {
+   "id": "F6.4",
+   "title": "Michael Doran: The war would end with a signed memorandum, a reopened strait, stalled",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/foreign-policy/how-iran-war-ends-michael-doran"
+  },
+  {
+   "id": "F6.5",
+   "title": "Ludovic Hood: Economic containment could harden into a stalemate that Tehran claims ",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/global-economy/trumps-iran-war-gordian-knot-ludovic-hood"
+  },
+  {
+   "id": "F6.6",
+   "title": "Zineb Riboua: The Houthis were closer to defeat than people thought.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/national-security-defense/houthi-defeat-closer-we-think-zineb-riboua"
+  },
+  {
+   "id": "F6.7",
+   "title": "Bryan Clark: A settlement could leave Iran and Oman running the strait under a fee.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/national-security-defense/trumps-american-territory-plan-hormuz-maximalist-demand-bryan-clark"
+  },
+  {
+   "id": "F6.8",
+   "title": "Michael Doran: Iran's next answer could be an Iraqi front against Kuwait and Jordan.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "F6.9",
+   "title": "Husain Haqqani: Pakistan's reliability as a security partner for Saudi Arabia was \"que",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/national-security-defense/emerging-saudi-pakistan-turkiye-nexus-Husain-Haqqani"
+  },
+  {
+   "id": "F6.10",
+   "title": "Can Kasapoğlu: Iran \"could end up a military dictatorship when current military opera",
+   "verdict": "confirmed",
+   "note": "Forecast matches the source and the verdict is fair.",
+   "url": "https://www.hudson.org/missile-defense/operation-epic-fury-situation-report-battlefield-effects-strategic-outcomes-can-kasapoglu"
+  },
+  {
+   "id": "SD0",
+   "title": "Is time on Washington's side?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+  },
+  {
+   "id": "SD1",
+   "title": "Should the new Congress cut off money for the war?",
+   "verdict": "corrected",
+   "note": "Side A misfiled Kristian as backing a funding cutoff. Added Scarlett Kennedy, who does.",
+   "url": "https://quincyinst.org/2026/11/11/what-democrats-should-do-now-from-anti-war-wave-to-pro-america-future/"
+  },
+  {
+   "id": "SD2",
+   "title": "Did the campaign achieve its military aims?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.hudson.org/foreign-policy/seven-myths-about-iran-war-michael-doran"
+  },
+  {
+   "id": "SD3",
+   "title": "Has U.S. force reopened the strait?",
+   "verdict": "corrected",
+   "note": "\"Force alone\" moved from Wasser to Nevitt.",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "SD4",
+   "title": "Would a fee paid to Iran be an acceptable price for an open strait?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://responsiblestatecraft.org/straight-of-hormuz-toll/"
+  },
+  {
+   "id": "SD5",
+   "title": "What should happen to the damaged U.S. bases in the Gulf?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.stimson.org/2026/dont-rebuild-americas-gulf-bases/"
+  },
+  {
+   "id": "SD6",
+   "title": "Is Iran closer to a bomb than before the war?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.hudson.org/foreign-policy/how-iran-war-ends-michael-doran"
+  },
+  {
+   "id": "SD7",
+   "title": "Did allies pull the United States into the war?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.stimson.org/2026/assumption-testing-the-iran-war-is-a-case-of-alliance-entanglement/"
+  },
+  {
+   "id": "SD8",
+   "title": "How well did U.S. missile defenses work?",
+   "verdict": "corrected",
+   "note": "Jordan's claim and U.S. officials' account separated; \"Well\" changed to \"Mostly\".",
+   "url": "https://www.hudson.org/national-security-defense/where-does-iran-war-go-next-michael-doran"
+  },
+  {
+   "id": "SD9",
+   "title": "What has the war cost Americans?",
+   "verdict": "confirmed",
+   "note": "Both sides match the cited authors.",
+   "url": "https://www.aei.org/foreign-and-defense-policy/military-deployments-in-the-middle-east-and-the-defense-budget/"
+  },
+  {
+   "id": "houseView0",
+   "title": "RAND Corporation",
+   "verdict": "corrected",
+   "note": "Stark's warning came about six weeks, not two months, before the war resumed.",
+   "url": ""
+  },
+  {
+   "id": "houseView1",
+   "title": "Center for a New American Security (CNAS)",
+   "verdict": "corrected",
+   "note": "Wasser and Nevitt separated on what force can do.",
+   "url": ""
+  },
+  {
+   "id": "houseView3",
+   "title": "Quincy Institute for Responsible Statecraft",
+   "verdict": "corrected",
+   "note": "Handjani's reading of Saudi thinking is no longer stated as fact.",
+   "url": ""
+  },
+  {
+   "id": "houseView4",
+   "title": "Defense Priorities",
+   "verdict": "corrected",
+   "note": "Kelanic's toll argument dated to October, not August.",
+   "url": ""
+  },
+  {
+   "id": "gaps",
+   "title": "Gaps: household cost, inflation, missile count",
+   "verdict": "corrected",
+   "note": "Sourcing notes brought into line with the pages; a third Moody's household figure added.",
+   "url": ""
+  }
+ ]
+}

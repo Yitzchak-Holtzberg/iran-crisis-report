@@ -3218,7 +3218,7 @@
     "https://www.kpler.com/hormuz",
     "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
    ],
-   "houseView": "In early March Kpler expected the strait to reopen within days. By 1 October it had dropped the idea that recovery needs a deal: shuttle tankers and transfers off Oman had rebuilt exports. Its base case is now stalemate through 2027. It says the blockade has stopped Iran's crude exports, and warns that falling prices make Iranian escalation more likely. Why the totals differ. The IEA averages a calendar month and counts crude, gas liquids and fuels from every Gulf producer but Oman, Iran included. Kpler usually quotes seven days of confirmed cargoes, and the newest week typically settles 1.5 to 2 times higher. It leaves out Iranian oil and gas liquids, and adds oil found off Oman that it cannot yet trace. Vortexa counts crude and fuels it has seen cross; first figures are preliminary, and its treatment of Iran varies. Goldman estimates everything leaving the Gulf by any route, dark ships included, so its 20.4 million barrels a day for November is not a Hormuz number. For the same month the counts nearly agree: the IEA and Kpler both had 11.8 for November, and Kpler and Vortexa both had about 8.5 of crude for October. The yardsticks differ more. Normal is 17.1 to Kpler and about 20 to the IEA, so the same 11.8 is 69% or just under 60%. Iran now ships almost nothing, so leaving it out barely changes today's count, but it shrinks normal: Kpler's September crude total was 100% of pre-war without Iran and 91% with it.",
+   "houseView": "In early March Kpler expected the strait to reopen within days. By 1 October it no longer thought recovery needed a deal: shuttle tankers and transfers off Oman had rebuilt exports. Its base case is now stalemate through 2027. It says the blockade has stopped Iran's crude exports, and warns that falling prices make Iranian escalation likelier. Why the totals differ. The IEA averages a calendar month and counts crude, gas liquids and fuels from every Gulf producer but Oman, Iran included. Kpler usually quotes seven days of cargoes, and the newest week is a floor that later finds can lift. It leaves out Iranian oil and gas liquids, and adds oil found off Oman that it cannot yet trace. Vortexa counts crude and fuels seen to cross; first figures are preliminary and its treatment of Iran varies. Goldman estimates everything leaving the Gulf by any route, so its 20.4 million barrels a day for November is not a Hormuz number. No report says how it treats Iran. Over a whole month the gaps narrow. The IEA and Kpler (as reported) both had 11.8 for November; Kpler and Vortexa both had about 8.5 of crude for October. The yardsticks differ more. Normal is 17.1 to Kpler and about 20 to the IEA, so 11.8 is 69% or just under 60%. Iran ships almost nothing now, so leaving it out barely moves today's count but shrinks normal: Kpler's September crude was 100% of pre-war without Iran and 91% with it.",
    "publications": [
     {
      "title": "Hormuz ship attacks reach weekly record (BBC Verify, with Kpler data and Homayoun Falakshahi)",
@@ -7711,8 +7711,102 @@
    ]
   }
  ],
- "sharpestDisagreements": [],
+ "sharpestDisagreements": [
+  {
+   "question": "How much oil crossed Hormuz in the week to 18 October?",
+   "sideA": "Kpler: about 14 million barrels a day.",
+   "sideB": "Vortexa: 9.2 million for the same week. Much of the gap appears to come from what counts as crossed. Kpler adds oil found on ships off Oman that it cannot yet trace; Vortexa waits until it sees the crossing. For October as a whole, on crude alone, the two agree at about 8.5 million.",
+   "urls": [
+    "https://politifact.com/factchecks/2026/nov/11/byron-donalds/florida-byron-donalds-iran-war-strait-hormuz-oil/",
+    "https://www.kpler.com/blog/explainer-the-nuances-of-reading-hormuz-oil-flows-data",
+    "https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Crude%20(2026-11-02).pdf"
+   ]
+  },
+  {
+   "question": "Are Gulf oil exports back to normal?",
+   "sideA": "Kpler (17 December, via Bloomberg): nearly. Hormuz and the routes round it carried 22.9 million barrels a day in the week to 7 December, against 23.3 before the war.",
+   "sideB": "IEA (11 December): no. All Gulf exports averaged 17.8 million in November, 28% below pre-war. Goldman sits between, at 20.4 million and 88% of the 2025 average. Kpler's figure is one strong week without Iranian oil. The IEA's is a full month with Iran included.",
+   "urls": [
+    "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+    "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/",
+    "https://www.zawya.com/en/projects/energy/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs-2884436"
+   ]
+  },
+  {
+   "question": "Does recovery need a peace deal?",
+   "sideA": "Kpler's Matt Wright (1 October): no. Diplomacy is now an accelerator and not a precondition, because crude found other ways out.",
+   "sideB": "IEA: only a full and unconditional reopening fixes the market. The IMF's October outlook had reopening start only in March 2027. Fuels and gas support that side: Goldman projected December fuel exports at 62% of the 2025 average and gas at 57%.",
+   "urls": [
+    "https://www.kpler.com/blog/hormuz-normalisation-no-longer-needs-to-wait-for-a-deal-08156",
+    "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/",
+    "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+    "https://www.vortexa.com/insights/mideast-gulf-clean-product-export",
+    "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html"
+   ]
+  },
+  {
+   "question": "Did the world use less oil in 2026?",
+   "sideA": "OPEC (December): no. Demand still grew, by 0.12 million barrels a day.",
+   "sideB": "IEA: demand fell by 2.7 million barrels a day. EIA: it fell by 2.3 million. The International Energy Forum puts the gap between the highest and lowest totals at 3.4 million.",
+   "urls": [
+    "https://www.opec.org/assets/assetdb/momr-december-2026.pdf",
+    "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/december-2026/ief-comparative-analysis-12-2026.pdf",
+    "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/"
+   ]
+  },
+  {
+   "question": "Will there be too much oil in 2027?",
+   "sideA": "IEA, Kpler and Goldman: yes. They expect a surplus of about 2.5, 2.1 and 2 million barrels a day. The IEA and Kpler both cut their estimates in December.",
+   "sideB": "OPEC's Haitham Al Ghais (18 June) said glut forecasts were not based on facts. Bruegel (15 June) expected the market to stay short well into 2027. Neither has been tested yet.",
+   "urls": [
+    "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/",
+    "https://www.kpler.com/blog/a-smaller-surplus-meets-the-restocking-cycle-around-1-mbd-of-2027-length-could-be-absorbed",
+    "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Massive-Oil-Glut-in-2027.html",
+    "https://www.cnbc.com/2026/06/18/opec-iea-supply-glut-forecast-critical-strait-hormuz-reopens-oil.html",
+    "https://www.bruegel.org/analysis/europe-must-prepare-possible-oil-supply-crunch"
+   ]
+  },
+  {
+   "question": "What will oil cost in 2027?",
+   "sideA": "EIA and the World Bank: much less. EIA has Brent at $77 by late 2027 and the Bank has a $79 average.",
+   "sideB": "Goldman: an average of $88. Kpler is between them at $83. The Bank also gives $105 if fighting cuts supply again. All rest on oil continuing to get out without a settlement.",
+   "urls": [
+    "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+    "https://openknowledge.worldbank.org/bitstreams/b89c473c-d071-4aa4-9f4d-174281aaf0be/download",
+    "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+    "https://www.kpler.com/blog/attrition-does-the-pricing"
+   ]
+  },
+  {
+   "question": "Should governments have released emergency oil faster in October?",
+   "sideA": "IEA members backed speeding up the 400-million-barrel release agreed in March, with diesel the main worry (9 October).",
+   "sideB": "Bruegel (2 December): stocks went out under U.S. pressure although its authors saw no evidence of physical shortage. Markets should be left to work until shortages are physical.",
+   "urls": [
+    "https://www.rigzone.com/news/iea_members_support_oil_stock_release_acceleration-09-oct-2026-184812-article/",
+    "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis"
+   ]
+  },
+  {
+   "question": "Is the strait almost empty or more than half full?",
+   "sideA": "UNCTAD (18 December): recorded activity through Hormuz was down more than 90% on the year. The IMF's PortWatch, built the same way, also shows a strait almost empty of traffic.",
+   "sideB": "IEA and Kpler: oil through it was roughly 60 to 70% of normal in November. Both can be true. The first counts ships that broadcast their position; the second counts cargo, most of it on tankers sailing with transponders off.",
+   "urls": [
+    "https://unctad.org/news/strait-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth",
+    "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/",
+    "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
+   ]
+  }
+ ],
  "gaps": [
-  "Draft: Oxford Institute, Columbia, S&P Global, Argus, IMF, World Bank, UNCTAD and Bruegel sections still to be added."
+  "IEA report pages refuse automated readers. The reports from August to December were read through search extracts and Reuters' syndicated stories. Page numbers and tables could not be checked.",
+  "Goldman's research goes to clients only. Every figure is as the press reported it, and no report says whether its totals include Iranian oil. Totals for January, February, April, May, September and October were not found.",
+  "Kpler's monthly total of 11.8 million barrels a day for November comes from extracts of a Reuters report of 14 December. The Reuters story itself and a matching Kpler page were not found.",
+  "Same number, different contents: the IEA's 11.8 for November includes gas liquids and Kpler's does not. The match should not be read as proof that the two methods agree.",
+  "No Vortexa monthly total for November or December was found, so the latest like-for-like month across all trackers is October.",
+  "OPEC, UNCTAD and Bruegel have no entries under positions. None of them says who controls the strait, how the war should end or whether the blockade is working, and nothing was written in to fill the space.",
+  "No entry here answers whether the war's military aims were met, or the questions on the bomb, the strength of the Iranian state and U.S. readiness. The World Bank answers only on Hormuz.",
+  "Not opened, and resting on search extracts: 12 of 19 IEA entries, all six from UNCTAD, four from the IMF, three from Columbia, one from Bruegel and OPEC's December report.",
+  "Oxford Institute for Energy Studies, S&P Global and Argus have no section of their own. Argus is used only as a source for Vortexa and OPEC+ figures.",
+  "December is incomplete for every tracker. The first full-month totals are due in January 2027 and late-found dark cargoes usually push the weekly numbers up."
  ]
 }

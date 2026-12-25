@@ -1,1 +1,52 @@
-[{"slug":"now","label":"Now","href":"index.html"},{"slug":"war","label":"The war","href":"war.html"},{"slug":"strait","label":"The strait","href":"strait.html"},{"slug":"forces","label":"Forces","href":"forces.html"},{"slug":"iran","label":"Inside Iran","href":"inside-iran.html"},{"slug":"diplomacy","label":"Diplomacy","href":"diplomacy.html"},{"slug":"experts","label":"Think tanks","href":"think-tanks.html"},{"slug":"next","label":"What’s next","href":"next.html"}]
+[
+ {
+  "slug": "now",
+  "label": "Now",
+  "href": "index.html"
+ },
+ {
+  "slug": "war",
+  "label": "The war",
+  "href": "war.html"
+ },
+ {
+  "slug": "strait",
+  "label": "The strait",
+  "href": "strait.html"
+ },
+ {
+  "slug": "forces",
+  "label": "Forces",
+  "href": "forces.html"
+ },
+ {
+  "slug": "inside",
+  "label": "Inside Iran",
+  "href": "inside-iran.html"
+ },
+ {
+  "slug": "region",
+  "label": "The region",
+  "href": "region.html"
+ },
+ {
+  "slug": "diplomacy",
+  "label": "Diplomacy",
+  "href": "diplomacy.html"
+ },
+ {
+  "slug": "assessment",
+  "label": "Assessment",
+  "href": "assessment.html"
+ },
+ {
+  "slug": "think-tanks",
+  "label": "Think tanks",
+  "href": "think-tanks.html"
+ },
+ {
+  "slug": "next",
+  "label": "What’s next",
+  "href": "next.html"
+ }
+]

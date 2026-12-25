@@ -1,0 +1,1321 @@
+{
+ "slug": "csis-strategy",
+ "items": [
+  {
+   "id": "houseView",
+   "title": "House view",
+   "verdict": "confirmed",
+   "note": "Each sentence follows a checked entry. Dunford took office on 7 May, as CSIS announced.",
+   "url": "https://www.csis.org/news/csis-announces-joseph-f-dunford-next-ceo"
+  },
+  {
+   "id": "P0",
+   "title": "How Drones, Satellites, and AI Are Changing War (The High Top)",
+   "verdict": "confirmed",
+   "note": "Event page description, both names and the 21 December date seen in a CSIS search extract; it matches the thesis. The page refuses automated readers.",
+   "url": "https://www.csis.org/events/how-drones-satellites-and-ai-are-changing-war"
+  },
+  {
+   "id": "P1",
+   "title": "How Can America Compete, Deter, and Lead in 2027? (State of Play transcript)",
+   "verdict": "confirmed",
+   "note": "Found again by an independent search: page, 18 December date and speakers match, and Dunford's words on pressure, the strait and a regional track come back the same way in several extracts. Never read in full.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "P2",
+   "title": "Why Wars Aren't Ending: Ukraine and Iran Drag On (The High Top)",
+   "verdict": "confirmed",
+   "note": "Listed on 16 December; description only.",
+   "url": "https://www.youtube.com/watch?v=CcfrgpbyWGs"
+  },
+  {
+   "id": "P3",
+   "title": "Nuclear Nonproliferation and Verification Challenges: A Conversation with Director General Rafael Mariano Grossi (transcript)",
+   "verdict": "corrected",
+   "note": "Page, date, moderator, Bushehr, the three stockpile sites and the verification argument confirmed in fresh extracts. The exact wording of the quotation could not be found again, so it was removed; the Fordow line now follows the extract.",
+   "url": "https://www.csis.org/analysis/nuclear-nonproliferation-and-verification-challenges-conversation-director-general-rafael"
+  },
+  {
+   "id": "P4",
+   "title": "Yemen's Trajectory and the Need for a New Strategy",
+   "verdict": "corrected",
+   "note": "The three futures were wrong. The article gives a long war of attrition (most likely), Houthi victories sealed by side deals (increasingly likely) and a wider war (least likely), not a Saudi-Houthi deal, a stalemate or a wider war. Policy line rewritten; quote exact.",
+   "url": "https://mero.iq/houthi-expansion-leaves-riyadh-no-choice-but-containment/"
+  },
+  {
+   "id": "P5",
+   "title": "Mark Cancian on the Iran War (C-SPAN, Washington Journal)",
+   "verdict": "confirmed",
+   "note": "Every point checked against the caption file: 39 days, half of the high-end missiles left, $48 billion, the $35-38 billion CSIS range, the greatly increased oil flow and \"long-term strangulation strategy\".",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "P6",
+   "title": "Yacoubian in \"Donald Trump Appears to Be Trying to 'Quiet Quit' the Iran War Without Admitting It Failed, a Professor Argues\" (National Security Journal, quoting her AP interview)",
+   "verdict": "confirmed",
+   "note": "Page opened: quotes exact, 26 November; her remarks were made to AP on 20 November.",
+   "url": "https://nationalsecurityjournal.org/donald-trump-appears-to-be-trying-to-quiet-quit-the-iran-war-without-admitting-it-failed-a-professor-argues/"
+  },
+  {
+   "id": "P7",
+   "title": "Middle Power Ties in the Gulf and Africa: The Iran War Inflection Point",
+   "verdict": "confirmed",
+   "note": "Kenya and Nigeria agreements and the hedge argument match the MERO republication.",
+   "url": "https://www.csis.org/analysis/middle-power-ties-gulf-and-africa-iran-war-inflection-point"
+  },
+  {
+   "id": "P8",
+   "title": "Munition Inventories: An Update Amid Renewed War Risk",
+   "verdict": "corrected",
+   "note": "Quote and shares confirmed. Removed the claim that no THAAD interceptor had arrived since August 2023: that was a March planning figure, and this paper says new ones were re-sequenced to U.S. stocks in 2025 and 2026. Also fixed the ship-launched comparison (against ground-based types, not 'than feared'), the delivery times, the unsupported 3 November date and the policy line.",
+   "url": "https://mero.iq/iran-war-drains-us-munition-stockpiles-needed-for-china/"
+  },
+  {
+   "id": "P9",
+   "title": "Significant Cyber Incidents (Iran entries for 2026)",
+   "verdict": "confirmed",
+   "note": "Counted again in the PDF: seven Iran entries for 2026; figures match.",
+   "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-11/261105_STP_Cyber_Events.pdf"
+  },
+  {
+   "id": "P10",
+   "title": "The Failure of Strategy in the Iran War",
+   "verdict": "confirmed",
+   "note": "Page, host, guest and description confirmed. Still no transcript, and the entry says so.",
+   "url": "https://www.csis.org/podcasts/last-line-defense/failure-strategy-iran-war"
+  },
+  {
+   "id": "P11",
+   "title": "What Are U.S. Military Options in Iran?",
+   "verdict": "corrected",
+   "note": "Full text read; quote and six options confirmed. The policy line claimed he 'leans toward' coercive diplomacy; he calls it the lowest-risk path and recommends none.",
+   "url": "https://mero.iq/us-military-options-in-iran-cannot-guarantee-lasting-gains/"
+  },
+  {
+   "id": "P12",
+   "title": "Fast Following: Military Emulation and Twenty-First-Century Transformation",
+   "verdict": "confirmed",
+   "note": "PDF text: $35,000, 228, 13,000 at $15,000 and three and a half years all match.",
+   "url": "https://www.csis.org/analysis/fast-following-military-emulation-and-twenty-first-century-transformation"
+  },
+  {
+   "id": "P13",
+   "title": "Only the Gulf Can End the Iran War",
+   "verdict": "confirmed",
+   "note": "The search extract gives this title, date and both authors, and the argument for a truce brokered and managed by the Gulf states. Not opened.",
+   "url": "https://www.foreignaffairs.com/united-states/only-gulf-can-end-iran-war"
+  },
+  {
+   "id": "P14",
+   "title": "FY 2027 Defense Funding: Potential Post-Midterm Outcomes",
+   "verdict": "confirmed",
+   "note": "Page and date confirmed. The extract says Congress is unlikely to take up the request as a separate package in the short session, and gives the $21 billion, $60 billion and $350 billion figures.",
+   "url": "https://www.csis.org/analysis/fy-2027-defense-funding-potential-post-midterm-outcomes"
+  },
+  {
+   "id": "P15",
+   "title": "Space Superiority and the Military Tools to Secure It",
+   "verdict": "confirmed",
+   "note": "CSIS extract and co-author Burt's own page agree on authors, date (19 October) and the count of more than 500 satellites, which is the Pentagon's. \"Reportedly\" is kept.",
+   "url": "https://www.csis.org/analysis/space-superiority-and-military-tools-secure-it"
+  },
+  {
+   "id": "P16",
+   "title": "\"Bunker Busters\": Deep Targets, Shallow Stocks",
+   "verdict": "confirmed",
+   "note": "MERO full text: quote, 14 of at least 20 bombs, 33 bases, $429 million against $123 million, ample 2,000-pound stock and possible stress at 5,000 pounds all match.",
+   "url": "https://www.csis.org/analysis/bunker-busters-deep-targets-shallow-stocks"
+  },
+  {
+   "id": "P17",
+   "title": "The Iran War: How Does This End? (HTK Series)",
+   "verdict": "confirmed",
+   "note": "Date and three speakers confirmed in a new search; what they concluded is not known, and the entry says so.",
+   "url": "https://www.csis.org/events/iran-war-how-does-end-htk"
+  },
+  {
+   "id": "P18",
+   "title": "Yacoubian in \"The Battle of Hormuz Is Won. Now Comes the Insurgency Phase\" (Newsweek)",
+   "verdict": "confirmed",
+   "note": "Newsweek page opened: quote and position match. The page shows no date; 9 October comes from the CSIS profile listing.",
+   "url": "https://www.newsweek.com/battle-hormuz-won-now-insurgency-phase-12545451"
+  },
+  {
+   "id": "P19",
+   "title": "How Iran Smuggles Parts for its Drones (The High Top)",
+   "verdict": "confirmed",
+   "note": "CSIS description matches the thesis, including \"decades-old\" parts and the limits of export controls. Date 7 October as listed.",
+   "url": "https://www.csis.org/events/how-iran-smuggles-parts-its-drones-high-top"
+  },
+  {
+   "id": "P20",
+   "title": "The Postwar Threat to Gulf Energy Infrastructure",
+   "verdict": "confirmed",
+   "note": "Page, authors and date confirmed; the argument matches. Two facts from the extract added.",
+   "url": "https://www.csis.org/analysis/postwar-threat-gulf-energy-infrastructure"
+  },
+  {
+   "id": "P21",
+   "title": "The Golden Dome for America Initiative (Senate testimony)",
+   "verdict": "confirmed",
+   "note": "Testimony text: quote exact; diverted PAC-2 and PAC-3 and the Japanese radar match.",
+   "url": "https://www.armed-services.senate.gov/download/testimony/karako-opening-statement"
+  },
+  {
+   "id": "P22",
+   "title": "Is the United States Abandoning Saudi Arabia at Its Moment of Need?",
+   "verdict": "corrected",
+   "note": "Thesis confirmed. The policy line was wrong: he does not call for U.S. support to Saudi air defence; he expects 'imperfect, unsatisfying diplomacy' that may not involve Washington.",
+   "url": "https://mero.iq/saudi-defense-america-leaves-riyadh-alone-under-fire/"
+  },
+  {
+   "id": "P23",
+   "title": "What Iran and Ukraine Reveal About OSINT in War",
+   "verdict": "confirmed",
+   "note": "Full text in saved notes: author, date, hedge (\"ostensibly\") and quote match word for word.",
+   "url": "https://www.csis.org/analysis/what-iran-and-ukraine-reveal-about-osint-war"
+  },
+  {
+   "id": "P24",
+   "title": "Nuclear Statecraft: The Saudi Deal and U.S.-China Competition",
+   "verdict": "corrected",
+   "note": "Existence, date, authors and thesis confirmed. Two evidence lines that no extract supported (the Additional Protocol and a regional race) were replaced with what the extracts say.",
+   "url": "https://www.csis.org/analysis/nuclear-statecraft-saudi-deal-and-us-china-competition"
+  },
+  {
+   "id": "P25",
+   "title": "Iran and the Emerging Security Order in the Middle East",
+   "verdict": "corrected",
+   "note": "Softened to his wording: Iran 'seems to have emerged ... poised to exercise greater power'. The entry had it as an accomplished fact. The quotation is given word for word by a second extract.",
+   "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east"
+  },
+  {
+   "id": "P26",
+   "title": "The U.S. Has Made Progress in Reopening the Strait of Hormuz, but the Iran War Is Far From Over (AP, via PBS)",
+   "verdict": "confirmed",
+   "note": "PBS copy: quote exact.",
+   "url": "https://www.pbs.org/newshour/world/the-u-s-has-made-progress-in-reopening-the-strait-of-hormuz-but-the-iran-war-is-far-from-over"
+  },
+  {
+   "id": "P27",
+   "title": "Imagining an Insurgency in Post-Revolutionary Iran",
+   "verdict": "corrected",
+   "note": "Full text read. The premise is a U.S. ground invasion and occupation, which the entry left out; troop estimate added.",
+   "url": "https://mero.iq/iran-insurgency-could-outlast-a-us-military-victory/"
+  },
+  {
+   "id": "P28",
+   "title": "Karako in \"Air Force Looking for New Systems to Defend Bases Overseas from Missile and Drone Threats\" (Stars and Stripes)",
+   "verdict": "confirmed",
+   "note": "Quote matches the extract of the Stars and Stripes article; page not reopened.",
+   "url": "https://www.stripes.com/branches/air_force/2026-09-10/airforcesamrequestdefense-22807908.html"
+  },
+  {
+   "id": "P29",
+   "title": "The Middle East at a \"Hinge Moment\"",
+   "verdict": "confirmed",
+   "note": "Quote and argument match the search extract; page not opened.",
+   "url": "https://www.csis.org/analysis/middle-east-hinge-moment"
+  },
+  {
+   "id": "P30",
+   "title": "New Satellite Imagery Analysis Reveals an Uptick in 2026 Construction Activity at Pickaxe Mountain",
+   "verdict": "confirmed",
+   "note": "Page text: quote and the shift to the busiest year match.",
+   "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain"
+  },
+  {
+   "id": "P31",
+   "title": "Yacoubian in \"Iran Reignites Strait of Hormuz Fight\" (The Hill, via Yahoo)",
+   "verdict": "confirmed",
+   "note": "Page extract: quote exact, and she adds that it \"spells greater turmoil in the oil market\".",
+   "url": "https://www.yahoo.com/news/politics/articles/iran-reignites-strait-hormuz-fight-212533228.html"
+  },
+  {
+   "id": "P32",
+   "title": "From Shahed to Geran: How Russia Continues to Reinvent the One-Way Attack Drone",
+   "verdict": "corrected",
+   "note": "Authors, date and the point about speed match the CSIS extract. The clause about improvements returning to Iran was not found in this brief; it comes from a different CSIS piece, so it was cut.",
+   "url": "https://www.csis.org/analysis/shahed-geran-how-russia-continues-reinvent-one-way-attack-drone"
+  },
+  {
+   "id": "P33",
+   "title": "Trump's Missile Math Problem (Foreign Policy interview)",
+   "verdict": "corrected",
+   "note": "Page opened: quote, stock (2,500), use (over half, perhaps 1,200 or more) and 36 months all match. The recommendation to stop drawing the stockpile down was firmer than his words, so it was cut.",
+   "url": "https://foreignpolicy.com/2026/08/27/tom-karako-united-states-munitions-missile-stockpiles-iran-war-military-defense-patriot-weapons/"
+  },
+  {
+   "id": "P34",
+   "title": "How Quickly Can the DOD Rebuild and Recast the Munitions Industrial Base?",
+   "verdict": "confirmed",
+   "note": "25 August, both authors and 18-24 months confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/how-quickly-can-dod-rebuild-and-recast-munitions-industrial-base"
+  },
+  {
+   "id": "P35",
+   "title": "Who's Paying for the Iran War? (The High Top)",
+   "verdict": "confirmed",
+   "note": "CSIS description matches: who bears the cost, Asia's burden, and lower Chinese imports steadying the market. Date 25 August as listed.",
+   "url": "https://www.csis.org/events/whos-paying-iran-war-high-top"
+  },
+  {
+   "id": "P36",
+   "title": "Tracking FY 2027 Defense Appropriations, Reconciliation, and the Supplemental Request",
+   "verdict": "confirmed",
+   "note": "$30 billion and $87.6 billion match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/tracking-fy-2027-defense-appropriations-reconciliation-and-supplemental-request"
+  },
+  {
+   "id": "P37",
+   "title": "The Houthis Enter the Iran War and Everything Gets Worse",
+   "verdict": "corrected",
+   "note": "Confirmed in full text. Strength of claim fixed: 'almost certainly not' binding, where the entry said 'probably'. Policy and quote added.",
+   "url": "https://mero.iq/houthi-escalation-widens-iran-war-threatens-saudi-arabia/"
+  },
+  {
+   "id": "P38",
+   "title": "Munitions Shortages After Epic Fury",
+   "verdict": "confirmed",
+   "note": "Listed on 5 August with five months of sustained combat; no transcript.",
+   "url": "https://www.csis.org/events/munitions-shortages-after-epic-fury"
+  },
+  {
+   "id": "P39",
+   "title": "What Trump's Flip-Flopping on Strikes Means for the War With Iran (NPR)",
+   "verdict": "confirmed",
+   "note": "Page text: quote and the sense of weakness match.",
+   "url": "https://www.kcbx.org/2026-08-03/what-trumps-flip-flopping-on-strikes-means-for-the-war-with-iran"
+  },
+  {
+   "id": "P40",
+   "title": "Six Reasons Why the United States Is Low on Munitions",
+   "verdict": "corrected",
+   "note": "Thesis overstated the war as the largest cause; the authors call it 'a major driver ... but it is not the only one'. Usage shares confirmed in the full text.",
+   "url": "https://mero.iq/us-munitions-shortage-exposes-strategic-vulnerability/"
+  },
+  {
+   "id": "P41",
+   "title": "Reindustrialization and Great Power Competition: Deterrence by Capacity",
+   "verdict": "confirmed",
+   "note": "Checked in the saved CSIS PDF: author, quote and argument match (\"near-term regional gains\").",
+   "url": "https://www.csis.org/analysis/reindustrialization-and-great-power-competition-deterrence-capacity"
+  },
+  {
+   "id": "P42",
+   "title": "Renewed Iran War Would Test Diminished Interceptor Inventories",
+   "verdict": "confirmed",
+   "note": "Title, date, both ranges (759-827 of 2,330 and 234-278 of 452) and the authors' warning about the next war confirmed by CSIS extracts and The Hill.",
+   "url": "https://www.csis.org/analysis/renewed-iran-war-would-test-diminished-interceptor-inventories"
+  },
+  {
+   "id": "P43",
+   "title": "Defense Strategy Expert Reviews How the Iran War Drains Vital U.S. Missile Inventories (NPR)",
+   "verdict": "confirmed",
+   "note": "Page text: quote and one to five years match.",
+   "url": "https://www.kvpr.org/2026-07-25/defense-strategy-expert-reviews-how-the-iran-war-drains-vital-u-s-missile-inventories"
+  },
+  {
+   "id": "P44",
+   "title": "Why the United States and Iran Keep Fighting While They Negotiate",
+   "verdict": "confirmed",
+   "note": "Full text read; thesis and policy match. Short exact quote added.",
+   "url": "https://mero.iq/us-iran-conflict-why-fighting-continues-while-negotiate/"
+  },
+  {
+   "id": "P45",
+   "title": "Is the Iran War Entering a Dangerous New Phase?",
+   "verdict": "confirmed",
+   "note": "Full text read; dates of 8 and 18 July and the main judgement match.",
+   "url": "https://mero.iq/iran-conflict-escalation-push-region-toward-a-wider-war/"
+  },
+  {
+   "id": "P46",
+   "title": "The Value of U.S. Land Power",
+   "verdict": "confirmed",
+   "note": "PDF text: quote exact.",
+   "url": "https://www.csis.org/analysis/value-us-land-power"
+  },
+  {
+   "id": "P47",
+   "title": "War Costs Make Up a Third of the $87.6 Billion Supplemental Request",
+   "verdict": "confirmed",
+   "note": "All figures confirmed: $87.6 billion, $67.1 billion for the Pentagon, $21 billion for munitions of which $7.6 billion for war use, $32.7 billion of war costs.",
+   "url": "https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request"
+  },
+  {
+   "id": "P48",
+   "title": "Is the Industrial Base on a Wartime Footing? A Progress Report",
+   "verdict": "confirmed",
+   "note": "PDF text: 25 to 51 months, 188 percent, 10,000 missiles and 452 THAAD match.",
+   "url": "https://www.csis.org/analysis/industrial-base-wartime-footing-progress-report"
+  },
+  {
+   "id": "P49",
+   "title": "The War May Be Ending. What Did Epic Fury Cost?",
+   "verdict": "confirmed",
+   "note": "PDF text: $34.2-41.5 billion, 13,800, $18.5 billion, 122 and 228 structures, 42 aircraft and 13,629 match.",
+   "url": "https://www.csis.org/analysis/war-may-be-ending-what-did-epic-fury-cost"
+  },
+  {
+   "id": "P50",
+   "title": "Preventing Iran's Military Reconstitution: What Tehran Lost, What It Will Need, and Opportunities to Disrupt Procurement",
+   "verdict": "confirmed",
+   "note": "PDF text: 6,770, 70 and 40 percent, 60 and 30 percent, 2,800 and 10 civilians match.",
+   "url": "https://www.csis.org/analysis/preventing-irans-military-reconstitution"
+  },
+  {
+   "id": "P51",
+   "title": "Iran Won the Negotiation, Even Though It Lost the War",
+   "verdict": "confirmed",
+   "note": "30-day and 60-day terms and the quote match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/iran-won-negotiation-even-though-it-lost-war"
+  },
+  {
+   "id": "P52",
+   "title": "The United States and Iran Announce a Deal to End the War",
+   "verdict": "confirmed",
+   "note": "Terms and the denied $12 billion match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/united-states-and-iran-announce-deal-end-war-state-play"
+  },
+  {
+   "id": "P53",
+   "title": "Trump's Iran Deal: What Comes Next? (State of Play transcript)",
+   "verdict": "confirmed",
+   "note": "Panel and argument match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/trumps-iran-deal-what-comes-next-state-play"
+  },
+  {
+   "id": "P54",
+   "title": "Solid Rocket Motors for Missile Defense: Challenges and Opportunities for Expanding the Industrial Base",
+   "verdict": "corrected",
+   "note": "Checked in the saved CSIS PDF: quote, funders, launch counts and all four targets match. The report gives no 2030 date for the targets, so that label was changed.",
+   "url": "https://www.csis.org/analysis/solid-rocket-motors-missile-defense-challenges-and-opportunities-expanding-industrial-base"
+  },
+  {
+   "id": "P55",
+   "title": "America Needs the Trust of Its Friends, Not Its Adversaries",
+   "verdict": "confirmed",
+   "note": "CSIS extract confirms author, date (10 June), first publication in The Hill, and the argument.",
+   "url": "https://www.csis.org/analysis/america-needs-trust-its-friends-not-its-adversaries"
+  },
+  {
+   "id": "P56",
+   "title": "Can Iran Negotiations Survive Israel-Iran Escalation?",
+   "verdict": "confirmed",
+   "note": "Full text read; the three endings and their ranking match.",
+   "url": "https://mero.iq/can-iran-negotiations-survive-israel-iran-escalation/"
+  },
+  {
+   "id": "P57",
+   "title": "Rebuilding U.S. Missile Inventory: A Multiyear Project",
+   "verdict": "corrected",
+   "note": "Times confirmed. \"Under 1\" for JASSM and PrSM changed to the authors' \"several months to a year\".",
+   "url": "https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project"
+  },
+  {
+   "id": "P58",
+   "title": "Global Terrorism Threat Assessment 2026",
+   "verdict": "confirmed",
+   "note": "PDF text: quote, 25,000 Houthis, 200,000 and $3.6 billion match.",
+   "url": "https://www.csis.org/analysis/global-terrorism-threat-assessment-2026"
+  },
+  {
+   "id": "P59",
+   "title": "China's Win? The Missile Gap After Epic Fury",
+   "verdict": "confirmed",
+   "note": "CSIS episode page: host Jones, guest Cancian, 13 May. Thesis matches the description.",
+   "url": "https://www.csis.org/podcasts/last-line-defense/chinas-win-missile-gap-after-epic-fury"
+  },
+  {
+   "id": "P60",
+   "title": "Is the United States Prepared for a War with China?",
+   "verdict": "confirmed",
+   "note": "PDF text: over 40 percent of deployed ships, over 50 percent of three interceptors, eight batteries and $32 billion match.",
+   "url": "https://www.csis.org/analysis/united-states-prepared-war-china"
+  },
+  {
+   "id": "P61",
+   "title": "How to Lose an Information War in 10 Days",
+   "verdict": "corrected",
+   "note": "Title, authors, date, 1 billion views and 19 accounts confirmed. The oil-futures and regretful-soldier examples could not be found again and were replaced by examples that could.",
+   "url": "https://www.csis.org/analysis/how-lose-information-war-10-days"
+  },
+  {
+   "id": "P62",
+   "title": "The War Against Time",
+   "verdict": "confirmed",
+   "note": "1 May and more than 10 million barrels a day confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/war-against-time"
+  },
+  {
+   "id": "P63",
+   "title": "Can Space Be Disrupted Like the Strait of Hormuz?",
+   "verdict": "confirmed",
+   "note": "CSIS extract confirms author, date and \"nearly 80 percent of all operational satellites\" below 800 km.",
+   "url": "https://www.csis.org/analysis/can-space-be-disrupted-strait-hormuz"
+  },
+  {
+   "id": "P64",
+   "title": "Orbits of Influence: Emerging Threats to U.S. Space Security (House testimony)",
+   "verdict": "corrected",
+   "note": "Checked in the saved House PDF: date, witness, quote and the MizarVision passage match. The policy line was wrong: she asks to ease outdated export limits and revisit curbs on U.S. imagery firms, not to tighten controls.",
+   "url": "https://docs.house.gov/meetings/FA/FA14/20260429/119230/HHRG-119-FA14-Wstate-BingenK-20260429.pdf"
+  },
+  {
+   "id": "P65",
+   "title": "The Strait of Hormuz in 8 Charts",
+   "verdict": "confirmed",
+   "note": "187 ships since 4 March and four countries confirmed in a new search; the names of the four rest on Gulf News.",
+   "url": "https://www.csis.org/analysis/strait-hormuz-8-charts"
+  },
+  {
+   "id": "P66",
+   "title": "Last Rounds? Status of Key Munitions at the Iran War Ceasefire",
+   "verdict": "confirmed",
+   "note": "PDF text: whole table, 83 and 90 percent and 2030 match.",
+   "url": "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire"
+  },
+  {
+   "id": "P67",
+   "title": "Iran's Strait of Hormuz Gambit and the Limits of U.S. Military Power",
+   "verdict": "confirmed",
+   "note": "Quote and negotiated-settlement view match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/irans-strait-hormuz-gambit-and-limits-us-military-power"
+  },
+  {
+   "id": "P68",
+   "title": "Iran's Targeting of Our THAAD/TPY-2 Radars Is a 'Big Freaking Deal' (Breaking Defense interview)",
+   "verdict": "confirmed",
+   "note": "Page opened: author, date and quote match.",
+   "url": "https://breakingdefense.com/2026/04/irans-targeting-of-our-thaad-tpy-2-radars-is-a-big-freaking-deal/"
+  },
+  {
+   "id": "P69",
+   "title": "Why \"Mowing the Grass\" Won't Work in Iran",
+   "verdict": "confirmed",
+   "note": "Date and argument confirmed: strikes every few months would push Tehran toward a bomb and could not remove all its drones and missiles.",
+   "url": "https://www.csis.org/analysis/why-mowing-grass-wont-work-iran"
+  },
+  {
+   "id": "P70",
+   "title": "Why Didn't Iran Use Terrorism?",
+   "verdict": "confirmed",
+   "note": "13 April and the contingent restraint confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/why-didnt-iran-use-terrorism"
+  },
+  {
+   "id": "P71",
+   "title": "What Are the Unintended Consequences of the U.S.-Iran Conflict for Defense and Security?",
+   "verdict": "confirmed",
+   "note": "Full text read; Cancian's passage, the five weeks and the 45 years match, and the quote is exact.",
+   "url": "https://mero.iq/what-are-the-unintended-consequences-of-the-u-s-iran-conflict-for-defense-and-security/"
+  },
+  {
+   "id": "P72",
+   "title": "The Fragile U.S.-Iran Ceasefire: Issues to Watch",
+   "verdict": "corrected",
+   "note": "Byman wrote \"It is possible that the ceasefire itself will be the settlement\". The entry had said probably.",
+   "url": "https://www.csis.org/analysis/fragile-us-iran-ceasefire-issues-watch"
+  },
+  {
+   "id": "P73",
+   "title": "Options for the United States to Resolve the Iran Nuclear Challenge",
+   "verdict": "confirmed",
+   "note": "Nuclear Network page text: quote exact.",
+   "url": "https://nuclearnetwork.csis.org/options-for-the-united-states-to-resolve-the-iran-nuclear-challenge/"
+  },
+  {
+   "id": "P74",
+   "title": "Who Is Winning the Iran War?",
+   "verdict": "confirmed",
+   "note": "90 percent within a week and the quote match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/who-winning-iran-war"
+  },
+  {
+   "id": "P75",
+   "title": "The Houthi Threat: Is Trump Underestimating One of Iran's Key Remaining Cards?",
+   "verdict": "confirmed",
+   "note": "Confirmed: ships left alone so far, a pipeline of about 7 million barrels a day already near its limit, and the danger to Saudi exports if Bab al-Mandab closed.",
+   "url": "https://www.csis.org/analysis/houthi-threat-trump-underestimating-one-irans-key-remaining-cards"
+  },
+  {
+   "id": "P76",
+   "title": "Visualizing Iran's Escalation Strategy",
+   "verdict": "confirmed",
+   "note": "Confirmed: 14 countries in six days, at least 2,100 interceptions claimed by the UAE, and the move from military to civilian to infrastructure targets.",
+   "url": "https://www.csis.org/analysis/visualizing-irans-escalation-strategy"
+  },
+  {
+   "id": "P77",
+   "title": "The 850 Tomahawks Launched in Operation Epic Fury Is the Most Fired in a Single Campaign",
+   "verdict": "confirmed",
+   "note": "Confirmed: more than 850, a Washington Post count, in the first four weeks. The record itself rests on the headline.",
+   "url": "https://www.csis.org/analysis/850-tomahawks-launched-operation-epic-fury-most-fired-single-campaign"
+  },
+  {
+   "id": "P78",
+   "title": "Assessing the Air Campaign After Three Weeks: Iran War By the Numbers",
+   "verdict": "confirmed",
+   "note": "25 March, 300-500 targets a day, 80-90 percent and nearly 70 percent confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/assessing-air-campaign-after-three-weeks-iran-war-numbers"
+  },
+  {
+   "id": "P79",
+   "title": "What Are the Hidden Costs of the War with Iran? (State of Play transcript)",
+   "verdict": "corrected",
+   "note": "Panel, date and the Harding and Welsh points match the CSIS extract. Harding said the UAE sites were hit directly, while the Bahrain strike landed near a centre; that is now stated.",
+   "url": "https://www.csis.org/analysis/what-are-hidden-costs-war-iran-state-play"
+  },
+  {
+   "id": "P80",
+   "title": "Iran's Next Move: How to Counter Tehran's Multidomain Punishment Campaign",
+   "verdict": "confirmed",
+   "note": "Confirmed word for word in extracts: no more than one convoy in 72 hours at first, more than 30 days, and small islands as a possible part of the operation.",
+   "url": "https://www.csis.org/analysis/irans-next-move-how-counter-tehrans-multidomain-punishment-campaign"
+  },
+  {
+   "id": "P81",
+   "title": "Iran: Relearning the Importance of Waging a War, Not Just Fighting One",
+   "verdict": "confirmed",
+   "note": "Author, date and argument confirmed at CSIS and in the Small Wars Journal summary: no agreed aim, no plan for money or industry, public not yet behind the war.",
+   "url": "https://smallwarsjournal.com/2026/03/20/us-war-waging-strategy-iran-dubik-analysis/"
+  },
+  {
+   "id": "P82",
+   "title": "Iran's War Strategy: Don't Calibrate—Escalate",
+   "verdict": "confirmed",
+   "note": "Confirmed: 14 countries by 5 March, nine of them within the first day.",
+   "url": "https://www.csis.org/analysis/irans-war-strategy-dont-calibrate-escalate"
+  },
+  {
+   "id": "P83",
+   "title": "Iran War Cost Estimate Update: $11.3 Billion at Day 6, $16.5 Billion at Day 12",
+   "verdict": "corrected",
+   "note": "Numbers confirmed, but the two are not the same kind: $11.3 billion is the Pentagon's reported figure and $16.5 billion is CSIS's estimate. Labels fixed.",
+   "url": "https://mero.iq/iran-war-cost-estimate-update-11-3-billion-at-day-6-16-5-billion-at-day-12/"
+  },
+  {
+   "id": "P84",
+   "title": "Trump May Seize Iran's Nuclear Stockpile: Why Airstrikes Alone Aren't Enough",
+   "verdict": "confirmed",
+   "note": "New search confirms date, 440.9 kg, Isfahan, a joint operation, perimeters and cargo aircraft; page not opened.",
+   "url": "https://www.csis.org/analysis/trump-may-seize-irans-nuclear-stockpile-why-airstrikes-alone-arent-enough"
+  },
+  {
+   "id": "P85",
+   "title": "The Hard Path to Peace: Rethinking U.S. Strategy in Iran",
+   "verdict": "confirmed",
+   "note": "CSIS event listing confirms speaker, moderator, date and the argument.",
+   "url": "https://www.csis.org/events/hard-path-peace-rethinking-us-strategy-iran-carnegie-mellon-institute-strategy-technology"
+  },
+  {
+   "id": "P86",
+   "title": "After Epic Fury, a Munitions Supplemental Becomes Imperative (Breaking Defense)",
+   "verdict": "confirmed",
+   "note": "Page opened twice: quote, 3,376 to 13,773, $28.8 billion and \"many hundreds, even thousands\" of U.S. long-range missiles all match.",
+   "url": "https://breakingdefense.com/2026/03/after-epic-fury-a-munitions-supplemental-becomes-imperative/"
+  },
+  {
+   "id": "P87",
+   "title": "How to Lose a Navy in 10 Days",
+   "verdict": "confirmed",
+   "note": "Date and more than 60 ships (U.S. claim, 11 March) match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/how-lose-navy-10-days"
+  },
+  {
+   "id": "P88",
+   "title": "What Can the United States and Israel Accomplish in Iran?",
+   "verdict": "confirmed",
+   "note": "Date and argument confirmed: the results would be only temporary without political change; the 80 percent launcher figure is an estimate she cites.",
+   "url": "https://www.csis.org/analysis/what-can-united-states-and-israel-accomplish-iran"
+  },
+  {
+   "id": "P89",
+   "title": "The Wars After the War: Why Israel and Iran May Keep Fighting",
+   "verdict": "corrected",
+   "note": "Strength fixed: he wrote that such fighting \"might continue\", where the entry said it probably would.",
+   "url": "https://www.csis.org/analysis/wars-after-war-why-israel-and-iran-may-keep-fighting"
+  },
+  {
+   "id": "P90",
+   "title": "Iran's Real War Is Against the Global Economy",
+   "verdict": "confirmed",
+   "note": "Full text read; thesis matches. Policy line and exact quote added.",
+   "url": "https://mero.iq/irans-real-war-is-against-the-global-economy/"
+  },
+  {
+   "id": "P91",
+   "title": "Unpacking Iran's Drone Campaign in the Gulf: Early Lessons for Future Drone Warfare",
+   "verdict": "confirmed",
+   "note": "Confirmed, and the two shares are labelled correctly: 55 percent is the UAE's part of all strikes, 71 percent the drones' part across the Gulf.",
+   "url": "https://www.csis.org/analysis/unpacking-irans-drone-campaign-gulf-early-lessons-future-drone-warfare"
+  },
+  {
+   "id": "P92",
+   "title": "No One, Not Even Beijing, Is Getting Through the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "6 March, four authors and more than 49 ships confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/no-one-not-even-beijing-getting-through-strait-hormuz"
+  },
+  {
+   "id": "P93",
+   "title": "Epic Fury: The Campaign Against Iran's Missile & Nuclear Infrastructure (transcript)",
+   "verdict": "confirmed",
+   "note": "PDF text: 86 and 73 percent, third site, Pickaxe and the quote match.",
+   "url": "https://www.csis.org/analysis/epic-fury-campaign-against-irans-missile-nuclear-infrastructure"
+  },
+  {
+   "id": "P94",
+   "title": "$3.7 Billion: Estimated Cost of Epic Fury's First 100 Hours",
+   "verdict": "confirmed",
+   "note": "Confirmed: $3.7 billion, $891.4 million a day, $3.5 billion unbudgeted, about $3.1 billion of munitions.",
+   "url": "https://www.csis.org/analysis/37-billion-estimated-cost-epic-furys-first-100-hours"
+  },
+  {
+   "id": "P95",
+   "title": "Would Regime Change Solve the Iran Challenge? | State of Play (transcript)",
+   "verdict": "confirmed",
+   "note": "PDF text: quote exact; Byman on the guns and Alterman match.",
+   "url": "https://www.csis.org/analysis/would-regime-change-solve-iran-challenge-state-play"
+  },
+  {
+   "id": "P96",
+   "title": "Why Decapitation Will Not Solve the United States' Iran Problem",
+   "verdict": "confirmed",
+   "note": "Date and argument match the extract; page not opened.",
+   "url": "https://www.csis.org/analysis/why-decapitation-will-not-solve-united-states-iran-problem"
+  },
+  {
+   "id": "P97",
+   "title": "U.S. and Israel Strike Iran: What Comes Next? (transcript)",
+   "verdict": "corrected",
+   "note": "Wrong speaker: Emily Harding, not Seth Jones, raised the break-up of Iran, and she called it 'a slim possibility'. Added Yacoubian's view that the effort would take months, and Harding's exact words.",
+   "url": "https://mero.iq/u-s-and-israel-strike-iran-what-comes-next/"
+  },
+  {
+   "id": "P98",
+   "title": "The Regional Reverberations of the U.S. and Israeli Strikes on Iran",
+   "verdict": "confirmed",
+   "note": "Confirmed: a more lasting closure \"would be suicidal for Iran\", the strike on Duqm, and the Gulf states' likelier step of opening airspace.",
+   "url": "https://www.csis.org/analysis/regional-reverberations-us-and-israeli-strikes-iran"
+  },
+  {
+   "id": "P99",
+   "title": "Operation Epic Fury and the Remnants of Iran's Nuclear Program",
+   "verdict": "confirmed",
+   "note": "28 February, both authors and the Isfahan works confirmed in a new search; page not opened.",
+   "url": "https://www.csis.org/analysis/operation-epic-fury-and-remnants-irans-nuclear-program"
+  },
+  {
+   "id": "P100",
+   "title": "With Trump's Middle East Buildup, Think Desert Fox—Not Desert Storm",
+   "verdict": "confirmed",
+   "note": "Confirmed: 150-250 long-range missiles, no forces for a campaign of several weeks, and no ground force for changing the regime.",
+   "url": "https://www.csis.org/analysis/trumps-middle-east-buildup-think-desert-fox-not-desert-storm"
+  },
+  {
+   "id": "P101",
+   "title": "How Would Iran Respond to a U.S. Attack?",
+   "verdict": "corrected",
+   "note": "The 'extreme case' was wrong: he used it for a combined attack meant to sink a U.S. ship, not for closing Hormuz. He wrote of mines laid short of closing the strait.",
+   "url": "https://www.csis.org/analysis/how-would-iran-respond-us-attack"
+  },
+  {
+   "id": "P102",
+   "title": "U.S. Military in the Middle East: Numbers Behind Trump's Threats Against Iran",
+   "verdict": "confirmed",
+   "note": "CSIS extract confirms authors, date and every number: 2 carriers, 16 surface warships, 49 at sea with 20 near the Middle East, 2,200 Marines elsewhere, 150 to 250 Tomahawks.",
+   "url": "https://www.csis.org/analysis/us-military-middle-east-numbers-behind-trumps-threats-against-iran"
+  },
+  {
+   "id": "P103",
+   "title": "United States and Iran on the Brink: What's at Stake? (transcript)",
+   "verdict": "corrected",
+   "note": "Transcript read. The 50/50 odds came from Ratney and Nasr, not the whole panel; quote exact.",
+   "url": "https://www.csis.org/analysis/united-states-and-iran-brink-whats-stake"
+  },
+  {
+   "id": "P104",
+   "title": "The Depleting Missile Defense Interceptor Inventory",
+   "verdict": "corrected",
+   "note": "PDF text read: 150+ THAAD, about 80 SM-3 and the quote match. It does not say that another round with Iran would cut into Pacific stocks, so the thesis was rewritten.",
+   "url": "https://www.csis.org/analysis/depleting-missile-defense-interceptor-inventory"
+  },
+  {
+   "id": "Q0",
+   "title": "Q1, Mark F. Cancian: Only in part. Thirty-nine days of bombing destroyed a great deal but did not bri",
+   "verdict": "confirmed",
+   "note": "Matches the caption text of 29 November.",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "Q1",
+   "title": "Q1, Benjamin Jensen: The bombing did its damage, but none of six military options, more strikes inclu",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P11.",
+   "url": "https://www.csis.org/analysis/what-are-us-military-options-iran"
+  },
+  {
+   "id": "Q2",
+   "title": "Q1, Kate Koren and co-authors: Iran's surface fleet and visible arms plants were badly hurt; most of its missil",
+   "verdict": "confirmed",
+   "note": "Follows the PDF text (P50).",
+   "url": "https://www.csis.org/analysis/preventing-irans-military-reconstitution"
+  },
+  {
+   "id": "Q3",
+   "title": "Q1, Daniel Byman: Iran was losing the conventional fight, but the larger American aims had not bee",
+   "verdict": "confirmed",
+   "note": "Follows the extract (P74).",
+   "url": "https://www.csis.org/analysis/who-winning-iran-war"
+  },
+  {
+   "id": "Q4",
+   "title": "Q1, James M. Dubik: Well fought, poorly waged: Washington never agreed what the war was for.",
+   "verdict": "confirmed",
+   "note": "Matches his argument.",
+   "url": "https://smallwarsjournal.com/2026/03/20/us-war-waging-strategy-iran-dubik-analysis/"
+  },
+  {
+   "id": "Q5",
+   "title": "Q1, Emily Harding: Iran's navy, missiles and nuclear sites could be hit from the air, but the gains",
+   "verdict": "confirmed",
+   "note": "Matches her argument.",
+   "url": "https://www.csis.org/analysis/what-can-united-states-and-israel-accomplish-iran"
+  },
+  {
+   "id": "Q6",
+   "title": "Q2, Joseph F. Dunford Jr.: The U.S. operation to keep oil moving out of the strait is working, though Iran ",
+   "verdict": "confirmed",
+   "note": "Matches the December transcript extract: the effort to keep oil moving is working, with some disruption and recent attacks.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "Q7",
+   "title": "Q2, Mark F. Cancian: Far more oil is now getting out of the Gulf, which gives Washington room to wait",
+   "verdict": "confirmed",
+   "note": "Matches the caption text of 29 November.",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "Q8",
+   "title": "Q2, Mona Yacoubian: American escorts are an incomplete, temporary workaround. They help oil more tha",
+   "verdict": "confirmed",
+   "note": "Newsweek page opened: quote and position match. The page shows no date; 9 October comes from the CSIS profile listing.",
+   "url": "https://www.newsweek.com/battle-hormuz-won-now-insurgency-phase-12545451"
+  },
+  {
+   "id": "Q9",
+   "title": "Q2, Harrison Prétat: A small Iranian ability to hit ships is enough to scare traffic away; American w",
+   "verdict": "confirmed",
+   "note": "Follows the search extract of 15 September.",
+   "url": "https://www.csis.org/analysis/expect-more-dangerous-asia-if-maritime-issues-dont-make-trump-xi-agenda"
+  },
+  {
+   "id": "Q10",
+   "title": "Q2, Vali Nasr: Iran found that holding the strait was worth more than the battlefield, and now ",
+   "verdict": "confirmed",
+   "note": "Matches: control of the strait proved useful beyond the war and is now treated as lasting.",
+   "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east"
+  },
+  {
+   "id": "Q11",
+   "title": "Q2, Daniel Byman: The United States can force the strait open. What it may not bear is the politic",
+   "verdict": "confirmed",
+   "note": "Follows the extract (P67).",
+   "url": "https://www.csis.org/analysis/irans-strait-hormuz-gambit-and-limits-us-military-power"
+  },
+  {
+   "id": "Q12",
+   "title": "Q2, Mark F. Cancian: The U.S. Navy, for all its power, was impotent at the one job of keeping Hormuz ",
+   "verdict": "confirmed",
+   "note": "Matches Cancian's words of 9 April.",
+   "url": "https://mero.iq/what-are-the-unintended-consequences-of-the-u-s-iran-conflict-for-defense-and-security/"
+  },
+  {
+   "id": "Q13",
+   "title": "Q3, Joseph Rodgers, Douglas Comstock, Joseph S. Bermudez Jr.: Unknown. Pickaxe Mountain was busier than ever up to August, but images cannot s",
+   "verdict": "confirmed",
+   "note": "Follows the page text (P30).",
+   "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain"
+  },
+  {
+   "id": "Q14",
+   "title": "Q3, Mark F. Cancian, Chris H. Park: Another round of bombing would probably miss the deepest sites, and only a handf",
+   "verdict": "confirmed",
+   "note": "Follows the MERO full text (P16).",
+   "url": "https://www.csis.org/analysis/bunker-busters-deep-targets-shallow-stocks"
+  },
+  {
+   "id": "Q15",
+   "title": "Q3, Heather Williams, Joseph Rodgers: The uranium survived the bombing. Declaring victory and leaving would push Iran ",
+   "verdict": "confirmed",
+   "note": "Page text: a clandestine programme is \"highly likely\" if the war ends with no diplomatic solution.",
+   "url": "https://nuclearnetwork.csis.org/options-for-the-united-states-to-resolve-the-iran-nuclear-challenge/"
+  },
+  {
+   "id": "Q16",
+   "title": "Q3, Mona Yacoubian: Nuclear talks are at best a distant prospect while the two sides fight over the ",
+   "verdict": "confirmed",
+   "note": "Page text: talks are \"at best, a distant\" prospect.",
+   "url": "https://www.kcbx.org/2026-08-03/what-trumps-flip-flopping-on-strikes-means-for-the-war-with-iran"
+  },
+  {
+   "id": "Q17",
+   "title": "Q4, Joseph F. Dunford Jr.: Probably not through a deal between Washington and Tehran alone. The hopeful pat",
+   "verdict": "confirmed",
+   "note": "Matches: he thinks a U.S.-Iran solution unlikely and calls a regional track the most optimistic route.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "Q18",
+   "title": "Q4, Mark F. Cancian: Washington waits Iran out: low-level fighting, a tight squeeze and no new big ai",
+   "verdict": "confirmed",
+   "note": "Matches the caption text of 29 November.",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "Q19",
+   "title": "Q4, Mona Yacoubian: Stuck. Tehran has denied Trump a face-saving exit, and neither side wants to go ",
+   "verdict": "confirmed",
+   "note": "Page opened: quotes exact, 26 November; her remarks were made to AP on 20 November.",
+   "url": "https://nationalsecurityjournal.org/donald-trump-appears-to-be-trying-to-quiet-quit-the-iran-war-without-admitting-it-failed-a-professor-argues/"
+  },
+  {
+   "id": "Q20",
+   "title": "Q4, Benjamin Jensen: Pressure short of strikes carries the least risk, but Tehran could use the time ",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P11.",
+   "url": "https://www.csis.org/analysis/what-are-us-military-options-iran"
+  },
+  {
+   "id": "Q21",
+   "title": "Q4, Allison Minor, Nate Swanson: The Gulf states broker it: money for Iran, an open strait and an end to the Amer",
+   "verdict": "confirmed",
+   "note": "Matches the extract: the Gulf states broker and run the truce.",
+   "url": "https://www.foreignaffairs.com/united-states/only-gulf-can-end-iran-war"
+  },
+  {
+   "id": "Q22",
+   "title": "Q4, Emily Harding: By talking and fighting at once. Strikes are part of the bargaining, so negotiat",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P44.",
+   "url": "https://www.csis.org/analysis/why-united-states-and-iran-keep-fighting-while-they-negotiate"
+  },
+  {
+   "id": "Q23",
+   "title": "Q4, Daniel Byman: The truce might turn out to be the only settlement, with no final deal and a las",
+   "verdict": "corrected",
+   "note": "Softened from probably to might: his words are \"It is possible that\".",
+   "url": "https://www.csis.org/analysis/fragile-us-iran-ceasefire-issues-watch"
+  },
+  {
+   "id": "Q24",
+   "title": "Q5, Vali Nasr: More powerful in its region, by his reading: it seems to have come out of the wa",
+   "verdict": "corrected",
+   "note": "Softened to the author's own hedge.",
+   "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east"
+  },
+  {
+   "id": "Q25",
+   "title": "Q5, Mona Yacoubian: Each American retreat reads as weakness and emboldens hardliners who think they ",
+   "verdict": "confirmed",
+   "note": "Page text: Iran senses weakness and hardliners think they can outlast Washington.",
+   "url": "https://www.kcbx.org/2026-08-03/what-trumps-flip-flopping-on-strikes-means-for-the-war-with-iran"
+  },
+  {
+   "id": "Q26",
+   "title": "Q5, Alexander Palmer, Daniel Byman and co-authors: Weaker as a sponsor: Iran and its armed partners lost much of their strength, wi",
+   "verdict": "confirmed",
+   "note": "Follows the PDF text (P58).",
+   "url": "https://www.csis.org/analysis/global-terrorism-threat-assessment-2026"
+  },
+  {
+   "id": "Q27",
+   "title": "Q5, Mona Yacoubian: Outside pressure would probably leave a rump regime worse than the one before it",
+   "verdict": "confirmed",
+   "note": "Transcript: exact.",
+   "url": "https://www.csis.org/analysis/would-regime-change-solve-iran-challenge-state-play"
+  },
+  {
+   "id": "Q28",
+   "title": "Q5, Jon B. Alterman: Killing leaders rarely brings the politics Washington wants, and often makes a c",
+   "verdict": "confirmed",
+   "note": "Follows the extract (P96).",
+   "url": "https://www.csis.org/analysis/why-decapitation-will-not-solve-united-states-iran-problem"
+  },
+  {
+   "id": "Q29",
+   "title": "Q6, Joseph F. Dunford Jr.: Yes. The economic pressure is real and is having an effect.",
+   "verdict": "confirmed",
+   "note": "Matches his words.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "Q30",
+   "title": "Q6, Mark F. Cancian: It is a long strangulation strategy that Washington can sustain while fighting s",
+   "verdict": "confirmed",
+   "note": "Matches the caption text of 29 November.",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "Q31",
+   "title": "Q6, Mona Yacoubian: It has devastated Iran's economy without winning the war.",
+   "verdict": "confirmed",
+   "note": "PBS copy: devastating economic impact, not winning.",
+   "url": "https://www.pbs.org/newshour/world/the-u-s-has-made-progress-in-reopening-the-strait-of-hormuz-but-the-iran-war-is-far-from-over"
+  },
+  {
+   "id": "Q32",
+   "title": "Q6, Navin Girishankar: An ambitious wager without a clear strategy: the two blockades also hurt the Uni",
+   "verdict": "confirmed",
+   "note": "Follows the extract (P62).",
+   "url": "https://www.csis.org/analysis/war-against-time"
+  },
+  {
+   "id": "Q33",
+   "title": "Q7, Allison Minor: All three paths she sees, a long war of attrition, Houthi victories or a wider w",
+   "verdict": "corrected",
+   "note": "Restated with the three futures the author actually gives.",
+   "url": "https://mero.iq/houthi-expansion-leaves-riyadh-no-choice-but-containment/"
+  },
+  {
+   "id": "Q34",
+   "title": "Q7, Allison Minor: The Saudi-backed Yemeni government offensive is highly unlikely to reach its aim",
+   "verdict": "corrected",
+   "note": "Full text read in the MERO republication: she warns of a risk that Riyadh will repeat earlier mistakes; the entry had stated it as fact.",
+   "url": "https://www.csis.org/analysis/avoiding-another-long-war-yemen"
+  },
+  {
+   "id": "Q35",
+   "title": "Q7, Michael Ratney: It strained the bond between Washington and Riyadh without breaking it; Trump re",
+   "verdict": "confirmed",
+   "note": "Matches the full text.",
+   "url": "https://mero.iq/saudi-defense-america-leaves-riyadh-alone-under-fire/"
+  },
+  {
+   "id": "Q36",
+   "title": "Q7, Michael Ratney: It put the Red Sea, Saudi Arabia's way around Hormuz, under fire; the Houthis wo",
+   "verdict": "corrected",
+   "note": "'May not bind' understated the author, who says 'almost certainly not'.",
+   "url": "https://mero.iq/houthi-escalation-widens-iran-war-threatens-saudi-arabia/"
+  },
+  {
+   "id": "Q37",
+   "title": "Q8, Mark F. Cancian, Chris H. Park: Between a third and two-thirds of key munitions are gone. That leaves enough for",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P8.",
+   "url": "https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk"
+  },
+  {
+   "id": "Q38",
+   "title": "Q8, Tom Karako: Allies now doubt they can buy the American missiles and interceptors they need.",
+   "verdict": "confirmed",
+   "note": "Follows the testimony (P21).",
+   "url": "https://www.armed-services.senate.gov/download/testimony/karako-opening-statement"
+  },
+  {
+   "id": "Q39",
+   "title": "Q8, Tom Karako: Interceptors are being spent at a rate that cannot be sustained.",
+   "verdict": "confirmed",
+   "note": "Follows the quote in P28.",
+   "url": "https://www.stripes.com/branches/air_force/2026-09-10/airforcesamrequestdefense-22807908.html"
+  },
+  {
+   "id": "Q40",
+   "title": "Q8, Tom Karako: Enough is left for this war, though Patriots are short. Thinner stocks in the Pa",
+   "verdict": "confirmed",
+   "note": "Page opened. He says a decent amount is left for this war and that Pacific gaps could tempt an aggressor.",
+   "url": "https://foreignpolicy.com/2026/08/27/tom-karako-united-states-munitions-missile-stockpiles-iran-war-military-defense-patriot-weapons/"
+  },
+  {
+   "id": "Q41",
+   "title": "Q8, Jerry McGinn, A.J. Dilts: The munitions used most against Iran take 25 to 51 months to build, and cheaper ",
+   "verdict": "confirmed",
+   "note": "Follows the PDF text (P48).",
+   "url": "https://www.csis.org/analysis/industrial-base-wartime-footing-progress-report"
+  },
+  {
+   "id": "Q42",
+   "title": "Q8, Seth G. Jones: The war drained missiles, ships and aircraft that a long war with China would ne",
+   "verdict": "confirmed",
+   "note": "Follows the PDF text (P60).",
+   "url": "https://www.csis.org/analysis/united-states-prepared-war-china"
+  },
+  {
+   "id": "F1",
+   "title": "Vali Nasr: Iran would answer an attack by hitting oil production, not by going after the Strait of Ho",
+   "verdict": "corrected",
+   "note": "Verdict stands. The cited IEA commentary uses 2.3 million barrels a day for something else (extra supply from outside the Gulf); the March Hormuz figure is in the IEA April report, now cited.",
+   "url": "https://iea.blob.core.windows.net/assets/515f3128-df1a-4d6c-beb4-fd91d2434bef/-14APR2026_OilMarketReport_Free_version1.pdf"
+  },
+  {
+   "id": "F2",
+   "title": "Benjamin Jensen: Iran would probably answer in proportion and keep the fight from spreading; at sea it coul",
+   "verdict": "corrected",
+   "note": "Forecast restated to match the text. The verdict \"failed\" is fair: Iran hit 14 countries in six days and shut the strait.",
+   "url": "https://www.csis.org/analysis/how-would-iran-respond-us-attack"
+  },
+  {
+   "id": "F3",
+   "title": "Mark F. Cancian, Chris H. Park: The U.S. force in place suited a short punitive campaign. It could not sustain several wee",
+   "verdict": "corrected",
+   "note": "Added two judgements the entry had left out: no capacity for a campaign of several weeks, and a strike on the leaders unlikely. Both turned out wrong. \"Partly\" stands on the regime alone.",
+   "url": "https://www.csis.org/analysis/trumps-middle-east-buildup-think-desert-fox-not-desert-storm"
+  },
+  {
+   "id": "F4",
+   "title": "Mona Yacoubian: Closing Hormuz for good would be suicidal for Iran.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the full text; outcome mixed, so partly is fair.",
+   "url": "https://www.csis.org/analysis/regional-reverberations-us-and-israeli-strikes-iran"
+  },
+  {
+   "id": "F5",
+   "title": "Emily Harding: The heavy bombing would last weeks, not months; the struggle inside Iran would last years.",
+   "verdict": "confirmed",
+   "note": "Transcript: \"weeks, not months\", and years inside Iran. Held is fair.",
+   "url": "https://www.csis.org/analysis/us-and-israel-strike-iran-what-comes-next"
+  },
+  {
+   "id": "F6",
+   "title": "Mona Yacoubian: The likely result was a rump regime worse than the one before it.",
+   "verdict": "confirmed",
+   "note": "Transcript exact; held is a judgement, and the entry says so.",
+   "url": "https://www.csis.org/analysis/would-regime-change-solve-iran-challenge-state-play"
+  },
+  {
+   "id": "F7",
+   "title": "Daniel Byman: Lower-level fighting between Israel and Iran might outlast the war, with the United States",
+   "verdict": "downgraded",
+   "note": "From \"held\" to \"partly\". He described a low-level Israel-Iran contest after the war; what followed was bigger, mainly American, and the war has not ended.",
+   "url": "https://www.csis.org/analysis/wars-after-war-why-israel-and-iran-may-keep-fighting"
+  },
+  {
+   "id": "F8",
+   "title": "Emily Harding: Whatever bombing achieved would be temporary without political change in Iran.",
+   "verdict": "corrected",
+   "note": "The source says up to 50 a month, not about 50; verdict of partly stands.",
+   "url": "https://www.newsweek.com/how-iran-can-still-build-missiles-12755488"
+  },
+  {
+   "id": "F9",
+   "title": "Benjamin Jensen: Guarding the Hormuz route would take more than 30 days and might mean seizing small island",
+   "verdict": "confirmed",
+   "note": "JMIC update of 20 December gives about 33 assisted crossings a day.",
+   "url": "https://www.csis.org/analysis/irans-next-move-how-counter-tehrans-multidomain-punishment-campaign"
+  },
+  {
+   "id": "F10",
+   "title": "Will Todman: The Houthis could close Bab al-Mandab and wreck Saudi Arabia's way around Hormuz.",
+   "verdict": "downgraded",
+   "note": "Was held. The route was hit hard and shut for part of September but recovered, so the wrecking half did not last. Evidence added from Reuters copy in Baird Maritime and Dawn.",
+   "url": "https://www.dawn.com/news/2033575/saudi-arabia-resumes-yanbu-oil-loading-after-pipeline-restart"
+  },
+  {
+   "id": "F11",
+   "title": "Daniel Byman: The April truce might itself turn out to be the settlement: no final deal, and a lasting r",
+   "verdict": "corrected",
+   "note": "Forecast softened to match his \"It is possible that\". Verdict of partly stands: no final deal, but fighting far larger than a flare-up.",
+   "url": "https://www.csis.org/analysis/fragile-us-iran-ceasefire-issues-watch"
+  },
+  {
+   "id": "F12",
+   "title": "Mona Yacoubian: Bombing Iran every few months would not end the drone and missile threat.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the April text. The December tanker attacks bear out the part about drones and missiles; the part about a bomb is untested.",
+   "url": "https://www.csis.org/analysis/why-mowing-grass-wont-work-iran"
+  },
+  {
+   "id": "F13",
+   "title": "Daniel Byman: A negotiated settlement was likelier than a clear win for either side.",
+   "verdict": "confirmed",
+   "note": "Forecast matches the extract; partly is fair.",
+   "url": "https://www.csis.org/analysis/irans-strait-hormuz-gambit-and-limits-us-military-power"
+  },
+  {
+   "id": "F14",
+   "title": "Mark F. Cancian, Chris H. Park: There were enough missiles to go on fighting Iran; the danger lay in the next war.",
+   "verdict": "confirmed",
+   "note": "Prewar table and the November paper agree.",
+   "url": "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire"
+  },
+  {
+   "id": "F15",
+   "title": "Alexander Palmer, Daniel Byman and co-authors: The Houthis would keep their strength in 2026 or grow stronger.",
+   "verdict": "confirmed",
+   "note": "Quote exact; the later attacks are on record.",
+   "url": "https://www.csis.org/analysis/global-terrorism-threat-assessment-2026"
+  },
+  {
+   "id": "F16",
+   "title": "Mona Yacoubian: A hollow deal or a return to war was likelier than a real peace.",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P56.",
+   "url": "https://www.csis.org/analysis/can-iran-negotiations-survive-israel-iran-escalation"
+  },
+  {
+   "id": "F17",
+   "title": "Mark F. Cancian, Chris H. Park: The shooting war was over and the budget war was about to begin.",
+   "verdict": "confirmed",
+   "note": "Quote exact; $46.6 billion and $48.3 billion match.",
+   "url": "https://www.csis.org/analysis/war-may-be-ending-what-did-epic-fury-cost"
+  },
+  {
+   "id": "F18",
+   "title": "Mona Yacoubian: Despite the new strikes, neither side wanted all-out war.",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P45.",
+   "url": "https://www.csis.org/analysis/iran-war-entering-dangerous-new-phase"
+  },
+  {
+   "id": "F19",
+   "title": "Emily Harding: Fears of runaway escalation were overstated, so talks should go on while the two sides fig",
+   "verdict": "confirmed",
+   "note": "Follows the full text checked for P44.",
+   "url": "https://www.csis.org/analysis/why-united-states-and-iran-keep-fighting-while-they-negotiate"
+  },
+  {
+   "id": "F20",
+   "title": "Mark F. Cancian, Chris H. Park: Patriot and THAAD interceptors fired at Iran would not be replaced until the end of 2029.",
+   "verdict": "corrected",
+   "note": "Forecast matches the July paper. Removed the wrong statement that THAAD deliveries had been stopped since August 2023; the authors' November paper says new ones were re-sequenced to U.S. stocks.",
+   "url": "https://mero.iq/iran-war-drains-us-munition-stockpiles-needed-for-china/"
+  },
+  {
+   "id": "F21",
+   "title": "Mona Yacoubian: Pushing harder on the strait would bring more trouble to the oil market.",
+   "verdict": "confirmed",
+   "note": "IEA 7.6 and 11.8 million barrels a day and EIA prices of $91, $124 and $96 match.",
+   "url": "https://www.yahoo.com/news/politics/articles/iran-reignites-strait-hormuz-fight-212533228.html"
+  },
+  {
+   "id": "F22",
+   "title": "Mona Yacoubian: The war would be protracted, with no clear victor.",
+   "verdict": "confirmed",
+   "note": "Quote exact; war unresolved on day 300.",
+   "url": "https://www.pbs.org/newshour/world/the-u-s-has-made-progress-in-reopening-the-strait-of-hormuz-but-the-iran-war-is-far-from-over"
+  },
+  {
+   "id": "F23",
+   "title": "Allison Minor: The Yemeni government's Saudi-backed offensive, meant to retake all Houthi-held land, was ",
+   "verdict": "confirmed",
+   "note": "Forecast is word for word (\"highly unlikely\"); the Al Jazeera report of 10 December supports the outcome.",
+   "url": "https://www.csis.org/analysis/avoiding-another-long-war-yemen"
+  },
+  {
+   "id": "F24",
+   "title": "Seamus P. Daniels: Congress was unlikely to pass a separate war-funding bill in the session after the midterm",
+   "verdict": "corrected",
+   "note": "Verdict of held confirmed. An advocacy newsletter was replaced as the source by Roll Call and a report on the stopgap.",
+   "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+  },
+  {
+   "id": "F25",
+   "title": "Benjamin Jensen: If Washington held its fire and only squeezed, Tehran could use the time to rearm.",
+   "verdict": "downgraded",
+   "note": "Was held. The only rearmament evidence dates from eight days after the forecast and describes earlier recovery; breaking the blockade is not rearming. Now open.",
+   "url": "https://www.newsweek.com/how-iran-can-still-build-missiles-12755488"
+  },
+  {
+   "id": "F26",
+   "title": "Mark F. Cancian: Trump would keep waiting rather than launch another large round of strikes.",
+   "verdict": "confirmed",
+   "note": "Matches: the president \"does not seem inclined\" to launch large strikes. \"Open\" is fair after four weeks.",
+   "url": "https://archive.org/details/CSPAN_20261129_165800_Washington_Journal_Mark_Cancian"
+  },
+  {
+   "id": "F27",
+   "title": "Allison Minor: A long war of attrition, Houthi victories sealed by side deals or a wider war: each would ",
+   "verdict": "corrected",
+   "note": "Forecast restated from the full text; verdict 'open' is fair after three weeks.",
+   "url": "https://mero.iq/houthi-expansion-leaves-riyadh-no-choice-but-containment/"
+  },
+  {
+   "id": "F28",
+   "title": "Joseph F. Dunford Jr.: Washington and Tehran are unlikely to settle the war between themselves in 2027.",
+   "verdict": "confirmed",
+   "note": "Matches; \"open\" is the only fair verdict for a view of 2027.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "D0",
+   "title": "Can force reopen the Strait of Hormuz?",
+   "verdict": "confirmed",
+   "note": "Both sides follow checked entries; IEA figure matches.",
+   "url": "https://www.csis.org/analysis/expect-more-dangerous-asia-if-maritime-issues-dont-make-trump-xi-agenda"
+  },
+  {
+   "id": "D1",
+   "title": "Is the economic pressure on Iran working?",
+   "verdict": "confirmed",
+   "note": "Both sides follow checked entries.",
+   "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027"
+  },
+  {
+   "id": "D2",
+   "title": "Has the war left Iran stronger or weaker?",
+   "verdict": "corrected",
+   "note": "Nasr's side restated with his hedge; the other side matches the two reports.",
+   "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east"
+  },
+  {
+   "id": "D3",
+   "title": "Is it dangerous to fight and negotiate at the same time?",
+   "verdict": "confirmed",
+   "note": "Both sides follow full texts checked for P44, P45 and P39.",
+   "url": "https://www.csis.org/analysis/why-united-states-and-iran-keep-fighting-while-they-negotiate"
+  },
+  {
+   "id": "D4",
+   "title": "How many Patriot interceptors are left?",
+   "verdict": "confirmed",
+   "note": "All five figures follow checked entries.",
+   "url": "https://www.csis.org/analysis/renewed-iran-war-would-test-diminished-interceptor-inventories"
+  },
+  {
+   "id": "D5",
+   "title": "What has the war cost the Pentagon?",
+   "verdict": "confirmed",
+   "note": "CSIS, inspector general, Pentagon and CBO figures match.",
+   "url": "https://www.csis.org/analysis/war-may-be-ending-what-did-epic-fury-cost"
+  },
+  {
+   "id": "D6",
+   "title": "Who can end the war?",
+   "verdict": "corrected",
+   "note": "Jensen calls sustained pressure the lowest-risk path; he does not recommend it.",
+   "url": "https://mero.iq/us-military-options-in-iran-cannot-guarantee-lasting-gains/"
+  },
+  {
+   "id": "D7",
+   "title": "Is the tunnel site at Pickaxe Mountain active?",
+   "verdict": "corrected",
+   "note": "Institute page opened (16 October). It says the entrances remain blocked; it gives no start date, so \"since about August\" was cut.",
+   "url": "https://isis-online.org/isis-reports/activity-remains-dormant-at-pickaxe-mountain"
+  },
+  {
+   "id": "D8",
+   "title": "Would Iran close the strait? (asked before the war)",
+   "verdict": "corrected",
+   "note": "Jensen's side corrected; Nasr and Farsakh match the February transcript.",
+   "url": "https://www.csis.org/analysis/united-states-and-iran-brink-whats-stake"
+  },
+  {
+   "id": "G0",
+   "title": "Stated gap",
+   "verdict": "corrected",
+   "note": "Updated: the text of the 10 November munitions paper has now been read; only its tables have not.",
+   "url": "https://mero.iq/iran-war-drains-us-munition-stockpiles-needed-for-china/"
+  },
+  {
+   "id": "F0",
+   "title": "Wes Rumbaugh: Another round of war with Iran would eat into the THAAD and SM-3 interceptors needed for the Pacific.",
+   "verdict": "removed",
+   "note": "Rumbaugh made no such forecast. The paper warns that stocks and output were too low; it does not predict that a second war with Iran would eat into Pacific interceptors. The other F ids keep their original numbers.",
+   "url": "https://www.csis.org/analysis/depleting-missile-defense-interceptor-inventory"
+  }
+ ]
+}

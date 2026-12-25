@@ -17,7 +17,7 @@
     "https://amti.csis.org",
     "https://interpret.csis.org"
    ],
-   "houseView": "CSIS has no single line on the war, but its people agree on one point: the strait became Iran's strongest weapon. In February two speakers at a CSIS event still expected Iran to harass tankers and pipelines and leave the strait open. In March its energy experts were split between 'a big deal' and 'no reasons to panic'. In May its Middle East team warned that the emerging deal left a hardened regime claiming victory; in July an energy colleague wanted the war ended even at the cost of major concessions. The collapse of that deal moved the argument. By September Vali Nasr wrote that Iran saw its hold on the strait as irreversible, Raad Alkadiri opposed an Iran-Oman arrangement that would lock it in, and Michael Ratney asked whether Washington was abandoning Saudi Arabia under Houthi fire. Imagery analysts found faster building at the Pickaxe nuclear site. Since then the writing has split by subject. The energy team says crude is moving again behind the U.S. Navy while fuels, gas and insurance are not back to normal. Allison Minor moved from seeking a pause in Yemen in October to containment in December, because the Houthis are winning. Joseph Dunford, the new chief executive, says economic pressure on Iran is having an effect but looks to the region for a settlement. The cyber team has held steady: the attacks are broad, crude and meant to frighten.",
+   "houseView": "CSIS has no single line on the war, but its people agree on one point: the strait became Iran's strongest weapon. In February two speakers at a CSIS event still expected Iran to harass tankers and pipelines and leave the strait open. In March its energy experts were split between 'a big deal' and 'no reasons to panic'. In May its Middle East team warned that the emerging deal left a hardened regime claiming victory; in July an energy colleague wanted the war ended even at the cost of major concessions. The collapse of that deal moved the argument. By September Vali Nasr wrote that Iran saw its hold on the strait as irreversible, and Raad Alkadiri opposed an Iran-Oman arrangement that would lock it in. Since then the writing has split by subject. The energy team says crude is moving again behind the U.S. Navy while fuels, gas and insurance are not back to normal. On Yemen two colleagues pull apart: Allison Minor wants the Houthis contained, because they are winning, while Michael Ratney wants Washington to plan to end their power to attack. The cyber team has said since March that hacking helps Iran only at the margins. Imagery analysts found record building at Pickaxe Mountain up to August; another institute saw no major work there by October. Joseph Dunford, the new chief executive, says economic pressure is having an effect but looks to the region for a settlement.",
    "publications": [
     {
      "title": "How Drones, Satellites, and AI Are Changing War (The High Top)",
@@ -183,9 +183,11 @@
     {
      "title": "Nuclear Rules of the Road: Accountability in an Era of Great Power Competition",
      "authors": [
-      "CSIS Project on Nuclear Issues (byline not shown in the extract)"
+      "Heather Williams",
+      "Diya Ashtakala",
+      "Madeleine Riggs"
      ],
-     "date": "2026-12-17",
+     "date": "2026-12-16",
      "url": "https://www.csis.org/analysis/nuclear-rules-road-accountability-era-great-power-competition",
      "type": "brief",
      "thesis": "A review of 41 cases since 2022 finds Russia and China praising nuclear rules while shielding those who break them, Iran among them.",
@@ -210,30 +212,6 @@
      ],
      "opened": false,
      "quote": "Russia and China uphold nuclear norms in rhetoric but challenge them in practice and increasingly enable others to do the same"
-    },
-    {
-     "title": "Why Wars Aren't Ending: Ukraine and Iran Drag On (The High Top)",
-     "authors": [
-      "CSIS Brzezinski Chair in Global Security and Geostrategy"
-     ],
-     "date": "2026-12-16",
-     "url": "https://www.csis.org/programs/latest-analysis-war-iran",
-     "type": "event",
-     "thesis": "Asks why military advantage has not brought victory in either war.",
-     "keyEvidence": [
-      "Listed for 16 December 2026, 1:00 to 1:15 pm EST"
-     ],
-     "data": [],
-     "assumptions": "",
-     "caveats": "Known only from CSIS listing pages; the event's own page was not found, so the link goes to the Iran-war hub that lists it.",
-     "policyPreference": "",
-     "class": "assessment",
-     "pages": [
-      "scenarios",
-      "sources"
-     ],
-     "opened": false,
-     "quote": ""
     },
     {
      "title": "Disarming Hezbollah in Lebanon: A Whole-of-Government Approach",
@@ -279,6 +257,32 @@
      ],
      "opened": true,
      "quote": "Nor can an armed organization deeply embedded in Lebanon’s political, social, and economic fabric be dismantled through military pressure alone."
+    },
+    {
+     "title": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot?",
+     "authors": [
+      "Celine Touboul"
+     ],
+     "date": "2026-12-03",
+     "url": "https://www.csis.org/analysis/israel-crossroads-what-should-we-expect-government-led-gadi-eisenkot",
+     "type": "commentary",
+     "thesis": "An Eisenkot government would try to limit Iran's nuclear work, missiles and armed partners rather than bring down the regime, and would use diplomacy and force together to do it.",
+     "keyEvidence": [
+      "As military chief he saw both risks and opportunities in the 2015 nuclear deal",
+      "He thought the U.S. withdrawal from that deal a strategic mistake"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened. Written while Eisenkot was still trying to form a government.",
+     "policyPreference": "",
+     "class": "forecast",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "scenarios"
+     ],
+     "opened": false,
+     "quote": ""
     },
     {
      "title": "Yemen's Trajectory and the Need for a New Strategy",
@@ -494,6 +498,35 @@
      "quote": ""
     },
     {
+     "title": "Israel's Elections and the Future of the Middle East",
+     "authors": [
+      "Mona Yacoubian",
+      "Celine Touboul",
+      "Michael Ratney",
+      "Paul Salem"
+     ],
+     "date": "2026-11-12",
+     "url": "https://www.csis.org/analysis/israels-elections-and-future-middle-east",
+     "type": "event",
+     "thesis": "Panel held after Israel's election. A change of prime minister would alter the tone on Iran, but the panel saw no quick change in Saudi terms for recognising Israel.",
+     "keyEvidence": [
+      "One speaker thought Netanyahu would probably push for war with Iran but would struggle to do so against the U.S. president's wishes",
+      "Ratney: a different Israeli prime minister does not by itself change the Saudi position",
+      "Salem: the U.S.-brokered Lebanon framework had produced one very small pilot zone of three villages and no way yet to verify it"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened. Transcript seen only in fragments, and the extract does not name the speaker on Netanyahu.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
      "title": "Resilience and Reform: U.S.-China Relations and the Global Economic Order",
      "authors": [
       "Scott Kennedy (ed.)"
@@ -527,6 +560,38 @@
      ],
      "opened": true,
      "quote": "a global energy shock as a result of the ongoing wars in the Middle East and Ukraine"
+    },
+    {
+     "title": "Shah in \"What Is Shahid Kaveh, the Iran Cyberunit Tied to France's Fridge Hacking?\" (Al Jazeera)",
+     "authors": [
+      "Nikita Shah"
+     ],
+     "date": "2026-11-10",
+     "url": "https://www.aljazeera.com/news/2026/11/10/what-is-shahid-kaveh-%E2%81%A0the-iran-cyber-unit-tied-to-frances-fridge-hacking",
+     "type": "commentary",
+     "thesis": "Iranian hacking has grown since March, from spying to crime that trades on the war. France accuses a Revolutionary Guards unit of an October attack on shop refrigeration.",
+     "keyEvidence": [
+      "French officials say the attack of 11 and 12 October hit about 700 commercial sites",
+      "A French intelligence report says the unit works through front groups, one of them named CyberAveng3rs",
+      "Iran denied any part in it"
+     ],
+     "data": [
+      {
+       "label": "Commercial sites hit in France, by the French account",
+       "value": "about 700",
+       "trueFor": "2026-10-11 to 12"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Opened. News article quoting Shah; the accusation is France's, not hers.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "iran-military",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "notable uptick in Iran's cyberoperations since March 2026"
     },
     {
      "title": "Preparing for the Next Crisis",
@@ -679,6 +744,44 @@
      "quote": ""
     },
     {
+     "title": "Ratney in \"If You Think the Houthis Are Just a Saudi Problem, Think Again\" (Arab News)",
+     "authors": [
+      "Michael Ratney"
+     ],
+     "date": "2026-10-23",
+     "url": "https://www.arabnews.com/opinion/if-you-think-the-houthis-are-just-a-saudi-problem-think-again-3007943",
+     "type": "commentary",
+     "thesis": "The Houthis are led by ideologues who will keep finding reasons to escalate, and Saudi Arabia is only their nearest target. Washington should start planning with partners to end their ability to attack anyone.",
+     "keyEvidence": [
+      "He dates the open break to July, when Riyadh refused an uninspected air corridor between Sanaa and Tehran",
+      "He says the May 2025 U.S. truce reportedly covered only American ships and was reached without consulting Saudi Arabia or Israel",
+      "The Houthis are close to Iran but do not see themselves as its agents, so a deal with Tehran would not necessarily bind them"
+     ],
+     "data": [
+      {
+       "label": "Riyadh airport terminal attack, dead and injured",
+       "value": "more than a dozen killed, over 300 injured",
+       "trueFor": "2026-10-10"
+      },
+      {
+       "label": "World container traffic through Bab al-Mandab",
+       "value": "about 25%",
+       "trueFor": "normal conditions, cited 2026-10-23"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Opened. Published in a Saudi newspaper, signed as a former U.S. ambassador; CSIS lists him as a non-resident senior adviser. He allows that a campaign may not be possible now, with U.S. stocks run down.",
+     "policyPreference": "Plan a multinational campaign, and refuse truces that protect only American ships.",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "analysis"
+     ],
+     "opened": true,
+     "quote": "an eventual deal with Iran is not necessarily binding on the Houthis."
+    },
+    {
      "title": "Avoiding Another Long War in Yemen",
      "authors": [
       "Allison Minor"
@@ -787,6 +890,31 @@
      "quote": "Iran initially supplied Russia with large numbers of completed Shahed drones but went on to play a critical role"
     },
     {
+     "title": "Ratney in \"Former U.S. Ambassador on Saudi Arabia's Struggle to Defend Against Houthi Attacks\" (PBS NewsHour)",
+     "authors": [
+      "Michael Ratney"
+     ],
+     "date": "2026-10-13",
+     "url": "https://www.pbs.org/newshour/show/former-u-s-ambassador-on-saudi-arabias-struggle-to-defend-against-houthi-attacks",
+     "type": "event",
+     "thesis": "Saudi air defences are good but spread thin, and energy sites come first. He expects Riyadh to hit back hard and then return to an awkward diplomacy.",
+     "keyEvidence": [
+      "The Saudis want U.S. air strikes; reports speak only of intelligence sharing and help with targeting",
+      "The Houthis are partly an Iranian proxy but make their own decisions"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Opened. Broadcast interview; the transcript is machine-made and lightly edited.",
+     "policyPreference": "",
+     "class": "forecast",
+     "pages": [
+      "yemen",
+      "reactions"
+     ],
+     "opened": true,
+     "quote": "This was the inevitable, predictable escalation of the Iran war that started months ago."
+    },
+    {
      "title": "China's Stealth Support of Iran (ChinaPower Podcast)",
      "authors": [
       "Bonny Lin",
@@ -821,7 +949,7 @@
      "date": "2026-10-06",
      "url": "https://www.csis.org/analysis/postwar-threat-gulf-energy-infrastructure",
      "type": "brief",
-     "thesis": "Pipelines around Hormuz will make the Gulf harder to blackmail but not safe. Because they shrink Iran's leverage, they become its next targets, through sabotage, drones, missiles and cyberattack.",
+     "thesis": "Pipelines around Hormuz will make the Gulf harder to blackmail but not safe. Because they shrink Iran's leverage, they become its next targets, through sabotage, drones and missiles.",
      "keyEvidence": [
       "At least seven new or expanded pipeline projects aim to avoid Hormuz",
       "Goldman Sachs expects them to add almost 4 mb/d of export capacity by the end of 2027 and more than 7 mb/d by the end of 2028",
@@ -842,7 +970,7 @@
       }
      ],
      "assumptions": "Assumes the regime survives and keeps its proxies and drone stocks after the war.",
-     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The main points were checked against a summary by the Clingendael Institute's Planetary Security Initiative (23 October 2026). Capacity figures are a bank's forecast, not barrels moving today.",
+     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The main points were checked against a summary by the Clingendael Institute's Planetary Security Initiative (23 October 2026). Capacity figures are a bank's forecast, not barrels moving today. The authors name cyberattack as a danger but leave it out of the study.",
      "policyPreference": "Layered air defence, hardened nodes and spare parts, on the understanding that some weapons will get through.",
      "class": "forecast",
      "pages": [
@@ -1114,6 +1242,29 @@
      "quote": "Repairs to the damaged pumping stations could take up to six weeks, threatening to disrupt crude oil supply to global markets."
     },
     {
+     "title": "Energy Shots: Cold Front Incoming: Can Energy Markets Weather Russia-Iran Sanctions?",
+     "authors": [
+      "Joseph Majkut",
+      "Kevin Book"
+     ],
+     "date": "2026-09-18",
+     "url": "https://www.csis.org/events/energy-shots-cold-front-incoming-can-energy-markets-weather-russia-iran-sanctions",
+     "type": "event",
+     "thesis": "Asks what the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 would add to the pressure on an oil market already short of slack.",
+     "keyEvidence": [],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened. Event notice only; what the speakers concluded was not seen.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "hormuz",
+      "sources"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
      "title": "Six Charts to Explain the Global Energy Crisis",
      "authors": [
       "Joseph Majkut",
@@ -1203,6 +1354,31 @@
      "quote": ""
     },
     {
+     "title": "Ratney in \"Former U.S. Ambassador on How Saudi Arabia Will Face Threats Without U.S. Support\" (NPR)",
+     "authors": [
+      "Michael Ratney"
+     ],
+     "date": "2026-09-15",
+     "url": "https://www.wuwf.org/2026-09-15/former-u-s-ambassador-on-how-saudi-arabia-will-face-threats-without-u-s-support",
+     "type": "event",
+     "thesis": "Trump has wanted out almost since the war began, but the fighting now follows America's partners. The Saudi relationship will suffer without being abandoned.",
+     "keyEvidence": [
+      "He names Iraqi militias, not Iran itself, as the attackers of the East-West pipeline"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Opened on an NPR member station's site. NPR says the rushed transcript may not be final.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "yemen",
+      "reactions",
+      "scenarios"
+     ],
+     "opened": true,
+     "quote": "he could walk away from the war, but I'm not sure the war is going to walk away from him."
+    },
+    {
      "title": "Iran and the Emerging Security Order in the Middle East",
      "authors": [
       "Vali Nasr"
@@ -1215,11 +1391,12 @@
       "Iran found that control of the strait is useful beyond the fighting, as a deterrent and a lever for sanctions relief",
       "Iran struck Gulf states to put pressure on the world economy",
       "New alignments are forming, such as the Mecca pact among Türkiye, Pakistan and Saudi Arabia, alongside Saudi-UAE tension",
-      "Speaking at the Turkish institute SETA on 20 November, he called the strait 'a much more powerful leverage than the nuclear program ever was'"
+      "Speaking at the Turkish institute SETA on 20 November, he called the strait 'a much more powerful leverage than the nuclear program ever was'",
+      "He says Iranian strikes had practically driven the U.S. military from its Gulf bases by the fifth month, to Israel, Jordan and Syria"
      ],
      "data": [],
      "assumptions": "Treats Iran's hold on the strait as durable. It was written before crude flows recovered under U.S. Navy protection.",
-     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The November remark is from SETA's own report of the talk (https://www.setav.org/en/vali-nasr-the-next-middle-east-will-not-be-a-repeat-of-the-old-one).",
+     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The November remark is from SETA's own report of the talk (https://www.setav.org/en/vali-nasr-the-next-middle-east-will-not-be-a-repeat-of-the-old-one). No independent confirmation of the claim about U.S. bases was looked for here.",
      "policyPreference": "Plan for a multipolar Gulf in which Iran cannot be contained the way it was.",
      "class": "assessment",
      "pages": [
@@ -1410,7 +1587,7 @@
       }
      ],
      "assumptions": "Reads purpose from activity outside. Depth estimates based on spoil are, the authors say, unreliable for internal design.",
-     "caveats": "csis.org refused the page; two news copies that quote it at length were opened. Imagery cannot show what is inside and neither confirms nor rules out Israel's claim that centrifuges were moved there.",
+     "caveats": "csis.org refused the page; two news copies that quote it at length were opened. Imagery cannot show what is inside and neither confirms nor rules out Israel's claim that centrifuges were moved there. The images end on 9 August. The Institute for Science and International Security reported on 16 October, from an image of 7 October, that the site was 'neither operational nor continuing major construction' (https://isis-online.org/isis-reports/activity-remains-dormant-at-pickaxe-mountain).",
      "policyPreference": "A verifiable agreement: bombing the site again and again is not a sustainable answer, and even the heaviest conventional bombs would struggle to destroy it.",
      "class": "assessment",
      "pages": [
@@ -1732,7 +1909,7 @@
      ],
      "data": [],
      "assumptions": "",
-     "caveats": "CSIS's own page refuses automated readers, so the full text was read in the republication by MERO (https://mero.iq/iran-cyber-operations-evolve-in-ongoing-us-iran-conflict/, posted 2026-08-16), which credits and links to CSIS. MERO's added introduction and headings are not used. The day of publication was not shown; the search index places it in the first week of August 2026, so treat 8 August as approximate.",
+     "caveats": "CSIS's own page refuses automated readers, so the full text was read in the republication by MERO (https://mero.iq/iran-cyber-operations-evolve-in-ongoing-us-iran-conflict/, posted 2026-08-16), which credits and links to CSIS. MERO's added introduction and headings are not used. The day of publication was not shown; one search extract gives 6 August, so treat 8 August as approximate.",
      "policyPreference": "",
      "class": "assessment",
      "pages": [
@@ -1783,7 +1960,7 @@
       }
      ],
      "assumptions": "Assumes disruption lasts for as long as Washington and Tehran compete over the waterway.",
-     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The base case and attack count come from a digest by the news site FinChannel (17 August 2026). Scenario work without probabilities, written before the autumn fighting. A later CSIS piece reports a shorter repair timeline, with the trains back in 2027.",
+     "caveats": "csis.org refuses automated readers, so this rests on search extracts; the full text was not opened. The base case and attack count come from a digest by the news site FinChannel (17 August 2026). Scenario work without probabilities, written before the autumn fighting. On 5 December Qatar's energy minister put the repair at about three years, with the trains back in mid-2029 at the earliest (https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/).",
      "policyPreference": "Treat Hormuz as a standing structural risk to gas supply and spread contracts accordingly.",
      "class": "forecast",
      "pages": [
@@ -1923,6 +2100,32 @@
      "quote": "earning the Syrian government a $499 flat fee with every overhead flight"
     },
     {
+     "title": "Will the U.S.-Saudi Nuclear Deal Proceed?",
+     "authors": [
+      "Michael Ratney"
+     ],
+     "date": "2026-07-23",
+     "url": "https://www.csis.org/analysis/will-us-saudi-nuclear-deal-proceed",
+     "type": "commentary",
+     "thesis": "A day after the civil nuclear agreement was signed, Trump tied it to Saudi recognition of Israel. That put an already disputed deal in doubt without moving Riyadh, which still wants Israeli support for a Palestinian state.",
+     "keyEvidence": [
+      "Press reports said the deal could let Saudi Arabia build enrichment capacity",
+      "Trump also appeared to rule enrichment out"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "nuclear",
+      "diplomatic",
+      "reactions"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
      "title": "What the Iran War Is Costing Joint Gulf-U.S. Ambitions for AI",
      "authors": [
       "Joseph A. Farsakh"
@@ -1981,6 +2184,71 @@
      ],
      "opened": true,
      "quote": "the existing evidence cited to date does not substantiate a broader claim about Iranian-Russian cyber cooperation"
+    },
+    {
+     "title": "How the Iran War Weighs on the U.S.-Saudi Partnership and Prospects for Normalization with Israel",
+     "authors": [
+      "Michael Ratney",
+      "Abdullah Alhenaki"
+     ],
+     "date": "2026-07-06",
+     "url": "https://www.csis.org/analysis/how-iran-war-weighs-us-saudi-partnership-and-prospects-normalization-israel",
+     "type": "commentary",
+     "thesis": "Riyadh sought closer U.S. security ties to be safer from Iran, and the war turned that around. The partnership is strained but not breaking; recognition of Israel is off the table for now.",
+     "keyEvidence": [
+      "Saudi Arabia reportedly refused U.S. forces overflight and basing after the May announcement of Operation Freedom",
+      "Washington struggled to meet Gulf partners' defence needs",
+      "Riyadh won major non-NATO ally status and an F-35 commitment in November 2025, but no treaty",
+      "Iranian attacks may still deepen day-to-day military cooperation"
+     ],
+     "data": [],
+     "assumptions": "Written during the June truce, before the Houthis attacked Saudi Arabia.",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "diplomatic",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Saudi Vision 2030 at Ten",
+     "authors": [
+      "Michael Ratney",
+      "Adel Hamaizia"
+     ],
+     "date": "2026-07-06",
+     "url": "https://www.csis.org/analysis/saudi-vision-2030-ten",
+     "type": "brief",
+     "thesis": "Treats the Saudi reform plan as a test of resilience. The war made the case for an economy less tied to oil stronger, and also harder to carry out.",
+     "keyEvidence": [
+      "The second decade shifts to outside investment and to projects that must pay their way"
+     ],
+     "data": [
+      {
+       "label": "Unemployment among Saudi nationals",
+       "value": "about 7%, down from 12.3%",
+       "trueFor": "2016 to 2026"
+      },
+      {
+       "label": "Saudi women in the labour force",
+       "value": "above 34%",
+       "trueFor": "2026"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened. Its findings on the budget deficit and the state investment fund were not in the extracts.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "analysis"
+     ],
+     "opened": false,
+     "quote": ""
     },
     {
      "title": "What a Fragile U.S.-Iran Ceasefire Means for Energy and Beyond",
@@ -2068,6 +2336,63 @@
      ],
      "opened": true,
      "quote": "Tehran’s actions have showcased that controlling a key waterway can significantly augment a country’s power and deterrence."
+    },
+    {
+     "title": "At Arm's Length: Military Technology Cooperation Within the Russia-Iran Partnership",
+     "authors": [
+      "Amir Browne",
+      "Layla Duran",
+      "Joshua Lee"
+     ],
+     "date": "2026-06-26",
+     "url": "https://features.csis.org/at-arms-length/",
+     "type": "report",
+     "thesis": "Russia and Iran are partners of convenience, not allies. Moscow learned to build Iran's drones for itself, then helped Tehran in the war mainly because the war drains American weapons and lifts oil prices.",
+     "keyEvidence": [
+      "Russia now makes about 90% of the Iranian-designed drones it uses (CNN, 2025)",
+      "The Economist and The Wall Street Journal reported Russian satellite images and upgraded drones going to Iran",
+      "Reuters reported a secret $589 million deal in February 2026 for Verba launchers and 2,500 missiles over three years"
+     ],
+     "data": [
+      {
+       "label": "Reported Russia-Iran air-defence deal",
+       "value": "$589 million, 2,500 missiles over three years",
+       "trueFor": "reported 2026-02"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Opened. Made by Stony Brook University students at a CSIS journalism course, so it is not the work of CSIS scholars. It relies on press reports, and its figure for the size of Iran's economy is plainly wrong.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "iran-military"
+     ],
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "title": "Everyone Lost the War With Iran (Foreign Policy)",
+     "authors": [
+      "Will Todman"
+     ],
+     "date": "2026-06-16",
+     "url": "https://foreignpolicy.com/2026/06/16/iran-war-trump-gulf-china-russia-israel-ceasefire-deal/",
+     "type": "commentary",
+     "thesis": "Nobody came out ahead. Washington lost credibility with its partners, Israel's hopes of Gulf recognition slipped, and Iran's rulers survived with fewer choices. Neither China nor Russia would protect Tehran.",
+     "keyEvidence": [],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts; the full article was not opened. Written the day before the June memorandum was signed, when the war seemed to be ending.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "analysis",
+      "reactions",
+      "inside-iran"
+     ],
+     "opened": false,
+     "quote": ""
     },
     {
      "title": "Can Iran Negotiations Survive Israel-Iran Escalation?",
@@ -2213,6 +2538,136 @@
      "quote": ""
     },
     {
+     "title": "Iran, Fertilizer, and Food Security: Risks, Impacts, and Policy Responses",
+     "authors": [
+      "Caitlin Welsh"
+     ],
+     "date": "2026-04-01",
+     "url": "https://www.csis.org/analysis/iran-fertilizer-and-food-security-risks-impacts-and-policy-responses",
+     "type": "commentary",
+     "thesis": "The war reaches food through the price of energy and of fertilizer. She suggests a trade arrangement for Hormuz modelled on the Black Sea grain deal.",
+     "keyEvidence": [
+      "In late March the UN secretary-general announced a task force to ease fertilizer trade through the strait"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "A Hormuz trade arrangement for fertilizer and its raw materials.",
+     "class": "assessment",
+     "pages": [
+      "human-cost",
+      "hormuz",
+      "diplomatic"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Demystifying Iranian Cyber Operations in the U.S.-Iran Conflict",
+     "authors": [
+      "Nikita Shah"
+     ],
+     "date": "2026-03-20",
+     "url": "https://www.csis.org/analysis/demystifying-iranian-cyber-operations-us-iran-conflict",
+     "type": "commentary",
+     "thesis": "Cyberattacks were unlikely to change the course of the war. They give Iran a small edge, and the noise around them should not be taken for effect.",
+     "keyEvidence": [
+      "Air strikes, the internet blackout and the reported loss of cyber commanders all cut into Iran's capacity",
+      "The most destructive tools take months to prepare, while missiles are quicker"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "",
+     "class": "forecast",
+     "pages": [
+      "iran-military",
+      "timeline"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "Could Iran Disrupt the Gulf Countries' Desalinated Water Supplies?",
+     "authors": [
+      "David Michel"
+     ],
+     "date": "2026-03-19",
+     "url": "https://www.csis.org/analysis/could-iran-disrupt-gulf-countries-desalinated-water-supplies",
+     "type": "commentary",
+     "thesis": "Most Gulf states drink water made from the sea, so plants on the coast are among their weakest points.",
+     "keyEvidence": [
+      "Shares of all water used are lower than shares of drinking water: 77.3% in Qatar, 67.5% in Bahrain, 52.1% in the UAE and 42.2% in Kuwait"
+     ],
+     "data": [
+      {
+       "label": "Drinking water from desalination: Qatar",
+       "value": "99%",
+       "trueFor": "cited 2026-03-19"
+      },
+      {
+       "label": "Bahrain",
+       "value": "over 90%",
+       "trueFor": "cited 2026-03-19"
+      },
+      {
+       "label": "Kuwait",
+       "value": "90%",
+       "trueFor": "cited 2026-03-19"
+      },
+      {
+       "label": "Oman",
+       "value": "86%",
+       "trueFor": "cited 2026-03-19"
+      },
+      {
+       "label": "Saudi Arabia",
+       "value": "70%",
+       "trueFor": "cited 2026-03-19"
+      },
+      {
+       "label": "UAE",
+       "value": "42%",
+       "trueFor": "cited 2026-03-19"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened. The extract does not give the year of the underlying water data.",
+     "policyPreference": "",
+     "class": "fact",
+     "pages": [
+      "human-cost",
+      "iran-military",
+      "hormuz"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "title": "How Does Saudi Arabia See the War with Iran?",
+     "authors": [
+      "Michael Ratney"
+     ],
+     "date": "2026-03-18",
+     "url": "https://www.csis.org/analysis/how-does-saudi-arabia-see-war-iran",
+     "type": "commentary",
+     "thesis": "Saudi leaders were glad to see Iran weakened but doubted the war would leave them better off. They did not want to join, and did not rule it out if Iranian attacks grew.",
+     "keyEvidence": [
+      "Riyadh put stability first because its economic plans, energy sites and desalination plants were exposed to Iranian strikes"
+     ],
+     "data": [],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "",
+     "class": "assessment",
+     "pages": [
+      "reactions",
+      "timeline"
+     ],
+     "opened": false,
+     "quote": ""
+    },
+    {
      "title": "Iran's Real War Is Against the Global Economy",
      "authors": [
       "Navin Girishankar"
@@ -2249,6 +2704,47 @@
      ],
      "opened": true,
      "quote": "Iran’s military campaign will produce diminishing returns—each day, it has less capacity to strike back. The economic war, however, compounds"
+    },
+    {
+     "title": "Chokepoint: How the War with Iran Threatens Global Food Security",
+     "authors": [
+      "Caitlin Welsh",
+      "Emma Curtis",
+      "Joely Virzi"
+     ],
+     "date": "2026-03-11",
+     "url": "https://www.csis.org/analysis/chokepoint-how-war-iran-threatens-global-food-security",
+     "type": "commentary",
+     "thesis": "Closing Hormuz cut off a large part of the world's fertilizer trade as well as its fuel. India's monsoon planting was the first big test.",
+     "keyEvidence": [],
+     "data": [
+      {
+       "label": "Share of world fertilizer exports that normally use Hormuz",
+       "value": "20 to 30%",
+       "trueFor": "before the war"
+      },
+      {
+       "label": "Share of world urea exports",
+       "value": "35%",
+       "trueFor": "before the war"
+      },
+      {
+       "label": "Share of world LNG exports",
+       "value": "20%",
+       "trueFor": "before the war"
+      }
+     ],
+     "assumptions": "",
+     "caveats": "Read through search extracts because csis.org refuses automated readers; the full text was not opened.",
+     "policyPreference": "",
+     "class": "fact",
+     "pages": [
+      "human-cost",
+      "hormuz",
+      "reactions"
+     ],
+     "opened": false,
+     "quote": ""
     },
     {
      "title": "What Does the Iran War Mean for Global Energy Markets?",
@@ -2397,31 +2893,10 @@
     },
     {
      "q": "Q2",
-     "position": "Iran does, and it now regards that control as irreversible.",
-     "url": "https://www.csis.org/analysis/iran-and-emerging-security-order-middle-east",
-     "author": "Vali Nasr",
-     "date": "2026-09-14"
-    },
-    {
-     "q": "Q2",
-     "position": "Force alone cannot: even overwhelming U.S. naval power had not restored normal traffic by mid-September.",
-     "url": "https://www.csis.org/analysis/expect-more-dangerous-asia-if-maritime-issues-dont-make-trump-xi-agenda",
-     "author": "Harrison Prétat",
-     "date": "2026-09-15"
-    },
-    {
-     "q": "Q2",
      "position": "An Iran-Oman corridor would lock in Iran's power to stop ships; all the coastal states should run the strait together.",
      "url": "https://www.csis.org/analysis/hormuz-needs-community-not-condominium",
      "author": "Raad Alkadiri",
      "date": "2026-09-11"
-    },
-    {
-     "q": "Q2",
-     "position": "The U.S. operation to keep oil moving out of the strait is working, despite some disruption and recent Iranian attacks.",
-     "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027",
-     "author": "Joseph F. Dunford Jr.",
-     "date": "2026-12-18"
     },
     {
      "q": "Q2",
@@ -2432,13 +2907,6 @@
     },
     {
      "q": "Q3",
-     "position": "Not settled: Iran was building faster than ever at Pickaxe Mountain, its deepest site, but images cannot show whether centrifuges are inside.",
-     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain",
-     "author": "Joseph Rodgers, Douglas Comstock and Joseph S. Bermudez Jr.",
-     "date": "2026-09-09"
-    },
-    {
-     "q": "Q3",
      "position": "Iran's programme was young and at known sites, so it could be struck. North Korea's is long past that point.",
      "url": "https://beyondparallel.csis.org/iran-cant-have-nuclear-weapons-but-north-korea-can-theres-logic-here/",
      "author": "Victor Cha",
@@ -2446,17 +2914,17 @@
     },
     {
      "q": "Q4",
-     "position": "Through a ceasefire brokered and managed by the Gulf states, which gives both sides a way out and leaves the hardest questions for later.",
-     "url": "https://www.foreignaffairs.com/united-states/only-gulf-can-end-iran-war",
-     "author": "Allison Minor and Nate Swanson",
-     "date": "2026-10-29"
+     "position": "With imperfect diplomacy that may have to start with Iran and need not include the United States.",
+     "url": "https://www.csis.org/analysis/united-states-abandoning-saudi-arabia-its-moment-need",
+     "author": "Michael Ratney",
+     "date": "2026-09-23"
     },
     {
      "q": "Q4",
-     "position": "Probably not by a deal between Washington and Tehran alone; the best hope is an arrangement worked out by the region.",
-     "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027",
-     "author": "Joseph F. Dunford Jr.",
-     "date": "2026-12-18"
+     "position": "Not when Washington chooses: Trump could walk away, but the war may follow him through America's partners.",
+     "url": "https://www.wuwf.org/2026-09-15/former-u-s-ambassador-on-how-saudi-arabia-will-face-threats-without-u-s-support",
+     "author": "Michael Ratney",
+     "date": "2026-09-15"
     },
     {
      "q": "Q4",
@@ -2464,13 +2932,6 @@
      "url": "https://www.csis.org/analysis/battle-hormuz-will-reshape-global-lng-market",
      "author": "Leslie Palti-Guzman",
      "date": "2026-08-05"
-    },
-    {
-     "q": "Q4",
-     "position": "With imperfect diplomacy that may have to start with Iran and need not include the United States.",
-     "url": "https://www.csis.org/analysis/united-states-abandoning-saudi-arabia-its-moment-need",
-     "author": "Michael Ratney",
-     "date": "2026-09-23"
     },
     {
      "q": "Q4",
@@ -2502,17 +2963,17 @@
     },
     {
      "q": "Q5",
+     "position": "It survived, but with fewer choices, and found that neither China nor Russia would protect it.",
+     "url": "https://foreignpolicy.com/2026/06/16/iran-war-trump-gulf-china-russia-israel-ceasefire-deal/",
+     "author": "Will Todman",
+     "date": "2026-06-16"
+    },
+    {
+     "q": "Q5",
      "position": "Harder-line and emboldened. Gulf states were planning for an Iran that is here to stay.",
      "url": "https://www.csis.org/analysis/how-arab-gulf-states-view-emerging-iran-deal",
      "author": "Mona Yacoubian and Will Todman",
      "date": "2026-05-26"
-    },
-    {
-     "q": "Q6",
-     "position": "The economic pressure is real and is having an effect.",
-     "url": "https://www.csis.org/analysis/how-can-america-compete-deter-and-lead-2027",
-     "author": "Joseph F. Dunford Jr.",
-     "date": "2026-12-18"
     },
     {
      "q": "Q6",
@@ -2530,10 +2991,10 @@
     },
     {
      "q": "Q7",
-     "position": "The Houthis are winning. Riyadh should stop trying to retake Yemen and concentrate on containing them.",
-     "url": "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy",
-     "author": "Allison Minor",
-     "date": "2026-12-01"
+     "position": "It shows the Houthis are not only a Saudi problem. Washington should plan with partners to end their ability to attack.",
+     "url": "https://www.arabnews.com/opinion/if-you-think-the-houthis-are-just-a-saudi-problem-think-again-3007943",
+     "author": "Michael Ratney",
+     "date": "2026-10-23"
     },
     {
      "q": "Q7",
@@ -2544,31 +3005,10 @@
     },
     {
      "q": "Q7",
-     "position": "It closed the Red Sea escape route for Saudi oil, and no deal with Iran would bind the Houthis.",
-     "url": "https://www.csis.org/analysis/houthis-enter-iran-war-and-everything-gets-worse",
-     "author": "Michael Ratney",
-     "date": "2026-08-13"
-    },
-    {
-     "q": "Q7",
      "position": "The way round Hormuz is now a target too: pipeline stations were hit as the Houthis neared Bab al-Mandab.",
      "url": "https://www.csis.org/analysis/amid-iran-war-tensions-energy-market-resilience-wears-thin",
      "author": "Masha Kotkin",
      "date": "2026-09-18"
-    },
-    {
-     "q": "Q8",
-     "position": "The war has taken a toll: some interceptors are short, ships need maintenance and Gulf bases were badly damaged.",
-     "url": "https://www.csis.org/analysis/united-states-abandoning-saudi-arabia-its-moment-need",
-     "author": "Michael Ratney",
-     "date": "2026-09-23"
-    },
-    {
-     "q": "Q8",
-     "position": "Moving interceptors out of South Korea gives Seoul a reason to hedge toward Beijing.",
-     "url": "https://www.csis.org/analysis/irans-real-war-against-global-economy",
-     "author": "Navin Girishankar",
-     "date": "2026-03-11"
     },
     {
      "q": "Q8",
@@ -2579,10 +3019,24 @@
     },
     {
      "q": "Q8",
+     "position": "The war has taken a toll: some interceptors are short, ships need maintenance and Gulf bases were badly damaged.",
+     "url": "https://www.csis.org/analysis/united-states-abandoning-saudi-arabia-its-moment-need",
+     "author": "Michael Ratney",
+     "date": "2026-09-23"
+    },
+    {
+     "q": "Q8",
      "position": "Moving U.S. assets off the Korean peninsula had precedents and did not seriously harm readiness there.",
      "url": "https://beyondparallel.csis.org/wp-content/uploads/2026/12/20260319_Capital_Cable_131_Impact_of_Iran_Conflict_for_Korean_Peninsula.pdf",
      "author": "Sydney Seiler",
      "date": "2026-03-19"
+    },
+    {
+     "q": "Q8",
+     "position": "Moving interceptors out of South Korea gives Seoul a reason to hedge toward Beijing.",
+     "url": "https://www.csis.org/analysis/irans-real-war-against-global-economy",
+     "author": "Navin Girishankar",
+     "date": "2026-03-11"
     }
    ],
    "forecastAudit": [
@@ -2615,7 +3069,7 @@
      "author": "Heather Williams",
      "date": "2026-03-05",
      "url": "https://www.csis.org/analysis/epic-fury-campaign-against-irans-missile-nuclear-infrastructure",
-     "whatHappened": "No enrichment has been shown at Pickaxe Mountain, but CSIS's own imagery study found in September that Iran was building there faster than ever.",
+     "whatHappened": "No enrichment has been shown at Pickaxe Mountain, but CSIS's own imagery study found in September that Iran was building there faster than ever. Another institute saw no major construction there by 7 October.",
      "verdict": "partly"
     },
     {
@@ -2656,6 +3110,22 @@
      "date": "2026-03-11",
      "url": "https://www.csis.org/analysis/irans-real-war-against-global-economy",
      "whatHappened": "The economic half held: Brent's highest monthly average came in October. The military half did not: Iran was still attacking ships in December.",
+     "verdict": "partly"
+    },
+    {
+     "forecast": "Iranian cyberattacks were unlikely to change the course of the war.",
+     "author": "Nikita Shah",
+     "date": "2026-03-20",
+     "url": "https://www.csis.org/analysis/demystifying-iranian-cyber-operations-us-iran-conflict",
+     "whatHappened": "So far they have not. Attacks blamed on Iran hit American water systems in the summer and French shops in October, and caused disruption. Spying mattered more: in August she reported that phone-network snooping had fed into strikes.",
+     "verdict": "held"
+    },
+    {
+     "forecast": "The push from energy costs to food prices could peak about four months into the war (a World Food Programme projection she cited).",
+     "author": "Caitlin Welsh",
+     "date": "2026-04-01",
+     "url": "https://www.csis.org/analysis/iran-fertilizer-and-food-security-risks-impacts-and-policy-responses",
+     "whatHappened": "Prices did rise, but went on rising for longer. The UN food price index was 131.1 in July, 136.0 in September and 132.0 in November. It tracks world commodity prices, not shop prices.",
      "verdict": "partly"
     },
     {
@@ -2798,13 +3268,12 @@
    ]
   },
   {
-   "question": "What should Riyadh do about the Houthis?",
-   "sideA": "Minor (1 December): stop trying to retake Yemen, contain the Houthis, and beware of drawing the United States into an offensive.",
-   "sideB": "Ratney (13 August and 23 September): Riyadh can hardly fight back without American help, and Washington's reluctance is the problem.",
+   "question": "Contain the Houthis or break them?",
+   "sideA": "Minor (1 December): contain them. Riyadh should stop trying to retake Yemen and beware of drawing the United States into an offensive.",
+   "sideB": "Ratney (23 October): break them. Washington should plan with partners now to end their ability to attack, though he allows it may not be possible yet.",
    "urls": [
     "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy",
-    "https://www.csis.org/analysis/houthis-enter-iran-war-and-everything-gets-worse",
-    "https://www.csis.org/analysis/united-states-abandoning-saudi-arabia-its-moment-need"
+    "https://www.arabnews.com/opinion/if-you-think-the-houthis-are-just-a-saudi-problem-think-again-3007943"
    ]
   },
   {
@@ -2853,11 +3322,13 @@
   }
  ],
  "gaps": [
-  "csis.org refuses automated readers. 33 of 67 entries were opened, on CSIS's open sites, as CSIS PDFs, on authors' own pages or in credited reprints. Send readers to the CSIS page.",
-  "Most reprints used are by MERO. Whether it has CSIS's permission was not established, and its copies leave out the charts.",
-  "Seen only in extracts: Nasr (14 September), Kotkin (18 September), Six Charts (17 September), Byman and Ness (6 October), the Pickaxe imagery study (9 September), Palti-Guzman (5 August), the water-attack map (18 August) and Dunford's interview (18 December). Minor and Swanson was read in an Arabic translation, not in English.",
-  "No transcript was found for several events: the crisis talk of 14 October, Middle East Futures (28 September) and the conversation with Amrita Sen (16 November). Nothing said there is reported beyond the listing.",
-  "No CSIS count of oil through Hormuz for December was found, and no CSIS satellite study of Iran newer than 9 September.",
-  "Not confirmed: that the East-West pipeline is back at full capacity, or that Iran and Oman have agreed anything lasting on the strait."
+  "csis.org refuses automated readers. 38 of 83 entries were read elsewhere: 9 on CSIS's own open sites or PDFs, 5 on an author's own site, 4 as interviews and articles in the press, and 20 in reprints. The rest are search extracts. Send readers to the CSIS page.",
+  "The brief allows only authorised reprints. 18 entries marked opened were read on MERO and 2 on other sites, which credit CSIS; whether they have its permission was not established. The editor should decide whether these count as opened. No new reprint was used in this last round.",
+  "Seen only in extracts: Nasr (14 September), Kotkin (18 September), Six Charts (17 September), Byman and Ness (6 October), the Pickaxe imagery study (9 September), Palti-Guzman (5 August), the water-attack map (18 August), Touboul on an Eisenkot government (3 December) and Dunford's interview (18 December). Minor and Swanson was read in an Arabic translation, not in English.",
+  "No transcript was found for several events: the crisis talk of 14 October, Middle East Futures (28 September), the energy talks of 10 July and 18 September, the conversation with Amrita Sen (16 November) and the podcast on Saudi options (16 October), whose own page was not found. Nothing said there is reported beyond the listing.",
+  "No CSIS count of oil through Hormuz for December was found, no December remarks on oil by its energy team, and no CSIS satellite study of Iran newer than 9 September. On Russia it has little this autumn beyond Justin Sherman's work on intelligence and cyber ties.",
+  "Not confirmed: that the East-West pipeline is back at full capacity, or that Iran and Oman have agreed anything lasting on the strait.",
+  "Nine positions were taken out because the other CSIS file (csis-strategy.json) already states them: Nasr, Prétat and Dunford on Q2; Rodgers and colleagues on Q3; Minor and Swanson, and Dunford, on Q4; Dunford on Q6; Minor (1 December) and Ratney (13 August) on Q7. Three forecasts (Nasr, 18 February; Minor, 15 October and 1 December) are in both files and should be counted once.",
+  "The Pickaxe Mountain imagery study (9 September) is marked not opened here and opened in csis-strategy.json. The CSIS page refused again on 25 December. The two files should be made to agree before either is quoted."
  ]
 }

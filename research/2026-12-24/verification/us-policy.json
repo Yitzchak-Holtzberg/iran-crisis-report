@@ -1,0 +1,1832 @@
+{
+ "slug": "us-policy",
+ "items": [
+  {
+   "id": "brookings-forecast-00",
+   "title": "Air power alone will probably not change the regime.",
+   "verdict": "corrected",
+   "note": "Talmadge wrote this section with Michael O'Hanlon; co-author added.",
+   "url": "https://www.brookings.edu/articles/after-the-strike-the-danger-of-war-in-iran/"
+  },
+  {
+   "id": "brookings-forecast-01",
+   "title": "The likeliest end is a deal with Khamenei's successors, not regime change.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/after-the-strike-the-danger-of-war-in-iran/"
+  },
+  {
+   "id": "brookings-forecast-02",
+   "title": "A battered version of the Islamic Republic will survive the war.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/whats-next-for-the-iran-war-experts-discuss/"
+  },
+  {
+   "id": "brookings-forecast-03",
+   "title": "An Iranian campaign in the strait would be slow, costly and hard to break.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://cis.mit.edu/news/hormuz-minefield"
+  },
+  {
+   "id": "brookings-forecast-04",
+   "title": "Getting rid of the regime is 'the relatively easy part'; filling the gap is harder.",
+   "verdict": "removed",
+   "note": "Not a forecast: Gordon was urging an exit and comparing two hard tasks (\"the much, much harder part is filling the vacuum\"). He did not predict that the regime would fall, so \"failed\" was unfair.",
+   "url": "https://www.brookings.edu/articles/whats-next-for-the-iran-war-experts-discuss/"
+  },
+  {
+   "id": "brookings-forecast-05",
+   "title": "The full force of the energy shock has not yet hit the United States, and it will spread as shortages build.",
+   "verdict": "corrected",
+   "note": "She wrote that the full force of the shock had not yet reached the United States; reworded to match.",
+   "url": "https://www.brookings.edu/articles/the-iran-conflicts-energy-shocks-are-not-yet-fully-realized/"
+  },
+  {
+   "id": "brookings-forecast-06",
+   "title": "Iran will become a more military 'Third Islamic Republic', with a cold peace at best.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.foreignaffairs.com/podcasts/will-cease-fire-iran-hold"
+  },
+  {
+   "id": "brookings-forecast-07",
+   "title": "The conflict will freeze rather than end in peace.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/will-the-iran-ceasefire-hold/"
+  },
+  {
+   "id": "brookings-forecast-08",
+   "title": "No deal can open the strait without leaving Iran in control of it.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/has-the-us-lost-the-iran-war/"
+  },
+  {
+   "id": "brookings-forecast-09",
+   "title": "The oil market's buffers will run out by mid-July. Brent could be $120 on the loss of supply so far, and nearly $150 once markets see the buffers running out, i",
+   "verdict": "corrected",
+   "note": "The two prices were tied to different steps: about $120 on a 10% supply loss by June, and nearly $150 once markets expected the buffers to run out. Brookings confirms the $130 peak (spot price) on October 9.",
+   "url": "https://www.brookings.edu/articles/the-timing-of-the-impending-crude-crisis/"
+  },
+  {
+   "id": "brookings-forecast-10",
+   "title": "Thin U.S. weapons stocks will not tempt China into a war.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/why-lower-munitions-stocks-wont-undercut-deterrence-of-china/"
+  },
+  {
+   "id": "brookings-forecast-11",
+   "title": "The strait will not go back to how it was before the war.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-mou-trump-now-what"
+  },
+  {
+   "id": "brookings-forecast-12",
+   "title": "The chance of clear nuclear limits within 60 days is 'almost nil'.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-mou-trump-now-what"
+  },
+  {
+   "id": "brookings-forecast-13",
+   "title": "It would be a surprise if the June deal held without breakdown or a return to fighting.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.brookings.edu/articles/will-the-strait-of-hormuz-reopen-after-the-us-iran-deal/"
+  },
+  {
+   "id": "brookings-forecast-14",
+   "title": "Iran cannot outlast a blockade.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.energypolicy.columbia.edu/suzanne-maloney-on-whether-perpetual-conflict-is-new-normal-for-the-gulf/"
+  },
+  {
+   "id": "brookings-forecast-15",
+   "title": "Expect no war and no peace, with fighting that keeps flaring up.",
+   "verdict": "corrected",
+   "note": "Outcome updated with the three November strikes on Qeshm and the mid-December attacks on tankers.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "id": "brookings-forecast-16",
+   "title": "Neither full-scale war nor lasting peace for some time.",
+   "verdict": "confirmed",
+   "note": "Exact wording confirmed; verdict fair.",
+   "url": "https://www.brookings.edu/articles/why-the-united-states-struggles-to-end-partners-wars/"
+  },
+  {
+   "id": "brookings-forecast-17",
+   "title": "Pressed harder, Iran will answer through the Houthis and with new attacks on oil sites.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "brookings-forecast-18",
+   "title": "The Saudi nuclear deal will almost surely take effect, probably as early as December.",
+   "verdict": "corrected",
+   "note": "Outcome updated: the entry had missed the 49-50 Senate vote of December 8 and the U.S. statement of December 12 that the final exchange of notes waits for Saudi entry into the Abraham Accords.",
+   "url": "https://www.al-monitor.com/originals/2026/12/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says"
+  },
+  {
+   "id": "brookings-forecast-19",
+   "title": "Israel will most likely have to vote again in early 2027.",
+   "verdict": "corrected",
+   "note": "Outcome now cites the Knesset vote. Galston called another election \"the most likely outcome\".",
+   "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+  },
+  {
+   "id": "brookings-pos-00",
+   "title": "Q1: No. The war did not achieve the aims of either Israel or the United States.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.foreignaffairs.com/podcasts/will-cease-fire-iran-hold"
+  },
+  {
+   "id": "brookings-pos-01",
+   "title": "Q1: No. It made little headway on its aims and left Iran with control of Hormuz and a harder, military-led regime.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/how-the-iran-war-will-change-the-middle-east/"
+  },
+  {
+   "id": "brookings-pos-02",
+   "title": "Q2: Bombing cannot remove Iran's threat to ships. Only holding the coast would, and she calls that a bad idea.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/what-would-it-take-to-restore-and-sustain-access-to-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-03",
+   "title": "Q2: Escorts, pipelines and the blockade brought Gulf oil exports near prewar levels by September, but attacks on ships keep intensifying.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-04",
+   "title": "Q2: Crude gets out on shuttle tankers running without signals under Navy guard. Qatari gas and refined fuels remain far below normal.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/"
+  },
+  {
+   "id": "brookings-pos-05",
+   "title": "Q2: The United States can no longer enforce free passage for all. Shared rules, with a recognized role for Iran, should replace it.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/replacing-freedom-of-navigation-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-06",
+   "title": "Q3: The program was set back in a meaningful way by the June 2025 strikes, not by this war.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.energypolicy.columbia.edu/suzanne-maloney-on-whether-perpetual-conflict-is-new-normal-for-the-gulf/"
+  },
+  {
+   "id": "brookings-pos-07",
+   "title": "Q3: If Iran can still reach its enriched uranium when the war ends, Washington may have sped up its path to a weapon.",
+   "verdict": "confirmed",
+   "note": "Matches the transcript: \"we might have accelerated their progress toward a weapon rather than deterred it.\"",
+   "url": "https://www.brookings.edu/articles/can-irans-regime-survive-the-war/"
+  },
+  {
+   "id": "brookings-pos-08",
+   "title": "Q4: It is a volatile stalemate for now. Structured talks backed by pressure are the most workable route to something lasting.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-09",
+   "title": "Q4: Not soon. It could end in an ugly, imperfect and possibly unstable deal.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "brookings-pos-10",
+   "title": "Q4: With a deal that makes threatening trade not worth it for Iran, even if Iran gets a part in running the strait.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/beyond-reopening-hormuz-the-economics-of-resolution/"
+  },
+  {
+   "id": "brookings-pos-11",
+   "title": "Q4: With regional rules for the strait modelled on the 1936 Montreux Convention, paired with a nuclear compromise.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/there-is-a-useful-precedent-for-opening-hormuz/"
+  },
+  {
+   "id": "brookings-pos-12",
+   "title": "Q5: She sees no significant fractures in the system and expects Iran in time to provoke a new round of violence.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-13",
+   "title": "Q6: Iran cannot outlast a blockade, but forecasts of how long it can hold out have usually been wrong.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.energypolicy.columbia.edu/suzanne-maloney-on-whether-perpetual-conflict-is-new-normal-for-the-gulf/"
+  },
+  {
+   "id": "brookings-pos-14",
+   "title": "Q6: It seems to be tightening the screws, but pressure works only with a believable promise of U.S. restraint.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/what-would-it-take-to-restore-and-sustain-access-to-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pos-15",
+   "title": "Q6: Neither more pressure nor sanctions relief will secure the strait on its own.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/beyond-reopening-hormuz-the-economics-of-resolution/"
+  },
+  {
+   "id": "brookings-pos-16",
+   "title": "Q6: It hurts Iran, but pain is not a path to a settlement.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "brookings-pos-17",
+   "title": "Q7: The Houthis control passage at Bab el-Mandeb, so Saudi crude for Asia goes through Suez, adding about a month.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/why-are-gasoline-and-diesel-still-so-expensive/"
+  },
+  {
+   "id": "brookings-pos-18",
+   "title": "Q8: More than nine months of naval war have worn down the Navy through long deployments and put-off maintenance.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/hormuz-is-testing-us-sea-power/"
+  },
+  {
+   "id": "brookings-pos-19",
+   "title": "Q8: Munitions and a carrier left Asia, drills with South Korea were cut back and arms for Taiwan were delayed.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/the-iran-war-and-americas-widening-strategy-gap-in-asia/"
+  },
+  {
+   "id": "brookings-pos-20",
+   "title": "Q8: Stocks are too low, but that will not by itself tempt China to attack Taiwan.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.brookings.edu/articles/why-lower-munitions-stocks-wont-undercut-deterrence-of-china/"
+  },
+  {
+   "id": "brookings-pub-00",
+   "title": "America's difficult choices in the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"Near prewar levels\" by September counts all export routes. The article dates the memorandum to May in one place and June 2026 in another, as the caveat says.",
+   "url": "https://www.brookings.edu/articles/americas-difficult-choices-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pub-01",
+   "title": "What would it take to restore and sustain access to the Strait of Hormuz?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. She says occupying the coast is the only permanent denial and that Washington has rightly decided it is a bad idea.",
+   "url": "https://www.brookings.edu/articles/what-would-it-take-to-restore-and-sustain-access-to-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pub-02",
+   "title": "Opening the Strait of Hormuz is not enough",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Every number was matched on the page: 40% against 17% by pipeline, Qatar about 30%, products about 50%, 5.8 of 7 mb/d, Yanbu 3 against 4.5, $37 a barrel.",
+   "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/"
+  },
+  {
+   "id": "brookings-pub-03",
+   "title": "Hormuz is testing US sea power",
+   "verdict": "corrected",
+   "note": "The page names India and \"Middle Eastern and Asian participation\"; it does not name the Gulf states. Fleet numbers and quote match.",
+   "url": "https://www.brookings.edu/articles/hormuz-is-testing-us-sea-power/"
+  },
+  {
+   "id": "brookings-pub-04",
+   "title": "Beyond reopening Hormuz: The economics of resolution",
+   "verdict": "corrected",
+   "note": "Thesis and quote match. She does not use the snap-back idea; she wants Washington to keep the ability to answer provocations with economic pressure. Wording changed.",
+   "url": "https://www.brookings.edu/articles/beyond-reopening-hormuz-the-economics-of-resolution/"
+  },
+  {
+   "id": "brookings-pub-05",
+   "title": "There is a useful precedent for opening Hormuz",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/there-is-a-useful-precedent-for-opening-hormuz/"
+  },
+  {
+   "id": "brookings-pub-06",
+   "title": "Replacing freedom of navigation in the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/replacing-freedom-of-navigation-in-the-strait-of-hormuz/"
+  },
+  {
+   "id": "brookings-pub-07",
+   "title": "Key legal considerations for addressing the Strait of Hormuz crisis",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. H.Con.Res. 86 is described as adopted in June 2026 and nonbinding.",
+   "url": "https://www.brookings.edu/articles/key-legal-considerations-for-addressing-the-strait-of-hormuz-crisis/"
+  },
+  {
+   "id": "brookings-pub-08",
+   "title": "Why are gasoline and diesel still so expensive?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The 16 million barrels a day is the loss, not the level: the page says exports bottomed out \"at a loss of 16 million barrels per day\". Also gives daily Brent peaks of about $138 on April 7 and $130 on October 9.",
+   "url": "https://www.brookings.edu/articles/why-are-gasoline-and-diesel-still-so-expensive/"
+  },
+  {
+   "id": "brookings-pub-09",
+   "title": "Israel's deadlocked election could force a new vote in 2027",
+   "verdict": "corrected",
+   "note": "Galston does say another election in early 2027 is \"the most likely outcome\". The caveat now gives the date and vote that overtook it.",
+   "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+  },
+  {
+   "id": "brookings-pub-10",
+   "title": "Approving the US-Saudi nuclear deal while reducing proliferation risks",
+   "verdict": "corrected",
+   "note": "Thesis and quote match (\"will almost surely enter into force, probably as early as December 2026\"). Added the Senate roll call of December 8, which the entry had missed.",
+   "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm"
+  },
+  {
+   "id": "brookings-pub-11",
+   "title": "America Shouldn't Let Go of the Middle East",
+   "verdict": "confirmed",
+   "note": "Title, authors and date confirmed on the free part of the Foreign Affairs page. The article is behind a paywall and was not used, and the entry says so.",
+   "url": "https://www.foreignaffairs.com/iran/america-shouldnt-let-go-middle-east-phil-gordon"
+  },
+  {
+   "id": "brookings-pub-12",
+   "title": "From importer to exporter: Oil shocks and the US economy",
+   "verdict": "corrected",
+   "note": "The summary is dated September 23; September 24 is the conference date. Prices of $72, $117 and near $100 match.",
+   "url": "https://www.brookings.edu/articles/from-importer-to-exporter-oil-shocks-and-the-us-economy/"
+  },
+  {
+   "id": "brookings-pub-13",
+   "title": "The Iran war and America's widening strategy gap in Asia",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The page says arms sales of nearly $30 billion are delayed, not cancelled.",
+   "url": "https://www.brookings.edu/articles/the-iran-war-and-americas-widening-strategy-gap-in-asia/"
+  },
+  {
+   "id": "brookings-pub-14",
+   "title": "Don't let the Iran war distract the United States from Africa",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: author, date, quote, the 2003 comparison and the five rival countries match.",
+   "url": "https://www.brookings.edu/articles/dont-let-the-iran-war-distract-the-united-states-from-africa/"
+  },
+  {
+   "id": "brookings-pub-15",
+   "title": "Beyond winning and losing: What Beijing wants from the Iran war",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/beyond-winning-and-losing-what-beijing-wants-from-the-iran-war/"
+  },
+  {
+   "id": "brookings-pub-16",
+   "title": "Electrostates vs. petrostates: The US, China, and the Hormuz energy shock",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, 3.6 million cut in imports, record 5.6 million exports in May and the stock draw all match.",
+   "url": "https://www.brookings.edu/articles/electrostates-vs-petrostates-the-us-china-and-the-hormuz-energy-shock/"
+  },
+  {
+   "id": "brookings-pub-17",
+   "title": "Why can't the United States end allies' wars?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/why-the-united-states-struggles-to-end-partners-wars/"
+  },
+  {
+   "id": "brookings-pub-18",
+   "title": "The war with Iran is escalating. What next?",
+   "verdict": "confirmed",
+   "note": "NPR's own page did not load (503) for the checker; member-station copies carry the same interview, date and \"no war and no peace\" wording.",
+   "url": "https://www.wlrn.org/npr-breaking-news/2026-07-20/the-war-with-iran-is-escalating-what-next"
+  },
+  {
+   "id": "brookings-pub-19",
+   "title": "Suzanne Maloney on Whether Perpetual Conflict is New Normal for the Gulf",
+   "verdict": "confirmed",
+   "note": "Full transcript on the page. \"There is also no outlasting a blockade for the Iranians\"; the program was set back \"not by this war, by the war last June\". She also says the strait was open about 26 days.",
+   "url": "https://www.energypolicy.columbia.edu/suzanne-maloney-on-whether-perpetual-conflict-is-new-normal-for-the-gulf/"
+  },
+  {
+   "id": "brookings-pub-20",
+   "title": "How the Iran war will change the Middle East",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/how-the-iran-war-will-change-the-middle-east/"
+  },
+  {
+   "id": "brookings-pub-21",
+   "title": "The end of the American way of war?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. More than 200 targets in seven countries, seven killed and over 400 injured are on the page.",
+   "url": "https://www.brookings.edu/articles/the-end-of-the-american-way-of-war/"
+  },
+  {
+   "id": "brookings-pub-22",
+   "title": "Why lower munitions stocks won't undercut deterrence of China",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/why-lower-munitions-stocks-wont-undercut-deterrence-of-china/"
+  },
+  {
+   "id": "brookings-pub-23",
+   "title": "A sinking feeling: The Strait of Hormuz and strains on US naval power",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, 280 ships, 1,000 Tomahawks and the 1987 comparison match.",
+   "url": "https://www.brookings.edu/articles/a-sinking-feeling-the-strait-of-hormuz-and-strains-on-us-naval-power/"
+  },
+  {
+   "id": "brookings-pub-24",
+   "title": "Chokepoints and coercion: Iran's challenge to maritime openness",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, fee of up to $2 million, $1 a barrel and the crew-nationality form match.",
+   "url": "https://www.brookings.edu/articles/chokepoints-and-coercion-irans-challenge-to-maritime-openness/"
+  },
+  {
+   "id": "brookings-pub-25",
+   "title": "Has the US lost the Iran war?",
+   "verdict": "confirmed",
+   "note": "Transcript read. Kagan: no deal to open the strait \"that does not include Iran in control\". O'Hanlon calls that a \"plausible worst case\" but not the likely one. Sisson moderates.",
+   "url": "https://www.brookings.edu/articles/has-the-us-lost-the-iran-war/"
+  },
+  {
+   "id": "brookings-pub-26",
+   "title": "Do low munitions inventories invite aggression?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/do-low-munitions-inventories-invite-aggression/"
+  },
+  {
+   "id": "brookings-pub-27",
+   "title": "Will the Iran ceasefire hold?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/will-the-iran-ceasefire-hold/"
+  },
+  {
+   "id": "brookings-pub-28",
+   "title": "Avoid any temporary deal on Iran's nukes",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/avoid-any-temporary-deal-on-irans-nukes/"
+  },
+  {
+   "id": "brookings-pub-29",
+   "title": "Will the Cease-Fire With Iran Hold? A Conversation With Suzanne Maloney",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.foreignaffairs.com/podcasts/will-cease-fire-iran-hold"
+  },
+  {
+   "id": "brookings-pub-30",
+   "title": "The Iran conflict's energy shocks are not yet fully realized",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.brookings.edu/articles/the-iran-conflicts-energy-shocks-are-not-yet-fully-realized/"
+  },
+  {
+   "id": "brookings-pub-31",
+   "title": "The Third Islamic Republic",
+   "verdict": "confirmed",
+   "note": "Title, author and date (1 April, May/June issue) confirmed in search results; the argument matches a second, separate extract. Paywalled, and labelled so.",
+   "url": "https://www.foreignaffairs.com/iran/third-islamic-republic-middle-east-suzanne-maloney"
+  },
+  {
+   "id": "brookings-pub-32",
+   "title": "The Hormuz Minefield",
+   "verdict": "confirmed",
+   "note": "Free excerpt on MIT's site opened; first published in Foreign Affairs.",
+   "url": "https://cis.mit.edu/news/hormuz-minefield"
+  },
+  {
+   "id": "brookings-pub-33",
+   "title": "Can Iran's regime survive the war?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Taped March 10.",
+   "url": "https://www.brookings.edu/articles/can-irans-regime-survive-the-war/"
+  },
+  {
+   "id": "brookings-pub-34",
+   "title": "What's next for the Iran war? Experts discuss.",
+   "verdict": "confirmed",
+   "note": "Transcript read. Recorded March 3, published March 5. Gordon was comparing two hard tasks, not forecasting that the regime would fall.",
+   "url": "https://www.brookings.edu/articles/whats-next-for-the-iran-war-experts-discuss/"
+  },
+  {
+   "id": "brookings-pub-35",
+   "title": "After the strike: The danger of war in Iran",
+   "verdict": "confirmed",
+   "note": "Page opened (first published March 2, updated March 3). Talmadge wrote her section with O'Hanlon; Grewal says a deal is likelier than regime change.",
+   "url": "https://www.brookings.edu/articles/after-the-strike-the-danger-of-war-in-iran/"
+  },
+  {
+   "id": "carnegie-forecast-00",
+   "title": "Bombing cannot settle what remains of the uranium question.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; UN inspectors still cannot verify the uranium.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/02/us-aims-with-iran-extend-beyond-the-nuclear-file"
+  },
+  {
+   "id": "carnegie-forecast-01",
+   "title": "The most dangerous phase of the war may still lie ahead.",
+   "verdict": "corrected",
+   "note": "The six deaths were reported on March 3, not March 5. The forecast says \"may\", so \"held\" is a soft verdict.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/03/a-war-whose-political-dynamics-are-hard-to-control"
+  },
+  {
+   "id": "carnegie-forecast-02",
+   "title": "The record elsewhere gives little reason to expect mass protest to topple the regime.",
+   "verdict": "corrected",
+   "note": "The authors said the record of other countries argues against it but \"is not a straitjacket\"; the flat forecast overstated them.",
+   "url": "https://carnegieendowment.org/emissary/2026/03/iran-regime-change-khamenei-protests"
+  },
+  {
+   "id": "carnegie-forecast-03",
+   "title": "The April ceasefire is fragile, because nobody has settled who controls Hormuz.",
+   "verdict": "confirmed",
+   "note": "Lob called it \"a pause in hostilities rather than anything permanent\"; Muasher and Lob both raised control of the strait.",
+   "url": "https://carnegieendowment.org/emissary/2026/04/iran-ceasefire-problems-reactions-lebanon-hormuz"
+  },
+  {
+   "id": "carnegie-forecast-04",
+   "title": "Quarrels among the Gulf monarchies will block real joint defense; the old patchwork is most likely.",
+   "verdict": "confirmed",
+   "note": "The authors called the status-quo Gulf \"the most likely scenario\".",
+   "url": "https://carnegieendowment.org/emissary/2026/04/gulf-states-gcc-iran-war-three-scenarios"
+  },
+  {
+   "id": "carnegie-forecast-05",
+   "title": "If fighting resumes, the Houthis could be brought in to hit Gulf states and disrupt Bab al-Mandeb.",
+   "verdict": "confirmed",
+   "note": "Lamson raised it as a fear, not a certainty; the entry says \"could\".",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/04/a-military-balance-sheet-in-war-with-iran"
+  },
+  {
+   "id": "carnegie-forecast-06",
+   "title": "New mass protests are unlikely any time soon, and a long conflict may be starting.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/us-iran-ceasefire-deal-dangerous-moment"
+  },
+  {
+   "id": "carnegie-forecast-07",
+   "title": "The June memorandum could unravel because its terms are vague.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-nuclear-weapons-clarity-history"
+  },
+  {
+   "id": "carnegie-forecast-08",
+   "title": "The June deal does not mean the war is over.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-mou-trump-now-what"
+  },
+  {
+   "id": "carnegie-forecast-09",
+   "title": "The Saudi nuclear deal will probably take effect.",
+   "verdict": "corrected",
+   "note": "Outcome updated: the entry had missed the 49-50 Senate vote of December 8 and the U.S. statement of December 12 that the final exchange of notes waits for Saudi entry into the Abraham Accords.",
+   "url": "https://www.al-monitor.com/originals/2026/12/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says"
+  },
+  {
+   "id": "carnegie-forecast-10",
+   "title": "Iraq's strongest militias will not be reined in while the U.S.-Iran confrontation goes on.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated (\"unlikely to succeed\" while the conflict lasts); outcome still open.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
+  },
+  {
+   "id": "carnegie-forecast-11",
+   "title": "Unless both sides ease off step by step, there is 'no way out except escalation'.",
+   "verdict": "corrected",
+   "note": "The forecast was conditional (\"Otherwise, in this context\"). Outcome updated past mid-November: the order to break the blockade and the December 16-17 attacks had been missed.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "id": "carnegie-forecast-12",
+   "title": "Protest will come back, because the war solved none of its causes.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://carnegieendowment.org/research/2026/10/the-political-economy-of-protests-in-iran"
+  },
+  {
+   "id": "carnegie-pos-00",
+   "title": "Q1: Many targets were hit, but Iran kept its system, some nuclear capability and much of its missile and drone force. Strategic success was still unclear in Apr",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/04/a-military-balance-sheet-in-war-with-iran"
+  },
+  {
+   "id": "carnegie-pos-01",
+   "title": "Q1: Iran measured success by survival, and it met that test 'and then some'.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-mou-trump-now-what"
+  },
+  {
+   "id": "carnegie-pos-02",
+   "title": "Q1: No. It is a U.S. strategic defeat that has also worsened inflation in the United States and Europe.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/11/democratic-congress-midterms-foreign-policy-ai-iran-russia"
+  },
+  {
+   "id": "carnegie-pos-03",
+   "title": "Q2: Tehran wants some lasting control over the strait. Its leaders, more confident after two wars, increasingly think talks alone will not win it.",
+   "verdict": "corrected",
+   "note": "The interview does not say Tehran believes it can outlast Washington; reworded to what it does say.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing"
+  },
+  {
+   "id": "carnegie-pos-04",
+   "title": "Q2: Iran could not close the strait fully, and some in Tehran fear other export routes will erode its value.",
+   "verdict": "corrected",
+   "note": "\"Wasting asset\" was the interviewer's phrase. Tabaar still calls the strait an important choke point.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-long-war"
+  },
+  {
+   "id": "carnegie-pos-05",
+   "title": "Q2: Perhaps half of energy traffic is getting through the strait, under U.S. escort. This is his own estimate as of December 1.",
+   "verdict": "corrected",
+   "note": "He speaks of traffic through the strait, not all routes out of the Gulf.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "carnegie-pos-06",
+   "title": "Q3: The debate in Iran has moved toward building a weapon, but he is not convinced its leaders see that as an immediate priority.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing"
+  },
+  {
+   "id": "carnegie-pos-07",
+   "title": "Q3: Most known enrichment sites are out of action, but the uranium is still there and inspectors cannot reach the damaged sites.",
+   "verdict": "corrected",
+   "note": "The article says \"most of\" the known sites, and that inspectors are kept from damaged sites.",
+   "url": "https://carnegieendowment.org/emissary/2026/05/iran-nuclear-program-progress-deal"
+  },
+  {
+   "id": "carnegie-pos-08",
+   "title": "Q3: Past bomb programs mostly took two to three years from the order to a device, so enrichment speed alone is a poor guide.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/research/2026/11/a-brief-history-of-nuclear-weaponization"
+  },
+  {
+   "id": "carnegie-pos-09",
+   "title": "Q4: Not by a settlement soon. He expects a long contest, eased at best by small, separate understandings.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing"
+  },
+  {
+   "id": "carnegie-pos-10",
+   "title": "Q4: By long, patient containment, not a quick win, a grand bargain or another bombing campaign.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "carnegie-pos-11",
+   "title": "Q4: Neither side seems able to end it by force or willing to end it by talks.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/10/gulf-states-exit-iran-gcc-cooperation"
+  },
+  {
+   "id": "carnegie-pos-12",
+   "title": "Q5: More entrenched at the top, where soldiers now hold power, but resented by most Iranians and poorer.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "carnegie-pos-13",
+   "title": "Q5: It survived and came out stronger in some ways, but the causes of protest remain, so unrest will return.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/research/2026/10/the-political-economy-of-protests-in-iran"
+  },
+  {
+   "id": "carnegie-pos-14",
+   "title": "Q6: It has cut trade and raised prices, but Washington may be exaggerating its political effect.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing"
+  },
+  {
+   "id": "carnegie-pos-15",
+   "title": "Q6: The standoff costs Iran more than America, but a compromise also needs isolation and a face-saving way out, and both are missing.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "carnegie-pos-16",
+   "title": "Q7: It called Saudi Arabia's bluff that it could contain the Houthis alone and carried the danger to the Horn of Africa.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/09/houthis-bab-al-mandeb-impacts-saudi-arabia-somaliland"
+  },
+  {
+   "id": "carnegie-pos-17",
+   "title": "Q7: It is pushing Saudi Arabia and the UAE closer after months of quarrels inside the Gulf council.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/10/gulf-states-exit-iran-gcc-cooperation"
+  },
+  {
+   "id": "carnegie-pos-18",
+   "title": "Q7: Riyadh now pursues talks with Iran and deterrence at the same time.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/middle-east/research/2026/11/saudi-arabias-gambit-to-enhance-its-regional-role"
+  },
+  {
+   "id": "carnegie-pos-19",
+   "title": "Q7: It has become part of the wider Iran-U.S. confrontation and makes Moscow's balancing act harder.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-yemen-domestic-influence"
+  },
+  {
+   "id": "carnegie-pos-20",
+   "title": "Q8: It is running down the military and diplomatic lead the United States still holds over China in the region.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/research/2026/11/american-power-in-mena-depleted-and-adrift"
+  },
+  {
+   "id": "carnegie-pos-21",
+   "title": "Q8: Cheap drones now threaten bombers far from the front. About a dozen B-1s had to leave England.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://carnegieendowment.org/emissary/2026/10/iran-b1-bomber-drones-new-era-military-diffusion"
+  },
+  {
+   "id": "carnegie-pub-00",
+   "title": "Rising Prices Drove Protests Globally in 2026",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/12/rising-prices-global-protest-2026"
+  },
+  {
+   "id": "carnegie-pub-01",
+   "title": "Like A Complete (Known) Unknown? A Brief History of Nuclear Weaponization",
+   "verdict": "confirmed",
+   "note": "Paper checked in three parts. \"Nuclear weaponization should not be trivialized\" is in the policy section; six of eight cases had an explicit or nearly specific target date; two to three years from order to device; foreword by Bunn and Dalton gives the warning.",
+   "url": "https://carnegieendowment.org/research/2026/11/a-brief-history-of-nuclear-weaponization"
+  },
+  {
+   "id": "carnegie-pub-02",
+   "title": "Tehran's Multifront Strategy to Impose its Regional Standing",
+   "verdict": "corrected",
+   "note": "The interview does not say Tehran is more confident it can \"outlast\" Washington. It says leaders gained confidence from two wars and increasingly think talks alone will fail and \"an eventual military victory is necessary\". The entry had left that out.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/tehrans-multifront-strategy-to-impose-its-regional-standing"
+  },
+  {
+   "id": "carnegie-pub-03",
+   "title": "Iran's Strength Is Its Weakness: A Conversation With Karim Sadjadpour",
+   "verdict": "confirmed",
+   "note": "Full transcript on the page (published December 3, recorded December 1). Quote and spoken estimates match; the page calls it a rough transcript. \"Perhaps as many as 7000\" added.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "carnegie-pub-04",
+   "title": "Hezbollah's Position is Eroding",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable"
+  },
+  {
+   "id": "carnegie-pub-05",
+   "title": "The Paradox of Iranian Power",
+   "verdict": "confirmed",
+   "note": "Title, author and thrust confirmed from the Foreign Affairs listing. The essay itself is paywalled and marked not opened.",
+   "url": "https://www.foreignaffairs.com/iran/paradox-iranian-power-sadjadpour"
+  },
+  {
+   "id": "carnegie-pub-06",
+   "title": "The Kremlin Is Playing Both Sides in Yemen—But for How Long?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The troop and casualty figures were not matched separately.",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-yemen-domestic-influence"
+  },
+  {
+   "id": "carnegie-pub-07",
+   "title": "American Power in MENA: Depleted and Adrift",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/research/2026/11/american-power-in-mena-depleted-and-adrift"
+  },
+  {
+   "id": "carnegie-pub-08",
+   "title": "Saudi Arabia's Gambit to Enhance its Regional Role",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. He describes talks and deterrence as pursued together (\"It is choosing both\").",
+   "url": "https://carnegieendowment.org/middle-east/research/2026/11/saudi-arabias-gambit-to-enhance-its-regional-role"
+  },
+  {
+   "id": "carnegie-pub-09",
+   "title": "What the New Democratic Congress Can (and Can't) Do on Foreign Policy",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Thirteen contributors. The \"largely symbolic\" line is Sarah Yerkes's; \"a U.S. strategic defeat\" is Dan Baer's.",
+   "url": "https://carnegieendowment.org/emissary/2026/11/democratic-congress-midterms-foreign-policy-ai-iran-russia"
+  },
+  {
+   "id": "carnegie-pub-10",
+   "title": "The Gulf States Are Looking for an Exit in Iran",
+   "verdict": "corrected",
+   "note": "Thesis and policy points match. Worby works for Global Repute, not Carnegie; affiliation added.",
+   "url": "https://carnegieendowment.org/emissary/2026/10/gulf-states-exit-iran-gcc-cooperation"
+  },
+  {
+   "id": "carnegie-pub-11",
+   "title": "The Mecca Pact and the Limits of American Guarantees",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/10/mecca-pact-us-security-guarantees"
+  },
+  {
+   "id": "carnegie-pub-12",
+   "title": "The Political Economy of Protests in Iran",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. 7,015 killed and 53,552 arrested are one rights group's figures as of February 15.",
+   "url": "https://carnegieendowment.org/research/2026/10/the-political-economy-of-protests-in-iran"
+  },
+  {
+   "id": "carnegie-pub-13",
+   "title": "Iran's Long War: A Conversation With Ali Vaez and Mohammad Ayatollahi Tabaar",
+   "verdict": "corrected",
+   "note": "The quote had lost its opening words, \"Otherwise, in this context\", which make it conditional on there being no step-by-step easing. \"Wasting asset\" is the host's phrase, not Tabaar's.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-long-war"
+  },
+  {
+   "id": "carnegie-pub-14",
+   "title": "Why the Pentagon Was So Spooked About the B-1 Bombers in England",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The page says about a dozen aircraft worth $3.8 billion, one quarter of the B-1 fleet.",
+   "url": "https://carnegieendowment.org/emissary/2026/10/iran-b1-bomber-drones-new-era-military-diffusion"
+  },
+  {
+   "id": "carnegie-pub-15",
+   "title": "A Celebration or Funeral in Iraq?",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, about 1,000 attacks, 32 dead, the Koya strike and the June 30, 2027 deadline match.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/10/a-celebration-or-funeral-in-iraq"
+  },
+  {
+   "id": "carnegie-pub-16",
+   "title": "The State and Fate of America's War with Iran",
+   "verdict": "corrected",
+   "note": "The page does give a day: Wednesday, October 21, 2026. Date corrected and the note about a missing day removed. Speakers and quote match.",
+   "url": "https://carnegieendowment.org/events/2026/10/the-state-and-fate-of-americas-war-with-iran"
+  },
+  {
+   "id": "carnegie-pub-17",
+   "title": "Why Iran Escalates",
+   "verdict": "confirmed",
+   "note": "Title, author and thrust confirmed from the Foreign Affairs listing. The essay itself is paywalled and marked not opened.",
+   "url": "https://www.foreignaffairs.com/united-states/why-iran-escalates"
+  },
+  {
+   "id": "carnegie-pub-18",
+   "title": "The Impacts of the Houthis' Advance Could Extend Well Beyond Saudi Arabia",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/09/houthis-bab-al-mandeb-impacts-saudi-arabia-somaliland"
+  },
+  {
+   "id": "carnegie-pub-19",
+   "title": "Three Ruptures and the End of Pax Americana in the Middle East",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/three-ruptures-and-pax-americana"
+  },
+  {
+   "id": "carnegie-pub-20",
+   "title": "Iraq's Disarmament Path Begins with Reform of the PMF",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Al-Mawlawi is at Horizon Advisory Group, not a Carnegie scholar.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
+  },
+  {
+   "id": "carnegie-pub-21",
+   "title": "The Iran War's Climate, Environmental, and Human Security Fallout",
+   "verdict": "corrected",
+   "note": "Quote, authors, date and every number match the saved page. The health figure counts attacks on health care facilities; label made exact.",
+   "url": "https://carnegieendowment.org/research/2026/09/iran-war-climate-environmental-human-security-fallout"
+  },
+  {
+   "id": "carnegie-pub-22",
+   "title": "Is the U.S.-Saudi Nuclear Deal Moving From the Gold Standard to a Gilded Standard?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"This agreement will likely enter force.\"",
+   "url": "https://carnegieendowment.org/emissary/2026/09/saudi-nuclear-deal-us-gold-standard-congress"
+  },
+  {
+   "id": "carnegie-pub-23",
+   "title": "Less of America is More",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/less-of-america-is-more"
+  },
+  {
+   "id": "carnegie-pub-24",
+   "title": "A Strategic Disaster that Devalues U.S. Military Prowess",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, date, the nuclear line, the pact's likely growth and possible ties with Iran, and the call to admit defeat all match.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/08/a-strategic-disaster-that-devalues-us-military-prowess"
+  },
+  {
+   "id": "carnegie-pub-25",
+   "title": "The Iran War Has Sparked a Domestic Crisis in Kenya",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, debt near 70% of GDP, 26% of fertilizer through Hormuz and nearly 50% of refined fuel from the UAE match.",
+   "url": "https://carnegieendowment.org/emissary/2026/08/kenya-iran-war-fuel-prices-fertilizer-domestic-crisis"
+  },
+  {
+   "id": "carnegie-pub-26",
+   "title": "The Mecca Agreement Unpacked",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, authors, date, the Doha timing, the Turkish statement and Iran's reaction match.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/08/the-mecca-agreement-unpacked"
+  },
+  {
+   "id": "carnegie-pub-27",
+   "title": "The Drone Attack on Egypt and the Widening Middle East War",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Iran's part is \"alleged\".",
+   "url": "https://carnegieendowment.org/emissary/2026/08/egypt-drone-attack-port-damietta-iran-war"
+  },
+  {
+   "id": "carnegie-pub-28",
+   "title": "In the War with Iran, Targeting Energy Infrastructure Has Outsized Impact on Civilians",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, 50 to 100 percent of drinking water, the March 7 fires and the renewed strikes match.",
+   "url": "https://carnegieendowment.org/posts/2026/07/iran-war-energy-infrastructure-targets-environmental-harms"
+  },
+  {
+   "id": "carnegie-pub-29",
+   "title": "What We Know About the U.S.-Saudi Nuclear Deal",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/07/saudi-us-nuclear-deal-abraham-accords-123-agreement"
+  },
+  {
+   "id": "carnegie-pub-30",
+   "title": "Simmering U.S.-Iran Conflict Is Moscow's Ideal Outcome",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, 175 billion rubles, 81 percent, 2 million tons and the Bushehr halt match.",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/06/russia-reaction-iran-us-deal"
+  },
+  {
+   "id": "carnegie-pub-31",
+   "title": "Iran Wanted to Survive the War. Now What?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"Almost nil\" and \"will not go back to status quo ante\" are Maloney's; \"that and then some\" is Sadjadpour's. Recorded before the memorandum was signed.",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-mou-trump-now-what"
+  },
+  {
+   "id": "carnegie-pub-32",
+   "title": "The Latest Iran Deal Ignores the Lessons of the Past",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/06/iran-deal-nuclear-weapons-clarity-history"
+  },
+  {
+   "id": "carnegie-pub-33",
+   "title": "The Unintended Consequences of Iran's Asymmetric Strategy and America's AI War",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, 22 schools and 17 health sites verified, 763 and 316 claimed, \"four clicks\" and the closing call for global rules match.",
+   "url": "https://carnegieendowment.org/research/2026/05/the-unintended-consequences-of-irans-asymmetric-strategy-and-americas-ai-war"
+  },
+  {
+   "id": "carnegie-pub-34",
+   "title": "Two Wars Later, Iran's Nuclear Question Is Still on the Table",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"Most of\" Iran's known enrichment sites were put out of action, by the June 2025 war.",
+   "url": "https://carnegieendowment.org/emissary/2026/05/iran-nuclear-program-progress-deal"
+  },
+  {
+   "id": "carnegie-pub-35",
+   "title": "The Iran War Shows the Limits of U.S. Power",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, date and the closing call for conflict management and consensus match.",
+   "url": "https://carnegieendowment.org/research/2026/04/iran-war-united-states-limits-of-power-alliances-historical-context"
+  },
+  {
+   "id": "carnegie-pub-36",
+   "title": "A Military Balance Sheet in the U.S. and Israeli War With Iran",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/04/a-military-balance-sheet-in-war-with-iran"
+  },
+  {
+   "id": "carnegie-pub-37",
+   "title": "Three Scenarios for the Gulf States After the Iran War",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/04/gulf-states-gcc-iran-war-three-scenarios"
+  },
+  {
+   "id": "carnegie-pub-38",
+   "title": "The Myriad Problems With the Iran Ceasefire",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/emissary/2026/04/iran-ceasefire-problems-reactions-lebanon-hormuz"
+  },
+  {
+   "id": "carnegie-pub-39",
+   "title": "The Iran War Is Making America Less Safe",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, date, 30 villages and the European refusals match.",
+   "url": "https://carnegieendowment.org/emissary/2026/03/iran-war-us-less-safe"
+  },
+  {
+   "id": "carnegie-pub-40",
+   "title": "How Iran Sees the War",
+   "verdict": "confirmed",
+   "note": "Title, author and date (20 March) confirmed; the argument matches a second, separate extract. Paywalled, and labelled so.",
+   "url": "https://www.foreignaffairs.com/iran/how-iran-sees-war"
+  },
+  {
+   "id": "carnegie-pub-41",
+   "title": "The Stunning Failure of Iranian Deterrence",
+   "verdict": "confirmed",
+   "note": "Title and both authors confirmed on the Foreign Affairs Iran list; a second outlet reports the same argument. The exact day stays uncertain and the entry says so.",
+   "url": "https://www.foreignaffairs.com/iran/stunning-failure-iranian-deterrence"
+  },
+  {
+   "id": "carnegie-pub-42",
+   "title": "The Greatest Dangers May Lie Ahead",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Interview by Michael Young.",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/03/a-war-whose-political-dynamics-are-hard-to-control"
+  },
+  {
+   "id": "carnegie-pub-43",
+   "title": "When Do Mass Protests Topple Autocrats?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The authors add that the record \"is not a straitjacket\".",
+   "url": "https://carnegieendowment.org/emissary/2026/03/iran-regime-change-khamenei-protests"
+  },
+  {
+   "id": "carnegie-pub-44",
+   "title": "Israel and the US strike Iran. It is a tragedy of Tehran's own making",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://thebulletin.org/2026/02/israel-and-the-us-strike-iran-it-is-a-tragedy-of-tehrans-own-making/"
+  },
+  {
+   "id": "carnegie-pub-45",
+   "title": "U.S. Aims in Iran Extend Beyond Nuclear Issues",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/02/us-aims-with-iran-extend-beyond-the-nuclear-file"
+  },
+  {
+   "id": "cfr-forecast-00",
+   "title": "A quick and easy settlement is unlikely after the April truce.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/trump-secured-a-ceasefire-with-iran-will-it-last"
+  },
+  {
+   "id": "cfr-forecast-01",
+   "title": "Do not bet against Iran outlasting the blockade; it could answer through the Houthis.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/coercing-iran-why-trumps-hormuz-blockade-has-a-short-fuse"
+  },
+  {
+   "id": "cfr-forecast-02",
+   "title": "U.S. escorts will not open the strait.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/trumps-project-freedom-isnt-going-to-open-the-strait-of-hormuz"
+  },
+  {
+   "id": "cfr-forecast-03",
+   "title": "There will be another uprising in Iran.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/the-end-of-nuclear-diplomacy"
+  },
+  {
+   "id": "cfr-forecast-04",
+   "title": "The June deal's 60-day timetable cannot be sustained.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/trumps-iran-deal-reopens-the-strait-much-remains-to-be-done"
+  },
+  {
+   "id": "cfr-forecast-05",
+   "title": "Lebanon is the issue most likely to spoil any long-term deal.",
+   "verdict": "corrected",
+   "note": "She wrote that Lebanon was the variable \"most likely to play spoiler to any long-term deal\", not to the June memorandum. No long-term deal has been reached, so the \"failed\" verdict was unfair; changed to open.",
+   "url": "https://www.cfr.org/articles/trumps-iran-deal-reopens-the-strait-much-remains-to-be-done"
+  },
+  {
+   "id": "cfr-forecast-06",
+   "title": "Gulf states will be left on their own and will hedge toward Tehran.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/trumps-iran-deal-reopens-the-strait-much-remains-to-be-done"
+  },
+  {
+   "id": "cfr-forecast-07",
+   "title": "Gulf oil output could steady by the end of 2026; gas will take longer.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/not-so-strait-forward-hormuz-and-the-future-of-gulf-oil-and-gas-flows"
+  },
+  {
+   "id": "cfr-forecast-08",
+   "title": "Step-by-step escalation will keep widening the war.",
+   "verdict": "corrected",
+   "note": "Outcome updated with the December attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "id": "cfr-forecast-09",
+   "title": "Trump will trade Iran's weakness for a bad deal.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat"
+  },
+  {
+   "id": "cfr-forecast-10",
+   "title": "The region may split into an Abraham Accords camp and a Mecca camp.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/the-u-s-led-middle-east-order-is-over-the-mecca-agreement-proves-it"
+  },
+  {
+   "id": "cfr-forecast-11",
+   "title": "If the shipping lane along Oman lasts, Iran's leverage will all but vanish.",
+   "verdict": "corrected",
+   "note": "Outcome updated with the December attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "id": "cfr-forecast-12",
+   "title": "The world food crisis will get worse in 2027.",
+   "verdict": "confirmed",
+   "note": "\"Several indicators are pointing to a more severe crisis in 2027\"; open is right.",
+   "url": "https://www.cfr.org/articles/hunger-warfare-and-a-fertilizer-crisis-are-straining-global-food-supplies"
+  },
+  {
+   "id": "cfr-forecast-13",
+   "title": "More oil at sea does not mean Iran is about to give in.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-forecast-14",
+   "title": "The war will end in a deal much like June's.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-forecast-15",
+   "title": "The United States will probably escalate after the November vote.",
+   "verdict": "corrected",
+   "note": "There were three limited strikes on Qeshm in November, the first on the morning of the vote, not one. Trump's words on December 22 were \"no immediate plan\".",
+   "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes"
+  },
+  {
+   "id": "cfr-forecast-16",
+   "title": "None of Trump's three options is likely to get him what he wants.",
+   "verdict": "confirmed",
+   "note": "Forecast fairly stated; verdict fair.",
+   "url": "https://www.cfr.org/articles/will-the-united-states-attack-iran-after-the-midterms"
+  },
+  {
+   "id": "cfr-forecast-17",
+   "title": "The December 11 funding deadline gives Congress real leverage over the war.",
+   "verdict": "removed",
+   "note": "Not a forecast: the authors argued the deadline \"represents real leverage\" Congress could use, and the file's own caveat said so. Marking it \"failed\" was unfair. The outcome (stopgap to March 19, no war limits) moved to the publication's caveat.",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+  },
+  {
+   "id": "cfr-pos-00",
+   "title": "Q1: Much of the stated military aim was met, but cheap weapons and geography may have left U.S. power looking weaker.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-victory-of-asymmetry-in-the-iran-war"
+  },
+  {
+   "id": "cfr-pos-01",
+   "title": "Q1: No. Iran kept its regime, most of its missiles and drones and its uranium, at a price not worth paying.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/was-it-worth-it-the-true-cost-of-trumps-iran-war"
+  },
+  {
+   "id": "cfr-pos-02",
+   "title": "Q1: It is a strategic defeat for Washington unless it is reversed.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed"
+  },
+  {
+   "id": "cfr-pos-03",
+   "title": "Q1: The Arabian Peninsula is safer, 'for now', with Iran's forces and nuclear program cut down.",
+   "verdict": "corrected",
+   "note": "His \"for now\" had been left out.",
+   "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed"
+  },
+  {
+   "id": "cfr-pos-04",
+   "title": "Q2: There is no military solution. Most of the recovery in oil exports by September came through routes around the strait.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-pos-05",
+   "title": "Q2: If the shipping lane along Oman lasts and grows, Iran's leverage all but disappears.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "cfr-pos-06",
+   "title": "Q2: Iran has shown it can close the strait and will keep that leverage for good.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman"
+  },
+  {
+   "id": "cfr-pos-07",
+   "title": "Q2: If Iran ends up controlling it, Iran will have pushed the United States out of the Gulf.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat"
+  },
+  {
+   "id": "cfr-pos-08",
+   "title": "Q3: The program is disabled in a way that would be hard to rebuild, though not obliterated.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "cfr-pos-09",
+   "title": "Q3: Iran's reasons to build one are stronger than ever.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed"
+  },
+  {
+   "id": "cfr-pos-10",
+   "title": "Q3: Its next leaders will still want one and will hide the work in many small workshops.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-end-of-nuclear-diplomacy"
+  },
+  {
+   "id": "cfr-pos-11",
+   "title": "Q4: In a deal much like the one signed in June.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-pos-12",
+   "title": "Q4: Trump can escalate, negotiate or wait. None looks likely to get him what he wants.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/will-the-united-states-attack-iran-after-the-midterms"
+  },
+  {
+   "id": "cfr-pos-13",
+   "title": "Q4: Not soon. He expects the war to drag on in 2027.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman"
+  },
+  {
+   "id": "cfr-pos-14",
+   "title": "Q4: Step-by-step escalation favors the side fighting for its survival, as it did in Vietnam.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/will-iran-turn-into-a-forever-war-2"
+  },
+  {
+   "id": "cfr-pos-15",
+   "title": "Q5: It was badly hurt, but its leaders neither fell nor gave in.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+  },
+  {
+   "id": "cfr-pos-16",
+   "title": "Q5: Both: weaker than it has ever been, and stronger than it almost certainly expected to be.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-victory-of-asymmetry-in-the-iran-war"
+  },
+  {
+   "id": "cfr-pos-17",
+   "title": "Q5: The Revolutionary Guard is in effect in charge.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/podcasts/presidents-inbox/six-months-of-war-with-iran"
+  },
+  {
+   "id": "cfr-pos-18",
+   "title": "Q5: It holds for now, but there will be another uprising, and it may have a better chance than earlier ones.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-end-of-nuclear-diplomacy"
+  },
+  {
+   "id": "cfr-pos-19",
+   "title": "Q6: A causal link between economic isolation and the regime's collapse is very uncertain.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/podcasts/presidents-inbox/six-months-of-war-with-iran"
+  },
+  {
+   "id": "cfr-pos-20",
+   "title": "Q6: The power of sanctions to change an entrenched enemy's strategy has been exaggerated.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "cfr-pos-21",
+   "title": "Q6: Iran is weak and its partners are battered, so Washington should keep the blockade and refuse a bad deal.",
+   "verdict": "corrected",
+   "note": "\"At its weakest\" was the reporter's phrase, not Abrams's.",
+   "url": "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat"
+  },
+  {
+   "id": "cfr-pos-22",
+   "title": "Q6: The blockade changed Iran's incentives, but economic tools cannot replace physical access to the strait.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/reports/conflict-driven-chokepoint-disruptions"
+  },
+  {
+   "id": "cfr-pos-23",
+   "title": "Q6: Iran had sent no oil through the strait since July, but that did not mean it was about to give in.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-pos-24",
+   "title": "Q7: The Houthis' hold on Bab el-Mandeb helps Iran, and only a large ground operation could dislodge them.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-houthis-seized-a-critical-strait-and-attacked-saudi-arabia-heres-what-it-means-for-the-u-s"
+  },
+  {
+   "id": "cfr-pos-25",
+   "title": "Q7: A Houthi win would leave Saudi Arabia exposed and strengthen Iran, so Washington should do more than advise.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office"
+  },
+  {
+   "id": "cfr-pos-26",
+   "title": "Q8: Patriot, THAAD and Tomahawk stocks are badly run down. At current output, refilling the interceptors would take two to three years.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/articles/the-u-s-munitions-crisis"
+  },
+  {
+   "id": "cfr-pos-27",
+   "title": "Q8: The war left the United States less able to deter or defeat China in the Western Pacific.",
+   "verdict": "confirmed",
+   "note": "Matches the page.",
+   "url": "https://www.cfr.org/reports/out-of-ammo-a-two-year-sprint-to-rebuild-the-american-arsenal-and-deter-china"
+  },
+  {
+   "id": "cfr-pos-28",
+   "title": "Q8: Bases on the Gulf sit too close to Iran and account for most U.S. deaths. They should be spread farther west.",
+   "verdict": "confirmed",
+   "note": "Matches the page: Gulf bases account for \"the vast majority\" of the 17 deaths reported by July 21.",
+   "url": "https://www.cfr.org/articles/rising-u-s-casualties-in-the-iran-war-should-force-a-rethink-of-middle-east-bases"
+  },
+  {
+   "id": "cfr-pub-00",
+   "title": "The Spillover: The Energy Outlook for 2027",
+   "verdict": "confirmed",
+   "note": "Transcript read. Prices, the 80% (IEA, cited by Patterson) and the surplus figure match. Recorded December 17.",
+   "url": "https://www.cfr.org/podcasts/spillover/ai-hackers-hormuz-and-a-godzilla-el-nino-the-energy-outlook-for-2027"
+  },
+  {
+   "id": "cfr-pub-01",
+   "title": "Ten Most Significant World Events in 2026",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Iran is no. 2. The seat totals come from item 3 and the inflation figure from item 8 of the same list.",
+   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026"
+  },
+  {
+   "id": "cfr-pub-02",
+   "title": "What Trump Should Do With His Final Two Years in Office",
+   "verdict": "confirmed",
+   "note": "Nine contributors, as stated. Cook calls current logistics and intelligence help \"important\" but says Washington \"needs to do more than offer advice\".",
+   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office"
+  },
+  {
+   "id": "cfr-pub-03",
+   "title": "Russia-Ukraine War, Cyberattacks, and Middle East Conflict Are Top U.S. Security Concerns for 2027, CFR Report Finds",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. More than 600 experts, 30 conflicts. The release names the four without publishing scores.",
+   "url": "https://www.cfr.org/articles/russia-ukraine-war-cyberattacks-and-middle-east-conflict-are-top-u-s-security-concerns-for-2027-cfr-report-finds"
+  },
+  {
+   "id": "cfr-pub-04",
+   "title": "The Spillover: A Geoeconomic Knife's Edge: Forecasting 2027 With Mike Froman",
+   "verdict": "confirmed",
+   "note": "The page has a summary and no transcript, as the caveat says. \"A huge amount of leverage that it will have now forever\" is quoted there.",
+   "url": "https://www.cfr.org/podcasts/spillover/a-geoeconomic-knifes-edge-forecasting-2027-with-mike-froman"
+  },
+  {
+   "id": "cfr-pub-05",
+   "title": "The Gulf's Guns-and-Butter Problem Could Ripple Across the Globe",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe"
+  },
+  {
+   "id": "cfr-pub-06",
+   "title": "Of Affordability and Oversight: Congress on the Case",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/of-affordability-and-oversight-congress-on-the-case"
+  },
+  {
+   "id": "cfr-pub-07",
+   "title": "How Congress Can Use the Funding Deadline to Constrain the Iran War",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Senate vote 50-48 stated on the page.",
+   "url": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war"
+  },
+  {
+   "id": "cfr-pub-08",
+   "title": "A Guide to Trump's Second-Term Sanctions",
+   "verdict": "corrected",
+   "note": "Sanctions facts match. The authors are listed as editorial interns, not staff experts.",
+   "url": "https://www.cfr.org/articles/a-guide-to-major-u-s-sanctions-imposed-during-trumps-second-term"
+  },
+  {
+   "id": "cfr-pub-09",
+   "title": "Iran Doubles Down on Its Nuclear Ambitions",
+   "verdict": "confirmed",
+   "note": "Title, authors, date and the \"maximum deterrence\" line confirmed from listings. The body was not read, as the entry says.",
+   "url": "https://www.realclearworld.com/2026/11/24/iran_doubles_down_on_its_nuclear_ambitions_1223210.html"
+  },
+  {
+   "id": "cfr-pub-10",
+   "title": "After the Midterms, Trump Still Holds the Reins on Foreign Policy",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/after-the-midterms-trump-still-holds-the-reins-on-foreign-policy"
+  },
+  {
+   "id": "cfr-pub-11",
+   "title": "Democrats Win Control of Congress. Here's How That Could Affect U.S. Foreign Policy",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/democrats-win-control-of-congress-heres-how-that-could-affect-u-s-foreign-policy"
+  },
+  {
+   "id": "cfr-pub-12",
+   "title": "Will the United States Attack Iran After the Midterms?",
+   "verdict": "corrected",
+   "note": "Quote, date and one-in-three support match. The complaint by the Pacific and Europe commands is Bucy's account, now attributed.",
+   "url": "https://www.cfr.org/articles/will-the-united-states-attack-iran-after-the-midterms"
+  },
+  {
+   "id": "cfr-pub-13",
+   "title": "A Conversation With Kuwait Petroleum Corporation CEO Sheikh Nawaf Saud Al-Sabah",
+   "verdict": "confirmed",
+   "note": "Transcript read: 2.7 million barrels a day before the war, about 2.1 million in October; pipeline about 7 million, up from 4.5; 5 to 6 million of refining with the strait as its only exit. The transcript is uncorrected.",
+   "url": "https://www.cfr.org/event/a-conversation-with-kuwait-petroleum-corporation-ceo-shaikh-nawaf-saud-al-sabah"
+  },
+  {
+   "id": "cfr-pub-14",
+   "title": "The President's Inbox: The Iran War and the Midterms",
+   "verdict": "confirmed",
+   "note": "Transcript read. Bucy answers \"Yes, I do\" when asked if escalation after November 3 is likely. Traffic \"back to pre-war, but at much higher insurance premiums\" is Lindsay's; the rial figure, 2.5 million, is Swanson's.",
+   "url": "https://www.cfr.org/podcasts/presidents-inbox/the-iran-war-and-the-midterms"
+  },
+  {
+   "id": "cfr-pub-15",
+   "title": "The Victory of Asymmetry in the Iran War",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"Just on Saturday\" in a column of October 16 is October 10.",
+   "url": "https://www.cfr.org/articles/the-victory-of-asymmetry-in-the-iran-war"
+  },
+  {
+   "id": "cfr-pub-16",
+   "title": "The Import Cut Beijing Did Not Order",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-import-cut-beijing-did-not-order"
+  },
+  {
+   "id": "cfr-pub-17",
+   "title": "More Oil, Same War: Why Increased Exports Aren't a Sign of Iran's Imminent Defeat",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. \"Just under 70 percent\" is Kpler's September estimate for crude; 13 against 19 million barrels a day counts U.S.-allied producers. Iran has moved no oil through the strait \"since the U.S. Navy imposed a blockade in July\".",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "cfr-pub-18",
+   "title": "The Stalemate With Iran Is Not Sustainable",
+   "verdict": "confirmed",
+   "note": "Title, authors and date confirmed on the free part of the Foreign Affairs page. The article is behind a paywall and was not used, and the entry says so.",
+   "url": "https://www.foreignaffairs.com/iran/stalemate-iran-not-sustainable"
+  },
+  {
+   "id": "cfr-pub-19",
+   "title": "The Houthis Seized a Critical Strait and Attacked Saudi Arabia. Here's What It Means for the U.S.",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-houthis-seized-a-critical-strait-and-attacked-saudi-arabia-heres-what-it-means-for-the-u-s"
+  },
+  {
+   "id": "cfr-pub-20",
+   "title": "America's Must-Win Battle of Hormuz",
+   "verdict": "downgraded",
+   "note": "The article exists (WSJ opinion, September 15, with Gerecht). Full text not read by either reporter; the quoted line is the subtitle, not body text.",
+   "url": "https://www.realclearworld.com/2026/09/16/americas_must-win_battle_of_hormuz_1206527.html"
+  },
+  {
+   "id": "cfr-pub-21",
+   "title": "How Will the Iran War End?",
+   "verdict": "confirmed",
+   "note": "Transcript read. Takeyh: if the Omani corridor is \"sustained and enlarged\", Iran's leverage shrinks \"to the point of nonexistence\". Gordon: \"some form of ugly, unfortunate, imperfect, and potentially unstable deal\".",
+   "url": "https://www.cfr.org/event/how-will-the-iran-war-end"
+  },
+  {
+   "id": "cfr-pub-22",
+   "title": "Hunger Warfare and a Fertilizer Crisis Are Straining Global Food Supplies",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/hunger-warfare-and-a-fertilizer-crisis-are-straining-global-food-supplies"
+  },
+  {
+   "id": "cfr-pub-23",
+   "title": "Crude Calculations: Why the Iran War Hasn't Yet Caused an Oil Shock",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/crude-calculations-why-the-iran-war-hasnt-yet-caused-an-oil-shock"
+  },
+  {
+   "id": "cfr-pub-24",
+   "title": "The Iran War at Six Months: A Region—and Its Relationship With the U.S.—Transformed",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. Husain adds \"for now\" to his claim that the peninsula is safer.",
+   "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed"
+  },
+  {
+   "id": "cfr-pub-25",
+   "title": "Six Months Into the Iran War, the United States Has No Good Options",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/six-months-into-the-iran-war-the-united-states-has-no-good-options"
+  },
+  {
+   "id": "cfr-pub-26",
+   "title": "The President's Inbox: Six Months of War With Iran",
+   "verdict": "confirmed",
+   "note": "Transcript read. \"Maybe five million barrels per day compared to 20 million\" is Lindsay's; the other quotes are Cook's.",
+   "url": "https://www.cfr.org/podcasts/presidents-inbox/six-months-of-war-with-iran"
+  },
+  {
+   "id": "cfr-pub-27",
+   "title": "The U.S. Munitions Crisis",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The page misprints the Tomahawk total as \"2,0000\".",
+   "url": "https://www.cfr.org/articles/the-u-s-munitions-crisis"
+  },
+  {
+   "id": "cfr-pub-28",
+   "title": "Out of Ammo: A Two-Year Sprint to Rebuild the American Arsenal and Deter China",
+   "verdict": "corrected",
+   "note": "Quote, authors and LUCAS price match. The 90% unspent applies only to the precise-mass money in the 2025 budget law; label narrowed.",
+   "url": "https://www.cfr.org/reports/out-of-ammo-a-two-year-sprint-to-rebuild-the-american-arsenal-and-deter-china"
+  },
+  {
+   "id": "cfr-pub-29",
+   "title": "The U.S.-Led Middle East Order Is Over. The Mecca Agreement Proves It.",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The split into two blocs is something that \"could\" happen.",
+   "url": "https://www.cfr.org/articles/the-u-s-led-middle-east-order-is-over-the-mecca-agreement-proves-it"
+  },
+  {
+   "id": "cfr-pub-30",
+   "title": "Trump's Iran Negotiations Trade the Art of the Deal for the Art of Concealing Defeat",
+   "verdict": "corrected",
+   "note": "He never says Iran is \"at its weakest\". He calls Hamas \"badly weakened\", Hezbollah \"disrupted\" and Iran weak at home. Quote, date and policy line match.",
+   "url": "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat"
+  },
+  {
+   "id": "cfr-pub-31",
+   "title": "Will Iran Turn Into a Forever War?",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. First published in the Boston Globe.",
+   "url": "https://www.cfr.org/articles/will-iran-turn-into-a-forever-war-2"
+  },
+  {
+   "id": "cfr-pub-32",
+   "title": "The Saudi Nuclear Deal Would Set a Dangerous New Proliferation Precedent",
+   "verdict": "corrected",
+   "note": "The article does not ask for \"the strict standard\" outright. It says Congress \"need not approve the option for potential proliferation\" and should examine inspections and enrichment terms. The quote is exact but follows \"if Congress approves\".",
+   "url": "https://www.cfr.org/articles/the-saudi-nuclear-deal-would-set-a-dangerous-new-proliferation-precedent"
+  },
+  {
+   "id": "cfr-pub-33",
+   "title": "Conflict-Driven Chokepoint Disruptions",
+   "verdict": "corrected",
+   "note": "Quote and 400-million-barrel figure match. The report's \"17 percent of global LNG capacity\" conflicts with Brookings and CFR's Boot, who give 17% of Qatar's or Ras Laffan's own capacity; caveat added.",
+   "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/"
+  },
+  {
+   "id": "cfr-pub-34",
+   "title": "Rising U.S. Casualties in the Iran War Should Force a Rethink of Middle East Basing",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. The count of 17 deaths is as of July 21; Froman gives 21 by October 16.",
+   "url": "https://www.cfr.org/articles/rising-u-s-casualties-in-the-iran-war-should-force-a-rethink-of-middle-east-bases"
+  },
+  {
+   "id": "cfr-pub-35",
+   "title": "Not So Strait-Forward: Hormuz, Iran, and the Future of Gulf Oil and Gas Flows",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/not-so-strait-forward-hormuz-and-the-future-of-gulf-oil-and-gas-flows"
+  },
+  {
+   "id": "cfr-pub-36",
+   "title": "Another Hormuz? What to Know About the Houthi Threat to the Red Sea",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, update of October 8, 4.2 million barrels, the fall from 9.3 to 4.1 million and the $5 billion estimate match.",
+   "url": "https://www.cfr.org/articles/another-hormuz-the-red-seas-threat-to-the-global-economy"
+  },
+  {
+   "id": "cfr-pub-37",
+   "title": "Was It Worth It? The True Cost of Trump's Iran War",
+   "verdict": "corrected",
+   "note": "Counts and quote match. The six years applies to Patriot stocks, not all missiles.",
+   "url": "https://www.cfr.org/articles/was-it-worth-it-the-true-cost-of-trumps-iran-war"
+  },
+  {
+   "id": "cfr-pub-38",
+   "title": "Trump's Iran Deal Reopens the Strait. Much Remains to Be Done.",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/trumps-iran-deal-reopens-the-strait-much-remains-to-be-done"
+  },
+  {
+   "id": "cfr-pub-39",
+   "title": "The Limitations of Hard Power in Iran",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-limitations-of-hard-power-in-iran"
+  },
+  {
+   "id": "cfr-pub-40",
+   "title": "The End of Nuclear Diplomacy",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-end-of-nuclear-diplomacy"
+  },
+  {
+   "id": "cfr-pub-41",
+   "title": "The Iran War's Hard Lessons",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/the-iran-wars-hard-lessons"
+  },
+  {
+   "id": "cfr-pub-42",
+   "title": "Trump's Project Freedom Isn't Going to Open the Strait of Hormuz",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/trumps-project-freedom-isnt-going-to-open-the-strait-of-hormuz"
+  },
+  {
+   "id": "cfr-pub-43",
+   "title": "The Case for Exploiting Iran's Internal Fractures",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/iran-is-not-a-monolith-the-case-for-exploiting-the-countrys-internal-fractures"
+  },
+  {
+   "id": "cfr-pub-44",
+   "title": "An 'Open for Open' Hormuz Deal Could Break the Iran Stalemate",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/an-open-for-open-hormuz-deal-could-break-the-iran-stalemate"
+  },
+  {
+   "id": "cfr-pub-45",
+   "title": "How the Iran War Confirmed, Contradicted, and Complicated U.S. Policy",
+   "verdict": "confirmed",
+   "note": "Checked against the saved page: quote, authors, date, the 170 killed, the first-day attacks and the strait passage match.",
+   "url": "https://www.cfr.org/articles/how-the-iran-war-confirmed-contradicted-and-complicated-u-s-policy"
+  },
+  {
+   "id": "cfr-pub-46",
+   "title": "Coercing Iran: Why Trump's Hormuz Blockade Has a Short Fuse",
+   "verdict": "confirmed",
+   "note": "Page opened by the checker; author, date, thesis and quote match. ",
+   "url": "https://www.cfr.org/articles/coercing-iran-why-trumps-hormuz-blockade-has-a-short-fuse"
+  },
+  {
+   "id": "cfr-pub-47",
+   "title": "Trump Secured a Ceasefire With Iran. Will It Last?",
+   "verdict": "corrected",
+   "note": "The quote had been cut off before its verb. Completed with an ellipsis for \"which was open until Operation Epic Fury began\".",
+   "url": "https://www.cfr.org/articles/trump-secured-a-ceasefire-with-iran-will-it-last"
+  },
+  {
+   "id": "cfr-pub-48",
+   "title": "Taking Stock of the War in Iran",
+   "verdict": "corrected",
+   "note": "Thesis and date match. The quoted line is Froman paraphrasing Kissinger (Foreign Affairs, 1969); credit added.",
+   "url": "https://www.cfr.org/articles/taking-stock-of-the-war-in-iran"
+  },
+  {
+   "id": "disagreement-00",
+   "title": "Whose side is time on?",
+   "verdict": "corrected",
+   "note": "Tabaar does not say Tehran thinks it can outlast Washington; side B reworded.",
+   "url": "https://www.foreignaffairs.com/podcasts/irans-strength-its-weakness"
+  },
+  {
+   "id": "disagreement-01",
+   "title": "What ending is realistic?",
+   "verdict": "confirmed",
+   "note": "Each scholar's stance checked on the page.",
+   "url": "https://www.cfr.org/articles/more-oil-same-war-why-increased-exports-arent-a-sign-of-irans-collapse"
+  },
+  {
+   "id": "disagreement-02",
+   "title": "Can the blockade and sanctions bend Iran?",
+   "verdict": "corrected",
+   "note": "Abrams does not say \"at its weakest\"; the other quoted stances were checked on their pages.",
+   "url": "https://www.cfr.org/articles/trumps-iran-negotiations-trade-the-art-of-the-deal-for-the-art-of-concealing-defeat"
+  },
+  {
+   "id": "disagreement-03",
+   "title": "Do thin U.S. weapons stocks weaken deterrence of China?",
+   "verdict": "confirmed",
+   "note": "Both sides checked on the pages.",
+   "url": "https://www.cfr.org/reports/out-of-ammo-a-two-year-sprint-to-rebuild-the-american-arsenal-and-deter-china"
+  },
+  {
+   "id": "disagreement-04",
+   "title": "Should the United States do more in the region, or leave?",
+   "verdict": "confirmed",
+   "note": "Cook and Young checked on the pages.",
+   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office"
+  },
+  {
+   "id": "disagreement-05",
+   "title": "Did the war leave the Gulf safer?",
+   "verdict": "confirmed",
+   "note": "Cook, Husain and Gordon checked on the pages. Husain says safer \"for now\".",
+   "url": "https://www.cfr.org/articles/the-iran-war-at-six-months-a-region-and-its-relationship-with-the-u-s-transformed"
+  },
+  {
+   "id": "disagreement-06",
+   "title": "Should Congress let the Saudi nuclear deal through?",
+   "verdict": "corrected",
+   "note": "Side B reworded to what Dumbacher asks of Congress. The Senate declined on December 8, by 49-50, to take up a resolution blocking the deal.",
+   "url": "https://www.brookings.edu/articles/approving-the-us-saudi-nuclear-deal-while-reducing-proliferation-risks/"
+  }
+ ]
+}

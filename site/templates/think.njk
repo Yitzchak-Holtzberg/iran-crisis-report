@@ -1,0 +1,76 @@
+{% extends "base.njk" %}
+{% macro cite(p) %}<cite><b>{{ p.house | short }}</b>{% if p | by %}, {{ p | by }}{% endif %}, <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.date | when or 'source' }}</a></cite>{% endmacro %}
+{% macro call(f) %}<li><p>{{ f.text }}</p><p class="after">{{ f.after }}</p>{{ cite(f) }}</li>{% endmacro %}
+{% block main %}
+<div class="wrap opener">
+  <h1>{{ tp.headline }}</h1>
+  <p class="lede">{{ tp.standfirst }}</p>
+</div>
+
+<section class="wrap debate" id="debate" aria-label="Eight questions">
+  <div class="qtabs" id="qtabs" role="group" aria-label="Questions" hidden>{% for q in questions %}<button type="button" data-q="{{ q.id }}">{{ q.tab }}</button>{% endfor %}</div>
+  <div class="follow" id="follow" hidden></div>
+{% for q in questions %}
+  <article class="q" id="{{ q.id | lower }}" data-q="{{ q.id }}">
+    <h2>{{ q.q }}</h2>
+    <p class="ans">{{ q.a }}</p>
+    <div class="camps n{{ q.camps.length }}">
+{% for c in q.camps %}
+      <section class="camp" data-camp="{{ c.id }}">
+        <h3>{{ c.label }}</h3>
+        <p class="cnt">{{ c.n }} {{ 'institution' if c.n == 1 else 'institutions' }}</p>
+        <div class="chips"></div>
+        <ol class="voices">{% for p in c.voices %}<li data-h="{{ p.house }}"><p>{{ p.text }}</p>{{ cite(p) }}</li>{% endfor %}</ol>
+      </section>
+{% endfor %}
+    </div>
+{% if q.aside.length %}    <div class="aside"><h3>Also said</h3><ol class="voices">{% for p in q.aside %}<li data-h="{{ p.house }}"><p>{{ p.text }}</p>{{ cite(p) }}</li>{% endfor %}</ol></div>{% endif %}
+    <button type="button" class="more" data-more hidden>Read all {{ q.total }} positions</button>
+  </article>
+{% endfor %}
+  <p class="note">We sorted each position ourselves, from the author’s own words. Institutions often appear in more than one column because their people disagree.</p>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>{{ reopen.title }}</h2>
+  <p class="ans">{{ reopen.text }}</p>
+  <figure class="reopen" aria-label="When forecasters said the strait would reopen">
+    <div class="axis" aria-hidden="true">{% for m in reopen.months %}<span style="left:{{ m.x }}%"{% if not loop.first and loop.index0 % 2 %} class="alt"{% endif %}>{{ m.t }}{% if m.y %} 2027{% endif %}</span>{% endfor %}<i style="left:{{ reopen.now }}%"><b>Today</b></i></div>
+    <ol>{% for r in reopen.rows %}<li{% if r.open %} class="open"{% endif %}><span class="who">{{ r.house | short }}</span><span class="span" style="left:{{ r.a }}%;width:{{ r.b - r.a }}%"></span><a class="say" style="--x:{{ r.b }}" href="{{ r.url }}" target="_blank" rel="noopener">{{ r.t }}</a><span class="vh">Said {{ r.made }}, for {{ r.due }}.</span></li>{% endfor %}</ol>
+    <figcaption>Each line runs from the day the forecast was made to the date it gave.</figcaption>
+  </figure>
+</div></section>
+
+<section class="wrap record" id="record">
+  <h2>{{ tp.calls.title }}</h2>
+  <p class="ans">{{ tp.calls.text }}</p>
+  <p class="tally"><span><i class="mk held"></i><b>{{ tally.held }}</b> held up</span><span><i class="mk partly"></i><b>{{ tally.partly }}</b> partly</span><span><i class="mk failed"></i><b>{{ tally.failed }}</b> missed</span><span><i class="mk open"></i><b>{{ tally.open }}</b> too early to say</span></p>
+  <div class="board" id="board" hidden>{% for h in board %}<div class="row"><span>{{ h.short }}</span><div>{% for f in h.calls %}<button type="button" class="mk {{ f.verdict }}" data-f="{{ f.i }}" aria-label="{{ f.text }}"></button>{% endfor %}</div></div>{% endfor %}</div>
+  <div class="pair"><div><h3>Called it</h3><ol class="calls">{% for f in tp.calls.held %}{{ call(f) }}{% endfor %}</ol></div><div><h3>Missed it</h3><ol class="calls">{% for f in tp.calls.failed %}{{ call(f) }}{% endfor %}</ol></div></div>
+</section>
+
+<section class="band"><div class="wrap clash">
+  <h2>{{ clashes.title }}</h2>
+  <p class="ans">{{ clashes.text }}</p>
+{% for c in clashes.list %}  <article><h3>{{ c.question }}</h3><p>{{ c.sideA }}</p><p>{{ c.sideB }}</p></article>
+{% endfor %}
+</div></section>
+
+<section class="wrap houses" id="houses">
+  <h2>House by house</h2>
+  <p class="ans">What each institution argues, how its view has moved since February, and how its calls turned out.</p>
+{% for g in groups %}  <h3 class="grp">{{ g.label }}</h3>
+{% for h in g.houses %}  <details id="h-{{ h.id }}" name="house"{% if h.id == 'csis' %} open{% endif %}><summary><span>{{ h.name }}</span><small>{{ h.n }} {{ 'piece' if h.n == 1 else 'pieces' }}</small></summary><div class="hv"><div class="view">{% for v in h.views %}<p>{{ v }}</p>{% endfor %}</div><div class="side">{% if h.latest.length %}<h4>Latest work</h4><ul>{% for r in h.latest %}<li><a href="{{ r[4] }}" target="_blank" rel="noopener">{{ r[1] }}</a> <small>{{ r[3] | when }}</small></li>{% endfor %}</ul>{% endif %}{% if h.calls.length %}<h4>Its predictions</h4><ul class="its">{% for f in h.calls %}<li id="f{{ f.i }}" data-v="{{ f.verdict }}"><i class="mk {{ f.verdict }}"></i><div><p>{{ f.text }}</p><p class="after">{{ f.after }}</p><small>{% if f | by %}{{ f | by }}, {% endif %}<a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.date | when }}</a></small></div></li>{% endfor %}</ul>{% endif %}</div></div></details>
+{% endfor %}{% endfor %}
+</section>
+
+<section class="wrap lib" id="library" hidden>
+  <h2>The library</h2>
+  <div class="libbar"><input type="search" id="libq" placeholder="Search titles, authors and arguments" aria-label="Search the library"><select id="libh" aria-label="Institution"><option value="">All institutions</option>{% for h in houses %}<option value="{{ h.id }}">{{ h.short }}</option>{% endfor %}</select></div>
+  <p class="cnt" id="libn" aria-live="polite"></p>
+  <ol id="liblist"></ol>
+  <button type="button" class="more" id="libmore" hidden>Show more</button>
+</section>
+<div class="pop" id="pop" hidden></div>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/think.js' | v }}" data-lib="{{ 'assets/data/library.json' | v }}"></script>{% endblock %}
