@@ -3,6 +3,10 @@
 {% block main %}
 <div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
 {{ parts.story(p.story, p.map) }}
+{% set d = p.dead %}<section class="wrap block dead" id="who-has-died"><h2>{{ d.title }}</h2><p class="ans">{{ d.text }}</p>
+  <div class="triple">{% for c in deadCharts %}<figure><figcaption>{{ c.name }}</figcaption>{{ c.html | safe }}</figure>{% endfor %}</div><p class="fine">{{ d.note }} {{ src(d.charts[0][2][0], d.charts[0][2][1]) }}</p>
+  <dl class="tolls-by">{% for r in d.list %}<div><dt>{{ r[0] }}</dt><dd><b>{{ r[1] }}</b><p>{{ r[2] }}{% for x in r[3] %} {{ src(x[0], x[1]) }}{% endfor %}</p></dd></div>{% endfor %}</dl><p class="ans">{{ d.read }}</p></section>
+<section class="wrap block"><h2>{{ d.answer.title }}</h2><p class="ans">{{ d.answer.text }}</p><div class="people four">{% for m in d.answer.list %}<article><h3>{{ m[0] }}</h3><p>{{ m[1] }} {{ src(m[2][0], m[2][1]) }}</p></article>{% endfor %}</div></section>
 <section class="wrap log" data-log>
   <h2>{{ p.log.title }}</h2>
   <p class="ans">{{ p.log.text }}</p>

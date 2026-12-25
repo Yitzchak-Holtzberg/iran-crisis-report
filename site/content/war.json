@@ -1181,5 +1181,324 @@
     "Money and oil"
    ]
   ]
+ },
+ "dead": {
+  "title": "Who has died",
+  "text": "Nobody knows how many people this war has killed. The best anyone can do is say who counted, what they counted and what they left out. One thing is clear: the killing has moved. In spring it was Iran and Lebanon. Since August it has been Yemen.",
+  "charts": [
+   [
+    "Iran",
+    [
+     [
+      "2026-01",
+      4538
+     ],
+     [
+      "2026-02",
+      276
+     ],
+     [
+      "2026-03",
+      1197
+     ],
+     [
+      "2026-04",
+      199
+     ],
+     [
+      "2026-05",
+      46
+     ],
+     [
+      "2026-06",
+      58
+     ],
+     [
+      "2026-07",
+      121
+     ],
+     [
+      "2026-08",
+      27
+     ],
+     [
+      "2026-09",
+      76
+     ],
+     [
+      "2026-10",
+      74
+     ],
+     [
+      "2026-11",
+      74
+     ],
+     [
+      "2026-12",
+      20
+     ]
+    ],
+    [
+     "ACLED",
+     "https://data.humdata.org/dataset/iran-acled-conflict-data"
+    ]
+   ],
+   [
+    "Lebanon",
+    [
+     [
+      "2026-01",
+      22
+     ],
+     [
+      "2026-02",
+      33
+     ],
+     [
+      "2026-03",
+      947
+     ],
+     [
+      "2026-04",
+      974
+     ],
+     [
+      "2026-05",
+      623
+     ],
+     [
+      "2026-06",
+      523
+     ],
+     [
+      "2026-07",
+      42
+     ],
+     [
+      "2026-08",
+      25
+     ],
+     [
+      "2026-09",
+      41
+     ],
+     [
+      "2026-10",
+      5
+     ],
+     [
+      "2026-11",
+      5
+     ],
+     [
+      "2026-12",
+      1
+     ]
+    ],
+    [
+     "ACLED",
+     "https://data.humdata.org/dataset/lebanon-acled-conflict-data"
+    ]
+   ],
+   [
+    "Yemen",
+    [
+     [
+      "2026-01",
+      184
+     ],
+     [
+      "2026-02",
+      147
+     ],
+     [
+      "2026-03",
+      177
+     ],
+     [
+      "2026-04",
+      150
+     ],
+     [
+      "2026-05",
+      100
+     ],
+     [
+      "2026-06",
+      119
+     ],
+     [
+      "2026-07",
+      266
+     ],
+     [
+      "2026-08",
+      817
+     ],
+     [
+      "2026-09",
+      3304
+     ],
+     [
+      "2026-10",
+      4473
+     ],
+     [
+      "2026-11",
+      3144
+     ],
+     [
+      "2026-12",
+      1816
+     ]
+    ],
+    [
+     "ACLED",
+     "https://data.humdata.org/dataset/yemen-acled-conflict-data"
+    ]
+   ]
+  ],
+  "note": "Reported deaths in each month of 2026, soldiers and civilians together, on one scale. Iran’s tall gray column is January, when the state crushed the protests, before the war began. Its March column is too low: ACLED logs only deaths it can tie to a reported event, and rights groups counted far more. December runs to the 18th.",
+  "list": [
+   [
+    "Iran",
+    "3,468 to 7,650",
+    "In the first 40 days. The state gives the low number and will not say how many were soldiers. Hengaw, a Kurdish rights group, gives the high one. On civilians the rights groups are closer: 1,030 by Hengaw’s count, 1,721 by HRANA’s. No one has published a full count since.",
+    [
+     [
+      "Hengaw, Apr 8",
+      "https://hengaw.org/en/content/article-40331"
+     ],
+     [
+      "Business Standard, Dec 22",
+      "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html"
+     ]
+    ]
+   ],
+   [
+    "Yemen",
+    "about 13,550",
+    "Since August 1, fighters and civilians together. Hospitals that report to the World Health Organization have counted 2,785.",
+    [
+     [
+      "ACLED, Dec 23",
+      "https://data.humdata.org/dataset/yemen-acled-conflict-data"
+     ],
+     [
+      "WHO, Dec 16",
+      "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf"
+     ]
+    ]
+   ],
+   [
+    "Lebanon",
+    "4,387",
+    "Since March 2, by the Health Ministry, which does not separate fighters from civilians. Israel says about 2,500 were Hezbollah. The killing nearly stopped after June.",
+    [
+     [
+      "LBC, Oct 11",
+      "https://www.lbcgroup.tv/news/lebanon-news/962291/lebanons-health-ministry-says-4387-killed-12424-wounded-since"
+     ]
+    ]
+   ],
+   [
+    "Iraq",
+    "at least 117",
+    "By April 8. Most were fighters in groups backed by Iran. We found no full count since.",
+    [
+     [
+      "AFP, Apr 8",
+      "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/"
+     ]
+    ]
+   ],
+   [
+    "Israel",
+    "42",
+    "In the first 40 days, 22 of them by missiles or rockets. Few have been killed there since.",
+    [
+     [
+      "Ynet, Apr 8",
+      "https://www.ynetnews.com/article/ry2wuxnnzl"
+     ]
+    ]
+   ],
+   [
+    "Gulf states",
+    "41",
+    "By April 8, including seven Americans. Houthi attacks have killed 24 more civilians in Saudi Arabia since August, by the Saudi count.",
+    [
+     [
+      "AFP, Apr 8",
+      "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/"
+     ],
+     [
+      "Anadolu, Dec 9",
+      "https://www.aa.com.tr/en/middle-east/houthi-attacks-killed-24-civilians-injured-513-in-saudi-arabia-since-august-report/4153482"
+     ]
+    ]
+   ],
+   [
+    "American forces",
+    "25",
+    "Eleven by enemy action. Lower numbers you may see come from reading only one of the Pentagon’s two lists.",
+    [
+     [
+      "Stars and Stripes, Dec 22",
+      "https://stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html"
+     ]
+    ]
+   ],
+   [
+    "Merchant sailors",
+    "30",
+    "Killed in 183 confirmed attacks and incidents at sea.",
+    [
+     [
+      "UN shipping agency, Dec 24",
+      "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     ]
+    ]
+   ]
+  ],
+  "read": "By one rights group’s count, 7,068 people died when Iran’s rulers crushed January’s protests. The same group counts 1,721 civilians killed in Iran in the war’s first 40 days. Neither number excuses the other.",
+  "answer": {
+   "title": "Not yet answered for",
+   "text": "Every side has struck civilians. These four cases still have no full public accounting.",
+   "list": [
+    [
+     "A school in Minab",
+     "February 28. A U.S. strike killed more than 150 people, about 120 of them children. A UN mission found reasonable grounds to call it a war crime. Trump says nobody attacked it on purpose. The Pentagon has published no findings.",
+     [
+      "Al Jazeera, Sep 17",
+      "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+     ]
+    ],
+    [
+     "A neighborhood in Beit Shemesh",
+     "March 1. An Iranian missile killed nine civilians. Amnesty found no military target nearby and called for a war crimes investigation. We found no reply from Iran.",
+     [
+      "Amnesty, Mar 31",
+      "https://www.amnesty.org/en/latest/news/2026/03/israel-irans-missile-strike-that-killed-nine-civilians-must-be-investigated-as-a-war-crime-new-investigation/"
+     ]
+    ],
+    [
+     "A wedding in Bandar-e Kuhestak",
+     "September 1. Four or five guests were killed. Weapons experts asked by Reuters said it was probably an American munition. Washington said it was investigating and has published nothing.",
+     [
+      "Reuters via Jerusalem Post, Sep 4",
+      "http://fr.jpost.com/international/article-907564"
+     ]
+    ],
+    [
+     "A detention center in Saada, Yemen",
+     "December 11. The Houthis say a Saudi strike killed at least 55 people. Reuters confirmed the place and the damage, not the number. Riyadh said it was looking into it.",
+     [
+      "Reuters via Al-Monitor, Dec 14",
+      "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+     ]
+    ]
+   ]
+  }
  }
 }
