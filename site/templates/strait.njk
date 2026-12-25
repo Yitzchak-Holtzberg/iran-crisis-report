@@ -1,5 +1,5 @@
 {% extends "base.njk" %}
-{% macro src(s, u) %}<a class="s" href="{{ u }}" target="_blank" rel="noopener">{{ s }}</a>{% endmacro %}
+{% import "parts.njk" as parts %}{% from "parts.njk" import src %}
 {% block main %}
 <div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
 
@@ -13,13 +13,7 @@
   <p class="note">Each mark is one ship in a normal week. Sources: {% for c in p.week.counts %}{{ src(c.who, c.url) }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>
 </section>
 
-<section class="story" data-story aria-label="{{ p.story.title }}">
-  <div class="view"><div class="stage"><img class="d" src="assets/img/hero-night.webp" loading="lazy" alt=""><img class="l" src="assets/img/hero-day.webp" loading="lazy" alt=""></div><div class="pins" aria-hidden="true"></div><p class="cap">Routes are drawn by us, not live positions</p></div>
-  <div class="steps"><h2>{{ p.story.title }}</h2>
-{% for s in p.story.steps %}    <div class="step"><div class="txt"><h3>{{ s.h }}</h3>{% for t in s.p %}<p>{{ t }}</p>{% endfor %}{{ src(s.src[0], s.src[1]) }}</div></div>
-{% endfor %}  </div>
-  <script type="application/json">{{ p.map | dump | safe }}</script>
-</section>
+{{ parts.story(p.story, p.map) }}
 
 <section class="wrap tankers">
   <h2>{{ p.tankers.title }}</h2>

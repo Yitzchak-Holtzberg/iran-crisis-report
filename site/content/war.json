@@ -1,0 +1,1185 @@
+{
+ "headline": "Three hundred days",
+ "lede": "It began as a campaign from the air to break Iran’s missiles, its navy and its government. It has become a siege at sea, with a second war in Yemen beside it. Here is how one turned into the other.",
+ "story": {
+  "title": "How it got here",
+  "steps": [
+   {
+    "d": "February 28 to April 7",
+    "h": "The bombing",
+    "p": [
+     "American and Israeli aircraft struck Iran for 39 days. The first day killed Ali Khamenei, who had ruled for 36 years, and hit a girls’ school in Minab. UN investigators say more than 150 people died there.",
+     "Iran did not fall. It named Khamenei’s son Mojtaba to replace him, fired on Israel and on Gulf states that host American forces, and declared the Strait of Hormuz closed."
+    ],
+    "src": [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+    ]
+   },
+   {
+    "d": "April 7 to June 13",
+    "h": "A truce, then a blockade",
+    "p": [
+     "Pakistan brokered a ceasefire shortly before Trump’s deadline to bomb power plants. Five days later, 21 hours of talks in Islamabad ended with nothing.",
+     "The U.S. Navy then shut Iran’s ports. The bombing had mostly stopped. The fight had moved to the water, and it has stayed there."
+    ],
+    "src": [
+     "PBS NewsHour / AP",
+     "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement"
+    ]
+   },
+   {
+    "d": "June 17 to July 6",
+    "h": "The deal",
+    "p": [
+     "Trump and President Pezeshkian signed 14 points, Trump at Versailles. The strait would open for 60 days, the blockade would lift, and the nuclear question would be settled later.",
+     "Ships came back. Within ten days two of them had been hit, and American bombs were falling on Iran’s coast again."
+    ],
+    "src": [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/"
+    ]
+   },
+   {
+    "d": "July 7 to August 1",
+    "h": "The deal breaks",
+    "p": [
+     "Three tankers were hit near the strait. The United States answered with 13 nights of bombing and put the blockade back.",
+     "Then the war jumped borders. After Yemen’s government bombed Sanaa airport, the Houthis fired on Saudi Arabia for the first time in four years."
+    ],
+    "src": [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+    ]
+   },
+   {
+    "d": "August",
+    "h": "The squeeze",
+    "p": [
+     "Bombs gave way to sanctions. The Emirates cut all trade with Iran. Washington went after anyone who dealt with it, and the rial fell past two million to the dollar.",
+     "Saudi Arabia, Turkey and Pakistan signed a defense pact in Mecca. The June deal’s 60 days ran out and nobody renewed it."
+    ],
+    "src": [
+     "CBS News",
+     "https://www.cbsnews.com/live-updates/iran-war-us-trump-sanctions-strait-of-hormuz/"
+    ]
+   },
+   {
+    "d": "August 30 to September 30",
+    "h": "Yemen breaks open",
+    "p": [
+     "The Houthis took the port of Mokha in a week, then the islands at the mouth of the Red Sea. The same day Mokha fell, drones from Iraq shut the pipeline Saudi Arabia was using to avoid Hormuz.",
+     "At the UN, Iran offered a seven-day path to reopen the strait. Trump turned it down the next day."
+    ],
+    "src": [
+     "Al-Monitor / AFP",
+     "https://www.al-monitor.com/originals/2026/09/yemens-houthis-seize-key-city-red-sea-military-source"
+    ]
+   },
+   {
+    "d": "October and November",
+    "h": "The long middle",
+    "p": [
+     "A Houthi missile killed at least 12 people at Riyadh’s airport. October became the worst month of the war for ships.",
+     "The war began to cost governments. Netanyahu’s bloc lost its majority on October 27. A week later Republicans lost both houses of Congress, and Vice President Vance blamed the war."
+    ],
+    "src": [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured"
+    ]
+   },
+   {
+    "d": "December",
+    "h": "Where it stands",
+    "p": [
+     "Israel has a new prime minister, Gadi Eisenkot. Trump says he no longer needs a deal and has no immediate plan to strike. Iran says its forces have orders to break the blockade.",
+     "On December 16 and 17 eight tankers were hit in 24 hours, a record by the count of security sources who spoke to Reuters. No signed agreement is in force."
+    ],
+    "src": [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    ]
+   }
+  ]
+ },
+ "map": {
+  "places": {
+   "teh": {
+    "t": "Tehran",
+    "at": [
+     51.39,
+     35.69
+    ],
+    "dot": 1
+   },
+   "isf": {
+    "t": "Isfahan",
+    "at": [
+     51.67,
+     32.65
+    ],
+    "dot": 1
+   },
+   "min": {
+    "t": "Minab",
+    "at": [
+     57.09,
+     27.13
+    ],
+    "dot": 1
+   },
+   "isr": {
+    "t": "Israel",
+    "at": [
+     34.8,
+     31.9
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "kw": {
+    "t": "Kuwait",
+    "at": [
+     48.1,
+     29.2
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "rl": {
+    "t": "Ras Laffan",
+    "at": [
+     51.5,
+     25.9
+    ],
+    "dot": 1
+   },
+   "jor": {
+    "t": "Jordan base",
+    "at": [
+     36.78,
+     31.83
+    ],
+    "dot": 1,
+    "dy": 14
+   },
+   "abh": {
+    "t": "Abha",
+    "at": [
+     42.66,
+     18.24
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "san": {
+    "t": "Sanaa",
+    "at": [
+     44.2,
+     15.4
+    ],
+    "dot": 1
+   },
+   "mok": {
+    "t": "Mokha",
+    "at": [
+     43.25,
+     13.32
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "per": {
+    "t": "Perim",
+    "at": [
+     43.42,
+     12.66
+    ],
+    "dot": 1,
+    "dy": 16,
+    "side": "l"
+   },
+   "riy": {
+    "t": "Riyadh",
+    "at": [
+     46.68,
+     24.71
+    ],
+    "dot": 1
+   },
+   "med": {
+    "t": "Pipeline hit",
+    "at": [
+     39.61,
+     24.47
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "kha": {
+    "t": "Kharg Island",
+    "at": [
+     50.32,
+     29.23
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "may": {
+    "t": "Maysan, Iraq",
+    "at": [
+     47.1,
+     31.8
+    ],
+    "dot": 1
+   },
+   "irn": {
+    "t": "Iran",
+    "at": [
+     55.6,
+     32.6
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "ksa": {
+    "t": "Saudi Arabia",
+    "at": [
+     44.6,
+     22.4
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "yem": {
+    "t": "Yemen",
+    "at": [
+     47.4,
+     15.8
+    ],
+    "big": 1,
+    "side": "m"
+   },
+   "blk": {
+    "t": "U.S. blockade line",
+    "at": [
+     60.55,
+     23.6
+    ],
+    "side": "l"
+   },
+   "hor": {
+    "t": "Strait of Hormuz",
+    "at": [
+     56.7,
+     26.55
+    ]
+   },
+   "soh": {
+    "t": "Off Sohar",
+    "at": [
+     56.95,
+     24.75
+    ]
+   },
+   "fuj": {
+    "t": "Fujairah",
+    "at": [
+     56.36,
+     25.17
+    ],
+    "dot": 1,
+    "side": "l"
+   },
+   "bas": {
+    "t": "Basra",
+    "at": [
+     48.8,
+     29.68
+    ],
+    "dot": 1,
+    "side": "l"
+   }
+  },
+  "steps": [
+   {
+    "view": {
+     "lon": 45.6,
+     "lat": 29.4,
+     "span": 29,
+     "pitch": 26
+    },
+    "phone": 0.62,
+    "show": [
+     "teh",
+     "isf",
+     "min",
+     "isr",
+     "kw",
+     "rl",
+     "irn",
+     "hor"
+    ],
+    "arcs": [
+     {
+      "from": [
+       34.8,
+       31.9
+      ],
+      "to": [
+       51.39,
+       35.69
+      ],
+      "c": "lamp"
+     },
+     {
+      "from": [
+       34.8,
+       31.9
+      ],
+      "to": [
+       51.67,
+       32.65
+      ],
+      "c": "lamp",
+      "delay": 0.5
+     },
+     {
+      "from": [
+       34.8,
+       31.9
+      ],
+      "to": [
+       47.07,
+       34.31
+      ],
+      "c": "lamp",
+      "delay": 0.9
+     },
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       56.28,
+       27.18
+      ],
+      "c": "lamp",
+      "delay": 0.3,
+      "lift": 0.35
+     },
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       51.67,
+       32.65
+      ],
+      "c": "lamp",
+      "delay": 0.8
+     },
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       57.09,
+       27.13
+      ],
+      "c": "lamp",
+      "delay": 0.1,
+      "lift": 0.3
+     },
+     {
+      "from": [
+       47.07,
+       34.31
+      ],
+      "to": [
+       34.8,
+       31.9
+      ],
+      "c": "hit",
+      "delay": 1.4
+     },
+     {
+      "from": [
+       51.67,
+       32.65
+      ],
+      "to": [
+       48.1,
+       29.2
+      ],
+      "c": "hit",
+      "delay": 1.8
+     },
+     {
+      "from": [
+       50.84,
+       28.92
+      ],
+      "to": [
+       51.5,
+       25.9
+      ],
+      "c": "hit",
+      "delay": 1.6
+     },
+     {
+      "from": [
+       56.28,
+       27.18
+      ],
+      "to": [
+       54.6,
+       24.4
+      ],
+      "c": "hit",
+      "delay": 2.1,
+      "lift": 0.4
+     },
+     {
+      "from": [
+       47.07,
+       34.31
+      ],
+      "to": [
+       36.78,
+       31.83
+      ],
+      "c": "hit",
+      "delay": 2.0
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 57.4,
+     "lat": 25.8,
+     "span": 13,
+     "pitch": 34
+    },
+    "show": [
+     "hor",
+     "blk",
+     "kha",
+     "irn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        59.85,
+        22.55
+       ],
+       [
+        60.4,
+        23.4
+       ],
+       [
+        61.0,
+        24.3
+       ],
+       [
+        61.6,
+        25.05
+       ]
+      ],
+      "c": "radar",
+      "w": 4
+     }
+    ],
+    "ships": {
+     "lit": 3,
+     "dark": 6,
+     "lanes": [
+      {
+       "pts": [
+        [
+         50.6,
+         27.0
+        ],
+        [
+         52.2,
+         26.45
+        ],
+        [
+         54.2,
+         26.1
+        ],
+        [
+         55.1,
+         26.1
+        ],
+        [
+         55.9,
+         26.42
+        ],
+        [
+         56.45,
+         26.58
+        ],
+        [
+         56.8,
+         26.25
+        ],
+        [
+         57.1,
+         25.6
+        ],
+        [
+         57.9,
+         24.95
+        ],
+        [
+         59.4,
+         24.1
+        ]
+       ],
+       "w": 1,
+       "wide": 0.1
+      }
+     ]
+    }
+   },
+   {
+    "view": {
+     "lon": 56.2,
+     "lat": 26.1,
+     "span": 7,
+     "pitch": 42,
+     "bearing": -10
+    },
+    "show": [
+     "hor",
+     "irn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        50.6,
+        27.0
+       ],
+       [
+        52.2,
+        26.45
+       ],
+       [
+        54.2,
+        26.1
+       ],
+       [
+        55.1,
+        26.1
+       ],
+       [
+        55.9,
+        26.42
+       ],
+       [
+        56.45,
+        26.58
+       ],
+       [
+        56.8,
+        26.25
+       ],
+       [
+        57.1,
+        25.6
+       ],
+       [
+        57.9,
+        24.95
+       ],
+       [
+        59.4,
+        24.1
+       ]
+      ],
+      "w": 2.6
+     }
+    ],
+    "ships": {
+     "lit": 26,
+     "dark": 0,
+     "lanes": [
+      {
+       "pts": [
+        [
+         50.6,
+         27.0
+        ],
+        [
+         52.2,
+         26.45
+        ],
+        [
+         54.2,
+         26.1
+        ],
+        [
+         55.1,
+         26.1
+        ],
+        [
+         55.9,
+         26.42
+        ],
+        [
+         56.45,
+         26.58
+        ],
+        [
+         56.8,
+         26.25
+        ],
+        [
+         57.1,
+         25.6
+        ],
+        [
+         57.9,
+         24.95
+        ],
+        [
+         59.4,
+         24.1
+        ]
+       ],
+       "w": 1,
+       "wide": 0.14
+      }
+     ]
+    }
+   },
+   {
+    "view": {
+     "lon": 48.6,
+     "lat": 23.4,
+     "span": 25,
+     "pitch": 28
+    },
+    "phone": 0.62,
+    "show": [
+     "hor",
+     "abh",
+     "san",
+     "jor",
+     "irn",
+     "ksa"
+    ],
+    "arcs": [
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       56.28,
+       27.18
+      ],
+      "c": "lamp",
+      "lift": 0.35
+     },
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       50.84,
+       28.92
+      ],
+      "c": "lamp",
+      "delay": 0.4
+     },
+     {
+      "from": [
+       61.5,
+       22.6
+      ],
+      "to": [
+       51.67,
+       32.65
+      ],
+      "c": "lamp",
+      "delay": 0.8
+     },
+     {
+      "from": [
+       47.07,
+       34.31
+      ],
+      "to": [
+       36.78,
+       31.83
+      ],
+      "c": "hit",
+      "delay": 1.2
+     },
+     {
+      "from": [
+       44.2,
+       15.4
+      ],
+      "to": [
+       42.66,
+       18.24
+      ],
+      "c": "hit",
+      "delay": 0.6,
+      "lift": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        59.85,
+        22.55
+       ],
+       [
+        60.4,
+        23.4
+       ],
+       [
+        61.0,
+        24.3
+       ],
+       [
+        61.6,
+        25.05
+       ]
+      ],
+      "c": "radar",
+      "w": 3.4
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 56.2,
+     "lat": 26.0,
+     "span": 18.5,
+     "pitch": 30
+    },
+    "show": [
+     "kha",
+     "blk",
+     "irn",
+     "teh"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        59.85,
+        22.55
+       ],
+       [
+        60.4,
+        23.4
+       ],
+       [
+        61.0,
+        24.3
+       ],
+       [
+        61.6,
+        25.05
+       ]
+      ],
+      "c": "radar",
+      "w": 4
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       50.32,
+       29.23
+      ],
+      "km": 45,
+      "c": "hit"
+     }
+    ],
+    "phone": 0.7
+   },
+   {
+    "view": {
+     "lon": 41.6,
+     "lat": 18.4,
+     "span": 27,
+     "pitch": 24
+    },
+    "phone": 0.5,
+    "show": [
+     "mok",
+     "per",
+     "san",
+     "med",
+     "may",
+     "ksa",
+     "yem"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        49.68,
+        25.94
+       ],
+       [
+        47.6,
+        25.35
+       ],
+       [
+        45.2,
+        24.75
+       ],
+       [
+        42.6,
+        24.45
+       ],
+       [
+        40.2,
+        24.2
+       ],
+       [
+        38.06,
+        24.09
+       ]
+      ],
+      "w": 3,
+      "dash": 0.5
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       47.1,
+       31.8
+      ],
+      "to": [
+       39.61,
+       24.47
+      ],
+      "c": "hit",
+      "lift": 0.3
+     },
+     {
+      "from": [
+       44.2,
+       15.4
+      ],
+      "to": [
+       43.25,
+       13.32
+      ],
+      "c": "hit",
+      "delay": 0.6,
+      "lift": 0.5
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       39.61,
+       24.47
+      ],
+      "km": 60,
+      "c": "hit"
+     },
+     {
+      "at": [
+       43.35,
+       13.0
+      ],
+      "km": 75,
+      "c": "hit"
+     }
+    ],
+    "phoneView": {
+     "lon": 43.2,
+     "lat": 18.6,
+     "span": 13
+    }
+   },
+   {
+    "view": {
+     "lon": 49.6,
+     "lat": 21.8,
+     "span": 24,
+     "pitch": 28
+    },
+    "phone": 0.62,
+    "show": [
+     "riy",
+     "san",
+     "hor",
+     "ksa",
+     "yem",
+     "irn"
+    ],
+    "arcs": [
+     {
+      "from": [
+       44.2,
+       15.4
+      ],
+      "to": [
+       46.68,
+       24.71
+      ],
+      "c": "hit",
+      "lift": 0.4
+     },
+     {
+      "from": [
+       44.2,
+       15.4
+      ],
+      "to": [
+       42.66,
+       18.24
+      ],
+      "c": "hit",
+      "delay": 0.7,
+      "lift": 0.5
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       56.5,
+       26.3
+      ],
+      "km": 90,
+      "c": "hit"
+     }
+    ]
+   },
+   {
+    "view": {
+     "lon": 53.6,
+     "lat": 26.4,
+     "span": 15,
+     "pitch": 30
+    },
+    "show": [
+     "hor",
+     "soh",
+     "fuj",
+     "blk",
+     "bas",
+     "irn"
+    ],
+    "lines": [
+     {
+      "pts": [
+       [
+        59.85,
+        22.55
+       ],
+       [
+        60.4,
+        23.4
+       ],
+       [
+        61.0,
+        24.3
+       ],
+       [
+        61.6,
+        25.05
+       ]
+      ],
+      "c": "radar",
+      "w": 4
+     },
+     {
+      "pts": [
+       [
+        50.6,
+        27.0
+       ],
+       [
+        51.8,
+        26.45
+       ],
+       [
+        52.9,
+        26.0
+       ],
+       [
+        54.0,
+        25.75
+       ],
+       [
+        55.1,
+        25.88
+       ],
+       [
+        55.95,
+        26.24
+       ],
+       [
+        56.42,
+        26.44
+       ],
+       [
+        56.66,
+        26.12
+       ],
+       [
+        56.9,
+        25.4
+       ],
+       [
+        57.7,
+        24.8
+       ],
+       [
+        59.2,
+        24.0
+       ]
+      ],
+      "w": 2
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       56.75,
+       24.73
+      ],
+      "km": 32,
+      "c": "hit"
+     },
+     {
+      "at": [
+       56.6,
+       25.2
+      ],
+      "km": 26,
+      "c": "hit"
+     },
+     {
+      "at": [
+       48.9,
+       29.5
+      ],
+      "km": 40,
+      "c": "hit"
+     },
+     {
+      "at": [
+       56.4,
+       26.4
+      ],
+      "km": 32,
+      "c": "hit"
+     }
+    ],
+    "ships": {
+     "lit": 1,
+     "dark": 14,
+     "lanes": [
+      {
+       "pts": [
+        [
+         50.6,
+         27.0
+        ],
+        [
+         51.8,
+         26.45
+        ],
+        [
+         52.9,
+         26.0
+        ],
+        [
+         54.0,
+         25.75
+        ],
+        [
+         55.1,
+         25.88
+        ],
+        [
+         55.95,
+         26.24
+        ],
+        [
+         56.42,
+         26.44
+        ],
+        [
+         56.66,
+         26.12
+        ],
+        [
+         56.9,
+         25.4
+        ],
+        [
+         57.7,
+         24.8
+        ],
+        [
+         59.2,
+         24.0
+        ]
+       ],
+       "w": 1,
+       "wide": 0.07
+      }
+     ]
+    },
+    "phone": 0.8
+   }
+  ]
+ },
+ "log": {
+  "title": "The log",
+  "text": "The turning points, in order. Open the full list for everything else we judged worth keeping.",
+  "kinds": [
+   [
+    "all",
+    "Everything"
+   ],
+   [
+    "strike",
+    "Strikes"
+   ],
+   [
+    "maritime",
+    "At sea"
+   ],
+   [
+    "diplomacy",
+    "Talks"
+   ],
+   [
+    "region",
+    "The region"
+   ],
+   [
+    "leadership",
+    "Leaders and elections"
+   ],
+   [
+    "economy",
+    "Money and oil"
+   ]
+  ]
+ }
+}

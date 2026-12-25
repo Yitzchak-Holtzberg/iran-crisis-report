@@ -1,0 +1,10 @@
+{% macro src(s, u) %}<a class="s" href="{{ u }}" target="_blank" rel="noopener">{{ s }}</a>{% endmacro %}
+{% macro story(st, map) %}
+<section class="story" data-story aria-label="{{ st.title }}">
+  <div class="view"><div class="stage"><img class="d" src="assets/img/hero-night.webp" loading="lazy" alt=""><img class="l" src="assets/img/hero-day.webp" loading="lazy" alt=""></div><div class="pins" aria-hidden="true"></div><p class="cap">{{ st.cap or 'Routes are drawn by us, not live positions' }}</p></div>
+  <div class="steps"><h2>{{ st.title }}</h2>
+{% for s in st.steps %}    <div class="step"{% if s.id %} id="{{ s.id }}"{% endif %}><div class="txt">{% if s.d %}<p class="when">{{ s.d }}</p>{% endif %}<h3>{{ s.h }}</h3>{% for t in s.p %}<p>{{ t }}</p>{% endfor %}{{ src(s.src[0], s.src[1]) }}</div></div>
+{% endfor %}  </div>
+  <script type="application/json">{{ map | dump | safe }}</script>
+</section>
+{% endmacro %}

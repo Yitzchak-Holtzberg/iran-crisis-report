@@ -1,0 +1,15 @@
+{% extends "base.njk" %}
+{% import "parts.njk" as parts %}{% from "parts.njk" import src %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+{{ parts.story(p.story, p.map) }}
+<section class="wrap log" data-log>
+  <h2>{{ p.log.title }}</h2>
+  <p class="ans">{{ p.log.text }}</p>
+  <div class="pick" role="group" aria-label="Filter the log" hidden>{% for k in p.log.kinds %}<button type="button" data-kind="{{ k[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ k[1] }}</button>{% endfor %}</div>
+{% for m in months %}  <section class="mon"><h3>{{ m.name }}</h3><ol>{% for e in m.list %}<li data-kind="{{ e.kind }}" data-w="{{ e.weight }}" id="{{ e.id }}"><time datetime="{{ e.date }}">{{ e.date | day }}</time><div><h4>{{ e.title }}</h4><p>{{ e.what }} {{ src(e.publisher, e.url) }}</p></div></li>{% endfor %}</ol></section>
+{% endfor %}
+  <button type="button" class="more" data-more hidden>Show every entry</button>
+</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script><script type="module" src="{{ 'assets/js/story.js' | v }}"></script>{% endblock %}
