@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.description }}">
-<meta property="og:title" content="{{ page.title }}"><meta property="og:description" content="{{ page.description }}"><meta property="og:type" content="article"><meta property="og:image" content="{{ siteUrl }}assets/img/share-{{ page.share or 'now' }}.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="{{ page.title }}"><meta property="og:description" content="{{ page.description }}"><meta property="og:type" content="article"><meta property="og:image" content="{{ siteUrl }}assets/img/share-{{ page.slug }}.jpg"><meta name="twitter:card" content="summary_large_image">
 {% if preview %}<meta name="robots" content="noindex">
 {% endif %}<meta name="theme-color" content="#04050f">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t})()</script>
 <link rel="stylesheet" href="{{ 'assets/css/site.css' | v }}">
-{% block head %}{% endblock %}
+{% if not preview and ga %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ ga }}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ ga }}')</script>
+{% endif %}{% block head %}{% endblock %}
 </head>
 <body class="p-{{ page.slug }}">
 <a class="skip" href="#main">Skip to the report</a>

@@ -77,7 +77,7 @@ const plain = h => h.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&l
 const slug = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
 const menu = nav.filter(n => PAGES.some(p => p.slug === n.slug)), label = Object.fromEntries(nav.map(n => [n.slug, n.label])), search = [], links = [];
 for (const p of PAGES) {
-  let html = env.render(p.tpl, { page: p, pages: Object.fromEntries(PAGES.map(x => [x.slug, x.out])), tally: ['held', 'partly', 'failed', 'open'].map(k => [k, TT.forecasts.filter(f => f.verdict === k).length]), nav: menu, preview: !LIVE, today, links, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx });
+  let html = env.render(p.tpl, { page: p, pages: Object.fromEntries(PAGES.map(x => [x.slug, x.out])), tally: ['held', 'partly', 'failed', 'open'].map(k => [k, TT.forecasts.filter(f => f.verdict === k).length]), nav: menu, preview: !LIVE, ga: json('data.json').gaTrackingId, today, links, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx });
   const used = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
   html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (all, n, t) => { let id = slug(plain(t)), k = 2; if (!id) return all; while (used.has(id)) id = `${slug(plain(t))}-${k++}`; used.add(id); return `<h${n} id="${id}">${t}</h${n}>`; });
   fs.writeFileSync(path.join(OUT, p.out), LIVE ? html : html.replace(/(["'(\s,])assets\//g, '$1../assets/'));
