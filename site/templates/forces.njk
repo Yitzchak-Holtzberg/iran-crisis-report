@@ -1,4 +1,6 @@
 {% extends "base.njk" %}
+{% from "parts.njk" import src %}
+{% macro rounds(c) %}<figure><h3>{{ c.title }}</h3><div class="rounds" aria-hidden="true">{% for k, n in [["lit", c.lit], ["half", c.half], ["off", c.off]] %}{% for i in range(0, n) %}<i class="{{ k }}"></i>{% endfor %}{% endfor %}</div><figcaption>{{ c.text }} {{ src(c.src[0], c.src[1]) }}</figcaption></figure>{% endmacro %}
 {% block main %}
 <section class="hangar" id="hangar" aria-label="Machines of the war, in 3D">
   <div class="bay" id="bay"><img id="bayStill" src="assets/img/machines/{{ first.slug }}.webp" alt="{{ first.name }}"></div>
@@ -27,5 +29,15 @@
     <div class="wrap foot"><p>All drawn to one scale. Scroll or slide to pull back.</p><input type="range" id="scaleSlide" min="0" max="1000" value="0" aria-label="Pull back from a person to the largest ship"></div>
   </div>
 </section>
+<section class="wrap block"><h2>{{ p.left.title }}</h2><p class="ans">{{ p.left.text }}</p></section>
+<section class="wrap block fleet"><h2>{{ p.fleet.title }}</h2><p class="ans">{{ p.fleet.text }} {{ src(p.fleet.src[0][0], p.fleet.src[0][1]) }}</p>
+  <ul class="ships big">{% for n in p.fleet.carriers %}<li><img src="assets/img/machines/nimitz-side.webp" loading="lazy" alt="">{{ n }}</li>{% endfor %}</ul>
+  <ul class="ships">{% for n in p.fleet.destroyers %}<li><img src="assets/img/machines/burke-side.webp" loading="lazy" alt="">{{ n }}</li>{% endfor %}</ul>
+  <p class="ans">{{ p.fleet.after }} {{ src(p.fleet.src[1][0], p.fleet.src[1][1]) }} {{ src(p.fleet.src[2][0], p.fleet.src[2][1]) }}</p></section>
+<section class="wrap block"><h2>{{ p.math.title }}</h2><p class="ans">{{ p.math.text }} {% for x in p.math.src %}{{ src(x[0], x[1]) }} {% endfor %}</p><div class="versus">{{ rounds(p.math.a) }}{{ rounds(p.math.b) }}</div><p class="fine">{{ p.math.note }}</p></section>
+<section class="wrap block breaks"><h2>{{ p.iran.title }}</h2><dl>{% for w in p.iran.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }} {{ src(w[2][0], w[2][1]) }}</dd></div>{% endfor %}</dl></section>
+<section class="wrap block"><h2>{{ p.cost.title }}</h2><div class="facts grid4">{% for f in p.cost.facts %}<div class="fact"><b>{{ f[0] }}</b><p>{{ f[1] }} {{ src(f[2][0], f[2][1]) }}</p></div>{% endfor %}</div></section>
+<section class="wrap block breaks"><h2>{{ p.others.title }}</h2><p class="ans">{{ p.others.text }}</p><dl>{% for w in p.others.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }} {{ src(w[2][0], w[2][1]) }}</dd></div>{% endfor %}</dl></section>
+<section class="wrap block"><h2>{{ p.claims.title }}</h2><div class="people four">{% for m in p.claims.list %}<article><h3>{{ m[0] }}</h3><p>{{ m[1] }} {{ src(m[2][0], m[2][1]) }}</p></article>{% endfor %}</div></section>
 {% endblock %}
 {% block scripts %}<script type="application/json" id="arsenal">{{ arsenalData | safe }}</script><script type="module" src="{{ 'assets/js/forces.js' | v }}"></script>{% endblock %}

@@ -1,0 +1,229 @@
+{
+ "left": {
+  "title": "What each side has left",
+  "text": "Both sides are fighting a smaller war than the one they started. America’s fleet has thinned but still controls the open sea and the air. Iran’s big ships and air defenses were hit hard. What it kept is what hides: missiles in tunnels, small boats, mines and drones."
+ },
+ "fleet": {
+  "title": "The American fleet",
+  "text": "Trackers name 20 U.S. warships in the region. These are the two carriers and 12 destroyers, drawn to one scale. Two cruisers, two smaller combat ships and two ships carrying Marines make up the rest. The Navy does not say how many submarines are there.",
+  "carriers": [
+   "George H.W. Bush",
+   "Theodore Roosevelt"
+  ],
+  "destroyers": [
+   "John Paul Jones",
+   "Rafael Peralta",
+   "Carl M. Levin",
+   "Mason",
+   "Donald Cook",
+   "Shoup",
+   "Ross",
+   "Wayne E. Meyer",
+   "Paul Hamilton",
+   "Decatur",
+   "Jason Dunham",
+   "Gonzalez"
+  ],
+  "after": "The Bush has been out for more than 265 days, and on December 17 its crew was told the tour was extended a third time. About 50,000 troops are in the Middle East, with roughly 200 fighter jets on land. No American bombers are known to be based nearby. The last 12 left Britain on October 4.",
+  "src": [
+   [
+    "USNI News, Dec 21",
+    "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026"
+   ],
+   [
+    "The War Zone, Dec 21",
+    "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended"
+   ],
+   [
+    "INSS, Nov 28",
+    "https://www.inss.org.il/publication/us-forces-november-22-28/"
+   ]
+  ]
+ },
+ "math": {
+  "title": "The missile math",
+  "text": "This is the number both sides watch. A Patriot takes about three and a half years to replace. Iran is building again, at up to 50 ballistic missiles a month, about half its pace before the war.",
+  "a": {
+   "title": "America’s Patriot interceptors",
+   "lit": 79,
+   "half": 0,
+   "off": 154,
+   "text": "About 2,330 before the war. Between 759 and 827 left in late July. By November about two-thirds had been fired.",
+   "src": [
+    "CSIS, Jul 27",
+    "https://www.csis.org/analysis/renewed-iran-war-would-test-diminished-interceptor-inventories"
+   ]
+  },
+  "b": {
+   "title": "Iran’s ballistic missiles",
+   "lit": 150,
+   "half": 100,
+   "off": 0,
+   "text": "Between 1,500 and 2,500 left in November. American spy agencies say they have low confidence in their own range.",
+   "src": [
+    "ynet, Nov 15",
+    "https://www.ynetnews.com/article/hyz7en8czg"
+   ]
+  },
+  "note": "Each mark is ten missiles. This is not a one-for-one race: Israel and the Gulf states have interceptors of their own, America has other types, and the two counts were made months apart. CSIS judged that the United States has enough to keep fighting this war. The danger is having too few for the next one.",
+  "src": [
+   [
+    "CSIS, Apr 24",
+    "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-04/260424_Cancian_Park_Last_Rounds.pdf"
+   ],
+   [
+    "Newsweek, Nov 10",
+    "https://www.newsweek.com/how-iran-can-still-build-missiles-12755488"
+   ]
+  ]
+ },
+ "iran": {
+  "title": "What Iran kept",
+  "list": [
+   [
+    "Tunnels",
+    "By the end of May, satellite pictures showed 50 of 69 bombed entrances open again at 18 underground missile sites. In November they showed new digging at two major ones. A picture of an open door does not say what is behind it.",
+    [
+     "CNN via Seoul Economic Daily, Jun 1",
+     "https://en.sedaily.com/world/2026/06/01/iran-restores-50-of-69-underground-missile-tunnel-entrances"
+    ]
+   ],
+   [
+    "Small boats",
+    "More than 60 percent of the Revolutionary Guards’ fast boats survived the spring, and hundreds were hidden in tunnels along the coast.",
+    [
+     "JINSA",
+     "https://jinsa.org/jinsa_report/an-assessment-of-the-iran-war/"
+    ]
+   ],
+   [
+    "Mines and sea drones",
+    "American forces say they destroyed two drone boats that were trying to lay mines, on November 29 and December 3.",
+    [
+     "gCaptain, Dec 4",
+     "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/"
+    ]
+   ],
+   [
+    "Almost no shield",
+    "Air defense looks like its weakest point. Iran has asked Russia for the S-400 system. We found no sign that Russia has sent one.",
+    [
+     "Iran International, Nov 6",
+     "https://www.iranintl.com/en/202611067881"
+    ]
+   ]
+  ]
+ },
+ "cost": {
+  "title": "What it has cost America",
+  "facts": [
+   [
+    "25 dead",
+    "service members, 11 of them killed by enemy action.",
+    [
+     "Stars and Stripes, Dec 22",
+     "https://stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html"
+    ]
+   ],
+   [
+    "888 wounded",
+    "in action. Fewer than half appear in the war’s own table. The rest are filed under “Overseas Operations.”",
+    [
+     "Stars and Stripes, Dec 20",
+     "https://www.stripes.com/branches/navy/2026-12-20/navy-epic-fury-injury-report-23812424.html"
+    ]
+   ],
+   [
+    "81 aircraft",
+    "lost or damaged by October 5. More than half were Reaper drones.",
+    [
+     "Congressional Research Service",
+     "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf"
+    ]
+   ],
+   [
+    "$48.3 billion",
+    "by November 13, by the Pentagon’s estimate. Repairs to bases are not in it.",
+    [
+     "Inside Defense, Nov 19",
+     "https://insidedefense.com/insider/iran-war-cost-has-reached-483-billion-navy-comptroller-nominee-says"
+    ]
+   ]
+  ]
+ },
+ "others": {
+  "title": "Who else is here",
+  "text": "Many countries have sent forces. Very few are fighting.",
+  "list": [
+   [
+    "Saudi Arabia",
+    "is at war in Yemen. It also bombed Iran-backed militias in Iraq alongside the United States on July 28.",
+    [
+     "The region",
+     "region.html"
+    ]
+   ],
+   [
+    "Britain, Italy, France",
+    "guard Saudi skies and ports against the Houthis. A European naval mission for Hormuz was planned and has not started.",
+    [
+     "The National, Dec 23",
+     "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/"
+    ]
+   ],
+   [
+    "Pakistan and Egypt",
+    "have troops in Saudi Arabia or on the way, as guards. Neither has given a number.",
+    [
+     "AP via NBC News, Nov 29",
+     "https://www.nbcnews.com/world/saudi-arabia/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-attacks-rcna611748"
+    ]
+   ],
+   [
+    "Bahrain and Kuwait",
+    "secretly bombed drone and missile sites inside Iran in July, the Wall Street Journal reported. Kuwait denies it. Bahrain did not comment.",
+    [
+     "Jerusalem Post, Jul 24",
+     "https://www.jpost.com/middle-east/iran-news/article-903577"
+    ]
+   ]
+  ]
+ },
+ "claims": {
+  "title": "Four claims to be careful with",
+  "list": [
+   [
+    "“No Navy ship has been hit”",
+    "Washington says so, and no one has shown otherwise. Officials did call some of September’s misses close calls. That month 29 sailors were added to the wounded list with no attack announced.",
+    [
+     "CNBC, Nov 28",
+     "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+    ]
+   ],
+   [
+    "“Iran’s launchers are gone”",
+    "Israel said by late March that about 330 of 470 were out of action. Volunteers could find about 40 in pictures. The truth is somewhere between, and nobody outside knows where.",
+    [
+     "Elmustek",
+     "https://elmustek.substack.com/p/operation-epic-fury-documenting-equipment"
+    ]
+   ],
+   [
+    "“Every Iranian submarine is sunk”",
+    "Pictures confirm one of the three large ones, hit at its berth in March. Iran says its small Ghadir submarines are still at work in the strait.",
+    [
+     "The War Zone, Mar 13",
+     "https://www.twz.com/land/iranian-submarine-sunk-by-atacms-short-range-ballistic-missile"
+    ]
+   ],
+   [
+    "“The mines are cleared”",
+    "The main lanes were declared clear in August, and U.S. inspectors found that no ship hit a mine from July through September. Iran says five did on December 13. No owner or shipping agency has confirmed one.",
+    [
+     "Inspector general, Dec 7",
+     "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf"
+    ]
+   ]
+  ]
+ }
+}
