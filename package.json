@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Iran Crisis Report — whole-situation briefing",
   "scripts": {
-    "build": "node build.js",
+    "build": "node site/build.js",
     "site": "node site/bundle.js && node site/build.js",
     "site:share": "node site/tools/share.js",
-    "validate": "node scripts/validate-build.js",
+    "validate": "node site/validate.js && node scripts/ai-update.js --validate-config",
     "validate:update": "node scripts/ai-update.js --validate-config",
     "test": "node --test scripts/tests/*.test.js",
     "site:check": "node site/validate.js"

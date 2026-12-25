@@ -1,8 +1,12 @@
 # AI Zone Policy
 
-Updated: 2026-07-23
+Updated: 2026-12-25
 
 ## Current status
+
+Since the December 2026 rebuild, the written pages live in `site/content/` and
+have no `@ai-zone` markers. Automation does not touch them. The markers below
+remain only in the old `sections/` files, which feed the archive.
 
 All existing `@ai-zone` regions are locked against routine automation.
 
@@ -25,8 +29,8 @@ Content
 <!-- @/ai-zone:unique-id -->
 ```
 
-The build still validates marker balance so editorial boundaries cannot be
-accidentally corrupted.
+The old builder checked marker balance. It is kept at
+`archive/2026/old-build.js` and no longer runs.
 
 ## When a future routine-safe zone is allowed
 

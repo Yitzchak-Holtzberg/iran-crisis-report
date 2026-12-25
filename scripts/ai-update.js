@@ -453,7 +453,7 @@ Rules:
       fs.writeFileSync(proposalPath, JSON.stringify({
         generatedAt: new Date().toISOString(),
         mode: 'review-only',
-        protectedPaths: ['build.js', 'css/', 'js/', 'atlas/', 'sections/', 'data/atlas-evidence.json'],
+        protectedPaths: ['site/', 'assets/', 'archive/', 'css/', 'js/', 'sections/', 'data/atlas-evidence.json'],
         ...proposalResult,
       }, null, 2) + '\n');
       manifest.phases.structuralReview = {

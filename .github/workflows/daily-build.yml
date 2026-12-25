@@ -75,14 +75,12 @@ jobs:
         if: steps.ai_update.outputs.changed == 'true'
         run: node scripts/update-date.js
 
-      # Regenerate index.html from the updated data.json and section files.
-      - name: Build index.html
+      # Rebuild the pages around the new headlines.
+      - name: Build the pages
         if: steps.ai_update.outputs.changed == 'true'
         run: npm run build
 
-      # Cross-platform validation covers all 11 original and 11 Atlas outputs,
-      # all page-specific evidence desks, the compact latest feed, navigation,
-      # unresolved templates, and the editorial automation locks.
+      # Checks all eleven pages: links, anchors, files, tags, and that the July assessment is unchanged.
       - name: Validate build output
         if: steps.ai_update.outputs.changed == 'true'
         run: npm run validate
@@ -106,19 +104,12 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # Stage only expected editorial data and generated outputs. The
-          # updater cannot stage or mutate CSS, JavaScript, build composition,
-          # the Atlas shell, map presentation, evidence desks, or standing
-          # synthesis. Generated Atlas pages still rebuild from reviewed data.
-          git add data.json data/update-manifest.json \
-                 index.html classic.html diplomatic.html scenarios.html forces.html \
-                 iran-military.html inside-iran.html reactions.html sources.html \
-                 analysis.html opposition.html background.html \
-                 atlas/index.html atlas/diplomatic.html atlas/scenarios.html \
-                 atlas/forces.html atlas/iran-military.html atlas/inside-iran.html \
-                 atlas/reactions.html atlas/sources.html atlas/analysis.html \
-                 atlas/opposition.html atlas/background.html \
-                 sections/last-24h.html
+          # The robot may change only the five-item latest feed and its date. The eleven pages are
+          # rebuilt around it; their written content lives in site/content and is edited by people.
+          git add data.json data/update-manifest.json sections/last-24h.html \
+                 index.html war.html strait.html forces.html inside-iran.html region.html \
+                 diplomacy.html assessment.html think-tanks.html next.html sources.html \
+                 sitemap.xml robots.txt assets/data/search.json
           if [ -d research/proposals ]; then
             git add research/proposals/
           fi

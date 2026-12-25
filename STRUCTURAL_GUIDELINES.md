@@ -1,6 +1,6 @@
 # Editorial Architecture
 
-Updated: 2026-07-23
+Updated: 2026-12-25
 
 ## Product model
 
@@ -13,7 +13,7 @@ dashboard. Every page must give a reader a coherent picture of one domain:
 4. why the domain matters to the wider crisis;
 5. the observable events that would change the assessment.
 
-The Atlas front end, navigation, map presentation, page composition, and visual
+The page design, navigation, map presentation, page composition, and visual
 system are human-owned product architecture.
 
 ## Fresh synthesis
@@ -40,9 +40,9 @@ Routine automation may modify only:
 
 Routine automation may not modify:
 
-- standing synthesis in `sections/`;
-- `build.js`;
-- `css/`, `js/`, or `atlas/` source architecture;
+- the written pages in `site/content/`;
+- `site/build.js` and `site/templates/`;
+- `site/css/`, `site/js/`, `assets/` or `archive/`;
 - map styling, overlays, interactions, or marker code;
 - page titles, navigation, or information architecture;
 - scenario judgments or probabilities;
@@ -125,10 +125,9 @@ location for human review, with direct evidence and a statement of what changed.
 
 Every deployment must pass `npm run validate`, which checks:
 
-- all 11 original and 11 Atlas pages;
-- unresolved templates and build warnings;
-- Atlas menus and styles;
-- the compact latest-feed limit;
-- direct latest-feed URLs;
-- the absence of scenario percentages;
-- and the direct-structural-mutation lock.
+- all 11 pages exist, with balanced tags, unique ids and one main heading;
+- every internal link, anchor, picture and file;
+- the latest feed holds one to five items;
+- no scenario percentages on What's next;
+- the July 2026 assessment is word for word unchanged;
+- and the updater configuration, including the lock on direct page rewrites.

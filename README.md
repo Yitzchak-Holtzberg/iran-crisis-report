@@ -1,84 +1,65 @@
 # Iran Crisis Report
 
-A whole-situation briefing on the 2026 Iran crisis. The site has two generated
-front ends:
+A plain-language report on the 2026 Iran war: ten illustrated pages and a short
+sources page, built as static HTML and published with GitHub Pages.
 
-- the primary Atlas interface, opened from the repository root and generated
-  under `atlas/`;
-- the previous interface at `classic.html`, with its deep-dive pages preserved
-  at their existing root paths.
+Live: https://yitzchak-holtzberg.github.io/iran-crisis-report/
 
-Both are generated from shared source sections. Do not edit generated page HTML
-directly.
+| Page | File | What it answers |
+|---|---|---|
+| Now | `index.html` | What is happening, with the war replayed day by day |
+| The war | `war.html` | How it got here |
+| The strait | `strait.html` | How the oil gets out, and what it costs |
+| Forces | `forces.html` | The weapons, in 3D |
+| Inside Iran | `inside-iran.html` | What this winter is like, and who holds power |
+| The region | `region.html` | Yemen first, then every neighbor |
+| Diplomacy | `diplomacy.html` | Why there is no deal |
+| Assessment | `assessment.html` | Our judgments, with July's kept in full |
+| Think tanks | `think-tanks.html` | Who said what, and who was right |
+| What's next | `next.html` | Four ways this could go |
+| How we know | `sources.html` | Sources, methods and credits |
 
-## Editorial model
-
-The report is organized around a clear picture of each domain:
-
-- the present assessment;
-- supporting evidence;
-- uncertainty and disagreement;
-- connection to the wider crisis;
-- and the indicators that would change the assessment.
-
-Standing synthesis is rewritten through deliberate research and editorial
-review. Daily automation does not append headlines to analytical pages.
-
-See:
-
-- `STRUCTURAL_GUIDELINES.md` for the editorial architecture;
-- `AI-ZONES.md` for automation boundaries;
-- `research/2026-07-23/` for the current re-foundation corpus, baseline, and
-  conflict registers;
-- `research/2026-07-26/by-the-numbers-register.md` for the reviewed quantitative
-  evidence and its caveats.
-
-## Build and validation
+## Build and check
 
 ```bash
 npm install
-npm run build
+npm run build      # pages only
+npm run site       # after changing site/js or site/css
 npm run validate
+npm test
 ```
 
-`npm run build` generates 23 pages:
+Pushing to `master` publishes the site.
 
-- the root Atlas entry page;
-- 11 previous-interface pages;
-- 11 Atlas pages.
-
-`npm run validate` is cross-platform and checks:
-
-- all generated outputs;
-- unresolved template directives;
-- build warnings and structural balance;
-- Atlas global menus and styles;
-- one four-measure evidence desk plus expert interpretation on every Atlas page;
-- the five-item limit for Latest Developments;
-- direct article/report URLs in the latest feed;
-- the scenario-probability prohibition;
-- and the structural-automation lock.
-
-## Source architecture
+## Where things are
 
 ```text
-build.js                    page composition and metadata
-data.json                   date plus legacy/shared data and the five-item ticker
-data/atlas-evidence.json    human-reviewed evidence desks for all Atlas pages
-sections/                   human-owned source sections
-sections/atlas-evidence-desk.html  shared evidence-desk presentation
-sections/last-24h.html      compact automated Latest Developments table
-css/                        original and Atlas styling
-js/                         map and interface behavior
-atlas/                      generated primary Atlas pages
-research/                   research corpus, fact registers, and review proposals
-scripts/ai-update.js        evidence-gated editorial update pipeline
-scripts/validate-build.js   cross-platform build and architecture validator
+site/content/       the words and numbers, one file per page
+site/templates/     page layouts
+site/build.js       puts the two together
+site/js, site/css   browser code and styles (bundled into assets/)
+site/validate.js    checks links, anchors, files, tags and the July text
+assets/             fonts, pictures, map textures, 3D models
+research/           the evidence behind the pages
+sections/last-24h.html, data.json   the daily headlines
+archive/2026/       both earlier designs, as they stood on December 24, 2026
+atlas/, preview/ and old page names   redirects to the new pages
 ```
 
-The previous and Atlas pages share the same source content. Atlas-specific
-shell, navigation, and page metadata are assembled by `build.js`; `index.html`
-opens Atlas and `classic.html` preserves the previous home page.
+`css/`, `js/`, `data/` and `img/` now serve the archive. Do not delete them.
+
+## Changing a page
+
+1. Edit its file in `site/content/`. Change the layout only in `site/templates/`.
+2. Give every new figure a date and a linked source.
+3. Run `npm run build` and `npm run validate`, and look at the page.
+4. When the pages have been reviewed against current reporting, move `reviewed`
+   in `site/content/edition.json` to that day.
+
+Never edit the HTML at the root. Never change the July assessment text.
+
+See `STRUCTURAL_GUIDELINES.md` for the editorial rules and `AI-ZONES.md` for the
+limits on automation.
 
 ## Automated update
 
@@ -92,7 +73,7 @@ The routine pipeline uses `gpt-5.6-luna` through the OpenAI Responses API:
 3. drafts zero to five new developments in a separate JSON response;
 4. validates dates, lengths, source tiers, confidence, and URLs against search provenance;
 5. merges even one accepted item into the existing feed, keeping at most five rows;
-6. refreshes the date, builds, validates and deploys only when public content changes.
+6. refreshes the headline date, rebuilds the pages, validates and deploys only when public content changes.
 
 Empty or duplicate results preserve the feed and its timestamps. Failed searches,
 incomplete responses, and wholly rejected candidate sets fail the run without
@@ -106,20 +87,10 @@ The model is configurable through `OPENAI_ROUTINE_MODEL`. Routine mode needs onl
 
 ### Protected from routine automation
 
-Routine runs cannot modify:
-
-- standing synthesis;
-- `data/atlas-evidence.json` and its human-reviewed measurements;
-- scenarios;
-- historical timelines;
-- `build.js`;
-- CSS or JavaScript;
-- Atlas information architecture;
-- map styling, overlays, or interactions;
-- page titles, menus, or layout.
-
-The legacy zone updater has an empty allowlist, and the legacy direct structural
-writer throws an error if invoked.
+The daily run changes only the headlines and their date. Everything in
+`site/content`, `site/templates`, the styles, the scripts, the maps and the
+archive is edited by people. The older zone updater has an empty allowlist, and
+the older direct page writer throws an error if called.
 
 ### Update modes
 
@@ -167,17 +138,6 @@ for a real routine API pass. The live job uses the existing `github-pages`
 environment and respects its branch protections; PR branches cannot access it.
 The live check uploads diagnostics and proposed content, never commits or
 deploys the test output. Use `npm test` for local regression tests.
-
-## Editing a page
-
-1. Edit the relevant file under `sections/`.
-2. Preserve required section IDs used by `build.js`.
-3. Preserve balanced `@ai-zone` and legacy `@claim` markers.
-4. Update or add direct source links near consequential claims.
-5. Run `npm run validate`.
-6. Inspect the corresponding root and Atlas outputs.
-
-Do not edit `index.html`, `atlas/index.html`, or other generated pages directly.
 
 ## Evidence language
 
