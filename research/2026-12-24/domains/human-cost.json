@@ -1,0 +1,3496 @@
+{
+ "slug": "human-cost",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Ten months in, nobody can say how many people this war has killed. The best that can be done is to say who counted, what they counted and what they left out.\n\nThe centre of the killing has moved. In the spring it was Iran and Lebanon. Since August it has been Yemen, where the monitoring group ACLED logged about 13,550 deaths between 1 August and 18 December, fighters and civilians together. In the same weeks it logged about 270 in Iran and fewer than 80 in Lebanon. November was the worst month for Yemeni civilians since monitoring began in 2018. Nearly 430,000 people there have fled their homes.\n\nIran's toll is a range. For the first 40 days the state says 3,468 died, the rights group HRANA says 3,684 and the Kurdish group Hengaw says 7,650. The gap over civilians is modest: HRANA has 1,721 and Hengaw 1,030. The gap over soldiers is vast, because the state will not publish its military dead.\n\nOne comparison is hard to avoid. HRANA has confirmed 7,068 dead in the January crackdown, four times the civilians it counts as killed in the war. On that evidence Iran's rulers killed more Iranian civilians in January than American and Israeli bombs did in 40 days.\n\nThat excuses nobody. A UN mission says the U.S. strike on a school in Minab killed about 120 children and may be a war crime. The Pentagon has published no findings on it, nor on the blast that killed wedding guests in September. Amnesty found no military target near the Israeli neighbourhood where an Iranian missile killed nine.\n\nAmerican deaths can be settled. The total is 25, of whom 11 were killed by enemy action. Lower figures come from reading one of the Pentagon's two tables, or an old one.\n\nThe hope that war would bring a rising has not been borne out. There has been no nationwide revolt since January. Only a third of Iranians told Gallup they approve of their leaders, but dislike of the rulers is not agreement on a successor. An online survey in June found 34% for a monarchy and 28% for a republic. Reza Pahlavi, the late shah's son, is the best known name and drew 20,000 people to a park in Frankfurt. Reuters could not confirm the network he claims at home, and Washington has not adopted him. The groups that follow neither him nor the Mujahedin-e Khalq held a congress in London in March and have shown little since. The Mujahedin is disciplined abroad and has no measured support in Iran.\n\nWhat works inside the country is narrower. Kurdish parties called a one-day strike on 16 September and shops shut in at least eight cities. A Baluch coalition attacked the security forces 15 times in October. Truck drivers have been on strike since 22 November over pay and diesel. Students protest about dormitories, pensioners about pensions. Prisoners in 67 jails refuse food each Tuesday against the gallows. These groups do not act together, and most are not asking for a change of regime.\n\nNone of this proves the state is safe. Even a former president, Mohammad Khatami, says the people are tired and the war should end. January showed how fast anger can gather, and what the state will do to stop it. How close Iranians are to trying again cannot be measured from outside, and anyone who claims to know is guessing.",
+ "facts": [
+  {
+   "id": "human-cost-f01",
+   "claim": "Since August most of the recorded killing in this war has been in Yemen, not Iran: ACLED logs about 13,550 deaths there from 1 August to 18 December, against about 270 in Iran.",
+   "value": "13,554 against 271",
+   "unit": "reported deaths, fighters and civilians",
+   "trueFor": "2026-08-01 to 2026-12-18",
+   "status": "attributed",
+   "attribution": "ACLED, via the UN Humanitarian Data Exchange; our addition of its monthly totals",
+   "caveat": "ACLED adds up press and local reports, some from the warring sides, and does not split fighters from civilians in this table. For Iran it records far fewer dead than the monitors do, so the gap is real but its exact size is not.",
+   "pages": [
+    "human-cost",
+    "now",
+    "yemen",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Yemen - Conflict Events",
+     "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Yemen."
+    },
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Iran - Conflict Events",
+     "url": "https://data.humdata.org/dataset/iran-acled-conflict-data",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f02",
+   "claim": "Nobody has published a complete war toll for Iran. The three main counts for the first 40 days run from 3,468 (the state) to 3,684 (HRANA) to 7,650 (Hengaw).",
+   "value": "3,468 to 7,650",
+   "unit": "people killed",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "disputed",
+   "attribution": "Iranian state; HRANA; Hengaw",
+   "caveat": "HRANA and Hengaw differ by about 700 over civilians and by more than 5,000 over soldiers. None covers the strikes since July.",
+   "pages": [
+    "human-cost",
+    "now",
+    "iran-military",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Hengaw",
+     "title": "At least 7,650 killed in 40 days of war, including 1,030 civilians: Hengaw's tenth report",
+     "url": "https://hengaw.org/en/content/article-40331",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "To date, no comprehensive official report on military casualties has been issued by state authorities."
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "From Iran war to Trump-Xi-Putin talks: how geopolitics shaped 2026 globally",
+     "url": "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Arab News Japan / AFP",
+     "title": "Iran reports 3,468 dead in war with US, Israel: official",
+     "url": "https://www.arabnews.jp/en/middle-east/article_168487/",
+     "date": "2026-04-19",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f03",
+   "claim": "Hengaw, a Kurdish rights group, counted at least 7,650 dead by 8 April: 6,620 military and 1,030 civilian.",
+   "value": "7,650",
+   "unit": "people killed",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "Hengaw",
+   "caveat": "Relies on a field network under an internet blackout. Its military figure is by far the highest from any monitor and has not been checked by an outside body.",
+   "pages": [
+    "human-cost",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Hengaw",
+     "title": "At least 7,650 killed in 40 days of war, including 1,030 civilians: Hengaw's tenth report",
+     "url": "https://hengaw.org/en/content/article-40331",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "at least 7,650 people were killed during the recent war, of whom 1,030"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f04",
+   "claim": "HRANA, a U.S.-based rights group, counts 3,684 war dead: 1,721 civilians, 1,249 military and 714 it could not classify.",
+   "value": "3,684",
+   "unit": "people killed",
+   "trueFor": "early April 2026, as revised by December",
+   "status": "attributed",
+   "attribution": "HRANA, as reported by Business Standard",
+   "caveat": "Higher than Hengaw on civilians, far lower on soldiers. We could not open HRANA's own page, and about half the civilian cases in its annex were marked as still under review.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Standard",
+     "title": "From Iran war to Trump-Xi-Putin talks: how geopolitics shaped 2026 globally",
+     "url": "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "documents 3,684 deaths (including 1,721 civilians and 1,249 military personnel)"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f05",
+   "claim": "Iran's Foundation of Martyrs put the war dead at 3,468 in April. The Health Ministry is now credited with 3,528.",
+   "value": "3,468",
+   "unit": "people killed",
+   "trueFor": "2026-04-18",
+   "status": "attributed",
+   "attribution": "Foundation of Martyrs and Veterans Affairs; Health Ministry, via Business Standard",
+   "caveat": "The state does not say how many were soldiers, and AFP could not check it. We did not find the ministry's own statement of 3,528 or the date it covers.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News Japan / AFP",
+     "title": "Iran reports 3,468 dead in war with US, Israel: official",
+     "url": "https://www.arabnews.jp/en/middle-east/article_168487/",
+     "date": "2026-04-19",
+     "opened": true,
+     "quote": "Iran reports 3,468 dead in war with US, Israel: official"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "From Iran war to Trump-Xi-Putin talks: how geopolitics shaped 2026 globally",
+     "url": "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Iran's Health Ministry reports a death toll of 3,528"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f06",
+   "claim": "Strikes since the June truce have killed far fewer Iranians: the Health Ministry counted 55 dead from 27 June to 24 July and 18 more in three days around 1 September.",
+   "value": "55 and 18",
+   "unit": "people killed",
+   "trueFor": "2026-06-27 to 2026-07-24; 2026-08-30 to 2026-09-02",
+   "status": "attributed",
+   "attribution": "Iranian Health Ministry",
+   "caveat": "Separate windows, not to be added into a total. The ministry does not say how many were soldiers; HRANA found 20 civilians among 48 dead in its count for ten days in July. ABC News quoted the ministry at 60 dead by 27 July. No ministry figure for October to December was found.",
+   "pages": [
+    "human-cost",
+    "now",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Iran says death toll from US strikes rises to 55",
+     "url": "https://aa.com.tr/en/middle-east/iran-says-death-toll-from-us-strikes-rises-to-55/4007605",
+     "date": "2026-07-24",
+     "opened": true,
+     "quote": "The death toll from US attacks on Iran since June 27 has risen to 55 people"
+    },
+    {
+     "publisher": "RFE/RL via GlobalSecurity.org",
+     "title": "Iran Says 18 People Killed In Latest US Strikes",
+     "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/09/iran-260903-rferl08.htm",
+     "date": "2026-09-03",
+     "opened": false,
+     "quote": "18 people were killed and 142 injured"
+    },
+    {
+     "publisher": "HRANA",
+     "title": "Ten-Day Report on the New Wave of Attacks on Iran",
+     "url": "https://www.en-hrana.org/ten-day-report-on-the-new-wave-of-attacks-on-iran-human-casualties-and-disruption-of-critical-infrastructure/",
+     "date": "2026-07-18",
+     "opened": true,
+     "quote": "At least 48 people have been reported killed and 68 injured."
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Iran live updates: 60 dead in 12 days of strikes, Iranian Health Ministry",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-progress-made-strait-hormuz/?id=135110405&entryId=135132747",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "the last 12 days of strikes by the U.S. left 60 people dead and about 670 others injured"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f07",
+   "claim": "Airwars recorded nearly 1,000 incidents of civilian harm in 14 countries during the first 40 days, about 300 of them in Iran.",
+   "value": "1,000",
+   "unit": "incidents of civilian harm, almost",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "Airwars",
+   "caveat": "Incidents, not deaths. Airwars had not finished assessing them when it published.",
+   "pages": [
+    "human-cost",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Airwars",
+     "title": "The human cost of the 40-day Iran war",
+     "url": "https://airwars.org/the-human-cost-of-the-40-day-iran-war",
+     "date": "2026-06-19",
+     "opened": true,
+     "quote": "Airwars releases findings on 1,000 incidents of harm tracked across 14 countries"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f08",
+   "claim": "The first day was the worst for civilians in Iran: Airwars counts at least 186 killed on 28 February, 119 of them children.",
+   "value": "186",
+   "unit": "civilians killed, at least",
+   "trueFor": "2026-02-28",
+   "status": "attributed",
+   "attribution": "Airwars",
+   "caveat": "A minimum. Most of the children died at the Minab school.",
+   "pages": [
+    "human-cost",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Airwars",
+     "title": "The human cost of the 40-day Iran war",
+     "url": "https://airwars.org/the-human-cost-of-the-40-day-iran-war",
+     "date": "2026-06-19",
+     "opened": true,
+     "quote": "Airwars recorded a minimum of 186 civilians killed in Iran, at least 35 of whom were women and 119 of whom were children."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f09",
+   "claim": "A UN mission found the U.S. strike on a school in Minab killed more than 150 people, about 120 of them children, and may be a war crime.",
+   "value": "150",
+   "unit": "people killed, more than",
+   "trueFor": "2026-02-28",
+   "status": "attributed",
+   "attribution": "UN Independent International Fact-Finding Mission on Iran",
+   "caveat": "The mission found reasonable grounds, which is not a court verdict. Hengaw had confirmed 48 pupils by name by April against 120 claimed by officials.",
+   "pages": [
+    "human-cost",
+    "now",
+    "inside-iran",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "killed over 150 people"
+    },
+    {
+     "publisher": "Time",
+     "title": "U.S. May Have Committed War Crimes in Iran, U.N. Report Says",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "reasonable grounds to believe that the United States committed a war crime"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f10",
+   "claim": "The Pentagon has published no findings on Minab. In June the U.S. commander told Congress one civilian casualty inquiry was open for 13,629 munitions used.",
+   "value": "1",
+   "unit": "active inquiry",
+   "trueFor": "2026-06",
+   "status": "attributed",
+   "attribution": "Adm. Brad Cooper, U.S. Central Command, quoted by Airwars",
+   "caveat": "That was June. An inquiry into the Kuhestak wedding strike was announced later.",
+   "pages": [
+    "human-cost",
+    "analysis",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Airwars",
+     "title": "The human cost of the 40-day Iran war",
+     "url": "https://airwars.org/the-human-cost-of-the-40-day-iran-war",
+     "date": "2026-06-19",
+     "opened": true,
+     "quote": "one active civilian casualty investigation from the 13,629 munitions"
+    },
+    {
+     "publisher": "Reuters via The Jerusalem Post",
+     "title": "Report: Explosion at Iranian wedding likely caused by US strike",
+     "url": "http://fr.jpost.com/international/article-907564",
+     "date": "2026-09-04",
+     "opened": true,
+     "quote": "The Pentagon has not publicly released the findings of its investigation into the Minab strike"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f11",
+   "claim": "Amnesty found at least 61 civilians killed in strikes on three Tehran neighbourhoods in March and said the attacks may have been indiscriminate.",
+   "value": "61",
+   "unit": "civilians killed, at least; our sum of 20, 16 and 25",
+   "trueFor": "2026-03",
+   "status": "attributed",
+   "attribution": "Amnesty International",
+   "caveat": "The targets included Basij and police buildings. Neither Washington nor Israel answered Amnesty, and its 25 for Niloufar and Javadieh may overlap with its 20 for Niloufar Square; if so the sum is lower.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "USA/Israel/Iran: Investigation into US-Israeli strikes on Tehran neighbourhoods reveals devastating civilian harm",
+     "url": "https://www.amnesty.org/en/latest/news/2026/09/usa-israel-iran-investigation-into-us-israeli-strikes-on-tehran-neighbourhoods-reveals-devastating-civilian-harm/",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "At least 20 civilians were killed in the attack in Niloufar Square in central Tehran on 1 March 2026"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f12",
+   "claim": "A strike on 1 September killed four or five people at a wedding in Bandar-e Kuhestak. Experts consulted by Reuters blamed a U.S. munition.",
+   "value": "4 to 5",
+   "unit": "people killed",
+   "trueFor": "2026-09-01",
+   "status": "disputed",
+   "attribution": "Reuters, citing weapons experts; Airwars",
+   "caveat": "The U.S. has not accepted responsibility. The vice-president said it was being investigated; nothing has been published.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via The Jerusalem Post",
+     "title": "Report: Explosion at Iranian wedding likely caused by US strike",
+     "url": "http://fr.jpost.com/international/article-907564",
+     "date": "2026-09-04",
+     "opened": true,
+     "quote": "Explosion at Iranian wedding likely a result of direct hit by US munition, experts say"
+    },
+    {
+     "publisher": "Airwars",
+     "title": "The Iran War: harm tracker",
+     "url": "https://airwars.org/conflicts/israeli-iranian-and-us-forces-2026",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "a series of alleged U.S. strikes killed five people - two children and three women - and injured up to 74 others"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f13",
+   "claim": "About 3.2 million Iranians had left their homes temporarily by mid-April.",
+   "value": "3.2 million",
+   "unit": "people displaced inside Iran",
+   "trueFor": "2026-04-15",
+   "status": "attributed",
+   "attribution": "UN agencies, relayed by NIAC",
+   "caveat": "An early estimate that rests on Iranian government figures and that we have not seen revised. We found no figure for how many are still displaced.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "NIAC",
+     "title": "Civilian casualties report",
+     "url": "https://niacouncil.org/wp-content/uploads/2026/07/Civiliancasualties_Niacreport.pdf",
+     "date": "2026-07-01",
+     "opened": true,
+     "quote": "Approximately 3.2 million people had temporarily relocated as of April 15"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f14",
+   "claim": "Iran deported 492,300 Afghans between January and early October, 85% of all Afghans who went back.",
+   "value": "492,300",
+   "unit": "people deported",
+   "trueFor": "2026-01-01 to 2026-10-03",
+   "status": "attributed",
+   "attribution": "UNHCR, reported by Pajhwok",
+   "caveat": "A policy that began before the war, not a war effect in itself.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Pajhwok Afghan News",
+     "title": "Over 492,000 Afghans forcibly deported from Iran in 2026: UNHCR",
+     "url": "https://pajhwok.com/2026/10/09/over-492000-afghans-forcibly-deported-from-iran-in-2026-unhcr/",
+     "date": "2026-10-09",
+     "opened": true,
+     "quote": "Over 492,000 Afghans forcibly deported from Iran in 2026: UNHCR"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f15",
+   "claim": "The January crackdown is a separate count from the war and, by HRANA's reckoning, a larger one for civilians: 7,068 dead in January, 1,721 civilians in the war.",
+   "value": "7,068 against 1,721",
+   "unit": "people killed",
+   "trueFor": "2026-01; 2026-02-28 to 2026-04",
+   "status": "attributed",
+   "attribution": "HRANA",
+   "caveat": "Same group, two very different settings. Another 714 war dead are unclassified. The January figure may include some people who were not protesters.",
+   "pages": [
+    "human-cost",
+    "now",
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Araghchi's claim on the January death toll (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "هرانا دست‌کم ۷٬۰۶۸ جان‌باخته تاییدشده ثبت کرده‌اند"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "From Iran war to Trump-Xi-Putin talks: how geopolitics shaped 2026 globally",
+     "url": "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f16",
+   "claim": "Iran's government says 3,117 people died in January. Iran Human Rights has documented at least 4,219 and HRANA 7,068.",
+   "value": "3,117 to 7,068",
+   "unit": "people killed",
+   "trueFor": "2026-01",
+   "status": "disputed",
+   "attribution": "Government of Iran; IHRNGO; HRANA",
+   "caveat": "The official list has 3,039 names and leaves out hundreds that journalists have verified. Claims above 30,000 rest on evidence no one has published.",
+   "pages": [
+    "human-cost",
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Araghchi's claim on the January death toll (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "هرانا دست‌کم ۷٬۰۶۸ جان‌باخته تاییدشده ثبت کرده‌اند"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f17",
+   "claim": "Iran has executed 41 protesters since 18 March, and at least 136 more people arrested over January are under sentence of death.",
+   "value": "41 and 136",
+   "unit": "people",
+   "trueFor": "2026-12-23",
+   "status": "attributed",
+   "attribution": "Iran Human Rights (IHRNGO)",
+   "caveat": "The group also lists 16 executed members of banned political groups and 17 people hanged as spies. The 136 counts only cases with a first-instance sentence in 15 provinces. The UN mission says over 130.",
+   "pages": [
+    "human-cost",
+    "now",
+    "inside-iran",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran Human Rights (IHRNGO)",
+     "title": "Eleven more people at risk of execution (Persian)",
+     "url": "https://iranhr.net/fa/articles/9257/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "۴۱ معترض"
+    },
+    {
+     "publisher": "Iran Human Rights (IHRNGO)",
+     "title": "More than 135 January protesters at risk of execution (Persian)",
+     "url": "https://iranhr.net/fa/articles/9255/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "دست‌کم ۱۳۶ نفر در ارتباط با اعتراضات سراسری دی ۱۴۰۴ به اعدام محکوم شده‌اند"
+    },
+    {
+     "publisher": "UN News",
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "url": "https://news.un.org/en/story/2026/12/1169062",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Over 130 individuals, including at least six women and three boys, are reportedly being held on death row over the protests"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f18",
+   "claim": "Twenty-five U.S. service members have died in the war: 11 by hostile action and 14 from other causes.",
+   "value": "25",
+   "unit": "U.S. service members dead",
+   "trueFor": "2026-12-23",
+   "status": "established",
+   "attribution": "Pentagon casualty data, reported by Stars and Stripes and Military Times",
+   "caveat": "Eleven of the 14 are listed as non-hostile and three are still being classified. Leaves out contractors, and an Army major who died in Kuwait on 6 March and whose name The Intercept found missing from the list in August.",
+   "pages": [
+    "human-cost",
+    "now",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Senate Armed Services Committee to launch Iran war hearings in January, starting with Hegseth",
+     "url": "https://stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The Pentagon lists 25 U.S. service member deaths in operations connected to the conflict"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Remembering America's fallen in deadliest year of combat since Afghanistan",
+     "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "At least 11 U.S. service members died due to hostile action this year"
+    },
+    {
+     "publisher": "Military Times",
+     "title": "Identities of airmen in non-hostile deaths amid Iran war revealed",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "Combining the two categories together makes for a total of 25 service members"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f19",
+   "claim": "Older tolls of 15, 18 and 21 are not rival counts. Fifteen is only the first Pentagon table; the others are earlier dates.",
+   "value": "15 + 10",
+   "unit": "deaths in two Pentagon tables",
+   "trueFor": "2026-12-14",
+   "status": "established",
+   "attribution": "Pentagon tables, read by Military Times and Stars and Stripes",
+   "caveat": "The Pentagon files deaths before 5 May under Operation Epic Fury and those since 7 July under Overseas Operations. It does not publish the sum.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Military Times",
+     "title": "Identities of airmen in non-hostile deaths amid Iran war revealed",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "with the Epic Fury category listing 15"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Pentagon raises official death toll from Iran war to 23",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-10-29/pentagon-iran-war-troops-deaths-23299434.html",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "It counts 15 deaths and 417 wounded."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f20",
+   "claim": "The Pentagon counts 888 U.S. service members wounded in action.",
+   "value": "888",
+   "unit": "U.S. service members wounded",
+   "trueFor": "2026-12-20",
+   "status": "established",
+   "attribution": "Defense Casualty Analysis System, reported by Stars and Stripes",
+   "caveat": "Sailors treated for smoke after a fire on the carrier Ford are not in it, The Intercept reported. The Navy is still telling commands to document injuries.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Navy orders commands to document Iran war injuries for future disability claims",
+     "url": "https://www.stripes.com/branches/navy/2026-12-20/navy-epic-fury-injury-report-23812424.html",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "Of the 888 U.S. service members wounded in action since the start of the war, 420 were officially classified as casualties of Operation Epic Fury"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f21",
+   "claim": "A U.S. official told The Intercept the split casualty tables were designed to obscure the count. The defense secretary has called reports of undercounting a lie.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-08 to 2026-09",
+   "status": "disputed",
+   "attribution": "Unnamed official in The Intercept; Defense Secretary Pete Hegseth, via Reuters",
+   "caveat": "On 18 September the Post reported at least 22 deaths against 18 in the public data, and said some were not directly tied to the war. The Pentagon's own total has since passed that.",
+   "pages": [
+    "human-cost",
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "The Intercept",
+     "title": "The Pentagon Found a New Way to Undercount U.S. Casualties in Iran",
+     "url": "https://theintercept.com/2026/08/04/us-military-casualties-count-iran-war/",
+     "date": "2026-08-04",
+     "opened": true,
+     "quote": "designed to obscure the count"
+    },
+    {
+     "publisher": "Reuters via Yahoo News, on a Washington Post report",
+     "title": "US troop deaths during Iran war exceed Pentagon count by at least four, Washington Post reports",
+     "url": "https://www.yahoo.com/news/articles/us-troop-deaths-iran-war-183538572.html",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "US troop deaths during Iran war exceed Pentagon count by at least four"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f22",
+   "claim": "Lebanon's Health Ministry counts 4,387 people killed since 2 March.",
+   "value": "4,387",
+   "unit": "people killed",
+   "trueFor": "2026-10-11",
+   "status": "attributed",
+   "attribution": "Lebanese Health Ministry",
+   "caveat": "It does not separate civilians from fighters. We read this in a search extract, not on the page, and found no December total.",
+   "pages": [
+    "human-cost",
+    "now",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "LBC International",
+     "title": "Lebanon's Health Ministry says 4,387 killed, 12,424 wounded since March 2",
+     "url": "https://www.lbcgroup.tv/news/lebanon-news/962291/lebanons-health-ministry-says-4387-killed-12424-wounded-since",
+     "date": "2026-10-11",
+     "opened": false,
+     "quote": "4,387 killed, 12,424 wounded since March 2"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f23",
+   "claim": "Israel says about 2,500 of the Lebanese dead were Hezbollah fighters. Hezbollah's own estimate in April was just over 1,000.",
+   "value": "2,500 against 1,000",
+   "unit": "fighters killed",
+   "trueFor": "2026-05-28; 2026-04-17",
+   "status": "disputed",
+   "attribution": "Israel Defense Forces; sources close to Hezbollah via Asharq Al-Awsat",
+   "caveat": "Different dates as well as different sides, so subtracting one number from another gives no reliable civilian total. By 7 April the ministry had counted 232 women and children among 1,530 dead.",
+   "pages": [
+    "human-cost",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "The Jerusalem Post",
+     "title": "One-third of Hezbollah's pre-2023 force eliminated, IDF reports",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-897682",
+     "date": "2026-05-28",
+     "opened": true,
+     "quote": "About 2,500 Hezbollah fighters have been killed since March"
+    },
+    {
+     "publisher": "Asharq Al-Awsat",
+     "title": "Hezbollah tallies its dead from Israel war, estimates exceed 1,000",
+     "url": "https://english.aawsat.com/arab-world/5263615-hezbollah-tallies-its-dead-israel-war-estimates-exceed-1000",
+     "date": "2026-04-17",
+     "opened": true,
+     "quote": "Hezbollah Tallies Its Dead from Israel War, Estimates Exceed 1,000"
+    },
+    {
+     "publisher": "AFP via Institut kurde de Paris",
+     "title": "War in the Middle East: casualty figures from across the region",
+     "url": "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "1,298 men, 102 women and 130 children"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f24",
+   "claim": "The killing in Lebanon has nearly stopped. ACLED records 947 deaths there in March and five in November.",
+   "value": "5",
+   "unit": "reported deaths in November",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "ACLED, via the UN Humanitarian Data Exchange",
+   "caveat": "ACLED records fewer deaths than the ministry throughout. Two people were killed in an Israeli drone strike as late as 19 December.",
+   "pages": [
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Lebanon - Conflict Events",
+     "url": "https://data.humdata.org/dataset/lebanon-acled-conflict-data",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f25",
+   "claim": "Some 290,000 Lebanese were still displaced at the end of November.",
+   "value": "290,104",
+   "unit": "people displaced",
+   "trueFor": "2026-11-30",
+   "status": "attributed",
+   "attribution": "UN inter-agency response, Lebanon",
+   "caveat": "Mostly from the south, where Israeli troops still hold ground.",
+   "pages": [
+    "human-cost",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "UN Inter-Agency / ReliefWeb",
+     "title": "Lebanon: Inter-Agency Response Update #3, 30 November 2026",
+     "url": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-response-update-3-30-november-2026",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "Approximately 290,104 people remain displaced."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "Israel seized large parts of southern Lebanon in a ground offensive after fighting with Hezbollah resumed in March"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f26",
+   "claim": "Forty-two people were killed on the Israeli side in the first 40 days, 22 of them by missiles or rockets.",
+   "value": "42",
+   "unit": "people killed",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "Ynet",
+   "caveat": "Includes 12 soldiers and some accidents. Few Israelis have been killed since: ACLED records six deaths inside Israel from May to June and three from July to 18 December.",
+   "pages": [
+    "human-cost",
+    "now",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Ynet",
+     "title": "42 killed in 40 days of fighting: the lives lost in Operation Roaring Lion",
+     "url": "https://www.ynetnews.com/article/ry2wuxnnzl",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "Forty-two people were killed in the fighting"
+    },
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Israel - Conflict Events",
+     "url": "https://data.humdata.org/dataset/israel-acled-conflict-data",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f27",
+   "claim": "Amnesty found no military target near the Beit Shemesh neighbourhood where an Iranian missile killed nine civilians on 1 March.",
+   "value": "9",
+   "unit": "civilians killed",
+   "trueFor": "2026-03-01",
+   "status": "attributed",
+   "attribution": "Amnesty International",
+   "caveat": "Amnesty called for a war-crimes investigation of Iran. We found no Iranian reply.",
+   "pages": [
+    "human-cost",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "Israel: Iran's missile strike that killed nine civilians must be investigated as a war crime",
+     "url": "https://www.amnesty.org/en/latest/news/2026/03/israel-irans-missile-strike-that-killed-nine-civilians-must-be-investigated-as-a-war-crime-new-investigation/",
+     "date": "2026-03-31",
+     "opened": true,
+     "quote": "found no evidence of the presence of legitimate military objectives in the immediate vicinity of the attack"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f28",
+   "claim": "At least 117 people had been killed in Iraq by 8 April, 78 of them fighters in Iran-backed factions.",
+   "value": "117",
+   "unit": "people killed",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "AFP tally of statements by armed groups and officials",
+   "caveat": "No full Iraqi government total was found. At least 20 more militia members were reported killed in U.S.-Saudi strikes on 29 July.",
+   "pages": [
+    "human-cost",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via Institut kurde de Paris",
+     "title": "War in the Middle East: casualty figures from across the region",
+     "url": "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "at least 117 people have been killed in Iraq since the start of the war"
+    },
+    {
+     "publisher": "Rudaw",
+     "title": "At least 20 members killed in US-Saudi airstrikes: PMF",
+     "url": "https://rudaw.net/english/categories/iraq/1078576",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "At least 20 members killed in US-Saudi airstrikes: PMF"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f29",
+   "claim": "Iran and allied Iraqi groups had fired nearly 1,000 missiles and drones at Iraqi Kurdistan by August, killing 32 people, at least 20 of them Iranian Kurdish exiles.",
+   "value": "1,000",
+   "unit": "missiles and drones, nearly",
+   "trueFor": "2026-02-28 to 2026-08-02",
+   "status": "attributed",
+   "attribution": "Rudaw",
+   "caveat": "A tally by a Kurdish broadcaster. The other dead it names are seven Peshmerga, one security officer and two civilians.",
+   "pages": [
+    "human-cost",
+    "iran-military",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Rudaw",
+     "title": "Kurdistan attacked with nearly 1,000 missiles, drones during Iran war: Rudaw data",
+     "url": "https://www.rudaw.net/english/categories/kurdistan/1078636",
+     "date": "2026-08-02",
+     "opened": true,
+     "quote": "At least 20 members of Iranian Kurdish opposition groups have also been killed."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f30",
+   "claim": "Iran's attacks on the Gulf states had killed 41 people by early April, 22 of them civilians.",
+   "value": "41",
+   "unit": "people killed",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "AFP tally of statements by Gulf governments and U.S. Central Command",
+   "caveat": "Includes seven U.S. service members, who are also in the U.S. toll. In June Airwars cited an official Gulf toll of 32.",
+   "pages": [
+    "human-cost",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via Institut kurde de Paris",
+     "title": "War in the Middle East: casualty figures from across the region",
+     "url": "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "41 people killed -- 22 of them civilians -- since the start of the Iranian attacks"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f31",
+   "claim": "Houthi attacks killed 24 civilians and injured 513 in Saudi Arabia between August and 9 December.",
+   "value": "24",
+   "unit": "civilians killed",
+   "trueFor": "2026-08 to 2026-12-09",
+   "status": "attributed",
+   "attribution": "Al-Ekhbariya, Saudi state television",
+   "caveat": "No independent check. It leaves out soldiers and does not count Iran's attacks in the spring.",
+   "pages": [
+    "human-cost",
+    "now",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Houthi attacks killed 24 civilians, injured 513 in Saudi Arabia since August: report",
+     "url": "https://www.aa.com.tr/en/middle-east/houthi-attacks-killed-24-civilians-injured-513-in-saudi-arabia-since-august-report/4153482",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "Houthi attacks on Saudi Arabia killed 24 civilians and injured 513 others from August to December"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f32",
+   "claim": "Yemeni hospitals had reported 2,785 dead and 13,041 injured since August to the World Health Organization.",
+   "value": "2,785",
+   "unit": "deaths reported by health facilities",
+   "trueFor": "2026-08-06 to 2026-12-14",
+   "status": "attributed",
+   "attribution": "WHO and Yemen's Health Ministry emergency centre",
+   "caveat": "Provisional and incomplete. It covers mostly government-held areas and does not split fighters from civilians, so it is a floor.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "World Health Organization, EMRO",
+     "title": "Yemen conflict escalation, Situation Report 16",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "The provisional cumulative total since August is 15,826 (13,041 injured, 2,785 deaths)."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f33",
+   "claim": "November was the worst month for Yemeni civilians since monitoring of them began in 2018: 373 killed and 744 injured by all sides.",
+   "value": "1,117",
+   "unit": "civilians killed or injured",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Civilian Impact Monitoring Project, cited by Yemeni and international NGOs",
+   "caveat": "Civilians only, so it cannot be compared with the hospital count. Another 379 civilians were killed or injured from 3 to 9 December.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Yemen NGOs via ReliefWeb",
+     "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years",
+     "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "This was the highest monthly toll since CIMP began monitoring in 2018"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f34",
+   "claim": "Saudi air raids killed 263 civilians in Yemen in November, up from 140 in October, on the lowest credible count.",
+   "value": "263",
+   "unit": "civilians killed",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Yemen Data Project",
+   "caveat": "Saudi Arabia says it hits military targets. The project counts 509 civilians killed by Saudi raids from 13 July to 30 November, 113 of them children.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi Air Raids Reach Record High (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "Yemen Data Project recorded 263 civilians killed and 352 injured in the month"
+    },
+    {
+     "publisher": "Antiwar.com, reporting the Yemen Data Project",
+     "title": "Saudi airstrikes in Yemen killed 263 civilians, including 63 children, in November",
+     "url": "https://news.antiwar.com/2026/12/13/saudi-airstrikes-in-yemen-killed-263-civilians-including-63-children-in-november/",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "killed at least 263 civilians and wounded 352"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f35",
+   "claim": "The Houthis say a Saudi strike on a detention facility in Saada on 11 December killed at least 55 people.",
+   "value": "55",
+   "unit": "people killed, at least",
+   "trueFor": "2026-12-11",
+   "status": "attributed",
+   "attribution": "Houthi-run Saba news agency",
+   "caveat": "Reuters confirmed the place and fresh damage from satellite images, not the toll. Riyadh had neither confirmed nor denied it when Reuters reported.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+     "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "at least 55 people were killed and 27 injured in Saudi airstrikes"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f36",
+   "claim": "Nearly 430,000 people have fled their homes in Yemen since early August.",
+   "value": "430,000",
+   "unit": "people displaced, nearly",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "UN",
+   "caveat": "The refugee agency says the number could pass 800,000 by May if fighting goes on at this pace. That is a planning figure, not a forecast.",
+   "pages": [
+    "human-cost",
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "SANA, citing the UN",
+     "title": "UN: Nearly 430,000 people displaced in Yemen since August",
+     "url": "https://sana.sy/en/middle-east/2370998/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Nearly 430,000 people displaced in Yemen since August"
+    },
+    {
+     "publisher": "UN News",
+     "title": "World News in Brief: Yemen displacement could double",
+     "url": "https://news.un.org/en/story/2026/12/1169058",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "has exceeded 400,000 and could pass 800,000 by May 2027 if fighting continues at its current pace"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f37",
+   "claim": "The war has killed 30 merchant seafarers in 183 confirmed incidents.",
+   "value": "30",
+   "unit": "seafarers killed",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "International Maritime Organization",
+   "caveat": "Confirmed cases only. An Iranian union leader said in May that more than 40 Iranian seafarers had died, a claim the UN count does not appear to reflect.",
+   "pages": [
+    "human-cost",
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Number of confirmed seafarer fatalities: 30"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f38",
+   "claim": "No opposition movement has mounted a nationwide challenge inside Iran since January. Protest since July has been local, frequent and mostly about pay, fuel, pensions and dormitories.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-07 to 2026-12",
+   "status": "established",
+   "attribution": "Factnameh; HRANA",
+   "caveat": "Absence of a reported uprising is not proof of consent. The internet is restricted and organisers are jailed.",
+   "pages": [
+    "human-cost",
+    "now",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Video of night protests in Tehran (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "در روزهای اخیر هیچ رسانه و یا منبع معتبری خبری مبنی بر تظاهرات گسترده در تهران منتشر نکرده است"
+    },
+    {
+     "publisher": "HRANA",
+     "title": "Monthly rights report, Azar 1405 (Persian)",
+     "url": "https://www.hra-news.org/periodical/a-231/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "۱۰۲ مورد تجمع و ۱۷ مورد اعتصاب"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f39",
+   "claim": "ACLED logged 527 demonstrations in Iran in November, the most since June, and 264 in the first 18 days of December.",
+   "value": "527",
+   "unit": "demonstration events",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "ACLED, via the UN Humanitarian Data Exchange",
+   "caveat": "Counts every kind of demonstration, including rallies for the government, which swelled the March to May figures. It says nothing about size.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "ACLED via Humanitarian Data Exchange",
+     "title": "Iran - Conflict Events",
+     "url": "https://data.humdata.org/dataset/iran-acled-conflict-data",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f40",
+   "claim": "One Iranian adult in three, 34%, approved of the country's leadership in Gallup's late-summer poll. Dislike of the rulers is broad; agreement on a replacement is not.",
+   "value": "34%",
+   "unit": "of adults approve",
+   "trueFor": "2026-08 to 2026-09",
+   "status": "established",
+   "attribution": "Gallup",
+   "caveat": "Phone poll of 1,009 people, margin 4.6 points. People may be afraid to answer honestly.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Gallup",
+     "title": "Iran's Public Mood Darkens Amid War and Unrest",
+     "url": "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "About one in three Iranians (34%) approve of the job performance of their country's leadership"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f41",
+   "claim": "In an online survey in June 34% wanted some form of monarchy, 28% a republic and 13% the Islamic Republic. No option had a majority.",
+   "value": "34 / 28 / 13",
+   "unit": "per cent",
+   "trueFor": "2026-06",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "Weighted answers from 31,450 literate volunteers reached through VPN apps, who are likely to be more critical of the state than most.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 34% of society preferred some form of monarchy"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f42",
+   "claim": "Reza Pahlavi is the best known opposition figure and a divisive one: 45% of GAMAAN's respondents viewed him well throughout, 28% badly throughout.",
+   "value": "45 / 28",
+   "unit": "per cent",
+   "trueFor": "2026-06",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "Same survey limits. Reuters, using the same data, reports about 48% favourable, a slightly different measure.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 28% held a consistently negative view."
+    },
+    {
+     "publisher": "Reuters via The Times of Israel",
+     "title": "Regime change? Inside Reza Pahlavi's faltering bid to lead Iran",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f43",
+   "claim": "Pahlavi can move people: 55% of those who joined the January protests, in GAMAAN's survey, named his call as a reason.",
+   "value": "55%",
+   "unit": "of protesters surveyed",
+   "trueFor": "2026-06, about 2026-01",
+   "status": "attributed",
+   "attribution": "GAMAAN",
+   "caveat": "Ranked below anger at the system (71%) and prices (62%). That was before the massacre; no call of his since has been tested on that scale.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "“Reza Pahlavi’s call to protest” at about 55%"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f44",
+   "claim": "Reuters found Pahlavi's bid faltering in July: it could not confirm his claimed network inside Iran, and some donors had stopped paying.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-07-28",
+   "status": "attributed",
+   "attribution": "Reuters investigation",
+   "caveat": "He claims contact with over a thousand groups inside Iran. No outside body has verified any.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via The Times of Israel",
+     "title": "Regime change? Inside Reza Pahlavi's faltering bid to lead Iran",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "over a thousand different groupings"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f45",
+   "claim": "Washington has not adopted Pahlavi. The vice-president said in June that installing him was never the president's stated goal.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-06",
+   "status": "attributed",
+   "attribution": "Vice-President JD Vance, quoted by Reuters",
+   "caveat": "Policy could change, but we found no sign of it in the autumn.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via The Times of Israel",
+     "title": "Regime change? Inside Reza Pahlavi's faltering bid to lead Iran",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "never said that his goal was to install Reza Pahlavi"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f46",
+   "claim": "Police counted about 20,000 people at Pahlavi's rally in Frankfurt on 7 November. Organisers had registered 30,000.",
+   "value": "20,000",
+   "unit": "people",
+   "trueFor": "2026-11-07",
+   "status": "established",
+   "attribution": "Frankfurt police, via dpa",
+   "caveat": "Supportive media said tens of thousands. Turnout among exiles does not measure support in Iran.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "dpa via Yahoo News",
+     "title": "20,000 Iranians celebrate late shah's son in rally in Frankfurt",
+     "url": "https://www.yahoo.com/news/world/articles/20-000-iranians-celebrate-shahs-190330513.html",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "A total of some 20,000 supporters of the shah's son gathered for a rally afterwards in Ostpark"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Pahlavi accepts Freedom Prize on Iranians' behalf as thousands rally in Frankfurt",
+     "url": "https://www.iranintl.com/en/202611076384",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "as tens of thousands rallied in the city"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f47",
+   "claim": "Pahlavi has defended military pressure on Iran's rulers, a stance that splits the opposition.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-07",
+   "status": "established",
+   "attribution": "Pahlavi, in his Frankfurt speech",
+   "caveat": "In June 38% told GAMAAN they backed foreign intervention before and after the war; 27% opposed it throughout.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Pahlavi accepts Freedom Prize on Iranians' behalf as thousands rally in Frankfurt",
+     "url": "https://www.iranintl.com/en/202611076384",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "a position that has divided the opposition"
+    },
+    {
+     "publisher": "GAMAAN",
+     "title": "Iranians' attitudes toward the 2026 protests and war",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "about 38% of society reported that they had supported military intervention both before and after the 39-day war."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f48",
+   "claim": "Chants for the Pahlavis are heard inside Iran. In Abdanan on 17 November mourners for dead gas workers raised them, and state media denied it.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-17",
+   "status": "established",
+   "attribution": "Factnameh",
+   "caveat": "One clip had dubbed sound; the others were real. A chant is not an organisation.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Abdanan protests: the slogans and the videos (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-abdanan-protests-slogans-videoes-factcheck",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "«جاوید شاه»، «پهلوی برمی‌گرده»، «مرگ بر دیکتاتور»"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f49",
+   "claim": "The groups that follow neither Pahlavi nor the Mujahedin have not built an alternative. Their Iran Freedom Congress met in London in March; we found no later gathering.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03-28 to 2026-12-24",
+   "status": "attributed",
+   "attribution": "The Amargi",
+   "caveat": "It drew republicans, leftists, some constitutional monarchists and ethnic parties. Our search may have missed closed meetings. Police took delegates out of the back door because Pahlavi supporters were waiting outside, the Amargi reported.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "The Amargi",
+     "title": "Can the Iran Freedom Congress Move Beyond Speeches?",
+     "url": "https://theamargi.com/posts/can-the-iran-freedom-congress-move-beyond-speeches",
+     "date": "2026-04-04",
+     "opened": true,
+     "quote": "police had to escort participants out through the back entrance of Church House"
+    },
+    {
+     "publisher": "Gooya News (opinion, Hossein Arab)",
+     "title": "Two alternatives, one movement: republicans and Pahlavi supporters (Persian)",
+     "url": "https://news.gooya.com/2026/11/post-114639.php",
+     "date": "2026-11-03",
+     "opened": true,
+     "quote": "دو آلترناتیو، یک جنبش؛ رقابت جمهوری‌خواهان و هواداران رضا پهلوی در مسیر گذار"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f50",
+   "claim": "The clearest case of an opposition call obeyed inside Iran came on 16 September, when shops shut across at least eight mainly Kurdish cities.",
+   "value": "8",
+   "unit": "cities, at least",
+   "trueFor": "2026-09-16",
+   "status": "attributed",
+   "attribution": "Iran International; IranWire",
+   "caveat": "Called by exiled Kurdish parties for the anniversary of Mahsa Amini's death. Both outlets are critical of the state. It lasted a day and stayed regional.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Security forces deploy as shops in western Iran strike on Mahsa Amini anniversary",
+     "url": "https://www.iranintl.com/en/202609167981",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "shuttered markets across Saqqez, Sanandaj, Oshnavieh, Bukan, Paveh, Divandareh, Kermanshah, and Marivan"
+    },
+    {
+     "publisher": "IranWire",
+     "title": "Strike in Iranian Kurdistan: security pressure fails to prevent market closures",
+     "url": "https://iranwire.com/en/news/157689-strike-in-iranian-kurdistan-security-pressure-fails-to-prevent-market-closures/",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "commercial activity across vast areas of Saqqez has come to a complete halt"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f51",
+   "claim": "Kurdish armed parties formed a coalition days before the war, but no Kurdish ground offensive or uprising has followed.",
+   "value": "5",
+   "unit": "parties at launch",
+   "trueFor": "2026-02-22 to 2026-12-24",
+   "status": "attributed",
+   "attribution": "Democratic Party of Iranian Kurdistan; Critical Threats Project / ISW",
+   "caveat": "Small clashes go on at the border: Iran said it killed two fighters of a Kurdish group, PJAK, on 12 November.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Democratic Party of Iranian Kurdistan",
+     "title": "Announcement Statement of the Coalition of Political Forces of Iranian Kurdistan",
+     "url": "https://pdki.org/english/announcement-statement-of-the-coalition-of-political-forces-of-iranian-kurdistan/",
+     "date": "2026-02-22",
+     "opened": true,
+     "quote": "Announcement Statement of the Coalition of Political Forces of Iranian Kurdistan"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, November 12, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-12-2026",
+     "date": "2026-11-12",
+     "opened": true,
+     "quote": "killed two Kurdistan Free Life Party (PJAK) militants attempting to infiltrate Iran’s northwestern border from Iraq"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f52",
+   "claim": "Baluch fighters appear to be the most active armed opposition: 15 attacks on security forces in October by one coalition alone.",
+   "value": "15",
+   "unit": "attacks",
+   "trueFor": "2026-10",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "The Mobarizoun Popular Front includes jihadist groups. Analyst Ali Alfoneh says a revolt that kills six security men a month will not topple the state.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "iran-military",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, October 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-28-2026",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "CTP-ISW has recorded 15 MPF attacks against regime security personnel in October 2026"
+    },
+    {
+     "publisher": "AGSI (Ali Alfoneh)",
+     "title": "Tehran's Other War: The Low-Intensity Insurgency in Sistan and Baluchistan",
+     "url": "https://agsi.org/analysis/tehrans-other-war-the-low-intensity-insurgency-in-sistan-and-baluchistan/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "An insurgency that kills roughly six members of the security services a month will not topple the Islamic Republic."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f53",
+   "claim": "Azeri activism is visible mainly through arrests. We found no mass action in the Azeri provinces since July.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-07 to 2026-12",
+   "status": "attributed",
+   "attribution": "Hengaw; HRANA",
+   "caveat": "A thin record, drawn from rights groups. Before the war a Tabriz court gave 13 activists nearly 86 years between them.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Hengaw",
+     "title": "Activist Mehrdad Qaderi arrested in Tabriz",
+     "url": "https://hengaw.org/en/content/news-detention-261021-a5g49v",
+     "date": "2026-10-21",
+     "opened": true,
+     "quote": "Activist Mehrdad Qaderi arrested in Tabriz"
+    },
+    {
+     "publisher": "HRANA",
+     "title": "13 Azerbaijani-Turk activists sentenced to prison",
+     "url": "https://en-hrana.org/13-azerbaijani-turk-activists-sentenced-to-prison/",
+     "date": "2026-01-02",
+     "opened": true,
+     "quote": "collectively sentenced to 85 years and 9 months in prison"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f54",
+   "claim": "Truck drivers have been on strike since 22 November, the longest labour action we found this autumn. Their demands are freight rates, diesel and tyres.",
+   "value": "30",
+   "unit": "days on strike by 21 December",
+   "trueFor": "2026-11-22 to 2026-12-21",
+   "status": "attributed",
+   "attribution": "Union of Truckers and Drivers' Associations, via VOA and Iran International",
+   "caveat": "Scale is unverified and the road agency denies a strike. Some drivers say they have stopped because they cannot afford to run.",
+   "pages": [
+    "human-cost",
+    "now",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Voice of America",
+     "title": "US Treasury secretary says world must hear the voices of striking Iranian truckers",
+     "url": "https://www.voanews.com/a/us-treasury-secretary-says-world-must-hear-the-voices-of-striking-iranian-truckers/8238495.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "The nationwide strike by Iranian truckers began on November 22 following a call by the Union of Truckers"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran's nationwide truckers' strike enters 12th day",
+     "url": "https://www.iranintl.com/en/202612030820",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "the stoppage had spread to at least 30 cities"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f55",
+   "claim": "Students at seven or more universities protested on 10 and 11 December over losing their dormitories. The chants were about closures, not the system.",
+   "value": "7",
+   "unit": "universities, at least",
+   "trueFor": "2026-12-11",
+   "status": "established",
+   "attribution": "Critical Threats Project / ISW; Euronews",
+   "caveat": "Political slogans were heard at two Tehran universities on Student Day a few days earlier.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "focused on the closure of schools and dormitories"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Protests spread across Iranian universities over dormitory eviction orders",
+     "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "No independent evidence has been published of a coordinated security directive or policy."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f56",
+   "claim": "At least 18 women activists were arrested in November and seven were sentenced. Everyday refusal of the headscarf goes on.",
+   "value": "18",
+   "unit": "women arrested",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Hengaw",
+   "caveat": "Ten of the 18 were Baha'i, so not all were held for women's-rights work. We found no women's group able to work openly inside Iran.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Hengaw",
+     "title": "Monthly report on violations of women's rights in Iran, November 2026",
+     "url": "https://hengaw.org/en/content/report-women-2026-12-04-18369",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "At least 18 women activists were arrested across Iran in November 2026"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Security forces deploy as shops in western Iran strike on Mahsa Amini anniversary",
+     "url": "https://www.iranintl.com/en/202609167981",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "continuing in parts of society despite the security and legal costs"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran arrests several in hijab crackdown on popular Tehran street",
+     "url": "https://www.iranintl.com/en/202611109209",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": "Iranian authorities have arrested several people accused of encouraging women to defy mandatory hijab rules"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f57",
+   "claim": "Inmates in 67 prisons refused food on 22 December, the 152nd week of a campaign against executions.",
+   "value": "67",
+   "unit": "prisons",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Radio Zamaneh",
+   "caveat": "The most regular nationwide campaign we found. The number of strikers in each prison is not given.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Radio Zamaneh",
+     "title": "No to Execution Tuesdays (Persian)",
+     "url": "https://www.radiozamaneh.com/909596",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "در صد و پنجاه‌ودومین هفته متوالی، در ۶۷ زندان سراسر ایران دست به اعتصاب غذا زدند"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f58",
+   "claim": "The Mujahedin-e Khalq is well organised abroad and has little proven support at home. Iran hangs its members all the same: nine since the war began.",
+   "value": "9",
+   "unit": "executions linked to the group",
+   "trueFor": "2026-02-28 to 2026-12-13",
+   "status": "attributed",
+   "attribution": "Iran Human Rights Monitor, which is close to the group",
+   "caveat": "The judgement on support is ours: GAMAAN's published summary does not mention the group at all. Its claims of resistance units inside Iran cannot be checked. Paris police banned its June rally.",
+   "pages": [
+    "human-cost",
+    "opposition"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran Human Rights Monitor",
+     "title": "Iran's Escalating Political Executions 2026 (updated 13 December)",
+     "url": "https://iran-hrm.com/political-executions-2026/",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "9 individuals were identified as members or supporters of the People’s Mojahedin Organization of Iran (PMOI/MEK)"
+    },
+    {
+     "publisher": "Reuters via Kayhan Life",
+     "title": "Police order last-minute ban of Iranian opposition rally in Paris",
+     "url": "https://kayhanlife.com/news/world/police-order-last-minute-ban-of-iranian-opposition-rally-in-paris/",
+     "date": "2026-06-19",
+     "opened": true,
+     "quote": "French police banned the Paris-based NCRI"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f59",
+   "claim": "The most prominent call from inside the system came on 14 December, when former president Mohammad Khatami said the war should end and hinted that the leader's powers should be limited.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-14",
+   "status": "established",
+   "attribution": "ISNA, reported by The National",
+   "caveat": "He rejected overthrowing the system. Hardline MPs asked the judiciary to prosecute him.",
+   "pages": [
+    "human-cost",
+    "now",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Khatami call to end war exposes deepening rifts in Tehran leadership",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/16/khatami-call-to-end-war-exposes-deepening-rifts-in-tehran-leadership/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Mr Khatami said overthrowing the system was neither possible nor desirable, but that it needed constitutional reform."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Khatami assailed for hinting at limits to Iran leader's powers",
+     "url": "https://www.iranintl.com/en/202612173888",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "called on the judiciary during Wednesday's parliamentary session to prosecute Khatami"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-f60",
+   "claim": "A video shared in December as a night uprising in Tehran was filmed on 8 January.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-07",
+   "status": "established",
+   "attribution": "Factnameh",
+   "caveat": "Factnameh found no credible report of mass protest in Tehran that week.",
+   "pages": [
+    "human-cost",
+    "opposition",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Video of night protests in Tehran (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "این ادعا نادرست است و ویدیو قدیمی و مربوط به اعتراض‌های دی ماه ۱۴۰۴ است"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "human-cost-e01",
+   "date": "2026-01-08",
+   "title": "Security forces crush the January uprising",
+   "what": "Most of the dead of the January protests were killed on 8 and 9 January. The state counts 3,117 dead in all; Iran Human Rights has documented at least 4,219 and HRANA 7,068.",
+   "why": "It happened seven weeks before the war and must be counted apart from it.",
+   "category": "internal",
+   "actors": [
+    "Iranian security forces",
+    "protesters"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "disputed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Araghchi's claim on the January death toll (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "هرانا دست‌کم ۷٬۰۶۸ جان‌باخته تاییدشده ثبت کرده‌اند"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e02",
+   "date": "2026-02-22",
+   "title": "Five Iranian Kurdish parties form a coalition",
+   "what": "Five armed parties, most of them based in Iraqi Kurdistan, announced a joint coalition six days before the war.",
+   "why": "It is the only opposition alliance we found whose call has since been obeyed inside Iran.",
+   "category": "internal",
+   "actors": [
+    "PDKI",
+    "PAK",
+    "PJAK",
+    "Khabat",
+    "Komala"
+   ],
+   "place": "Iraqi Kurdistan",
+   "lat": 36.2,
+   "lon": 44.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Democratic Party of Iranian Kurdistan",
+     "title": "Announcement Statement of the Coalition of Political Forces of Iranian Kurdistan",
+     "url": "https://pdki.org/english/announcement-statement-of-the-coalition-of-political-forces-of-iranian-kurdistan/",
+     "date": "2026-02-22",
+     "opened": true,
+     "quote": "Coalition of Political Forces of Iranian Kurdistan"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e03",
+   "date": "2026-02-28",
+   "title": "Missile strike destroys a school in Minab",
+   "what": "U.S. Tomahawk missiles hit a primary school beside a Guards compound. A UN mission puts the dead at more than 150, about 120 of them children.",
+   "why": "It is the deadliest known strike on civilians of the war, and Washington has published no findings.",
+   "category": "strike",
+   "actors": [
+    "United States"
+   ],
+   "place": "Minab",
+   "lat": 27.13,
+   "lon": 57.08,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "killed over 150 people"
+    },
+    {
+     "publisher": "Time",
+     "title": "U.S. May Have Committed War Crimes in Iran, U.N. Report Says",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "reasonable grounds to believe that the United States committed a war crime"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e04",
+   "date": "2026-02-28",
+   "title": "Pellet warheads kill 22 at Lamerd sports complex",
+   "what": "Missiles scattered tungsten pellets over a sports complex and homes, killing 22 civilians, the UN mission found. The U.S. denies any strike near Lamerd that day.",
+   "why": "The mission said the site was clearly identifiable as civilian and visibly separate from a nearby Guards base.",
+   "category": "strike",
+   "actors": [
+    "United States (denied)"
+   ],
+   "place": "Lamerd",
+   "lat": 27.34,
+   "lon": 53.18,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "killing 22 civilian men and women"
+    },
+    {
+     "publisher": "Time",
+     "title": "U.S. May Have Committed War Crimes in Iran, U.N. Report Says",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "The U.S. denied carrying out any strike within the vicinity of Lamerd on Feb. 28."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e05",
+   "date": "2026-03-01",
+   "title": "Iranian missile kills nine civilians in Beit Shemesh",
+   "what": "A ballistic missile hit the Ramat Lehi neighbourhood and destroyed a synagogue. Amnesty found no military target close by.",
+   "why": "Nine of the 22 people killed by missiles and rockets on the Israeli side in the first 40 days died here.",
+   "category": "strike",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Beit Shemesh",
+   "lat": 31.75,
+   "lon": 34.99,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "Israel: Iran's missile strike that killed nine civilians must be investigated as a war crime",
+     "url": "https://www.amnesty.org/en/latest/news/2026/03/israel-irans-missile-strike-that-killed-nine-civilians-must-be-investigated-as-a-war-crime-new-investigation/",
+     "date": "2026-03-31",
+     "opened": true,
+     "quote": "found no evidence of the presence of legitimate military objectives in the immediate vicinity of the attack"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e06",
+   "date": "2026-03-01",
+   "title": "Six U.S. soldiers killed at a Kuwaiti port",
+   "what": "An Iranian attack hit a tactical operations centre at Port Shuaiba.",
+   "why": "It remains the deadliest attack on U.S. troops in the war.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "U.S. Army"
+   ],
+   "place": "Port Shuaiba, Kuwait",
+   "lat": 29.04,
+   "lon": 48.16,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Army review of Iran conflict's deadliest attack on U.S. soldiers to be shared with families",
+     "url": "https://www.cbsnews.com/news/iran-strike-us-troops-kuwait-investigation-findings-families/",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "Six Americans were killed in the March 1 strike on a tactical operations center at the Port of Shuaiba in Kuwait"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e07",
+   "date": "2026-03-01",
+   "title": "Strikes kill at least 20 in Niloufar Square, Tehran",
+   "what": "Air strikes on central Tehran killed at least 20 civilians, Amnesty International found.",
+   "why": "It is one of three Tehran attacks Amnesty wants investigated as possible war crimes.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Israel"
+   ],
+   "place": "Niloufar Square, Tehran",
+   "lat": 35.73,
+   "lon": 51.44,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "USA/Israel/Iran: Investigation into US-Israeli strikes on Tehran neighbourhoods reveals devastating civilian harm",
+     "url": "https://www.amnesty.org/en/latest/news/2026/09/usa-israel-iran-investigation-into-us-israeli-strikes-on-tehran-neighbourhoods-reveals-devastating-civilian-harm/",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "At least 20 civilians were killed in the attack in Niloufar Square in central Tehran on 1 March 2026"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e08",
+   "date": "2026-03-04",
+   "title": "U.S. submarine sinks an Iranian frigate",
+   "what": "The Dena was torpedoed off Sri Lanka, which recovered 87 bodies.",
+   "why": "It is one of the few large losses among Iranian forces confirmed by a third party.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iranian Navy"
+   ],
+   "place": "Off Sri Lanka",
+   "lat": 6.0,
+   "lon": 79.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Sri Lanka recovers 87 bodies from Iranian warship sunk off its coast by U.S. submarine",
+     "url": "https://www.pbs.org/newshour/world/sri-lanka-recovers-87-bodies-from-iranian-warship-sunk-off-its-coast-by-u-s-submarine",
+     "date": "2026-03-04",
+     "opened": true,
+     "quote": "Sri Lanka recovers 87 bodies from Iranian warship sunk off its coast by U.S. submarine"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e09",
+   "date": "2026-03-12",
+   "title": "Six U.S. airmen die in a tanker crash",
+   "what": "A KC-135 refuelling aircraft crashed in western Iraq. The military said hostile fire was not the cause.",
+   "why": "These six are more than a third of the 14 U.S. deaths not caused by the enemy.",
+   "category": "strike",
+   "actors": [
+    "U.S. Air Force"
+   ],
+   "place": "Western Iraq",
+   "lat": 33.0,
+   "lon": 41.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "Six Airmen Dead in KC-135 Crash During Iran Ops",
+     "url": "https://www.airandspaceforces.com/six-airmen-confirmed-dead-kc-135-crash-iran/",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "Six Airmen Dead in KC-135 Crash, First Air Force Fatalities in Iran War"
+    },
+    {
+     "publisher": "AFP via Institut kurde de Paris",
+     "title": "War in the Middle East: casualty figures from across the region",
+     "url": "https://www.institutkurde.org/en/info/latest/war-in-the-middle-east-casualty-figures-from-across-the-region-15089/",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "a refuelling aircraft crashed in western Iraq, killing all six crew members"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e10",
+   "date": "2026-03-18",
+   "title": "Four Palestinian women killed near Hebron",
+   "what": "Fragments of an Iranian missile hit a beauty salon in Beit Awwa.",
+   "why": "They were among the least noticed civilian dead of the spring war.",
+   "category": "strike",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Beit Awwa, West Bank",
+   "lat": 31.51,
+   "lon": 34.95,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Four Palestinian women killed during Iranian missile attack in West Bank",
+     "url": "https://www.aljazeera.com/news/2026/3/19/three-palestinian-women-killed-during-iranian-missile-attack-in-west-bank",
+     "date": "2026-03-19",
+     "opened": true,
+     "quote": "Four Palestinian women killed during Iranian missile attack in West Bank"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e11",
+   "date": "2026-04-08",
+   "title": "Israel kills at least 357 across Lebanon",
+   "what": "Israel struck about 100 places in a day, hours after the U.S. and Iran agreed a truce. It said 250 of the dead were Hezbollah men; UN experts called the attacks indiscriminate.",
+   "why": "It was the deadliest day of the war in Lebanon.",
+   "category": "strike",
+   "actors": [
+    "Israel",
+    "Hezbollah"
+   ],
+   "place": "Lebanon",
+   "lat": 33.89,
+   "lon": 35.5,
+   "locationPrecision": "country",
+   "status": "disputed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Civilians or Hezbollah: who did Israel hit on Lebanon's Black Wednesday?",
+     "url": "https://www.aljazeera.com/news/2026/4/30/civilians-or-hezbollah-who-did-israel-hit-on-lebanons-black-wednesday",
+     "date": "2026-04-30",
+     "opened": true,
+     "quote": "attacks on that day killed at least 357 people across the country"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e12",
+   "date": "2026-06-19",
+   "title": "Paris police ban an exile rally",
+   "what": "Police stopped a rally by the National Council of Resistance of Iran, the political arm of the Mujahedin-e Khalq, citing a risk of clashes.",
+   "why": "It shows how little official standing the group has, even where it is based.",
+   "category": "internal",
+   "actors": [
+    "National Council of Resistance of Iran",
+    "Paris police"
+   ],
+   "place": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Reuters via Kayhan Life",
+     "title": "Police order last-minute ban of Iranian opposition rally in Paris",
+     "url": "https://kayhanlife.com/news/world/police-order-last-minute-ban-of-iranian-opposition-rally-in-paris/",
+     "date": "2026-06-19",
+     "opened": true,
+     "quote": "French police banned the Paris-based NCRI"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e13",
+   "date": "2026-07-28",
+   "title": "Reuters casts doubt on Pahlavi's network",
+   "what": "An investigation could not confirm his claim of contacts with over a thousand groups in Iran and reported that some donors had stopped giving.",
+   "why": "It is the most detailed outside check on the best known opposition figure.",
+   "category": "internal",
+   "actors": [
+    "Reza Pahlavi"
+   ],
+   "place": "Washington",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via The Times of Israel",
+     "title": "Regime change? Inside Reza Pahlavi's faltering bid to lead Iran",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "over a thousand different groupings"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e14",
+   "date": "2026-07-29",
+   "title": "U.S. and Saudi strikes kill Iraqi militiamen",
+   "what": "The Popular Mobilization Forces said at least 20 members died.",
+   "why": "It drew Iraq further into the war after Iran-backed groups fired at Saudi Arabia.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Saudi Arabia",
+    "Popular Mobilization Forces"
+   ],
+   "place": "Eastern Iraq",
+   "lat": 32.5,
+   "lon": 46.0,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Rudaw",
+     "title": "At least 20 members killed in US-Saudi airstrikes: PMF",
+     "url": "https://rudaw.net/english/categories/iraq/1078576",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "At least 20 members killed in US-Saudi airstrikes: PMF"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e15",
+   "date": "2026-09-01",
+   "title": "Blast kills wedding guests on the Hormuz coast",
+   "what": "Four or five people died and dozens were hurt in Bandar-e Kuhestak. Experts told Reuters a U.S. munition probably hit; the U.S. says it is investigating.",
+   "why": "It is the main case of civilian deaths blamed on U.S. fire since the June truce.",
+   "category": "strike",
+   "actors": [
+    "United States (under investigation)"
+   ],
+   "place": "Bandar-e Kuhestak",
+   "lat": 26.8,
+   "lon": 57.02,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via The Jerusalem Post",
+     "title": "Report: Explosion at Iranian wedding likely caused by US strike",
+     "url": "http://fr.jpost.com/international/article-907564",
+     "date": "2026-09-04",
+     "opened": true,
+     "quote": "Explosion at Iranian wedding likely a result of direct hit by US munition, experts say"
+    },
+    {
+     "publisher": "Airwars",
+     "title": "The Iran War: harm tracker",
+     "url": "https://airwars.org/conflicts/israeli-iranian-and-us-forces-2026",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "a series of alleged U.S. strikes killed five people - two children and three women - and injured up to 74 others"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e16",
+   "date": "2026-09-08",
+   "title": "Amnesty reports on the Tehran bombing",
+   "what": "It documented at least 61 civilian deaths in three neighbourhoods in March and received no reply from Washington or Israel.",
+   "why": "It adds named places and dates to a toll that is otherwise only totals.",
+   "category": "humanitarian",
+   "actors": [
+    "Amnesty International"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "USA/Israel/Iran: Investigation into US-Israeli strikes on Tehran neighbourhoods reveals devastating civilian harm",
+     "url": "https://www.amnesty.org/en/latest/news/2026/09/usa-israel-iran-investigation-into-us-israeli-strikes-on-tehran-neighbourhoods-reveals-devastating-civilian-harm/",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "No response was received by the time of publication."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e17",
+   "date": "2026-09-16",
+   "title": "Kurdish cities shut down for Mahsa Amini",
+   "what": "Shops closed in at least eight cities after exiled Kurdish parties called a strike, despite riot police and military convoys.",
+   "why": "It is the clearest proof this year that an opposition call can still be obeyed inside Iran.",
+   "category": "internal",
+   "actors": [
+    "Coalition of Political Forces of Iranian Kurdistan"
+   ],
+   "place": "Saqqez",
+   "lat": 36.25,
+   "lon": 46.27,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Security forces deploy as shops in western Iran strike on Mahsa Amini anniversary",
+     "url": "https://www.iranintl.com/en/202609167981",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "shuttered markets across Saqqez, Sanandaj, Oshnavieh, Bukan, Paveh, Divandareh, Kermanshah, and Marivan"
+    },
+    {
+     "publisher": "IranWire",
+     "title": "Strike in Iranian Kurdistan: security pressure fails to prevent market closures",
+     "url": "https://iranwire.com/en/news/157689-strike-in-iranian-kurdistan-security-pressure-fails-to-prevent-market-closures/",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "commercial activity across vast areas of Saqqez has come to a complete halt"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e18",
+   "date": "2026-09-17",
+   "title": "UN mission accuses U.S. of possible war crimes",
+   "what": "It said there were reasonable grounds to believe that attacks at Minab and Lamerd were indiscriminate, and that Iran's own repression continued.",
+   "why": "It is the most authoritative outside finding so far on civilian deaths in Iran.",
+   "category": "diplomacy",
+   "actors": [
+    "UN fact-finding mission on Iran",
+    "United States"
+   ],
+   "place": "Geneva",
+   "lat": 46.2,
+   "lon": 6.14,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "UN fact-finding mission says US committed possible war crimes in Iran"
+    },
+    {
+     "publisher": "Time",
+     "title": "U.S. May Have Committed War Crimes in Iran, U.N. Report Says",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "reasonable grounds to believe that the United States committed a war crime"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e19",
+   "date": "2026-10-10",
+   "title": "Missile kills 12 at Riyadh airport",
+   "what": "The strike on King Khalid airport wounded 309. An Indian citizen died later, making 13.",
+   "why": "It is the deadliest attack on civilians in Saudi Arabia in the war; two-thirds of the first 12 dead were foreigners.",
+   "category": "strike",
+   "actors": [
+    "Houthis"
+   ],
+   "place": "King Khalid International Airport, Riyadh",
+   "lat": 24.96,
+   "lon": 46.7,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Argus Media",
+     "title": "Strike on Riyadh airport kills 12, injures 309: Update",
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2889398-strike-on-riyadh-airport-kills-12-injures-309-update",
+     "date": "2026-10-11",
+     "opened": true,
+     "quote": "has killed at least 12 people and injured 309"
+    },
+    {
+     "publisher": "CNN",
+     "title": "Saudi Arabia intercepts three missiles as capital's international airport remains closed after deadly Houthi attacks",
+     "url": "https://www.cnn.com/2026/10/10/middleeast/riyadh-airport-saudi-houthis-intl",
+     "date": "2026-10-11",
+     "opened": true,
+     "quote": "killed four Saudis, two Bangladeshis, an American, an Egyptian, a Jordanian, a Syrian, a Palestinian and a Sudanese"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e20",
+   "date": "2026-10-19",
+   "title": "Houthi missiles kill 73 recruits in Shabwa",
+   "what": "The attack hit a government training camp. Fourteen people were still missing the next day.",
+   "why": "It shows how much of Yemen's toll is soldiers, whom civilian counts leave out.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Yemeni government forces"
+   ],
+   "place": "Shabwa",
+   "lat": 14.53,
+   "lon": 46.83,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Death toll from Houthi attack on Yemen training camp rises to 73",
+     "url": "https://www.al-monitor.com/originals/2026/10/death-toll-houthi-attack-yemen-training-camp-rises-73",
+     "date": "2026-10-21",
+     "opened": true,
+     "quote": "province killed 73 people, the provincial media office said"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e21",
+   "date": "2026-11-06",
+   "title": "Saudi raid on a Taiz market kills 30",
+   "what": "The raid hit a market in al-Waziiyah and killed 30 civilians, the Yemen Data Project recorded.",
+   "why": "It came a day before a worse strike on a family home.",
+   "category": "strike",
+   "actors": [
+    "Saudi Arabia"
+   ],
+   "place": "Al-Waziiyah, Taiz",
+   "lat": 13.2,
+   "lon": 43.7,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi Air Raids Reach Record High (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "6 Nov. Al-Waziiyah, Taiz (market): 38 casualties, 30 killed."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e22",
+   "date": "2026-11-07",
+   "title": "Saudi raid on a house kills 44",
+   "what": "Twenty-one children and ten women were among the dead in Bani Hushaysh, outside Sanaa.",
+   "why": "It is the worst case of civilian harm the Yemen Data Project recorded in November.",
+   "category": "strike",
+   "actors": [
+    "Saudi Arabia"
+   ],
+   "place": "Bani Hushaysh, Sanaa",
+   "lat": 15.45,
+   "lon": 44.38,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi Air Raids Reach Record High (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "44 killed and 40 injured, including 21 children and 10 women killed"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e23",
+   "date": "2026-11-07",
+   "title": "Pahlavi draws 20,000 to a Frankfurt rally",
+   "what": "He accepted a German foundation's Freedom Prize for the Iranian people. Police counted 20,000 at the rally against 30,000 registered.",
+   "why": "It was the largest opposition gathering we found this autumn, and it was in Germany.",
+   "category": "internal",
+   "actors": [
+    "Reza Pahlavi",
+    "Friedrich Naumann Foundation"
+   ],
+   "place": "Frankfurt",
+   "lat": 50.11,
+   "lon": 8.68,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "dpa via Yahoo News",
+     "title": "20,000 Iranians celebrate late shah's son in rally in Frankfurt",
+     "url": "https://www.yahoo.com/news/world/articles/20-000-iranians-celebrate-shahs-190330513.html",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "A total of some 20,000 supporters of the shah's son gathered for a rally afterwards in Ostpark"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Pahlavi accepts Freedom Prize on Iranians' behalf as thousands rally in Frankfurt",
+     "url": "https://www.iranintl.com/en/202611076384",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "accepted Germany’s Freedom Prize for the Iranian people"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e24",
+   "date": "2026-11-10",
+   "title": "Arrests in a headscarf crackdown in Tehran",
+   "what": "The judiciary said several people were held over Iranshahr Street, a meeting place where cafes and bookshops have been closed.",
+   "why": "It shows the state still fighting a refusal it has not been able to end.",
+   "category": "internal",
+   "actors": [
+    "Iranian judiciary"
+   ],
+   "place": "Iranshahr Street, Tehran",
+   "lat": 35.71,
+   "lon": 51.42,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran arrests several in hijab crackdown on popular Tehran street",
+     "url": "https://www.iranintl.com/en/202611109209",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": "The arrests on Tehran's Iranshahr Street followed instructions from judiciary chief Gholamhossein Mohseni Ejei"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e25",
+   "date": "2026-11-17",
+   "title": "Mourners in Abdanan chant for the Pahlavis",
+   "what": "Crowds mourning gas workers killed in a bus crash chanted against the leader and for the Pahlavi family. State media denied it.",
+   "why": "Workers' grief turned political within three days.",
+   "category": "internal",
+   "actors": [
+    "residents of Abdanan"
+   ],
+   "place": "Abdanan, Ilam",
+   "lat": 32.99,
+   "lon": 47.42,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Factnameh",
+     "title": "Abdanan protests: the slogans and the videos (Persian)",
+     "url": "https://factnameh.com/fa/fact-checks/2026-11-20-iran-abdanan-protests-slogans-videoes-factcheck",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "«جاوید شاه»، «پهلوی برمی‌گرده»، «مرگ بر دیکتاتور»"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e26",
+   "date": "2026-11-22",
+   "title": "Truck drivers begin a national strike",
+   "what": "Their union called drivers off the road over freight rates, diesel and tyres. It was in its 30th day on 21 December.",
+   "why": "It touches the movement of food and fuel when both are short.",
+   "category": "internal",
+   "actors": [
+    "Union of Truckers and Drivers' Associations"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Voice of America",
+     "title": "US Treasury secretary says world must hear the voices of striking Iranian truckers",
+     "url": "https://www.voanews.com/a/us-treasury-secretary-says-world-must-hear-the-voices-of-striking-iranian-truckers/8238495.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "The nationwide strike by Iranian truckers began on November 22 following a call by the Union of Truckers"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran's nationwide truckers' strike enters 12th day",
+     "url": "https://www.iranintl.com/en/202612030820",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "the stoppage had spread to at least 30 cities"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e27",
+   "date": "2026-11-23",
+   "title": "Raid on a bus in Yemen kills 23",
+   "what": "The Yemen Data Project logged 23 civilians killed on a bus in al-Maqatirah.",
+   "why": "Seven raids that month each killed ten or more civilians.",
+   "category": "strike",
+   "actors": [
+    "Saudi Arabia"
+   ],
+   "place": "Al-Maqatirah, Lahij",
+   "lat": 13.3,
+   "lon": 44.1,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Yemen Data Project",
+     "title": "Child casualties in Saudi Air Raids Reach Record High (December 2026 update)",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "Seven incidents killed 10 or more people."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e28",
+   "date": "2026-11-26",
+   "title": "Two Italian technicians killed in Kuwait",
+   "what": "Debris from intercepted drones fell on a vital facility. Kuwait blamed Iran.",
+   "why": "They were civilians maintaining the defences that hit the drones.",
+   "category": "strike",
+   "actors": [
+    "Iran (accused)"
+   ],
+   "place": "Kuwait",
+   "lat": 29.37,
+   "lon": 47.98,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Two Italians Working for Rheinmetall Killed in Drone Attack in Kuwait",
+     "url": "https://thedefensepost.com/2026/11/27/italians-killed-drone-attack-kuwait/",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "Two Italian technicians died and two other people were injured on Thursday when shrapnel from intercepted drones fell"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e29",
+   "date": "2026-12-10",
+   "title": "Students protest over closed dormitories",
+   "what": "Protests ran for two days at seven or more universities.",
+   "why": "A practical grievance brought crowds back to campuses a month before the January anniversary.",
+   "category": "internal",
+   "actors": [
+    "students"
+   ],
+   "place": "Tehran and other cities",
+   "lat": 35.7,
+   "lon": 51.4,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 11, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-11-2026",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "focused on the closure of schools and dormitories"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Protests spread across Iranian universities over dormitory eviction orders",
+     "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "No independent evidence has been published of a coordinated security directive or policy."
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e30",
+   "date": "2026-12-11",
+   "title": "Strike on a Saada detention facility",
+   "what": "The Houthis say Saudi aircraft killed at least 55 people. Reuters verified the site and the damage but not the toll.",
+   "why": "If the figure holds it would be one of the deadliest strikes since the air war resumed.",
+   "category": "strike",
+   "actors": [
+    "Saudi Arabia (accused)",
+    "Houthis"
+   ],
+   "place": "Saada",
+   "lat": 16.94,
+   "lon": 43.76,
+   "locationPrecision": "town",
+   "status": "unverified",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+     "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "at least 55 people were killed and 27 injured in Saudi airstrikes"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e31",
+   "date": "2026-12-14",
+   "title": "Khatami says the war must end",
+   "what": "The former president told the Reform Front that people were worn out and the system needed constitutional reform. MPs demanded his prosecution.",
+   "why": "It is the sharpest public dissent from inside the establishment this winter.",
+   "category": "leadership",
+   "actors": [
+    "Mohammad Khatami",
+    "Reform Front"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Khatami call to end war exposes deepening rifts in Tehran leadership",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/16/khatami-call-to-end-war-exposes-deepening-rifts-in-tehran-leadership/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "We have all been worn down. The people are tired, and we ourselves are tired too."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Khatami assailed for hinting at limits to Iran leader's powers",
+     "url": "https://www.iranintl.com/en/202612173888",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "called on the judiciary during Wednesday's parliamentary session to prosecute Khatami"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e32",
+   "date": "2026-12-14",
+   "title": "U.S. war dead reach 25",
+   "what": "Military Times identified two airmen added to the Pentagon's second casualty table and gave the combined total.",
+   "why": "The Pentagon publishes two tables and no sum, which is why lower figures still circulate.",
+   "category": "humanitarian",
+   "actors": [
+    "U.S. Department of Defense"
+   ],
+   "place": "Washington",
+   "lat": 38.87,
+   "lon": -77.06,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Military Times",
+     "title": "Identities of airmen in non-hostile deaths amid Iran war revealed",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "Combining the two categories together makes for a total of 25 service members"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e33",
+   "date": "2026-12-22",
+   "title": "Blast kills 17 at a Sanaa camp",
+   "what": "An attack on a camp for poor families wounded 30. The Houthis blame Saudi Arabia; the Yemeni government blames the Houthis.",
+   "why": "No outside body has established who did it.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Yemeni government",
+    "Saudi Arabia"
+   ],
+   "place": "Sanaa",
+   "lat": 15.42,
+   "lon": 44.2,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "At least 17 people were killed and 30 wounded in an attack on a camp housing impoverished families"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e34",
+   "date": "2026-12-22",
+   "title": "Prisoners in 67 jails refuse food",
+   "what": "It was the 152nd week of the No to Execution Tuesdays campaign.",
+   "why": "It is one of the few organised protests inside Iran that has lasted for years.",
+   "category": "internal",
+   "actors": [
+    "prisoners"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Radio Zamaneh",
+     "title": "No to Execution Tuesdays (Persian)",
+     "url": "https://www.radiozamaneh.com/909596",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "در صد و پنجاه‌ودومین هفته متوالی، در ۶۷ زندان سراسر ایران دست به اعتصاب غذا زدند"
+    }
+   ]
+  },
+  {
+   "id": "human-cost-e35",
+   "date": "2026-12-23",
+   "title": "UN mission says repression has intensified",
+   "what": "It said Iran uses the war as a pretext to crush dissent and that over 130 people are on death row over the January protests.",
+   "why": "It ties the two tolls together: war abroad, killing at home.",
+   "category": "diplomacy",
+   "actors": [
+    "UN fact-finding mission on Iran"
+   ],
+   "place": "Geneva",
+   "lat": 46.2,
+   "lon": 6.14,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "url": "https://news.un.org/en/story/2026/12/1169062",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Over 130 individuals, including at least six women and three boys, are reportedly being held on death row over the protests"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "human-cost-s01",
+   "label": "People killed in Yemen each month, 2026",
+   "unit": "reported deaths",
+   "points": [
+    [
+     "2026-01",
+     184
+    ],
+    [
+     "2026-02",
+     147
+    ],
+    [
+     "2026-03",
+     177
+    ],
+    [
+     "2026-04",
+     150
+    ],
+    [
+     "2026-05",
+     100
+    ],
+    [
+     "2026-06",
+     119
+    ],
+    [
+     "2026-07",
+     266
+    ],
+    [
+     "2026-08",
+     817
+    ],
+    [
+     "2026-09",
+     3304
+    ],
+    [
+     "2026-10",
+     4473
+    ],
+    [
+     "2026-11",
+     3144
+    ],
+    [
+     "2026-12",
+     1816
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "Deaths in political violence, fighters and civilians together, from press and local reports. December covers the first 18 days only."
+  },
+  {
+   "id": "human-cost-s02",
+   "label": "People killed in Iran each month, 2026",
+   "unit": "reported deaths",
+   "points": [
+    [
+     "2026-01",
+     4538
+    ],
+    [
+     "2026-02",
+     276
+    ],
+    [
+     "2026-03",
+     1197
+    ],
+    [
+     "2026-04",
+     199
+    ],
+    [
+     "2026-05",
+     46
+    ],
+    [
+     "2026-06",
+     58
+    ],
+    [
+     "2026-07",
+     121
+    ],
+    [
+     "2026-08",
+     27
+    ],
+    [
+     "2026-09",
+     76
+    ],
+    [
+     "2026-10",
+     74
+    ],
+    [
+     "2026-11",
+     74
+    ],
+    [
+     "2026-12",
+     20
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/iran-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "Same method as Yemen. January is almost all the state's crackdown on protest, not the war. The March figure is far below the monitors' own counts, because ACLED logs only deaths it can tie to a reported event. December covers the first 18 days only."
+  },
+  {
+   "id": "human-cost-s03",
+   "label": "People killed in Lebanon each month, 2026",
+   "unit": "reported deaths",
+   "points": [
+    [
+     "2026-01",
+     22
+    ],
+    [
+     "2026-02",
+     33
+    ],
+    [
+     "2026-03",
+     947
+    ],
+    [
+     "2026-04",
+     974
+    ],
+    [
+     "2026-05",
+     623
+    ],
+    [
+     "2026-06",
+     523
+    ],
+    [
+     "2026-07",
+     42
+    ],
+    [
+     "2026-08",
+     25
+    ],
+    [
+     "2026-09",
+     41
+    ],
+    [
+     "2026-10",
+     5
+    ],
+    [
+     "2026-11",
+     5
+    ],
+    [
+     "2026-12",
+     1
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/lebanon-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "Same method. Lower than the Health Ministry's count, but it shows how sharply the killing fell after the June truce. December covers the first 18 days only."
+  },
+  {
+   "id": "human-cost-s04",
+   "label": "Demonstrations in Iran each month, 2026",
+   "unit": "events",
+   "points": [
+    [
+     "2026-01",
+     765
+    ],
+    [
+     "2026-02",
+     159
+    ],
+    [
+     "2026-03",
+     1154
+    ],
+    [
+     "2026-04",
+     1203
+    ],
+    [
+     "2026-05",
+     982
+    ],
+    [
+     "2026-06",
+     529
+    ],
+    [
+     "2026-07",
+     247
+    ],
+    [
+     "2026-08",
+     473
+    ],
+    [
+     "2026-09",
+     452
+    ],
+    [
+     "2026-10",
+     415
+    ],
+    [
+     "2026-11",
+     527
+    ],
+    [
+     "2026-12",
+     264
+    ]
+   ],
+   "source": {
+    "publisher": "ACLED via Humanitarian Data Exchange",
+    "url": "https://data.humdata.org/dataset/iran-acled-conflict-data",
+    "date": "2026-12-23"
+   },
+   "note": "Every kind of demonstration, including rallies for the government, which swelled March to May. It does not measure size or demands. December covers the first 18 days only."
+  },
+  {
+   "id": "human-cost-s05",
+   "label": "Deaths reported by hospitals in Yemen, running total",
+   "unit": "deaths since August 2026",
+   "points": [
+    [
+     "2026-09-18",
+     674
+    ],
+    [
+     "2026-10-02",
+     959
+    ],
+    [
+     "2026-10-19",
+     1574
+    ],
+    [
+     "2026-10-25",
+     1677
+    ],
+    [
+     "2026-10-30",
+     1771
+    ],
+    [
+     "2026-11-08",
+     2098
+    ],
+    [
+     "2026-11-16",
+     2260
+    ],
+    [
+     "2026-11-23",
+     2361
+    ],
+    [
+     "2026-11-30",
+     2460
+    ],
+    [
+     "2026-12-08",
+     2673
+    ],
+    [
+     "2026-12-14",
+     2785
+    ]
+   ],
+   "source": {
+    "publisher": "World Health Organization, EMRO",
+    "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+    "date": "2026-12-16"
+   },
+   "note": "Provisional totals from successive WHO situation reports. Mostly government-held areas; fighters and civilians together; many facilities do not report."
+  },
+  {
+   "id": "human-cost-s06",
+   "label": "People displaced in Yemen since August 2026, running total",
+   "unit": "people",
+   "points": [
+    [
+     "2026-10-02",
+     197906
+    ],
+    [
+     "2026-10-19",
+     256591
+    ],
+    [
+     "2026-10-24",
+     276301
+    ],
+    [
+     "2026-11-07",
+     320849
+    ],
+    [
+     "2026-11-14",
+     347321
+    ],
+    [
+     "2026-11-21",
+     364264
+    ],
+    [
+     "2026-11-28",
+     382306
+    ]
+   ],
+   "source": {
+    "publisher": "International Organization for Migration, in WHO situation reports",
+    "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+    "date": "2026-12-16"
+   },
+   "note": "Counts from areas the IOM can reach. The UN put the total at nearly 430,000 on 22 December, by a wider count."
+  },
+  {
+   "id": "human-cost-s07",
+   "label": "Civilians killed by Saudi air raids in Yemen each month",
+   "unit": "civilians killed",
+   "points": [
+    [
+     "2026-07",
+     0
+    ],
+    [
+     "2026-08",
+     0
+    ],
+    [
+     "2026-09",
+     66
+    ],
+    [
+     "2026-10",
+     140
+    ],
+    [
+     "2026-11",
+     263
+    ]
+   ],
+   "source": {
+    "publisher": "Yemen Data Project",
+    "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898",
+    "date": "2026-12-13"
+   },
+   "note": "Lowest credible toll for each raid. The months sum to 469; the project's own bulletin gives 509 for the whole period, so some cases have been revised."
+  },
+  {
+   "id": "human-cost-s08",
+   "label": "U.S. military deaths in the war as publicly reported",
+   "unit": "deaths, running total",
+   "points": [
+    [
+     "2026-09-18",
+     18
+    ],
+    [
+     "2026-10-29",
+     23
+    ],
+    [
+     "2026-12-14",
+     25
+    ]
+   ],
+   "source": {
+    "publisher": "Military Times",
+    "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+    "date": "2026-12-14"
+   },
+   "note": "Sum of the Pentagon's two tables on the day each report was published. The jump from September reflects late additions as well as new deaths. The 18 is from The Washington Post, the 23 from Stars and Stripes."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "How many people has the war killed in Iran?",
+   "positions": [
+    {
+     "who": "Iranian state",
+     "says": "3,468 dead, no military breakdown",
+     "url": "https://www.arabnews.jp/en/middle-east/article_168487/"
+    },
+    {
+     "who": "HRANA",
+     "says": "3,684 dead: 1,721 civilians, 1,249 military, 714 unclassified",
+     "url": "https://business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html"
+    },
+    {
+     "who": "Hengaw",
+     "says": "7,650 dead: 1,030 civilians, 6,620 military",
+     "url": "https://hengaw.org/en/content/article-40331"
+    },
+    {
+     "who": "Israel",
+     "says": "more than 6,000 Guards killed by mid-March",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-889964"
+    }
+   ],
+   "whyTheyDiffer": "The monitors differ by about 700 over civilians and by more than 5,000 over soldiers: the state will not publish military losses, HRANA counts only those it can document, and Hengaw uses its own field network. All three cover the first 40 days only."
+  },
+  {
+   "question": "How many died in the January crackdown?",
+   "positions": [
+    {
+     "who": "Government of Iran",
+     "says": "3,117",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    },
+    {
+     "who": "Iran Human Rights",
+     "says": "at least 4,219",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    },
+    {
+     "who": "HRANA",
+     "says": "at least 7,068",
+     "url": "https://factnameh.com/fa/fact-checks/2026-12-08-iran-araghchi-death-toll-2026-jan"
+    }
+   ],
+   "whyTheyDiffer": "The state publishes a closed list. Rights groups add names as families and hospitals confirm them, under an internet blackout, and use different standards of proof."
+  },
+  {
+   "question": "Was the Minab school strike a crime or a mistake?",
+   "positions": [
+    {
+     "who": "UN fact-finding mission",
+     "says": "reasonable grounds to believe it was a war crime, beyond negligence",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/"
+    },
+    {
+     "who": "President Trump",
+     "says": "nobody attacked it on purpose",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+    }
+   ],
+   "whyTheyDiffer": "The mission had satellite images, video and munition remains but no access to U.S. targeting files. The Pentagon has those files and has published nothing."
+  },
+  {
+   "question": "Who fired at Lamerd on 28 February?",
+   "positions": [
+    {
+     "who": "UN fact-finding mission",
+     "says": "a U.S. precision strike missile killed 22 civilians",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+    },
+    {
+     "who": "U.S. Central Command",
+     "says": "no U.S. strike near Lamerd",
+     "url": "https://time.com/article/2026/09/18/us-iran-israel-war-crimes-strike-minab-school-un-report/"
+    }
+   ],
+   "whyTheyDiffer": "The mission and outside experts identified the weapon as a U.S. missile from its pellet pattern. Central Command says it struck nothing near the town that day."
+  },
+  {
+   "question": "What hit the wedding at Bandar-e Kuhestak?",
+   "positions": [
+    {
+     "who": "Weapons experts consulted by Reuters",
+     "says": "probably a direct hit by a U.S. munition",
+     "url": "http://fr.jpost.com/international/article-907564"
+    },
+    {
+     "who": "Vice-President Vance",
+     "says": "the U.S. is investigating",
+     "url": "http://fr.jpost.com/international/article-907564"
+    }
+   ],
+   "whyTheyDiffer": "Experts worked from images of the damage. The U.S. says it is investigating and has given no result; other explanations, such as an Iranian air defence missile, have been weighed."
+  },
+  {
+   "question": "How many U.S. service members have died?",
+   "positions": [
+    {
+     "who": "Pentagon, Epic Fury table",
+     "says": "15",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/"
+    },
+    {
+     "who": "Pentagon, both tables",
+     "says": "25",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/"
+    },
+    {
+     "who": "The Washington Post, 18 September",
+     "says": "at least four more than the public count then",
+     "url": "https://www.yahoo.com/news/articles/us-troop-deaths-iran-war-183538572.html"
+    }
+   ],
+   "whyTheyDiffer": "They are the same count read at different times or in different tables. The Pentagon files deaths under two operation names and does not add them."
+  },
+  {
+   "question": "How many of Lebanon's dead were civilians?",
+   "positions": [
+    {
+     "who": "Lebanese Health Ministry",
+     "says": "4,387 dead, no breakdown by role",
+     "url": "https://www.lbcgroup.tv/news/lebanon-news/962291/lebanons-health-ministry-says-4387-killed-12424-wounded-since"
+    },
+    {
+     "who": "Israel",
+     "says": "about 2,500 were Hezbollah fighters by late May",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-897682"
+    },
+    {
+     "who": "Hezbollah sources",
+     "says": "just over 1,000 fighters by mid-April",
+     "url": "https://english.aawsat.com/arab-world/5263615-hezbollah-tallies-its-dead-israel-war-estimates-exceed-1000"
+    }
+   ],
+   "whyTheyDiffer": "The ministry does not separate fighters. Israel counts everyone it says it targeted; Hezbollah has an interest in a low number and its figure is from April."
+  },
+  {
+   "question": "How many people have died in Yemen since August?",
+   "positions": [
+    {
+     "who": "ACLED",
+     "says": "about 13,550 to 18 December, fighters included",
+     "url": "https://data.humdata.org/dataset/yemen-acled-conflict-data"
+    },
+    {
+     "who": "World Health Organization",
+     "says": "2,785 to 14 December, in reporting hospitals",
+     "url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf"
+    },
+    {
+     "who": "Civilian Impact Monitoring Project",
+     "says": "373 civilians killed in November by all sides",
+     "url": "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar"
+    },
+    {
+     "who": "Yemen Data Project",
+     "says": "509 civilians killed by Saudi raids, 13 July to 30 November",
+     "url": "https://mailchi.mp/7b14a9d4efd9/december2026-monthly-update-saudi-air-raids-in-yemen-14769898"
+    }
+   ],
+   "whyTheyDiffer": "Each counts something else: every reported death, deaths in reporting hospitals, civilians hurt by all sides, or civilians killed by Saudi aircraft alone."
+  },
+  {
+   "question": "Who struck the camp in north Sanaa on 22 December?",
+   "positions": [
+    {
+     "who": "Houthi authorities",
+     "says": "a Saudi strike",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
+    },
+    {
+     "who": "Yemen's Saudi-backed government",
+     "says": "a Houthi ballistic missile that fell short",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
+    }
+   ],
+   "whyTheyDiffer": "Reuters confirmed where the wounded were taken but not the weapon. Both sides fire into or from the area and neither has shown evidence."
+  },
+  {
+   "question": "How much support does Reza Pahlavi have inside Iran?",
+   "positions": [
+    {
+     "who": "Pahlavi",
+     "says": "over a thousand groups in contact with him",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/"
+    },
+    {
+     "who": "Reuters",
+     "says": "could not confirm the claim",
+     "url": "https://www.timesofisrael.com/regime-change-inside-reza-pahlavis-faltering-bid-to-lead-iran/"
+    },
+    {
+     "who": "GAMAAN",
+     "says": "45% consistently favourable, 28% consistently hostile",
+     "url": "https://gamaan.org/2026/07/27/iranians-attitudes-toward-the-2026-protests-and-war/"
+    }
+   ],
+   "whyTheyDiffer": "There is no free vote or open polling. The best survey uses volunteers reached through VPN apps, and liking a man is not the same as following his orders."
+  },
+  {
+   "question": "Is there a truckers' strike?",
+   "positions": [
+    {
+     "who": "Union of Truckers and Drivers' Associations",
+     "says": "a national strike since 22 November",
+     "url": "https://www.voanews.com/a/us-treasury-secretary-says-world-must-hear-the-voices-of-striking-iranian-truckers/8238495.html"
+    },
+    {
+     "who": "A local driver in Ardebil",
+     "says": "about 80% of truckers there had stopped",
+     "url": "https://www.iranintl.com/en/202612030820"
+    }
+   ],
+   "whyTheyDiffer": "The union and exile media count cities; the road agency counts trucks on the move. Drivers say some are idle because running costs more than it pays."
+  }
+ ],
+ "gaps": [
+  "No body has published a full Iranian war toll that covers the strikes since July, and none has published confirmed military losses.",
+  "We found no Lebanese Health Ministry total later than October and no Israeli or Iraqi government total later than the summer.",
+  "We found no figure for how many Iranians are still displaced. The 3.2 million estimate is from the spring and was never revised.",
+  "The Houthi figure of 55 dead at Saada on 11 December has not been independently confirmed.",
+  "No reliable measure exists of organised support inside Iran for any opposition group. Surveys show attitudes, not organisation.",
+  "The condition and whereabouts of the Nobel laureate Narges Mohammadi, reported gravely ill in May, could not be established for December.",
+  "We found no public record of republican, leftist or women's groups meeting inside Iran since July, which may reflect secrecy as much as absence.",
+  "The Associated Press, Arab News and LBC refused our automated reader; facts resting on search extracts are marked as not opened."
+ ]
+}

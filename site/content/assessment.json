@@ -1,0 +1,230 @@
+{
+ "headline": "Iran is badly hurt. Nothing is settled.",
+ "lede": "This page is our judgment, not a report of events. In July we tested five claims about the war. Here we mark our own work, say what we think now, and say what would change our minds. The July assessment is below, unchanged.",
+ "now": {
+  "title": "What we think now",
+  "list": [
+   [
+    "Sure",
+    "Iran can’t win an open fight, and can still hurt people every week.",
+    "It had between 1,500 and 2,500 ballistic missiles left in November and was building up to 50 more a month. On December 16 and 17 at least eight tankers were hit in about a day, the most since the war began.",
+    "Two months with no ship hit and no missile fired.",
+    [
+     [
+      "ynet, Nov 15",
+      "https://www.ynetnews.com/article/hyz7en8czg"
+     ],
+     [
+      "Newsweek, Nov 10",
+      "https://www.newsweek.com/how-iran-can-still-build-missiles-12755488"
+     ],
+     [
+      "Reuters via gCaptain, Dec 17",
+      "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+     ]
+    ]
+   ],
+   [
+    "Fairly sure",
+    "The government in Tehran is unpopular, short of money and not about to fall.",
+    "One adult in three approves of the leadership, the lowest Gallup has recorded. But there has been no nationwide uprising since January, and we found no verified break in the security forces.",
+    "Commanders refusing orders in more than one place, or a strike that stops oil or state pay.",
+    [
+     [
+      "Gallup, Dec 7",
+      "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx"
+     ],
+     [
+      "Factnameh, Dec 7",
+      "https://factnameh.com/fa/fact-checks/2026-12-07-iran-tehran-night-protests-video"
+     ]
+    ]
+   ],
+   [
+    "Fairly sure",
+    "Iran’s grip on the strait is slipping, and it’s still the best card it holds.",
+    "About 11.8 million barrels of oil a day went through in November, against roughly 20 million before the war. That is far more than in the spring. Pipelines carry much of the rest.",
+    "Oil traffic back above 18 million barrels a day, or back below 6 million.",
+    [
+     [
+      "IEA via The National, Dec 11",
+      "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+     ]
+    ]
+   ],
+   [
+    "Fairly sure",
+    "A deal with Iran would not end the war in Yemen.",
+    "The Houthis take Iran’s help and follow their own aims. November was the deadliest month for Yemeni civilians since monitors began counting in 2018.",
+    "The Houthis stopping because Tehran told them to.",
+    [
+     [
+      "CTP-ISW, Sep 17",
+      "https://www.criticalthreats.org/analysis/iran-update-september-17-2026"
+     ],
+     [
+      "Yemeni aid groups, Dec 22",
+      "https://reliefweb.int/report/yemen/yemen-ngos-call-urgent-action-protect-civilians-casualties-reach-highest-levels-9-years-enar"
+     ]
+    ]
+   ],
+   [
+    "Best guess",
+    "Another round of heavy fighting is likelier this winter than a settlement.",
+    "Time favors Washington, and Tehran knows it. That gives Iran a reason to act before it weakens further. Its security chief says the forces have been told to break the blockade. Good analysts disagree with us: CSIS’s Mark Cancian expects Trump to keep waiting.",
+    "Any of the four signs at the end of our Diplomacy page.",
+    [
+     [
+      "CTP-ISW, Dec 18",
+      "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf"
+     ]
+    ]
+   ]
+  ]
+ },
+ "marks": {
+  "title": "How July’s claims held up",
+  "list": [
+   [
+    "“Iran is militarily defeated” is misleading",
+    "Held up",
+    "July said defeat is not disarmament. Five months of attacks on ships have proved it."
+   ],
+   [
+    "Killing Khamenei made the state more militarized and more brittle",
+    "Half shown",
+    "More militarized, yes. A former Guard commander, Mohsen Rezaei, now runs the security council, which has issued hundreds of rulings on the economy. More brittle, not shown. It has had a brutal year and has not cracked."
+   ],
+   [
+    "Iran’s escalation failed in battle but won it leverage",
+    "Held up, but fading",
+    "The leverage was real. It has shrunk as oil found other ways out."
+   ],
+   [
+    "Bombing has not been shown to bring political change",
+    "Held up",
+    "Prices are up 91 percent in a year. Anger is wide. The same people are in charge."
+   ],
+   [
+    "Damage alone won’t reopen Hormuz",
+    "Held up",
+    "What moved the oil was escorts, pipelines and ships sailing dark. Sinking Iran’s navy did not."
+   ]
+  ],
+  "src": [
+   [
+    "CTP-ISW, Dec 15",
+    "https://www.criticalthreats.org/analysis/iran-update-december-15-2026"
+   ],
+   [
+    "Iran International, Dec 2",
+    "https://www.iranintl.com/en/202612021048"
+   ],
+   [
+    "Kpler, Oct 20",
+    "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels"
+   ]
+  ]
+ },
+ "test": {
+  "title": "July’s test, five months on",
+  "text": "In July we wrote that destroyed targets and surviving missiles both prove little. The right test of any arrangement was whether it did six things. There is no arrangement now, so we ran the test on things as they stand. One is half met. None is fully met.",
+  "list": [
+   [
+    "Reduces attacks",
+    0,
+    "No. The worst day for tankers was last week."
+   ],
+   [
+    "Restores normal commerce",
+    0.5,
+    "Partly. Crude oil has largely found a way out. Gas, refined fuel and fertilizer have recovered far less."
+   ],
+   [
+    "Rebuilds nuclear verification",
+    0,
+    "No. Inspectors see only the Bushehr power station."
+   ],
+   [
+    "Limits rebuilding",
+    0,
+    "No. The blockade slows Iran’s arms makers. Nothing it has agreed to does."
+   ],
+   [
+    "Protects civilians",
+    0,
+    "No. In Yemen, 373 were killed in November alone."
+   ],
+   [
+    "Survives a serious violation",
+    0,
+    "No. June’s deal lasted three weeks."
+   ]
+  ],
+  "src": [
+   [
+    "Bloomberg via Rigzone, Dec 17",
+    "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/"
+   ],
+   [
+    "UK government, Nov 19",
+    "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026"
+   ]
+  ]
+ },
+ "missed": {
+  "title": "What July missed",
+  "text": "Four things that now matter a great deal do not appear in the July text at all.",
+  "list": [
+   [
+    "Yemen",
+    "The word is not in it. The Houthi war with Saudi Arabia is now the deadliest part of this one for civilians.",
+    "region",
+    "The region"
+   ],
+   [
+    "Ships in the dark",
+    "Much of the Gulf’s oil now moves on ships that have switched their trackers off. Count only the ones you can see and you get the strait wrong.",
+    "strait",
+    "The strait"
+   ],
+   [
+    "America’s missile stocks",
+    "About two-thirds of its Patriots are gone, and refilling takes years. That limits the next war as well as this one.",
+    "forces",
+    "Forces"
+   ],
+   [
+    "American politics",
+    "Voters gave Democrats both chambers in November. The House has already voted to end the war.",
+    "diplomacy",
+    "Diplomacy"
+   ]
+  ]
+ },
+ "split": {
+  "title": "Where serious people disagree",
+  "text": "We don’t think these are settled, and we’d be wary of anyone who says they are.",
+  "list": [
+   [
+    "Will the standoff hold?",
+    "James Jeffrey of the Washington Institute calls it the least bad option, one that favors Washington over time. CTP-ISW says Iran won’t accept it for long.",
+    "q4"
+   ],
+   [
+    "Has the war left Iran weaker?",
+    "Kate Koren’s team at CSIS counts a wrecked fleet and arms industry. Vali Nasr sees a country that has learned what holding the strait is worth.",
+    "q5"
+   ],
+   [
+    "Is Iran nearer a bomb?",
+    "Azadeh Zamirirad of SWP says the danger has grown, because the old restraint died with Khamenei. ECFR expects Iran neither to rebuild nor to negotiate.",
+    "q3"
+   ]
+  ]
+ },
+ "july": {
+  "title": "The July assessment",
+  "note": "Published July 23, 2026, when the June deal had just broken down. This is the full text as it ran. We have not changed a word."
+ }
+}

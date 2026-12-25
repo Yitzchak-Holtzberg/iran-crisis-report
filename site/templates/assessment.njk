@@ -1,0 +1,12 @@
+{% extends "base.njk" %}
+{% from "parts.njk" import src %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+<section class="wrap block first"><h2>{{ p.now.title }}</h2><ol class="judge">{% for j in p.now.list %}<li><p class="sure"><i data-n="{{ {'Sure': 3, 'Fairly sure': 2, 'Best guess': 1}[j[0]] }}"><u></u><u></u><u></u></i>{{ j[0] }}</p><div><h3>{{ j[1] }}</h3><p>{{ j[2] }}{% for x in j[4] %} {{ src(x[0], x[1]) }}{% endfor %}</p></div><p class="flip"><b>What would change our minds</b>{% if loop.last %}Any of the four signs at the end of our <a class="src" href="{{ pages.diplomacy }}">Diplomacy</a> page.{% else %}{{ j[3] }}{% endif %}</p></li>{% endfor %}</ol></section>
+<section class="wrap block"><h2>{{ p.test.title }}</h2><p class="ans">{{ p.test.text }}</p><ul class="six">{% for t in p.test.list %}<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/>{% if t[1] == 0.5 %}<path d="M24 3a21 21 0 0 0 0 42z"/>{% endif %}</svg><h3>{{ t[0] }}</h3><p>{{ t[2] }}</p></li>{% endfor %}</ul><p class="fine">{% for x in p.test.src %}{{ src(x[0], x[1]) }} {% endfor %}</p></section>
+<section class="wrap block breaks held"><h2>{{ p.marks.title }}</h2><dl>{% for m in p.marks.list %}<div><dt>{{ m[0] }}</dt><dd><b>{{ m[1] }}.</b> {{ m[2] }}</dd></div>{% endfor %}</dl><p class="fine">{% for x in p.marks.src %}{{ src(x[0], x[1]) }} {% endfor %}</p></section>
+<section class="wrap block"><h2>{{ p.missed.title }}</h2><p class="ans">{{ p.missed.text }}</p><div class="people four">{% for m in p.missed.list %}<article><h3>{{ m[0] }}</h3><p>{{ m[1] }} <a href="{{ pages[m[2]] }}">{{ m[3] }}</a></p></article>{% endfor %}</div></section>
+<section class="wrap block"><h2>{{ p.split.title }}</h2><p class="ans">{{ p.split.text }}</p><div class="three">{% for c in p.split.list %}<div><h3>{{ c[0] }}</h3><p>{{ c[1] }} <a class="src" href="{{ pages['think-tanks'] }}#{{ c[2] }}">All the views</a></p></div>{% endfor %}</div></section>
+<section class="wrap block july" id="july"><header><h2>{{ p.july.title }}</h2><p class="ans">{{ p.july.note }}</p></header><article>{{ july | safe }}</article></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script>{% endblock %}

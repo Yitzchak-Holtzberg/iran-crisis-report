@@ -53,3 +53,4 @@ json.dump({'houses': sorted(houses.values(), key=lambda h: order[h['id']]), 'pos
 os.makedirs(R+'/assets/data', exist_ok=True); json.dump(lib, open(R+'/assets/data/library.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
 print(len(houses), 'houses', len(lib), 'publications', len(positions), 'positions', len(forecasts), 'forecasts', Counter(p['q'] for p in positions), Counter(p['verdict'] for p in forecasts), len(clashes), 'clashes; library KB', os.path.getsize(R+'/assets/data/library.json')//1024)
+import subprocess, sys; subprocess.run([sys.executable, 'site/tools/neutral.py'], check=True)

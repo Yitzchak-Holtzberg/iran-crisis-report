@@ -1,0 +1,18 @@
+{% extends "base.njk" %}
+{% from "parts.njk" import src %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+<section class="wrap forkbox">
+  <svg class="fork big" viewBox="0 0 1328 430" role="img" aria-label="Four roads leading away from today. In order, likeliest first: the standoff drags on, heavy fighting returns, a small deal, power shifts inside Iran.">
+    <path class="r lamp past" d="M0 205H250"/><circle cx="250" cy="205" r="15" class="now"/><text x="250" y="166" text-anchor="middle">Now, day {{ today.warDay }}</text>
+{% for r in [['inside', 'dim', 372, 3], ['deal', 'radar', 272, 7], ['fighting', 'hit', 72, 11], ['standoff', 'lamp', 172, 18]] %}    <a href="#{{ r[0] }}"><path class="hitbox" d="M250 205C480 205 520 {{ r[2] }} 760 {{ r[2] }}H1328"/><path class="r {{ r[1] }}" style="stroke-width:{{ r[3] }}" d="M250 205C480 205 520 {{ r[2] }} 760 {{ r[2] }}H1328"/>{% for x in p.roads %}{% if x.id == r[0] %}<text x="800" y="{{ r[2] - 22 }}">{{ x.t }}</text>{% endif %}{% endfor %}</a>
+{% endfor %}  </svg>
+  <svg class="fork small" viewBox="0 0 350 330" aria-hidden="true"><path class="r lamp past" d="M0 165H42"/>{% for r in [['inside', 'dim', 298, 2], ['deal', 'radar', 222, 5], ['fighting', 'hit', 66, 8], ['standoff', 'lamp', 144, 12]] %}<a href="#{{ r[0] }}"><path class="r {{ r[1] }}" style="stroke-width:{{ r[3] }}" d="M42 165C100 165 90 {{ r[2] }} 150 {{ r[2] }}H350"/>{% for x in p.roads %}{% if x.id == r[0] %}<text x="350" text-anchor="end" y="{{ r[2] - 15 }}">{{ x.t }}</text>{% endif %}{% endfor %}</a>{% endfor %}<circle cx="42" cy="165" r="9" class="now"/></svg>
+  <p class="fine">{{ p.forkNote }}</p>
+</section>
+<section class="wrap roads">{% for r in p.roads %}<article id="{{ r.id }}" class="{{ r.c }}"><header><p class="w">{{ r.w }}</p><h2>{{ r.t }}</h2><p>{{ r.x }}</p></header><div><h3>Why it could happen</h3><p>{{ r.for }}</p><h3>What stands in the way</h3><p>{{ r.against }}</p></div><div><h3>Who expects it</h3>{% for w in r.who %}<p>{{ w[0] }} {{ src(w[1][0], w[1][1]) }}</p>{% endfor %}<h3>First signs</h3><p>{{ r.signs }}</p></div></article>{% endfor %}</section>
+<section class="wrap block"><h2>{{ p.yemen.title }}</h2><p class="ans">{{ p.yemen.text }} {{ src(p.yemen.src[0], p.yemen.src[1]) }} <a href="{{ pages.region }}">Read more about Yemen</a></p></section>
+<section class="wrap block"><h2>{{ p.bets.title }}</h2><p class="ans">{{ p.bets.text }} <a href="{{ pages['think-tanks'] }}#record">See how the others did</a></p><div class="three bets">{% for c in p.bets.cols %}<div><h3>{{ c[0] }}</h3>{% for b in c[1] %}<div class="bet"><p>{{ b[1] }}</p><footer>{{ b[0] }} {{ src(b[2][0], b[2][1]) }}</footer></div>{% endfor %}</div>{% endfor %}</div></section>
+<section class="wrap block pair-wide"><div><h2>{{ watch.title }}</h2><ol class="dates">{% for w in watch.list %}{% if w[0] >= today.iso %}<li><time datetime="{{ w[0] }}">{{ w[2] or (w[0] | day) }}</time><p>{{ w[1] }}</p></li>{% endif %}{% endfor %}</ol></div><div><h2>{{ p.shocks.title }}</h2><dl class="shocks">{% for w in p.shocks.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }}</dd></div>{% endfor %}</dl><p class="fine">{{ p.shocks.text }}</p></div></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script>{% endblock %}

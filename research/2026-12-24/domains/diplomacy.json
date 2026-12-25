@@ -1,0 +1,3363 @@
+{
+ "slug": "diplomacy",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "There is no deal, and none is close. On 24 December, the 300th day of the war, Washington and Tehran are not negotiating. They are passing messages, mostly through Qatar and Pakistan. The last confirmed direct talks were in Switzerland in June. Iran’s foreign minister, Abbas Araghchi, said on 17 December that there was no serious negotiation and that Iran was “in no hurry”. President Trump said on 1 December that he was not looking for an agreement “in any way, shape or form”.\n\nNeither man should be taken entirely at his word, since both keep the channels open. But the words match the conduct. Each government is waiting for the other to crack.\n\nThe quarrel is chiefly about who goes first. Iran wants the American blockade lifted, oil sales allowed and frozen money released before it opens the Strait of Hormuz. Only then would it discuss its nuclear programme. Washington wants the nuclear file on the table from the first day and will not pay in advance.\n\nBoth have reason to be wary. The memorandum they signed in June ended the blockade and let Iran sell oil at once. In return Iran promised its “best efforts” to give ships safe passage. The text did not say who would choose their route. Eight days later a ship near Oman was hit. Within three weeks Washington had cancelled the oil permission and was bombing again, and on 14 July the blockade returned. Washington concluded that Iran takes the benefits and keeps shooting. Tehran concluded that an American signature lasts three weeks.\n\nEvery Iranian offer since has been a shorter version of that bargain: seven days in September, two days in November. The conditions have not softened. There are said to be seven, though Iran has never published them and Mr Araghchi says there are more. They include payment for war damage, a guarantee against attack and authority over the strait. America’s secretary of state calls them “absurd”.\n\nThe narrower trade that some American analysts favour is an open strait for an end to the blockade, with the nuclear question left for later. Neither government has accepted it.\n\nWashington can probably wait longer. Gulf oil is leaving at close to its pre-war rate, so Iran’s hold on the strait frightens markets less than it did. Iran has loaded no crude for export since August, and prices there are 91 percent higher than a year ago. But hardship has not moved the men who decide in Tehran, and they may choose to fight before they give way. Mohsen Rezaei, who runs Iran’s security council, says the forces have been told to break the blockade. America has a clock too: a costly war, a House that has voted to end it and a Congress that changes hands in January.\n\nOf the mediators, Qatar matters most. Pakistan can reach Iran’s generals but is now Saudi Arabia’s military ally. Oman can settle shipping lanes, not the war. Europe has sanctions and no seat. The UN plan that made headlines this week would move five fertiliser ships a day, if both governments agree.\n\nSeveral independent analysts expect more fighting before any settlement. Nobody outside the two leaderships knows.",
+ "facts": [
+  {
+   "id": "diplomacy-f01",
+   "claim": "No deal is near. Iran and the United States are passing messages through mediators, and Iran’s foreign minister says there is no serious negotiation under way.",
+   "value": "No negotiation under way",
+   "unit": "",
+   "trueFor": "2026-12-17",
+   "status": "attributed",
+   "attribution": "Abbas Araghchi, Iran’s foreign minister",
+   "caveat": "He added that Iran was “in no hurry”. Iran’s spokesman said on 21 December that messages were still passing and its offer stood. Iran’s economy gives it reasons to hurry.",
+   "pages": [
+    "now",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Press TV (Iranian state media)",
+     "title": "Iran in no hurry to resume talks with US, awaits acceptance of nation's demands: Araghchi",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/17/783445/iran-in-no-hurry-to-resume-talks-with-us-awaits-acceptance-of-nations-demands-araghchi",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "there is currently no serious negotiation process underway"
+    },
+    {
+     "publisher": "TASS",
+     "title": "Iran, US continue exchanging messages through mediators: Foreign Ministry",
+     "url": "https://tass.com/world/2238747",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "This proposal remains on the table"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f02",
+   "claim": "President Trump said on 1 December that he was not looking for an agreement with Iran at all.",
+   "value": "Not seeking a deal",
+   "unit": "",
+   "trueFor": "2026-12-01",
+   "status": "attributed",
+   "attribution": "Donald Trump",
+   "caveat": "He has reversed himself before: he signed a deal in June after saying similar things. It is a statement of his position that day, not proof that channels are shut.",
+   "pages": [
+    "now",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "International Crisis Group (Ali Vaez, Iran Policy Watch)",
+     "title": "Iran Policy Watch - December 2026",
+     "url": "https://vaezali.substack.com/p/iran-policy-watch-december-2026",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "We're not looking for an agreement in any way, shape or form."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "We don't think we need an agreement any longer"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f03",
+   "claim": "Three weeks later he said there was no immediate plan to attack either, which leaves the stand-off as the policy.",
+   "value": "No immediate plan",
+   "unit": "",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Donald Trump, with Israel’s prime minister at Mar-a-Lago",
+   "caveat": "Said at a press appearance; he did not rule out later strikes.",
+   "pages": [
+    "now",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump meets Israel's Eisenkot, says he has no immediate plan on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "There's no immediate plan. We're not looking for anything immediate"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "the United States and Israel have no immediate plans to resume major military operations against Iran"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f04",
+   "claim": "The last confirmed direct talks between the two governments were at Bürgenstock, Switzerland, on 21 and 22 June.",
+   "value": "21–22 June 2026",
+   "unit": "date",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "CBS called these the first direct talks in Switzerland, with Pakistan and Qatar mediating. Mr Trump claimed a three-hour meeting in New York in September; his envoy then said it went through mediators. A secret meeting cannot be ruled out.",
+   "pages": [
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran-US deal live updates: negotiations in Switzerland",
+     "url": "https://www.cbsnews.com/live-updates/iran-us-deal-trump-war-negotiations/",
+     "date": "2026-06-22",
+     "opened": true,
+     "quote": "the first direct talks between the U.S. and Iran"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-23-2026",
+     "date": "2026-09-23",
+     "opened": true,
+     "quote": "the first diplomatic engagement between US and Iranian officials since high-level talks at Burgenstock, Switzerland, on June 21"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "US and Iranian negotiators hold talks at UN that Trump says ‘went very well’",
+     "url": "https://www.timesofisrael.com/us-and-iranian-negotiators-hold-talks-at-un-that-trump-says-went-very-well/",
+     "date": "2026-09-23",
+     "opened": true,
+     "quote": "we engaged in lengthy talks with the Iranian delegation through the mediators"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f05",
+   "claim": "The April ceasefire began as a two-week truce brokered by Pakistan, and the parties disagreed from the first day about whether it covered Lebanon.",
+   "value": "2 weeks",
+   "unit": "duration",
+   "trueFor": "2026-04-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Announced on 7 April in Washington, 8 April in Tehran. Pakistan said it covered Lebanon; Israel said it did not.",
+   "pages": [
+    "diplomatic",
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump agrees two-week ceasefire, Iran says safe passage through Hormuz possible",
+     "url": "https://www.al-monitor.com/originals/2026/04/trump-agrees-two-week-ceasefire-iran-says-safe-passage-through-hormuz-possible",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "Pakistan's military chief Field Marshal Asim Munir and Prime Minister Shehbaz Sharif helped mediate the ceasefire."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f06",
+   "claim": "Vice President Vance and the speaker of Iran’s parliament talked for about 21 hours in Islamabad on 11 and 12 April and left without a deal.",
+   "value": "21",
+   "unit": "hours of talks",
+   "trueFor": "2026-04-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "",
+   "pages": [
+    "diplomatic",
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Historic U.S. and Iran negotiations in Pakistan end without agreement",
+     "url": "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement",
+     "date": "2026-04-12",
+     "opened": true,
+     "quote": "we need to see an affirmative commitment that they will not seek a nuclear weapon"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Iran fail to reach peace deal after marathon talks in Pakistan",
+     "url": "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan",
+     "date": "2026-04-12",
+     "opened": true,
+     "quote": "failed to gain the trust"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f07",
+   "claim": "In those talks Washington reportedly asked Iran to stop enriching uranium for 20 years; Iran is said to have offered fewer than ten.",
+   "value": "20 against under 10",
+   "unit": "years",
+   "trueFor": "2026-04-13",
+   "status": "unverified",
+   "attribution": "Axios, citing unnamed sources",
+   "caveat": "The Axios page refuses automated readers, so this rests on a search extract. Neither government has published its offer.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios",
+     "title": "U.S. asked Iran to freeze uranium enrichment for 20 years, sources say",
+     "url": "https://www.axios.com/2026/04/13/iran-uranium-enrichment-moratorium-talks-vance",
+     "date": "2026-04-13",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f08",
+   "claim": "The June memorandum was signed electronically on 14 June and by the two presidents, apart, on 17 June.",
+   "value": "17 June 2026",
+   "unit": "date",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Pakistan mediated. Mr Trump signed at Versailles after the G7 summit.",
+   "pages": [
+    "diplomatic",
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump, Vance sign Iran-US framework",
+     "url": "https://www.al-monitor.com/originals/2026/06/trump-vance-sign-iran-us-framework",
+     "date": "2026-06-15",
+     "opened": true,
+     "quote": "President Donald Trump, Vice President JD Vance and Iranian Parliament Speaker Mohammad Bagher Ghalibaf signed"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran war live updates: Trump, peace deal, Israel",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "he signed the deal in Versailles while taking part in a reception hosted by French President Emmanuel Macron"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f09",
+   "claim": "Under it the United States promised to end its blockade within 30 days, let Iran sell oil at once, and free Iran’s frozen money.",
+   "value": "30",
+   "unit": "days to end the blockade",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The text was read aloud to reporters by a U.S. official, and the published transcript says it “may be inexact”. No signed copy has been released.",
+   "pages": [
+    "diplomatic",
+    "background",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "will fully end the naval blockade within 30 days"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f10",
+   "claim": "Iran promised only its “best efforts” to let merchant ships pass safely, free of charge, for 60 days.",
+   "value": "60",
+   "unit": "days",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "This is Article 5, the clause that broke the deal. It did not say who would choose the ships’ route.",
+   "pages": [
+    "diplomatic",
+    "background",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "will make arrangements using its best efforts for the safe passage of commercial vessels with no charge for 60 days only"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f11",
+   "claim": "The text put off every hard question: enrichment, sanctions, the uranium stockpile and who would run the strait were all left for a final deal within 60 days.",
+   "value": "60",
+   "unit": "days to reach a final deal",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Dilution of the stockpile inside Iran under UN inspection was set as the minimum method, with the details to be agreed.",
+   "pages": [
+    "diplomatic",
+    "nuclear",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "The two parties also agreed to discuss the issue of enrichment"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f12",
+   "claim": "The words “missile”, “Israel” and “Houthi” do not appear anywhere in the 14 paragraphs.",
+   "value": "0",
+   "unit": "mentions",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "This desk’s word search of the published transcript. The text does cover both sides’ “allies in the current war” and names Lebanon.",
+   "pages": [
+    "diplomatic",
+    "background",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "their allies in the current war"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f13",
+   "claim": "The memorandum spoke of at least $300 billion for rebuilding Iran, with no named payer.",
+   "value": "300",
+   "unit": "billion US dollars",
+   "trueFor": "2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It was a promise to draw up a plan with “regional partners”, not money. No fund was ever set up.",
+   "pages": [
+    "diplomatic",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "a definitive, mutually agreed plan with at least $300 billion for the reconstruction"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f14",
+   "claim": "The money clause was in dispute the day after signing. Mr Vance said nothing had been released, and that relief would follow only when Iran acted on its uranium.",
+   "value": "0",
+   "unit": "US dollars released, by Mr Vance’s account",
+   "trueFor": "2026-06-15",
+   "status": "attributed",
+   "attribution": "JD Vance",
+   "caveat": "An unnamed Iranian official told Reuters that $25 billion had been agreed, and Araghchi said days later that some money had been freed. No release has been confirmed.",
+   "pages": [
+    "diplomatic",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News Japan",
+     "title": "Vance says funds won’t be transferred to Iran in exchange for signing deal to halt war",
+     "url": "https://www.arabnews.jp/en/middle-east/article_172211/",
+     "date": "2026-06-16",
+     "opened": true,
+     "quote": "There's been no money released, and that won't change"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war day 109: Tehran, Washington, sign MoU electronically",
+     "url": "https://www.aljazeera.com/news/2026/6/16/iran-war-day-109-tehran-washington-sign-mou-electronically",
+     "date": "2026-06-16",
+     "opened": true,
+     "quote": "there hasn’t been a single dollar of sanctions relief or unfrozen assets"
+    },
+    {
+     "publisher": "AFP via Al-Monitor",
+     "title": "Key points from first round of Iran-US talks",
+     "url": "https://www.al-monitor.com/originals/2026/06/key-points-first-round-iran-us-talks",
+     "date": "2026-06-21",
+     "opened": true,
+     "quote": "some frozen assets released"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f15",
+   "claim": "In Switzerland Mr Vance said Iran had agreed to let UN inspectors back. Iran’s ministry said nuclear negotiations had not begun.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-06-22",
+   "status": "disputed",
+   "attribution": "JD Vance and Iran’s foreign ministry",
+   "caveat": "Inspectors did not return to the bombed sites.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran-US deal live updates: negotiations in Switzerland",
+     "url": "https://www.cbsnews.com/live-updates/iran-us-deal-trump-war-negotiations/",
+     "date": "2026-06-22",
+     "opened": true,
+     "quote": "it cannot be said that negotiations on the nuclear issue have begun"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f16",
+   "claim": "The deal broke over shipping lanes. Iran insisted ships use a route near its coast that it controlled; many used one near Oman that Washington backed.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-08-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The memorandum named no route, so each side could claim the text was with it.",
+   "pages": [
+    "diplomatic",
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US-Iran Memorandum of Understanding expires: How and why it fell apart",
+     "url": "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+     "date": "2026-08-17",
+     "opened": true,
+     "quote": "Iran had previously issued a map requiring ships to pass closer to its own coast"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f17",
+   "claim": "Eight days after the presidents signed, a container ship was hit near Oman. Three more vessels were struck on 6 and 7 July.",
+   "value": "8",
+   "unit": "days from signing to the first ship hit",
+   "trueFor": "2026-07-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Washington blamed Iran for the attacks. Iran said ships off its approved route were at risk.",
+   "pages": [
+    "diplomatic",
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "The Singapore-flagged container ship Ever Lovely was struck by a projectile"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f18",
+   "claim": "On 7 July Washington cancelled Iran’s permission to sell oil and resumed bombing. The permission had lasted about two weeks.",
+   "value": "15",
+   "unit": "days the general oil waiver lasted",
+   "trueFor": "2026-07-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The waiver was issued on 22 June and was meant to run to 21 August.",
+   "pages": [
+    "diplomatic",
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "U.S. revokes Iran oil sales authorization after tanker attacks",
+     "url": "https://www.cnbc.com/2026/07/07/us-revokes-iran-oil-sanctions-waiver-tanker-attacks.html",
+     "date": "2026-07-07",
+     "opened": true,
+     "quote": "U.S. revokes Iran oil sales authorization after tanker attacks"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran-US deal live updates: negotiations in Switzerland",
+     "url": "https://www.cbsnews.com/live-updates/iran-us-deal-trump-war-negotiations/",
+     "date": "2026-06-22",
+     "opened": true,
+     "quote": "The Treasury confirmed in a statement that it was waiving all existing U.S. sanctions on"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f19",
+   "claim": "Iran’s version is that Washington broke the deal first and Iran then stopped honouring its side.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-07-20",
+   "status": "attributed",
+   "attribution": "Esmaeil Baghaei, foreign ministry spokesman",
+   "caveat": "Iran points to Israeli strikes in Lebanon, the unpaid money and the U.S. bombing. The dated record shows ships being hit before the U.S. strikes.",
+   "pages": [
+    "diplomatic",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Foreign ministry says halted memorandum commitments after US actions",
+     "url": "https://www.iranintl.com/en/202607203616",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "When the other side stopped implementing its commitments, we also said we would no longer implement ours."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f20",
+   "claim": "The Revolutionary Guards reportedly used the June calm to plan attacks with Iran’s partner forces.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-08-17",
+   "status": "unverified",
+   "attribution": "The Wall Street Journal, as relayed by the Critical Threats Project",
+   "caveat": "Based on unnamed officials. It would mean the Guards never expected the deal to last.",
+   "pages": [
+    "diplomatic",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Special Report, August 17, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-17-2026",
+     "date": "2026-08-17",
+     "opened": true,
+     "quote": "used the calm created by the [memorandum of understanding]"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f21",
+   "claim": "Iran’s September offer was a seven-day plan: Washington lifts the blockade, frees money and allows oil sales; the strait opens on day six; talks start on day seven.",
+   "value": "7",
+   "unit": "days",
+   "trueFor": "2026-09-26",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Iran presented it at the UN and sent it through Qatar. The day-by-day order comes from Iran’s own later account.",
+   "pages": [
+    "diplomatic",
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump rejects Iranian proposal to open Hormuz and end fighting",
+     "url": "https://www.al-monitor.com/originals/2026/09/trump-rejects-iranian-proposal-open-hormuz-and-end-fighting",
+     "date": "2026-09-26",
+     "opened": true,
+     "quote": "I reject their proposal."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Iran in intensive talks as Hormuz reopening plan cut to two days",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days",
+     "date": "2026-11-02",
+     "opened": true,
+     "quote": "If the United States accepts our conditions, the Strait of Hormuz will reopen and negotiations will resume."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f22",
+   "claim": "Mr Trump turned it down on 26 September. His UN ambassador said Iran wanted everything first and offered only a promise to talk.",
+   "value": "Rejected",
+   "unit": "",
+   "trueFor": "2026-09-26",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Outside analysts found it close to the June text, with no new Iranian concession. Araghchi said the ambassador had not read it.",
+   "pages": [
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump rejects Iranian proposal to open Hormuz and end fighting",
+     "url": "https://www.al-monitor.com/originals/2026/09/trump-rejects-iranian-proposal-open-hormuz-and-end-fighting",
+     "date": "2026-09-26",
+     "opened": true,
+     "quote": "I reject their proposal."
+    },
+    {
+     "publisher": "Open",
+     "title": "US says frozen assets demand sank Iran's Hormuz proposal",
+     "url": "https://openthemagazine.com/world/everything-up-front-us-says-frozen-assets-demand-sank-irans-hormuz-proposal",
+     "date": "2026-09-28",
+     "opened": true,
+     "quote": "They were asking for everything up front, with a promise that they would then talk"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 28, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-28-2026",
+     "date": "2026-09-28",
+     "opened": true,
+     "quote": "does not appear to include any new Iranian concessions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f23",
+   "claim": "By the end of September the argument was about the order of the steps more than the steps themselves.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-30",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "An outside reading of leaked accounts. It holds for the strait and the blockade; on enrichment the two sides differ on substance.",
+   "pages": [
+    "diplomatic",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 30, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-30-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "the primary disagreement concerns the sequencing of the plan’s steps rather than its components"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f24",
+   "claim": "Iran would offer nothing on the nuclear file even if Washington accepted the plan, a senior Iranian official told Reuters.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-26",
+   "status": "attributed",
+   "attribution": "An unnamed senior Iranian official",
+   "caveat": "This is the main reason Washington gives for refusing to pay first.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump rejects Iranian proposal to open Hormuz and end fighting",
+     "url": "https://www.al-monitor.com/originals/2026/09/trump-rejects-iranian-proposal-open-hormuz-and-end-fighting",
+     "date": "2026-09-26",
+     "opened": true,
+     "quote": "a senior Iranian official told Reuters that Iran would show no flexibility over its nuclear programme"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f25",
+   "claim": "Mr Vance set Washington’s price in October: Iran must act on its enrichment capacity before the war ends.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-07",
+   "status": "attributed",
+   "attribution": "JD Vance, to Reuters",
+   "caveat": "Iranian officials answered that the right to enrich is a red line.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Exclusive-In interview, US Vice President Vance says Iran must cut enrichment to end war",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-interview-us-vice-president-223938330.html",
+     "date": "2026-10-07",
+     "opened": true,
+     "quote": "We're not going to trade words for actions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f26",
+   "claim": "In late October Mr Vance wrote to Mohsen Rezaei, Iran’s security chief, offering direct talks and to meet him in person.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-29",
+   "status": "attributed",
+   "attribution": "U.S. officials to the New York Times and Washington Post; Iran confirmed receiving the letter",
+   "caveat": "The letter has not been published. It asked for envoys with power to discuss the nuclear file from the start. Iran read it and did not take it up; no meeting has been reported.",
+   "pages": [
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, October 29, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "proposed comprehensive direct negotiations"
+    },
+    {
+     "publisher": "Iran International, citing the Washington Post",
+     "title": "Vance offers to meet Iran’s Rezaei for talks - Washington Post",
+     "url": "https://www.iranintl.com/en/202610303533",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": "US Vice President JD Vance has offered to meet Iran’s Supreme National Security Council Secretary Mohsen Rezaei personally"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran says US tone shifts but demands still block talks",
+     "url": "https://www.iranintl.com/en/202610317760",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "there were no plans for direct talks with US officials"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f27",
+   "claim": "Iran has never published its “seven conditions”, and Araghchi says there are more than seven.",
+   "value": "More than 7",
+   "unit": "conditions",
+   "trueFor": "2026-12-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Pieced together from officials’ remarks: end the war on all fronts, lift the blockade, lift sanctions, free frozen money, pay for war damage, guarantee no new attack, accept Iran’s authority over the strait. America’s secretary of state calls them “absurd”.",
+   "pages": [
+    "diplomatic",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "International Crisis Group (Ali Vaez, Iran Policy Watch)",
+     "title": "Iran Policy Watch - November 2026",
+     "url": "https://vaezali.substack.com/p/iran-policy-watch-november-2026",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "Iran would love a deal. The problem is the conditions they continue to place are absurd."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran says the US must 'surrender' to seven conditions. What are they?",
+     "url": "https://www.iranintl.com/en/202611123622",
+     "date": "2026-11-12",
+     "opened": true,
+     "quote": "Iran has never officially released the text."
+    },
+    {
+     "publisher": "Press TV (Iranian state media)",
+     "title": "Iran in no hurry to resume talks with US, awaits acceptance of nation's demands: Araghchi",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/17/783445/iran-in-no-hurry-to-resume-talks-with-us-awaits-acceptance-of-nations-demands-araghchi",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Our conditions, which have become known as the seven conditions, are actually more than seven."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f28",
+   "claim": "The sum Iran wants unfrozen keeps changing: $6 billion held in Qatar, about $12 billion, or $24 billion in all.",
+   "value": "6 to 24",
+   "unit": "billion US dollars",
+   "trueFor": "2026-11-12",
+   "status": "disputed",
+   "attribution": "Iranian officials and media, who differ",
+   "caveat": "These may be parts of one total. Nobody has published an agreed figure.",
+   "pages": [
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran says US tone shifts but demands still block talks",
+     "url": "https://www.iranintl.com/en/202610317760",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "$24 billion in frozen Iranian assets."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Iran in intensive talks as Hormuz reopening plan cut to two days",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days",
+     "date": "2026-11-02",
+     "opened": true,
+     "quote": "If the United States accepts our conditions, the Strait of Hormuz will reopen and negotiations will resume."
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran says the US must 'surrender' to seven conditions. What are they?",
+     "url": "https://www.iranintl.com/en/202611123622",
+     "date": "2026-11-12",
+     "opened": true,
+     "quote": "Our position is that Iran's seven conditions must first be met and accepted by the other side."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f29",
+   "claim": "In November Iran cut its timetable to two days: Washington acts on day one, the strait opens on day two. The conditions stayed the same.",
+   "value": "2",
+   "unit": "days",
+   "trueFor": "2026-12-15",
+   "status": "attributed",
+   "attribution": "Abbas Araghchi",
+   "caveat": "He said on 15 December that it had gone to Washington in writing. A faster timetable is not a softer demand.",
+   "pages": [
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "The New Arab",
+     "title": "Iran in intensive talks as Hormuz reopening plan cut to two days",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days",
+     "date": "2026-11-02",
+     "opened": true,
+     "quote": "If the United States accepts our conditions, the Strait of Hormuz will reopen and negotiations will resume."
+    },
+    {
+     "publisher": "TASS",
+     "title": "Iran, US continue exchanging messages through mediators: Foreign Ministry",
+     "url": "https://tass.com/world/2238747",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Our plan is absolutely reasonable."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "the two-day proposal to reopen the Strait of Hormuz is still on the table if the United States meets Tehran's demands"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f30",
+   "claim": "Qatar’s draft tried to split the difference: blockade off and some money freed on day one, with an Iranian invitation to UN inspectors; strait open on day two.",
+   "value": "2",
+   "unit": "days",
+   "trueFor": "2026-11-06",
+   "status": "attributed",
+   "attribution": "Axios, as relayed by SEE News",
+   "caveat": "The draft has not been published. Neither government accepted it.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "SEE News, citing Axios",
+     "title": "Lifting the Blockade for Reopening the Strait: Inside Qatar's Proposal to End the War",
+     "url": "https://see.news/lifting-the-blockade-for-reopening-the-strait-inside-qatars-proposal-to-end-the-war",
+     "date": "2026-11-06",
+     "opened": true,
+     "quote": "Neither Washington nor Tehran has announced its acceptance of the Qatari draft."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f31",
+   "claim": "Mr Rezaei ruled out sending any enriched uranium abroad.",
+   "value": "0",
+   "unit": "grams to leave Iran",
+   "trueFor": "2026-11-09",
+   "status": "attributed",
+   "attribution": "Mohsen Rezaei, secretary of the Supreme National Security Council",
+   "caveat": "The June text did not require it to leave; it set dilution inside Iran as the minimum. Reports say he was more open in private.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, November 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026",
+     "date": "2026-11-09",
+     "opened": true,
+     "quote": "not a single gram of enriched uranium will be removed from Iran"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f32",
+   "claim": "On one point Iran and at least one Washington analyst agree: settle the strait and the blockade first and keep the nuclear file apart. Washington’s October letter asked for the opposite.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-14",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Mr Rezaei said on 30 November that Iran opposed linking the two. Iran also wants oil sales and money, which the analyst’s version leaves out. This is the likeliest shape of a small deal, not a sign that one is coming.",
+   "pages": [
+    "diplomatic",
+    "scenarios",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Washington Institute (Michael Singh)",
+     "title": "Breaking the Iran Stalemate: Building Bipartisan and Allied Support to Restore Hormuz Shipping",
+     "url": "https://www.washingtoninstitute.org/policy-analysis/breaking-iran-stalemate-building-bipartisan-and-allied-support-restore-hormuz",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "in exchange for which Washington should be willing to lift its naval blockade of Iran."
+    },
+    {
+     "publisher": "International Crisis Group (Ali Vaez, Iran Policy Watch)",
+     "title": "Iran Policy Watch - December 2026",
+     "url": "https://vaezali.substack.com/p/iran-policy-watch-december-2026",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Mohsen Rezaei, Secretary of Iran's Supreme National Security Council (SNSC), indicated in a 30 November interview"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, October 29, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "proposed comprehensive direct negotiations"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f33",
+   "claim": "A U.S. offer of $200–300 million in medicine, and by some accounts petrol, for a 72-hour halt to ship attacks went nowhere in December.",
+   "value": "200 to 300",
+   "unit": "million US dollars",
+   "trueFor": "2026-12-12",
+   "status": "disputed",
+   "attribution": "Two unnamed U.S. officials and a regional source, through Axios; Iran denies it",
+   "caveat": "The reports say Emirati go-betweens carried it, Gulf states would pay and the Guards called it an “insult”. Iran’s ministry says no such discussion took place. Both cannot be true.",
+   "pages": [
+    "diplomatic",
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "FRNT, summarising Axios and Iran's foreign ministry",
+     "title": "Iran Rejects U.S. Humanitarian Aid Proposal Amid Severe Domestic Shortages",
+     "url": "https://frnt.com/story/101150/iran-rejects-u-s-humanitarian-aid-proposal-amid-severe-domestic-shortages",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "shameful lie"
+    },
+    {
+     "publisher": "Axios",
+     "title": "Iran rejects US humanitarian aid",
+     "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
+     "date": "2026-12-11",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f34",
+   "claim": "The UN plan now being discussed in Tehran is a small aid corridor, not a reopening: five fertiliser ships a day to start.",
+   "value": "5",
+   "unit": "ships a day",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Jorge Moreira da Silva, head of the UN project office UNOPS",
+   "caveat": "It would need approval from both Iran and the United States, and could start seven to ten days after that. The UN has published no text.",
+   "pages": [
+    "now",
+    "diplomatic",
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
+     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "We are ready. We just need the decision to be taken."
+    },
+    {
+     "publisher": "AP via Times of Israel",
+     "title": "UN reports productive talks with Iran on Strait of Hormuz",
+     "url": "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "continue discussions in the coming days"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f35",
+   "claim": "The White House confirmed using a businessman accused of fraud as an unofficial go-between with Iran.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "A White House official, to Fox News",
+   "caveat": "Gaurav Srivastava denies wrongdoing. What he carried, and whether anyone in Tehran with authority listened, is not known.",
+   "pages": [
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
+     "url": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "one of many useful channels to Iran and sources of information on certain matters"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f36",
+   "claim": "Qatar carries most of the traffic between the two sides. It carried the September offer and the Vance letter, and hosted Iran’s negotiators.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-18",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Qatar has itself been hit in this war. Its prime minister says outsiders cannot make peace for the parties.",
+   "pages": [
+    "diplomatic",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, October 31, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-31-2026",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "Qatari mediators held more than 12 hours of talks with Iranian officials in Tehran on October 30 and in Doha on October 31"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "‘Qatar and partners are doing everything we can’ to push peace process, as Doha Forum opens",
+     "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "It's definitely not an easy situation to be affected by conflict and trying to mediate the conflict itself."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+     "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "Dialogue is the only path to sustainable solutions for all regional and international crises"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f37",
+   "claim": "Pakistan’s value is its army chief’s access to Iran’s generals. He went to Tehran three times by August.",
+   "value": "3",
+   "unit": "visits",
+   "trueFor": "2026-08-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A King’s College London analyst calls Qatar the main channel and Pakistan the military one.",
+   "pages": [
+    "diplomatic",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Pakistan's army chief Munir returns to Iran: Can he break US war deadlock?",
+     "url": "https://www.aljazeera.com/news/2026/8/24/pakistans-army-chief-munir-returns-to-iran-can-he-break-us-war-deadlock",
+     "date": "2026-08-24",
+     "opened": true,
+     "quote": "military-to-military channel into an Iranian system"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f38",
+   "claim": "Pakistan is no longer neutral. It signed a defence pact with Saudi Arabia in August and said in November it would send troops there.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-29",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The troops are meant to help defend the kingdom from the Houthis. Pakistan gave no number or date.",
+   "pages": [
+    "diplomatic",
+    "yemen",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's statement didn't disclose the number of soldiers, specific assignments, duration of the deployment or when troops would arrive."
+    },
+    {
+     "publisher": "European Council on Foreign Relations",
+     "title": "Two tracks to Tehran: The new efforts to stop another US-Iran war",
+     "url": "https://ecfr.eu/article/two-tracks-to-tehran-the-new-efforts-to-stop-another-us-iran-war/",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "All its members but Egypt signed the Mecca Defence Alliance, a military pact, in August."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f39",
+   "claim": "Oman can settle shipping lanes with Iran but cannot end the war. The two have discussed a joint route since August and have announced nothing.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Iran says any arrangement with Oman is only one of several things needed before the strait opens.",
+   "pages": [
+    "diplomatic",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Cyprus Mail",
+     "title": "Oman, Iran discuss safeguarding maritime corridors as attacks in Hormuz increase",
+     "url": "https://cyprus-mail.com/2026/11/17/oman-iran-discuss-safeguarding-maritime-corridors-as-attacks-in-hormuz-increase",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Oman and Iran discussed safeguarding maritime corridors and ensuring the smooth flow of global shipping and trade"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Evening Special Report, August 8, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-august-8-2026",
+     "date": "2026-08-08",
+     "opened": true,
+     "quote": "subject to other conditions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f40",
+   "claim": "The Security Council has passed one resolution on the war, in March. Russia and China have vetoed two U.S.-backed drafts since.",
+   "value": "1 passed, 2 vetoed",
+   "unit": "votes",
+   "trueFor": "2026-12-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "March: 13 for, none against. April, on protecting shipping: 11 for, two against. September, on sanctions monitors: 11 for, two against. The count covers votes this desk found on Hormuz, the war and Iran sanctions.",
+   "pages": [
+    "diplomatic",
+    "reactions",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Khaleej Times",
+     "title": "Explained: UN Security Council resolution 2817 on the US-Iran war",
+     "url": "https://www.khaleejtimes.com/world/explained-un-security-council-resolution-2817-us-iran-war",
+     "date": "2026-03-12",
+     "opened": true,
+     "quote": "Thirteen countries voted for the resolution, while two countries, China and Russia, chose to abstain."
+    },
+    {
+     "publisher": "UN News",
+     "title": "Security Council: Russia and China veto Hormuz resolution",
+     "url": "https://news.un.org/en/story/2026/04/1167261",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "failed to capture the root causes and the full picture of the conflict."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "11 members voted to extend the Security Council's mandate for monitoring sanctions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f41",
+   "claim": "UN sanctions on Iran came back on paper in 2025, but Russia and China say they did not, and the committee meant to enforce them has held no meetings.",
+   "value": "0",
+   "unit": "committee meetings",
+   "trueFor": "2026-12-06",
+   "status": "established",
+   "attribution": "",
+   "caveat": "From a preview of the Council’s December session by an independent monitoring group that had seen reports of the committee’s draft.",
+   "pages": [
+    "diplomatic",
+    "nuclear"
+   ],
+   "sources": [
+    {
+     "publisher": "Security Council Report (What's in Blue)",
+     "title": "Iran: Briefing on resolution 2231 and the 1737 Sanctions Committee",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/iran-briefing-on-resolution-2231-and-the-1737-sanctions-committee.php",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "apparently due to opposition from China and Russia"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f42",
+   "claim": "Europe has put the Revolutionary Guards on its terrorist list and keeps adding names, but has no seat in the main talks.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-14",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The latest names, on 14 December, were for hacks on supermarket freezers. Its one real card is relief from its own sanctions.",
+   "pages": [
+    "diplomatic",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "EU imposes new sanctions on Iran, citing supermarket hacks",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "Today's decision confirms EU's and its member states' willingness to provide a strong and sustained response"
+    },
+    {
+     "publisher": "Council of the European Union",
+     "title": "EU terrorist list: Council designates the Islamic Revolutionary Guard Corps as a terrorist organisation",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/19/eu-terrorist-list-council-designates-the-islamic-revolutionary-guard-corps-as-a-terrorist-organisation/",
+     "date": "2026-02-19",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "European Council on Foreign Relations",
+     "title": "Two tracks to Tehran: The new efforts to stop another US-Iran war",
+     "url": "https://ecfr.eu/article/two-tracks-to-tehran-the-new-efforts-to-stop-another-us-iran-war/",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "the prospect of eventual sanctions relief"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f43",
+   "claim": "Iran’s crude exports have stopped. A cargo-tracking firm has recorded no loading for export since 24 August.",
+   "value": "0",
+   "unit": "export cargoes loaded since 24 August",
+   "trueFor": "2026-12-03",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Kpler’s count; hidden loadings could be missed. About 44 million barrels sat stranded on 37 tankers in late November. This is the strongest American card.",
+   "pages": [
+    "diplomatic",
+    "inside-iran",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "FACTBOX - What has 100 days of US economic pressure meant for Iran?",
+     "url": "https://aa.com.tr/en/americas/factbox-what-has-100-days-of-us-economic-pressure-meant-for-iran/4146815",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "Commodity intelligence firm Kpler has recorded no Iranian crude or condensate export loadings since Aug. 24"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f44",
+   "claim": "Iran’s hold on the strait frightens markets less than it did. Brent crude averaged $124 a barrel in October and about $93 in December.",
+   "value": "93",
+   "unit": "US dollars a barrel, average 1–22 December",
+   "trueFor": "2026-12-22",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Average of the 16 daily prices published so far this month, worked out from the U.S. energy agency’s series.",
+   "pages": [
+    "diplomatic",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Europe Brent Spot Price FOB, monthly",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "123.93"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f45",
+   "claim": "Iranian officials are asking themselves whether they can outlast the blockade.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-23",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "An American research group’s reading of reports from Iran, not something Tehran admits.",
+   "pages": [
+    "diplomatic",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, November 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-23-2026",
+     "date": "2026-11-23",
+     "opened": true,
+     "quote": "Iranian officials are reconsidering whether they can outlast the blockade"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f46",
+   "claim": "The blockade could restart the fighting. Iran’s leaders are debating how to break it by force.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-18",
+   "status": "attributed",
+   "attribution": "Critical Threats Project",
+   "caveat": "Mr Rezaei said in mid-December that the forces had been ordered to break it on a set timetable. Little has been seen of that so far.",
+   "pages": [
+    "diplomatic",
+    "scenarios",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iranian Efforts to Lift the Naval Blockade Could Restart Major Fighting in the Persian Gulf",
+     "url": "https://www.criticalthreats.org/analysis/iranian-efforts-to-lift-the-naval-blockade-could-restart-major-fighting-in-the-persian-gulf",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "desperate for economic respite"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "We will strike their vessels without a doubt."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f47",
+   "claim": "America’s costs are real but slower: 25 service members dead, $48.3 billion spent by 13 November and about two-thirds of its Patriot missiles used.",
+   "value": "48.3",
+   "unit": "billion US dollars to 13 November",
+   "trueFor": "2026-12-22",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Three different counts with different dates. Pentagon figures, reported by the press.",
+   "pages": [
+    "diplomatic",
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Inside Defense",
+     "title": "Iran war cost has reached $48.3 billion, Navy comptroller nominee says",
+     "url": "https://insidedefense.com/insider/iran-war-cost-has-reached-483-billion-navy-comptroller-nominee-says",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "has climbed to $48.3 billion as of Nov. 13,"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Senate Armed Services Committee to launch Iran war hearings in January, starting with Hegseth",
+     "url": "https://stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The Pentagon lists 25 U.S. service member deaths in operations connected to the conflict"
+    },
+    {
+     "publisher": "Military.com",
+     "title": "Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
+     "url": "https://military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "two-thirds of prewar Patriot stocks"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f48",
+   "claim": "Mr Trump’s hand weakens at home in January. The House voted 213 to 208 in December to end the war, and Democrats take over both chambers.",
+   "value": "213 to 208",
+   "unit": "House votes",
+   "trueFor": "2026-12-10",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The vote alone does not stop the war, and he can veto. Iran may be waiting for the change.",
+   "pages": [
+    "diplomatic",
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "US House passes resolution to curb Trump’s war powers against Iran",
+     "url": "https://www.iranintl.com/en/202612109633",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "to withdraw US forces from hostilities against Iran"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f49",
+   "claim": "Two RAND scholars judge that time favours Washington. A Gulf scholar says Iran has the greatest urgency, and may act on it.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-09",
+   "status": "attributed",
+   "attribution": "Raphael Cohen and Howard Shatz of RAND; Hussein Ibish of the Arab Gulf States Institute",
+   "caveat": "Judgements, not measurements. Michael Singh of the Washington Institute warns that Tehran may think it can outlast Mr Trump.",
+   "pages": [
+    "diplomatic",
+    "scenarios",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "RAND (Raphael Cohen and Howard Shatz)",
+     "title": "America's Least Bad Option in Iran",
+     "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "But time is on Washington's side."
+    },
+    {
+     "publisher": "Arab Gulf States Institute (Hussein Ibish)",
+     "title": "Who Will Break the Deadlock in the Gulf?",
+     "url": "https://agsi.org/analysis/who-will-break-the-deadlock-in-the-gulf/",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "On balance, Iran probably has the greatest urgency in restructuring the present circumstances"
+    },
+    {
+     "publisher": "Washington Institute (Michael Singh)",
+     "title": "Breaking the Iran Stalemate: Building Bipartisan and Allied Support to Restore Hormuz Shipping",
+     "url": "https://www.washingtoninstitute.org/policy-analysis/breaking-iran-stalemate-building-bipartisan-and-allied-support-restore-hormuz",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "The key American objective should be restoring the Strait of Hormuz to the prewar status quo"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f50",
+   "claim": "Analysts who follow the talks do not expect a full settlement soon. One tanker analyst expects “no war no peace” through all of 2027.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-21",
+   "status": "attributed",
+   "attribution": "Homayoun Falakshahi of Kpler; Sanam Vakil of Chatham House",
+   "caveat": "Dr Vakil expects another costly round of fighting in 2027. The Chatham House page was read only in extract.",
+   "pages": [
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "BBC Verify via Yahoo News",
+     "title": "Hormuz ship attacks reach weekly record",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "We think the stalemate, no war no peace, will stay for all of 2027."
+    },
+    {
+     "publisher": "Chatham House (Sanam Vakil)",
+     "title": "The world in 2027: 'Gulf War: Trust in short supply'",
+     "url": "https://www.chathamhouse.org/publications/the-world-today/2026-12/world-2027",
+     "date": "2026-12-14",
+     "opened": false,
+     "quote": "the two sides appear headed for another deadly and costly round of fighting in 2027"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f51",
+   "claim": "Iran’s rival camps differ on tactics, not on the aim: all of them want to keep a say over the strait.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-08-05",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "A pragmatic president has not meant a softer price. The supreme leader’s own view is known only from written messages.",
+   "pages": [
+    "diplomatic",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Special Report, August 5, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-5-2026",
+     "date": "2026-08-05",
+     "opened": true,
+     "quote": "their differences are related to tactics, not strategic objectives"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f52",
+   "claim": "Oil from the Gulf is leaving at close to its pre-war rate by all routes, which blunts Iran’s main weapon.",
+   "value": "22.9",
+   "unit": "million barrels a day, week to 7 December",
+   "trueFor": "2026-12-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Kpler’s count, against 23.3 million before the war. It includes pipelines that avoid the strait. Gas, refined fuel and fertiliser have recovered far less.",
+   "pages": [
+    "diplomatic",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Bloomberg via Rigzone",
+     "title": "Iran Widens Tanker Attacks",
+     "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Volumes exported through Hormuz and those workarounds were 22.9 million barrels a day in the week to Dec. 7"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f53",
+   "claim": "Ordinary Iranians are paying for the wait: prices were 91 percent higher in November than a year earlier.",
+   "value": "91",
+   "unit": "percent, year on year",
+   "trueFor": "2026-11-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Iran’s statistics centre; its central bank says 85.8. The rial touched about 3.05 million to the dollar on 29 November.",
+   "pages": [
+    "diplomatic",
+    "inside-iran",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran's year-on-year inflation hits 91%, food prices more than double",
+     "url": "https://www.iranintl.com/en/202612021048",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "Iran's year-on-year inflation rose to 91% in the Iranian month of Aban"
+    },
+    {
+     "publisher": "Jerusalem Post, citing Reuters and Alhurra",
+     "title": "Iranians struggle for necessities as rial plummets to historic low of three million to US dollar",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "the exchange rate stood at approximately 3.05 million rials to the dollar by midday"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f54",
+   "claim": "Missiles are off the table for Tehran, and were not in the June deal. Israel wants them back on it.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Mr Trump said in June it was “a little bit fair” for Iran to have some. No present U.S. demand on missiles was found in public.",
+   "pages": [
+    "diplomatic",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Iranian officials have also repeatedly ruled out negotiations over Iran’s ballistic missile program"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran war live updates: Trump, peace deal, Israel",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "if other countries have them, it's a little bit fair for them not to have some"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f55",
+   "claim": "Known: before the 2025 strikes Iran held about 441 kg of uranium enriched to 60 percent, a short step from weapons grade.",
+   "value": "440.9",
+   "unit": "kg, UN estimate for 13 June 2025",
+   "trueFor": "2025-06-13",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It is an estimate of what existed then, not of what exists now. Weapons grade is about 90 percent.",
+   "pages": [
+    "nuclear",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Iran’s remaining stockpile of approximately 440 kilograms of highly enriched uranium"
+    },
+    {
+     "publisher": "Arab News",
+     "title": "No sign Iran is rebuilding nuclear sites but 440 kg of uranium unaccounted for, UN watchdog says",
+     "url": "https://www.arabnews.com/middle-east/no-sign-iran-is-rebuilding-nuclear-sites-but-440-kg-of-uranium-unaccounted-for-un-watchdog-says-3008579",
+     "date": "2026-10-27",
+     "opened": true,
+     "quote": "As of today, the IAEA has not been able to verify that there has been no diversion of nuclear material"
+    },
+    {
+     "publisher": "CSIS",
+     "title": "Options for the United States to Resolve the Iran Nuclear Challenge",
+     "url": "https://nuclearnetwork.csis.org/options-for-the-united-states-to-resolve-the-iran-nuclear-challenge/",
+     "date": "2026-04-02",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f56",
+   "claim": "Not seen: UN inspectors cannot say where that uranium is. Since February they have worked only at the Bushehr power station.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-18",
+   "status": "established",
+   "attribution": "",
+   "caveat": "They have had no access to Natanz, Fordow or Isfahan. The U.S., Britain, France and Germany say they have lost track of the stockpile.",
+   "pages": [
+    "nuclear",
+    "diplomatic",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Government (France, Germany, UK and US statement)",
+     "title": "Quad statement to the IAEA Board of Governors, November 2026",
+     "url": "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "has lost continuity of knowledge regarding Iran's previously verified stockpile of high-enriched uranium."
+    },
+    {
+     "publisher": "Arab News",
+     "title": "No sign Iran is rebuilding nuclear sites but 440 kg of uranium unaccounted for, UN watchdog says",
+     "url": "https://www.arabnews.com/middle-east/no-sign-iran-is-rebuilding-nuclear-sites-but-440-kg-of-uranium-unaccounted-for-un-watchdog-says-3008579",
+     "date": "2026-10-27",
+     "opened": true,
+     "quote": "As of today, the IAEA has not been able to verify that there has been no diversion of nuclear material"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f57",
+   "claim": "Remote monitoring had found no sign by late October that Iran was rebuilding the bombed nuclear sites.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-27",
+   "status": "attributed",
+   "attribution": "The UN nuclear agency’s chief, to the Security Council",
+   "caveat": "Satellites cannot see into tunnels. The absence of signs is not proof.",
+   "pages": [
+    "nuclear",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "No sign Iran is rebuilding nuclear sites but 440 kg of uranium unaccounted for, UN watchdog says",
+     "url": "https://www.arabnews.com/middle-east/no-sign-iran-is-rebuilding-nuclear-sites-but-440-kg-of-uranium-unaccounted-for-un-watchdog-says-3008579",
+     "date": "2026-10-27",
+     "opened": true,
+     "quote": "nothing replaces access to the facilities to verify the actual situation"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f58",
+   "claim": "Guessed: what is inside the deep tunnels at Pickaxe Mountain. Work there was busier in 2026 than ever, including during the June truce.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-09",
+   "status": "attributed",
+   "attribution": "Center for Strategic and International Studies, from satellite images",
+   "caveat": "The images can neither prove nor disprove Israel’s claim that centrifuges were moved there.",
+   "pages": [
+    "nuclear",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "CSIS",
+     "title": "New Satellite Imagery Analysis Reveals an Uptick in 2026 Construction Activity at Pickaxe Mountain",
+     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "can neither refute nor substantiate the Israeli intelligence claim"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f59",
+   "claim": "Iran’s foreign minister says there is now an argument inside the country about whether to change its nuclear doctrine.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-05",
+   "status": "attributed",
+   "attribution": "Abbas Araghchi, at the Doha Forum",
+   "caveat": "It may be a real debate, a bargaining threat, or both. He did not say a decision had been taken.",
+   "pages": [
+    "nuclear",
+    "diplomatic",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iran's Araghchi hints at possible shift in nuclear doctrine",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "There is an argument inside [Iran] now that whether we have to change our doctrine or not."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f60",
+   "claim": "A deal with Iran would not end the war in Yemen by itself. The Houthis take help from Iran but pursue their own aims.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-17",
+   "status": "attributed",
+   "attribution": "Critical Threats Project / ISW",
+   "caveat": "Iran’s demand for an end to war “on all fronts” is taken by some officials to include the Houthis. Tehran has not promised to stop them.",
+   "pages": [
+    "diplomatic",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 17, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-17-2026",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "the Houthis are an independent partner of Iran that pursues discrete objectives"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran says the US must 'surrender' to seven conditions. What are they?",
+     "url": "https://www.iranintl.com/en/202611123622",
+     "date": "2026-11-12",
+     "opened": true,
+     "quote": "the other resistance fronts"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-f61",
+   "claim": "The Houthis want a separate deal with Saudi Arabia that leaves out Yemen’s government. They said in November that Riyadh had not answered positively.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-30",
+   "status": "attributed",
+   "attribution": "The Houthis; Al Jazeera’s summary of both positions",
+   "caveat": "Oman carried the terms. Fighting around Taiz went on through December.",
+   "pages": [
+    "yemen",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are Yemen's warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "the Houthis are insisting on a bilateral peace deal struck with Saudi Arabia, bypassing any direct agreement with the Yemeni government."
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "diplomacy-e01",
+   "date": "2026-02-19",
+   "title": "Europe lists the Revolutionary Guards as terrorists",
+   "what": "EU governments formally put Iran’s Revolutionary Guards on their terrorist list, nine days before the war. Their assets in Europe were frozen.",
+   "why": "Europe gave up what was left of its role as a go-between.",
+   "category": "diplomacy",
+   "actors": [
+    "European Union",
+    "Iran"
+   ],
+   "place": "Brussels",
+   "lat": 50.85,
+   "lon": 4.35,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Council of the European Union",
+     "title": "EU terrorist list: Council designates the Islamic Revolutionary Guard Corps as a terrorist organisation",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/19/eu-terrorist-list-council-designates-the-islamic-revolutionary-guard-corps-as-a-terrorist-organisation/",
+     "date": "2026-02-19",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e02",
+   "date": "2026-03-11",
+   "title": "Security Council condemns Iran’s attacks on neighbours",
+   "what": "The Council passed resolution 2817, drafted by Bahrain, by 13 votes to none. China and Russia abstained.",
+   "why": "It is the only war resolution the Council has managed to pass.",
+   "category": "diplomacy",
+   "actors": [
+    "UN Security Council",
+    "Bahrain",
+    "Iran"
+   ],
+   "place": "United Nations, New York",
+   "lat": 40.75,
+   "lon": -73.97,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Khaleej Times",
+     "title": "Explained: UN Security Council resolution 2817 on the US-Iran war",
+     "url": "https://www.khaleejtimes.com/world/explained-un-security-council-resolution-2817-us-iran-war",
+     "date": "2026-03-12",
+     "opened": true,
+     "quote": "Thirteen countries voted for the resolution, while two countries, China and Russia, chose to abstain."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e03",
+   "date": "2026-04-07",
+   "title": "Russia and China veto a Hormuz resolution",
+   "what": "Eleven members backed a Gulf draft on protecting ships in the strait. Russia and China vetoed it; Colombia and Pakistan abstained.",
+   "why": "It closed the UN route to reopening the strait by order.",
+   "category": "diplomacy",
+   "actors": [
+    "UN Security Council",
+    "Russia",
+    "China",
+    "Bahrain"
+   ],
+   "place": "United Nations, New York",
+   "lat": 40.75,
+   "lon": -73.97,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Security Council: Russia and China veto Hormuz resolution",
+     "url": "https://news.un.org/en/story/2026/04/1167261",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "failed to capture the root causes and the full picture of the conflict."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e04",
+   "date": "2026-04-07",
+   "title": "Pakistan brokers a two-week ceasefire",
+   "what": "Washington and Tehran agreed to stop the main fighting for two weeks and to meet in Islamabad. Israel said Lebanon was not covered; Pakistan had said it was.",
+   "why": "The Lebanon quarrel was there from the first day and never went away.",
+   "category": "diplomacy",
+   "actors": [
+    "Pakistan",
+    "United States",
+    "Iran",
+    "Israel"
+   ],
+   "place": "Islamabad",
+   "lat": 33.69,
+   "lon": 73.05,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump agrees two-week ceasefire, Iran says safe passage through Hormuz possible",
+     "url": "https://www.al-monitor.com/originals/2026/04/trump-agrees-two-week-ceasefire-iran-says-safe-passage-through-hormuz-possible",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "Pakistan's military chief Field Marshal Asim Munir and Prime Minister Shehbaz Sharif helped mediate the ceasefire."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e05",
+   "date": "2026-04-12",
+   "title": "Islamabad talks end without a deal",
+   "what": "Vice President Vance and Iran’s parliament speaker, Mohammad Bagher Ghalibaf, talked for about 21 hours and left with nothing signed.",
+   "why": "It was the highest-level meeting of the war so far, and it broke on the nuclear question and money.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "place": "Islamabad",
+   "lat": 33.69,
+   "lon": 73.05,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Historic U.S. and Iran negotiations in Pakistan end without agreement",
+     "url": "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement",
+     "date": "2026-04-12",
+     "opened": true,
+     "quote": "we need to see an affirmative commitment that they will not seek a nuclear weapon"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Iran fail to reach peace deal after marathon talks in Pakistan",
+     "url": "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan",
+     "date": "2026-04-12",
+     "opened": true,
+     "quote": "failed to gain the trust"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e06",
+   "date": "2026-04-13",
+   "title": "United States blockades Iran’s ports",
+   "what": "Mr Trump ordered the navy to stop ships going to and from Iranian ports.",
+   "why": "It gave Washington its main bargaining card.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Congressional Research Service",
+     "title": "The Strait of Hormuz: Security Developments and Impacts on Oil, Gas, and Other Commodities (R45281)",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.8.pdf",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "President Trump ordered a U.S. blockade of Iranian ports and ships"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e07",
+   "date": "2026-04-21",
+   "title": "Trump extends the truce with no end date",
+   "what": "At Pakistan’s request the ceasefire was extended until talks were finished. The blockade stayed.",
+   "why": "It bought eight weeks of bargaining.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Pakistan",
+    "Iran"
+   ],
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump extending ceasefire in Iran indefinitely until discussions are concluded",
+     "url": "https://www.cbsnews.com/news/trump-extending-ceasefire-in-iran-indefinitely-until-discussions-are-concluded/",
+     "date": "2026-04-21",
+     "opened": true,
+     "quote": "extend the Ceasefire until such time as their proposal is submitted, and discussions are concluded"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e08",
+   "date": "2026-06-17",
+   "title": "Presidents sign the June memorandum",
+   "what": "Mr Trump signed at Versailles and Iran’s President Masoud Pezeshkian signed separately. The 14-point text ended the fighting and gave 60 days for a final deal.",
+   "why": "It is still the only document both governments have signed in this war.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "place": "Versailles, France",
+   "lat": 48.8,
+   "lon": 2.12,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran war live updates: Trump, peace deal, Israel",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "If it doesn't get done in 60 days, that's all right. We go back to bombing."
+    },
+    {
+     "publisher": "Axios (PDF copy)",
+     "title": "U.S.-Iran deal: Read the full text",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf",
+     "date": "2026-06-17",
+     "opened": true,
+     "quote": "will make arrangements using its best efforts for the safe passage of commercial vessels with no charge for 60 days only"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e09",
+   "date": "2026-06-18",
+   "title": "U.S. blockade lifted",
+   "what": "The U.S. military said it had stopped enforcing the blockade of Iran’s ports.",
+   "why": "Washington paid its first instalment at once.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US military says it has lifted naval blockade of Iranian ports",
+     "url": "https://www.aljazeera.com/news/2026/6/18/us-military-says-it-has-lifted-naval-blockade-of-iranian-ports",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "All US military blockade enforcement efforts have ceased."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e10",
+   "date": "2026-06-22",
+   "title": "Swiss talks produce a road map",
+   "what": "After about 18 hours at Bürgenstock the two sides agreed a 60-day road map, a hotline for the strait and a cell to calm Lebanon. Washington freed Iran’s oil sales until 21 August.",
+   "why": "These are the last direct talks anyone has confirmed.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Qatar",
+    "Pakistan"
+   ],
+   "place": "Bürgenstock, Switzerland",
+   "lat": 47.0,
+   "lon": 8.38,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "AFP via Al-Monitor",
+     "title": "Key points from first round of Iran-US talks",
+     "url": "https://www.al-monitor.com/originals/2026/06/key-points-first-round-iran-us-talks",
+     "date": "2026-06-21",
+     "opened": true,
+     "quote": "agreed upon a roadmap towards reaching a final deal within 60 days"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran-US deal live updates: negotiations in Switzerland",
+     "url": "https://www.cbsnews.com/live-updates/iran-us-deal-trump-war-negotiations/",
+     "date": "2026-06-22",
+     "opened": true,
+     "quote": "it cannot be said that negotiations on the nuclear issue have begun"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e11",
+   "date": "2026-06-25",
+   "title": "Ship hit near Oman during the truce",
+   "what": "The container ship Ever Lovely was struck by a projectile near Oman, on the route Iran objected to. U.S. strikes on Iran’s south coast followed within two days.",
+   "why": "The deal’s vaguest clause, on ships’ routes, had failed its first test.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States",
+    "Oman"
+   ],
+   "place": "Off Dahit, Oman",
+   "lat": 26.3,
+   "lon": 56.4,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "The Singapore-flagged container ship Ever Lovely was struck by a projectile"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e12",
+   "date": "2026-07-07",
+   "title": "Washington cancels Iran’s oil permission and strikes",
+   "what": "After three more ships were hit, the U.S. Treasury withdrew its waiver for Iranian oil and American forces bombed Iran again. Mr Trump said the truce was “over”.",
+   "why": "It ended the June deal in practice, six weeks before it expired on paper.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Southern Iran",
+   "lat": 27.18,
+   "lon": 56.27,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "U.S. revokes Iran oil sales authorization after tanker attacks",
+     "url": "https://www.cnbc.com/2026/07/07/us-revokes-iran-oil-sanctions-waiver-tanker-attacks.html",
+     "date": "2026-07-07",
+     "opened": true,
+     "quote": "U.S. revokes Iran oil sales authorization after tanker attacks"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "The Qatari liquefied natural gas (LNG) tanker Al Rekayyat was struck by a projectile off the Omani coast"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e13",
+   "date": "2026-07-14",
+   "title": "Blockade returns",
+   "what": "The U.S. Navy began stopping ships to and from Iran’s ports again.",
+   "why": "It has stayed in force since and is Iran’s first grievance.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "since July it has turned back 175 commercial ships that tried to run the blockade and disabled eight that did not comply"
+    },
+    {
+     "publisher": "Congressional Research Service",
+     "title": "The Strait of Hormuz: Security Developments and Impacts on Oil, Gas, and Other Commodities (R45281)",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.8.pdf",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "President Trump ordered a U.S. blockade of Iranian ports and ships"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e14",
+   "date": "2026-07-23",
+   "title": "Iran rejects an offer carried by Iraq",
+   "what": "Iranian officials told the New York Times that Tehran had turned down a U.S. ceasefire proposal brought by Iraq’s prime minister, Ali al-Zaydi.",
+   "why": "Iran chose to keep fighting over the strait rather than take a plain truce.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States",
+    "Iraq"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Evening Special Report, July 24, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-24-2026",
+     "date": "2026-07-24",
+     "opened": true,
+     "quote": "Iran rejected a US ceasefire proposal that Iraqi Prime Minister Ali al Zaydi carried to Tehran"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e15",
+   "date": "2026-08-08",
+   "title": "Iran and Oman near a lanes deal",
+   "what": "Araghchi said a temporary route agreed with Oman was close, but that reopening depended on other conditions. Iran’s security chief at the time, Mohammad Bagher Zolghadr, listed six demands of Washington.",
+   "why": "It showed that Oman could settle the lanes and still not open the strait.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "Oman",
+    "United States"
+   ],
+   "place": "Muscat",
+   "lat": 23.59,
+   "lon": 58.41,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Evening Special Report, August 8, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-august-8-2026",
+     "date": "2026-08-08",
+     "opened": true,
+     "quote": "subject to other conditions"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update Special Report, August 5, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-special-report-august-5-2026",
+     "date": "2026-08-05",
+     "opened": true,
+     "quote": "their differences are related to tactics, not strategic objectives"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e16",
+   "date": "2026-08-17",
+   "title": "June memorandum runs out",
+   "what": "The 60 days for a final deal ended. No final deal had been drafted and neither side asked for more time.",
+   "why": "From this date the two governments have had no agreement of any kind.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US-Iran Memorandum of Understanding expires: How and why it fell apart",
+     "url": "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+     "date": "2026-08-17",
+     "opened": true,
+     "quote": "The fundamental problem was ambiguity"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e17",
+   "date": "2026-08-24",
+   "title": "Pakistan’s army chief returns to Tehran",
+   "what": "Field Marshal Asim Munir made his third trip of the year, a week after the deal expired. No breakthrough followed.",
+   "why": "It is the clearest test of what Pakistan’s access to the generals can deliver.",
+   "category": "diplomacy",
+   "actors": [
+    "Pakistan",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Pakistan's army chief Munir returns to Iran: Can he break US war deadlock?",
+     "url": "https://www.aljazeera.com/news/2026/8/24/pakistans-army-chief-munir-returns-to-iran-can-he-break-us-war-deadlock",
+     "date": "2026-08-24",
+     "opened": true,
+     "quote": "military-to-military channel into an Iranian system"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e18",
+   "date": "2026-09-09",
+   "title": "Nuclear agency reports Iran to the Security Council",
+   "what": "The board of the UN nuclear agency voted 23 to three, with eight abstentions, to refer Iran for breaking its obligations.",
+   "why": "It put the file before a Council that Russia and China can block.",
+   "category": "nuclear",
+   "actors": [
+    "IAEA",
+    "Iran"
+   ],
+   "place": "Vienna",
+   "lat": 48.21,
+   "lon": 16.37,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "IAEA board passes resolution reporting Iran to UN Security Council",
+     "url": "https://www.al-monitor.com/originals/2026/09/iaea-board-passes-resolution-reporting-iran-un-security-council",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "passed with 23 votes in favour, three against and eight abstentions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e19",
+   "date": "2026-09-17",
+   "title": "Russia and China veto UN sanctions monitors",
+   "what": "Eleven members voted to renew the team that tracks breaches of Iran sanctions. Two vetoes ended it.",
+   "why": "UN sanctions exist on paper with nobody appointed to watch them.",
+   "category": "diplomacy",
+   "actors": [
+    "UN Security Council",
+    "Russia",
+    "China"
+   ],
+   "place": "United Nations, New York",
+   "lat": 40.75,
+   "lon": -73.97,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "11 members voted to extend the Security Council's mandate for monitoring sanctions"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e20",
+   "date": "2026-09-22",
+   "title": "Indirect talks at the United Nations",
+   "what": "Qatari mediators carried messages between Araghchi and the U.S. envoys Steve Witkoff and Jared Kushner. Mr Trump called it a three-hour meeting; Mr Witkoff said it went through mediators.",
+   "why": "It was the first diplomatic contact since June.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Qatar"
+   ],
+   "place": "United Nations, New York",
+   "lat": 40.75,
+   "lon": -73.97,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Times of Israel",
+     "title": "US and Iranian negotiators hold talks at UN that Trump says ‘went very well’",
+     "url": "https://www.timesofisrael.com/us-and-iranian-negotiators-hold-talks-at-un-that-trump-says-went-very-well/",
+     "date": "2026-09-23",
+     "opened": true,
+     "quote": "we engaged in lengthy talks with the Iranian delegation through the mediators"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-23-2026",
+     "date": "2026-09-23",
+     "opened": true,
+     "quote": "the first diplomatic engagement between US and Iranian officials since high-level talks at Burgenstock, Switzerland, on June 21"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e21",
+   "date": "2026-09-26",
+   "title": "Trump rejects Iran’s seven-day plan",
+   "what": "“I reject their proposal,” he said. The plan would have ended the blockade first and opened the strait on day six.",
+   "why": "It fixed the present deadlock over who moves first.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Qatar"
+   ],
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump rejects Iranian proposal to open Hormuz and end fighting",
+     "url": "https://www.al-monitor.com/originals/2026/09/trump-rejects-iranian-proposal-open-hormuz-and-end-fighting",
+     "date": "2026-09-26",
+     "opened": true,
+     "quote": "I reject their proposal."
+    },
+    {
+     "publisher": "Open",
+     "title": "US says frozen assets demand sank Iran's Hormuz proposal",
+     "url": "https://openthemagazine.com/world/everything-up-front-us-says-frozen-assets-demand-sank-irans-hormuz-proposal",
+     "date": "2026-09-28",
+     "opened": true,
+     "quote": "They were asking for everything up front, with a promise that they would then talk"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e22",
+   "date": "2026-10-28",
+   "title": "Vance letter offers direct talks",
+   "what": "U.S. and Iranian officials confirmed that Mr Vance had written to Mohsen Rezaei, through Qatar, offering talks that would take up the nuclear file from the start.",
+   "why": "It was the most serious American approach since June, and Iran did not take it up.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Qatar"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, October 29, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-october-29-2026",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "proposed comprehensive direct negotiations"
+    },
+    {
+     "publisher": "Iran International, citing the Washington Post",
+     "title": "Vance offers to meet Iran’s Rezaei for talks - Washington Post",
+     "url": "https://www.iranintl.com/en/202610303533",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": "US Vice President JD Vance has offered to meet Iran’s Supreme National Security Council Secretary Mohsen Rezaei personally"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e23",
+   "date": "2026-11-02",
+   "title": "Iran cuts its offer to two days",
+   "what": "Araghchi said Washington could act on day one and the strait would open on day two. The conditions were the same.",
+   "why": "It is still Iran’s formal offer.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "Qatar",
+    "Pakistan"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The New Arab",
+     "title": "Iran in intensive talks as Hormuz reopening plan cut to two days",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days",
+     "date": "2026-11-02",
+     "opened": true,
+     "quote": "If the United States accepts our conditions, the Strait of Hormuz will reopen and negotiations will resume."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e24",
+   "date": "2026-11-03",
+   "title": "Iran calls the U.S. reply unconvincing",
+   "what": "Mr Rezaei said Washington’s answer did not meet Iran’s “rights and demands”. The United States struck Qeshm island the same day.",
+   "why": "Talking and bombing went on together.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "America's response to Iran's rights and demands was not convincing"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e25",
+   "date": "2026-11-09",
+   "title": "Qatar’s prime minister meets Trump",
+   "what": "Three days after Qatar’s two-day draft became public, he went to the White House. Mr Trump then said the war was militarily all but over and that he was keeping “the status quo”. Mr Rezaei called reports of talks fake.",
+   "why": "The autumn’s most detailed compromise got no answer from either side.",
+   "category": "diplomacy",
+   "actors": [
+    "Qatar",
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "After meeting Qatar PM, Trump calls Iran war 'effectively over' militarily",
+     "url": "https://www.aljazeera.com/news/2026/11/9/trump-calls-iran-war-effectively-over-after-talks-with-qatar-pm",
+     "date": "2026-11-09",
+     "opened": true,
+     "quote": "We're just keeping it the status quo"
+    },
+    {
+     "publisher": "SEE News, citing Axios",
+     "title": "Lifting the Blockade for Reopening the Strait: Inside Qatar's Proposal to End the War",
+     "url": "https://see.news/lifting-the-blockade-for-reopening-the-strait-inside-qatars-proposal-to-end-the-war",
+     "date": "2026-11-06",
+     "opened": true,
+     "quote": "Neither Washington nor Tehran has announced its acceptance of the Qatari draft."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e26",
+   "date": "2026-12-01",
+   "title": "Trump says he wants no agreement",
+   "what": "He said the United States did not need a deal “any longer”. Iran’s parliament speaker replied that if Iran could not export oil, nobody else in the Gulf would.",
+   "why": "Both sides chose waiting as their public position.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "International Crisis Group (Ali Vaez, Iran Policy Watch)",
+     "title": "Iran Policy Watch - December 2026",
+     "url": "https://vaezali.substack.com/p/iran-policy-watch-december-2026",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "We're not looking for an agreement in any way, shape or form."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "We don't think we need an agreement any longer"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e27",
+   "date": "2026-12-05",
+   "title": "Mediators air their frustration in Doha",
+   "what": "Qatar’s prime minister admitted to a “stalemate situation”. Araghchi warned that things could go out of control at any moment.",
+   "why": "The people carrying the messages said openly that the parties were not ready.",
+   "category": "diplomacy",
+   "actors": [
+    "Qatar",
+    "Iran",
+    "Pakistan",
+    "Turkey",
+    "Saudi Arabia",
+    "Egypt"
+   ],
+   "place": "Doha",
+   "lat": 25.29,
+   "lon": 51.53,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+     "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "sometimes we get into a stalemate situation"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "‘Qatar and partners are doing everything we can’ to push peace process, as Doha Forum opens",
+     "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "It's definitely not an easy situation to be affected by conflict and trying to mediate the conflict itself."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e28",
+   "date": "2026-12-10",
+   "title": "House votes to end the war",
+   "what": "The House of Representatives voted 213 to 208 to withdraw U.S. forces from the fighting unless Congress approves it.",
+   "why": "It tells Tehran that time may not be only on Washington’s side.",
+   "category": "diplomacy",
+   "actors": [
+    "United States Congress"
+   ],
+   "place": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "US House passes resolution to curb Trump’s war powers against Iran",
+     "url": "https://www.iranintl.com/en/202612109633",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "to withdraw US forces from hostilities against Iran"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e29",
+   "date": "2026-12-12",
+   "title": "Iran denies turning down medicine offer",
+   "what": "Reports citing U.S. officials said Iran’s Guards had refused $200–300 million in medicine for a 72-hour halt to ship attacks. Iran’s foreign ministry called the story a “shameful lie”.",
+   "why": "Even a small swap failed, or never happened.",
+   "category": "humanitarian",
+   "actors": [
+    "United States",
+    "Iran",
+    "United Arab Emirates"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "FRNT, summarising Axios and Iran's foreign ministry",
+     "title": "Iran Rejects U.S. Humanitarian Aid Proposal Amid Severe Domestic Shortages",
+     "url": "https://frnt.com/story/101150/iran-rejects-u-s-humanitarian-aid-proposal-amid-severe-domestic-shortages",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "shameful lie"
+    },
+    {
+     "publisher": "Axios",
+     "title": "Iran rejects US humanitarian aid",
+     "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
+     "date": "2026-12-11",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e30",
+   "date": "2026-12-13",
+   "title": "Saudi defence minister asks Trump for calm",
+   "what": "Prince Khalid bin Salman met Mr Trump at Doral, Florida, and pressed him to lower tensions with Iran.",
+   "why": "The Gulf’s biggest power fears paying for another round.",
+   "category": "diplomacy",
+   "actors": [
+    "Saudi Arabia",
+    "United States"
+   ],
+   "place": "Doral, Florida",
+   "lat": 25.81,
+   "lon": -80.34,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "IANS via Siasat Daily, citing Axios",
+     "title": "Saudi defence minister urges Trump to de-escalate Iran conflict",
+     "url": "https://www.siasat.com/saudi-defence-minister-urges-trump-to-de-escalate-iran-conflict-3600475/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "We want to find a way to deescalate and bring stability to the region."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e31",
+   "date": "2026-12-15",
+   "title": "Rezaei says forces must break the blockade",
+   "what": "Iran’s security chief said the armed forces had been told to break the U.S. blockade on a set timetable.",
+   "why": "It is the likeliest way for the stand-off to turn back into open war.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "We will strike their vessels without a doubt."
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e32",
+   "date": "2026-12-17",
+   "title": "Araghchi says there is no serious negotiation",
+   "what": "He said messages were passing but nothing more, and that Iran was in no hurry.",
+   "why": "Iran’s chief diplomat closed off talk of a deal by year’s end.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Press TV (Iranian state media)",
+     "title": "Iran in no hurry to resume talks with US, awaits acceptance of nation's demands: Araghchi",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/17/783445/iran-in-no-hurry-to-resume-talks-with-us-awaits-acceptance-of-nations-demands-araghchi",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "there is currently no serious negotiation process underway"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e33",
+   "date": "2026-12-22",
+   "title": "UN presses Iran on a fertiliser corridor",
+   "what": "The head of the UN’s project office met Araghchi in Tehran and reported “clear progress” on letting five fertiliser ships a day through the strait.",
+   "why": "It would help farmers abroad, not end the closure, and it needs both governments to agree.",
+   "category": "humanitarian",
+   "actors": [
+    "United Nations",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
+     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "We are ready. We just need the decision to be taken."
+    },
+    {
+     "publisher": "AP via Times of Israel",
+     "title": "UN reports productive talks with Iran on Strait of Hormuz",
+     "url": "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "continue discussions in the coming days"
+    }
+   ]
+  },
+  {
+   "id": "diplomacy-e34",
+   "date": "2026-12-22",
+   "title": "Trump and Eisenkot meet in Florida",
+   "what": "Mr Trump said there was no immediate plan to attack Iran but that it should “virtually surrender”. Israel’s new prime minister put the uranium stockpile first.",
+   "why": "Neither spoke of a deal.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "place": "Mar-a-Lago, Florida",
+   "lat": 26.68,
+   "lon": -80.04,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump meets Israel's Eisenkot, says he has no immediate plan on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "There's no immediate plan. We're not looking for anything immediate"
+    },
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, December 23, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Iranian officials have also repeatedly ruled out negotiations over Iran’s ballistic missile program"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "diplomacy-s01",
+   "label": "Price of Brent crude, monthly average",
+   "unit": "US dollars a barrel",
+   "points": [
+    [
+     "2026-01",
+     66.6
+    ],
+    [
+     "2026-02",
+     70.89
+    ],
+    [
+     "2026-03",
+     103.13
+    ],
+    [
+     "2026-04",
+     117.29
+    ],
+    [
+     "2026-05",
+     107.14
+    ],
+    [
+     "2026-06",
+     85.4
+    ],
+    [
+     "2026-07",
+     83.76
+    ],
+    [
+     "2026-08",
+     91.08
+    ],
+    [
+     "2026-09",
+     114.16
+    ],
+    [
+     "2026-10",
+     123.93
+    ],
+    [
+     "2026-11",
+     95.66
+    ],
+    [
+     "2026-12",
+     92.81
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+    "date": "2026-12-23"
+   },
+   "note": "Iran’s leverage in one line: the price it can push up. Average of daily spot prices. December covers 1–22 December only and is this desk’s own average of 16 daily prices."
+  },
+  {
+   "id": "diplomacy-s02",
+   "label": "U.S. petrol pump price, regular, monthly average",
+   "unit": "US dollars a gallon",
+   "points": [
+    [
+     "2026-01",
+     2.809
+    ],
+    [
+     "2026-02",
+     2.908
+    ],
+    [
+     "2026-03",
+     3.638
+    ],
+    [
+     "2026-04",
+     4.103
+    ],
+    [
+     "2026-05",
+     4.479
+    ],
+    [
+     "2026-06",
+     4.05
+    ],
+    [
+     "2026-07",
+     3.932
+    ],
+    [
+     "2026-08",
+     4.058
+    ],
+    [
+     "2026-09",
+     4.355
+    ],
+    [
+     "2026-10",
+     4.31
+    ],
+    [
+     "2026-11",
+     3.82
+    ],
+    [
+     "2026-12",
+     3.393
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=M",
+    "date": "2026-12-22"
+   },
+   "note": "The pressure American voters feel. December is the middle of three weekly readings: 3.464 on the 7th, 3.393 on the 14th and 3.324 on the 21st. The three also average 3.394."
+  },
+  {
+   "id": "diplomacy-s03",
+   "label": "Days Iran’s offer allows before the strait reopens",
+   "unit": "days after Washington acts",
+   "points": [
+    [
+     "2026-06",
+     30
+    ],
+    [
+     "2026-09",
+     6
+    ],
+    [
+     "2026-11",
+     2
+    ]
+   ],
+   "source": {
+    "publisher": "Axios (June text), Reuters (September), The New Arab (November)",
+    "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days",
+    "date": "2026-11-02"
+   },
+   "note": "June: traffic to be “instated within 30 days” of signing. September: day six of a seven-day plan. November: day two. The timetable shrank; the conditions did not."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "Who controls the Strait of Hormuz?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Ships must use a route agreed between Iran and Oman, and other routes must close. Iran’s authority over the strait is one of its conditions.",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days"
+    },
+    {
+     "who": "Washington",
+     "says": "Ships must pass freely. Mr Trump called any transit fee “unacceptable”.",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+    },
+    {
+     "who": "Oman",
+     "says": "It discusses safe corridors with Iran but has announced no joint arrangement.",
+     "url": "https://cyprus-mail.com/2026/11/17/oman-iran-discuss-safeguarding-maritime-corridors-as-attacks-in-hormuz-increase"
+    }
+   ],
+   "whyTheyDiffer": "This is the oldest and hardest quarrel, and the one that broke the June deal. Control of the strait is what Iran has left to bargain with, so giving it up first would leave it with little."
+  },
+  {
+   "question": "When does the American blockade end?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "First. The strait opens only after the blockade is verifiably lifted.",
+     "url": "https://www.iranintl.com/en/202610317760"
+    },
+    {
+     "who": "Washington",
+     "says": "It stays. In November Mr Trump called his policy “a continuation of the greatest naval blockade in the history of our country”.",
+     "url": "https://www.aljazeera.com/news/2026/11/9/trump-calls-iran-war-effectively-over-after-talks-with-qatar-pm"
+    }
+   ],
+   "whyTheyDiffer": "Each side is being asked to give up its best card before it sees the other’s."
+  },
+  {
+   "question": "What happens to sanctions and frozen money?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Oil sales must be allowed and frozen funds released at the start: $6 billion held in Qatar, and by some accounts $24 billion in all.",
+     "url": "https://www.newarab.com/news/iran-intensive-talks-hormuz-reopening-plan-cut-two-days"
+    },
+    {
+     "who": "Washington",
+     "says": "No payment in advance. “We’re not going to trade words for actions,” Mr Vance said in October.",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-interview-us-vice-president-223938330.html"
+    }
+   ],
+   "whyTheyDiffer": "Iran remembers a June oil permission that lasted 15 days. Washington says money given early would buy nothing."
+  },
+  {
+   "question": "May Iran enrich uranium?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Enrichment is a red line that Iran “will not show flexibility on in any way”.",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-interview-us-vice-president-223938330.html"
+    },
+    {
+     "who": "Washington",
+     "says": "Iran must do “something meaningful on their enrichment capacity” before the war ends. In April it reportedly asked for a 20-year halt.",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-interview-us-vice-president-223938330.html"
+    }
+   ],
+   "whyTheyDiffer": "A real difference of substance, not of timing. In April the two sides were reportedly bargaining over how many years to stop, which suggests some room."
+  },
+  {
+   "question": "What happens to the 60-percent uranium?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "“Not a single gram of enriched uranium will be removed from Iran,” says Mr Rezaei.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-09-2026"
+    },
+    {
+     "who": "Washington",
+     "says": "Officials have called for its “destruction or removal”. The June text accepted dilution on site as the minimum.",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-interview-us-vice-president-223938330.html"
+    },
+    {
+     "who": "Israel",
+     "says": "Prime Minister Eisenkot calls the stockpile his greatest concern.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+    }
+   ],
+   "whyTheyDiffer": "In June both accepted dilution inside Iran as the minimum. Since then Tehran’s public line has hardened and nobody outside can check the material."
+  },
+  {
+   "question": "When do UN inspectors return?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Security first: its November note to the UN agency says the right order is “first and foremost, to establish the necessary political and security environment”.",
+     "url": "https://vaezali.substack.com/p/iran-policy-watch-november-2026"
+    },
+    {
+     "who": "Washington, London, Paris and Berlin",
+     "says": "Without further delay. They say the agency has not been given access to the sites it asked to see.",
+     "url": "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026"
+    },
+    {
+     "who": "Qatar’s draft",
+     "says": "An Iranian invitation to inspectors on day one, in step with the end of the blockade.",
+     "url": "https://see.news/lifting-the-blockade-for-reopening-the-strait-inside-qatars-proposal-to-end-the-war"
+    }
+   ],
+   "whyTheyDiffer": "Iran treats access as something to sell. The inspectors treat it as a duty Iran already owes."
+  },
+  {
+   "question": "Are missiles part of the bargain?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "No. Officials have repeatedly ruled out talks on missiles.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+    },
+    {
+     "who": "Washington",
+     "says": "No present public demand was found. In June Mr Trump said it was “a little bit fair” for Iran to have some.",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/"
+    },
+    {
+     "who": "Israel",
+     "says": "Mr Eisenkot lists Iran’s missile programme among his priorities.",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026"
+    }
+   ],
+   "whyTheyDiffer": "Washington signed a deal in June that did not mention them. Israel, which was not a party, sees them as a direct threat."
+  },
+  {
+   "question": "Must the wars involving Iran’s allies end too?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Yes. The war must end on every front, Lebanon above all; some officials add the Houthis and Iraq’s militias.",
+     "url": "https://www.iranintl.com/en/202611123622"
+    },
+    {
+     "who": "Washington",
+     "says": "It signed those words in June. It has not repeated them since in any offer that has been published.",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf"
+    },
+    {
+     "who": "Israel",
+     "says": "It disagreed that the June deal required it to stop in Lebanon.",
+     "url": "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart"
+    }
+   ],
+   "whyTheyDiffer": "June’s text covered “all fronts, including in Lebanon” without naming Israel, which had not agreed to stop. The Houthis and Iraq’s militias also make their own choices."
+  },
+  {
+   "question": "What would stop the war starting again?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "It will sign only when certain that the result “means the non-repetition of war”.",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/17/783445/iran-in-no-hurry-to-resume-talks-with-us-awaits-acceptance-of-nations-demands-araghchi"
+    },
+    {
+     "who": "Washington",
+     "says": "No guarantee is on offer. Mr Trump said on 22 December that Iran should “virtually surrender”.",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+     "who": "The June text",
+     "says": "Both sides undertook not to start a war or use force, with a binding UN resolution to follow a final deal. The fighting resumed within weeks.",
+     "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Iran/Roaring-Lion/Axios-US-Iran-deal-full-text.pdf"
+    }
+   ],
+   "whyTheyDiffer": "Mr Araghchi says Iran has tried diplomacy with Washington three times in three years and each time it ended in war. No president can bind the next one, and Mr Trump keeps the threat open."
+  },
+  {
+   "question": "Who moves first?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Washington acts on day one, the strait opens on day two, nuclear talks follow.",
+     "url": "https://tass.com/world/2238747"
+    },
+    {
+     "who": "Washington",
+     "says": "Nuclear talks from the first day, and no benefits up front. “They were asking for everything up front,” said its UN ambassador.",
+     "url": "https://openthemagazine.com/world/everything-up-front-us-says-frozen-assets-demand-sank-irans-hormuz-proposal"
+    }
+   ],
+   "whyTheyDiffer": "Each side has been burned. Washington thinks Iran took the June benefits and kept shooting; Tehran thinks America’s signature lasted three weeks."
+  },
+  {
+   "question": "Who broke the June deal?",
+   "positions": [
+    {
+     "who": "Tehran",
+     "says": "Washington. “When the other side stopped implementing its commitments, we also said we would no longer implement ours.”",
+     "url": "https://www.iranintl.com/en/202607203616"
+    },
+    {
+     "who": "Washington",
+     "says": "Iran, by firing on merchant ships. “Iran will only reap benefits if they exhibit good behavior,” a U.S. official said.",
+     "url": "https://www.cnbc.com/2026/07/07/us-revokes-iran-oil-sanctions-waiver-tanker-attacks.html"
+    },
+    {
+     "who": "Analysts",
+     "says": "An analyst at MEC Global Affairs told Al Jazeera: “The fundamental problem was ambiguity.”",
+     "url": "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart"
+    }
+   ],
+   "whyTheyDiffer": "The text never said who would choose the ships’ route, so both could claim to be keeping it. The dated record puts attacks on ships before the American strikes; Iran counts Israel’s strikes in Lebanon as the first breach."
+  },
+  {
+   "question": "Did Iran refuse a medicine offer in December?",
+   "positions": [
+    {
+     "who": "U.S. officials, unnamed",
+     "says": "The Guards refused $200–300 million in medicine for a 72-hour halt to ship attacks.",
+     "url": "https://frnt.com/story/101150/iran-rejects-u-s-humanitarian-aid-proposal-amid-severe-domestic-shortages"
+    },
+    {
+     "who": "Iran’s foreign ministry",
+     "says": "No such talks took place. It called the reports a “shameful lie”.",
+     "url": "https://frnt.com/story/101150/iran-rejects-u-s-humanitarian-aid-proposal-amid-severe-domestic-shortages"
+    }
+   ],
+   "whyTheyDiffer": "One side is speaking through unnamed officials, the other on the record with a reason to deny it. No document has been shown."
+  },
+  {
+   "question": "Can Iran outlast the blockade?",
+   "positions": [
+    {
+     "who": "Two RAND scholars",
+     "says": "“But time is on Washington’s side.”",
+     "url": "https://www.rand.org/pubs/commentary/2026/10/americas-least-bad-option-in-iran.html"
+    },
+    {
+     "who": "Michael Singh, Washington Institute",
+     "says": "Sanctions did not break Iraq in the 1990s, and Tehran may believe it can outlast Mr Trump.",
+     "url": "https://www.washingtoninstitute.org/policy-analysis/breaking-iran-stalemate-building-bipartisan-and-allied-support-restore-hormuz"
+    },
+    {
+     "who": "Hussein Ibish, Arab Gulf States Institute",
+     "says": "Iran has the greatest urgency to change things, which is a reason to expect it to act.",
+     "url": "https://agsi.org/analysis/who-will-break-the-deadlock-in-the-gulf/"
+    }
+   ],
+   "whyTheyDiffer": "They weigh different clocks. Iran’s economy is failing faster; America’s politics may shift sooner."
+  }
+ ],
+ "gaps": [
+  "What Washington is formally asking for now. No U.S. offer since June has been published; its terms are known from leaks and interviews.",
+  "The signed June text. Only a version read aloud to reporters exists in public, and it warns that it “may be inexact”.",
+  "What the supreme leader, Mojtaba Khamenei, would accept. He has not been seen in public since 28 February and speaks through written messages.",
+  "Where the 441 kg of 60-percent uranium is, and whether all of it survived. No inspector has checked since June 2025.",
+  "Whether any secret direct contact is under way. Informal go-betweens exist, but nothing they carried has been made public.",
+  "The text of the UN corridor plan and Washington’s answer to it."
+ ]
+}
