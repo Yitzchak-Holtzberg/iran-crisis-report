@@ -1,0 +1,26 @@
+{% extends "base.njk" %}
+{% block head %}<link rel="preload" as="image" href="assets/img/hero-night.webp" media="(min-width: 761px)">{% endblock %}
+{% block main %}
+<section class="hero" id="hero" aria-label="The war by day">
+  <div class="stage" id="stage"><picture><source media="(max-width: 760px)" srcset="assets/img/hero-night-phone.webp"><img class="d" src="assets/img/hero-night.webp" alt="Night view of the Strait of Hormuz with city lights on both shores"></picture><picture><source media="(max-width: 760px)" srcset="assets/img/hero-day-phone.webp"><img class="l" src="assets/img/hero-day.webp" loading="lazy" alt="Relief map of the Strait of Hormuz"></picture></div>
+  <div class="pins" id="pins" aria-hidden="true"></div>
+  <div class="lead" id="lead">
+    <div class="dateline" id="dateline">{{ today.long }}, day {{ today.warDay }}</div>
+    <h1 id="headline">{{ now.headline }}</h1>
+    <p id="standfirst">{{ now.standfirst | safe }}</p>
+    <div class="seen" role="group" aria-label="Choose how the ships are counted">
+      <button type="button" data-see="tracked" aria-pressed="false">Trackers see<b><span id="nTracked">{{ now.tracked }}</span> in 100</b></button>
+      <button type="button" data-see="radar" aria-pressed="true">Radar sees<b>about <span id="nRadar">{{ now.radar }}</span> in 100</b></button>
+    </div>
+    <small id="seenNote">{{ now.seenNote | safe }}</small>
+  </div>
+  <aside class="ev" id="ev" aria-live="polite"></aside>
+  <div class="time" id="time">
+    <svg class="tl" id="tl" aria-hidden="true"></svg>
+    <input type="range" id="scrub" min="0" max="1" value="1" step="1" aria-label="Day of the war">
+    <div class="bar"><button class="play" id="play" type="button"><i><svg viewBox="0 0 22 22" fill="currentColor"><path d="M6 3.4v15.2a1 1 0 0 0 1.5.86l12.6-7.6a1 1 0 0 0 0-1.72L7.5 2.54A1 1 0 0 0 6 3.4z"/></svg></i><span>Play the war from day 1</span></button>
+    <div class="key"><span><i></i><b>On trackers<em>, each day</em></b></span><span><i class="o"></i><b>On radar<em>, our monthly estimate</em></b></span></div></div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script type="application/json" id="now-data">{{ nowData | safe }}</script><script type="module" src="{{ 'assets/js/now.js' | v }}"></script>{% endblock %}

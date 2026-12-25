@@ -1,0 +1,3134 @@
+{
+ "slug": "us-coalition-forces",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "First draft. The United States is holding a blockade of Iran with two aircraft carriers, about a dozen destroyers and some 50,000 troops, while the larger strike force of the spring has thinned.",
+ "facts": [
+  {
+   "id": "us-coalition-forces-f01",
+   "claim": "Two US carrier strike groups, George H.W. Bush and Theodore Roosevelt, are in the Arabian Sea.",
+   "value": "2",
+   "unit": "carrier strike groups",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The trackers name a sea area, not a position. Five carriers have served in this war in turn: Abraham Lincoln and Gerald R. Ford have gone home, and George Washington got back to Japan on 12 December.",
+   "pages": [
+    "now",
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+     "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "USNI News",
+     "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+     "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+     "date": "2026-12-21",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f02",
+   "claim": "George H.W. Bush had been deployed 265 days on 21 December, and its crew was told on 17 December that the tour is extended a third time.",
+   "value": "265",
+   "unit": "days deployed",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The War Zone calculates that a return after 20 February 2027 would break the 326-day post-Vietnam record that Gerald R. Ford set in this war. Dwight D. Eisenhower is being readied as the relief.",
+   "pages": [
+    "forces",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+     "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "We have received official notice that our time on station has been extended again, further delaying our return to homeport,"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 8-15, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-8-15/",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "will miss the holidays and that they should plan for a worst case of 12 months deployed"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f03",
+   "claim": "Trackers name 20 US warships in the region: two carriers, two cruisers, 12 destroyers, two littoral combat ships and two amphibious ships.",
+   "value": "20",
+   "unit": "warships",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The breakdown is our count of the ships USNI News names, taken from its search extract because the page refused automated readers. Arabian Sea destroyers: John Paul Jones, Rafael Peralta, Carl M. Levin, Mason, Donald Cook, Shoup, Ross, Wayne E. Meyer, Paul Hamilton, Decatur. Red Sea: Jason Dunham, Gonzalez. Cruisers: Chosin, Princeton. Littoral combat ships: Charleston, Santa Barbara. Submarines and supply ships are not in the count, and three more destroyers are in the Mediterranean.",
+   "pages": [
+    "forces",
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "USNI News",
+     "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+     "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+     "date": "2026-12-21",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "The National",
+     "title": "US officials brief shipping industry on security in Strait of Hormuz",
+     "url": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The US had 20 warships"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "12 destroyers (10 in the Arabian Sea; USS Jason Dunham and USS Gonzalez in the Red Sea)"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "More than 20 Navy combat vessels are in the Middle East"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f04",
+   "claim": "Makin Island and John P. Murtha, with the 13th Marine Expeditionary Unit, have taken over from the Boxer group as the Marine force at sea.",
+   "value": "2",
+   "unit": "amphibious ships on station",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Boxer was on a port visit in Thailand on 21 December, 278 days into its deployment. The new group's third ship, Anchorage, is operating separately in the Pacific.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "USNI News",
+     "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+     "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+     "date": "2026-12-21",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+     "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Associated Press via PBS News",
+     "title": "Third U.S. aircraft carrier in Middle East as Trump keeps options open in Iran war",
+     "url": "https://www.pbs.org/newshour/world/third-u-s-aircraft-carrier-in-middle-east-as-trump-keeps-options-open-in-iran-war",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "around 2,000 Marines."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f05",
+   "claim": "The Pentagon does not say how many submarines support the war, though it did announce that one sank the Iranian frigate Dena in March.",
+   "value": "not disclosed",
+   "unit": "submarines",
+   "trueFor": "2026-02-28 to 2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The Israeli institute INSS marks submarines on its map with a question mark. Do not show a count. Submarines have also fired some of the Tomahawks used in the war.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Military.com",
+     "title": "'Quiet Death': US Sub Sinks Iranian Frigate, First Torpedo Kill Since WWII",
+     "url": "https://www.military.com/daily-news/investigations-and-features/2026/03/04/quiet-death-us-submarine-sinks-iranian-frigate-first-torpedo-kill-wwii.html",
+     "date": "2026-03-04",
+     "opened": true,
+     "quote": "The identity of the submarine was not revealed, as is standard practice for operational security."
+    },
+    {
+     "publisher": "Fortune",
+     "title": "America's missile stockpiles will take years to rebuild after Iran - and a watchdog warns the Pentagon has a blind spot",
+     "url": "https://fortune.com/2026/11/26/tomahawk-patriot-missile-stockpile-gao-pentagon-replenish/",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "U.S. destroyers and submarines have fired about a third of the prewar Tomahawk inventory."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f06",
+   "claim": "Central Command says it has turned back 175 commercial ships and disabled eight since the blockade was reimposed on 14 July.",
+   "value": "175",
+   "unit": "vessels redirected",
+   "trueFor": "2026-07-14 to 2026-12-22",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "A US military count that nobody outside can check. It does not say whether a ship that turned back twice is counted twice. It measures enforcement, not how much oil or gas is moving. The first blockade, from 13 April to 18 June, turned back more than 140 ships and disabled ten.",
+   "pages": [
+    "hormuz",
+    "forces",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "have also redirected 175 commercial vessels attempting to run the blockade."
+    },
+    {
+     "publisher": "US Central Command via DVIDS",
+     "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "American forces have redirected 166 commercial vessels and disabled seven that refused to comply since July."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "redirected more than 140 compliant vessels, disabled 10 non-compliant ships through kinetic action"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f07",
+   "claim": "Central Command says about 4,500 commercial ships have passed Hormuz under US protection, carrying more than two billion barrels of oil.",
+   "value": "4,500",
+   "unit": "ship transits",
+   "trueFor": "to 2026-12-09",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "The command names no ships and gives no start date, so the count cannot be checked. By our arithmetic it grew by about 1,500 between 25 October and 9 December, some 33 ships a day. The Pentagon's watchdog report gives 1,548 transits for all of July to September, against about 138 a day before the war. Public trackers see far fewer, because most ships cross with their transponders off.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
+     "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection,"
+    },
+    {
+     "publisher": "Seapower Magazine, carrying a CENTCOM release",
+     "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
+     "url": "https://seapowermagazine.org/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+     "date": "2026-10-26",
+     "opened": true,
+     "quote": "More than 3,000 commercial vessels have successfully transited the Strait of Hormuz"
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, July 1 - September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "1,548 commercial vessels, mostly very large crude carrier tankers— transited the Strait of Hormuz, averaging about 13 vessels per day"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "Vortexa data reported by Bloomberg show a seven-day average of more than 26 tankers a day through the Strait on 1–19 NOV"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f08",
+   "claim": "Central Command says it has cleared the mines Iran laid in Hormuz's main shipping lanes.",
+   "value": "cleared",
+   "unit": "main shipping lanes",
+   "trueFor": "2026-08-28 to 2026-11-30",
+   "status": "attributed",
+   "attribution": "Adm. Brad Cooper, US Central Command",
+   "caveat": "Cooper gave no number. Officials say more than 200 suspicious objects were swept and 11 were real mines. Divers, SEALs and aircraft did the work; the Navy had retired its last four Bahrain-based minesweepers five months before the war. Iran still announces mine strikes on tankers, which the UK maritime office's reports do not support, and it has tried at least twice to lay more.",
+   "pages": [
+    "hormuz",
+    "forces",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "US forces 'got the job done' in clearing mines from Strait of Hormuz, CENTCOM boss says",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-08-28/cooper-hormuz-iran-mines-navy-centcom-22682672.html",
+     "date": "2026-08-28",
+     "opened": true,
+     "quote": "The circumstances were challenging and dangerous to say the least, but we got the job done."
+    },
+    {
+     "publisher": "Fox News via KOTA Radio",
+     "title": "Inside the dangerous US mission that cleared Iran's mines from Hormuz shipping lanes",
+     "url": "https://www.kotaradio.com/2026/08/31/inside-the-dangerous-us-mission-that-cleared-irans-mines-from-hormuz-shipping-lanes/",
+     "date": "2026-08-31",
+     "opened": true,
+     "quote": "11 were actual mines, and only a few had been properly deployed."
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "UKMTO attributes the incidents it logged in the same waters to projectiles."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "US forces have thwarted at least two Iranian attempts to remine the strait with unmanned surface vessels since November 29."
+    },
+    {
+     "publisher": "Army Recognition",
+     "title": "U.S. Navy Expands Unmanned Mine Hunting After Retiring Avenger Ships Amid New Hormuz Mine Threats",
+     "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-expands-unmanned-mine-hunting-after-retiring-avenger-ships-amid-new-hormuz-mine-threats",
+     "date": "2026-11-02",
+     "opened": true,
+     "quote": "the retirement of four Avenger-class mine countermeasures ships stationed in Bahrain in September 2025"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f09",
+   "claim": "US drone boats have twice picked American aircrew out of the sea, on 8 June and 4 December.",
+   "value": "2",
+   "unit": "rescues",
+   "trueFor": "2026-06-08 to 2026-12-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The Navy does not say how many drone boats it has in the Gulf. Iran says it has seized three this month. The US denies that the boat used in the F-16 rescue was taken and has not confirmed the others.",
+   "pages": [
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "U.S. launches new attacks on Iran in response to downing of helicopter, CENTCOM says",
+     "url": "https://www.nbcnews.com/news/us-news/pilots-fine-us-military-helicopter-goes-down-strait-hormuz-rcna349137",
+     "date": "2026-06-09",
+     "opened": true,
+     "quote": "an unmanned boat rescued two crew members after the aircraft went down off Oman."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+     "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "a Saronic Corsair drone boat was involved in the rescue."
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "the second rescue of US aircrew by this type of craft in the war."
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Iran says it seized a third US drone boat in Hormuz - US hasn't confirmed it",
+     "url": "https://gulfnews.com/world/mena/irans-irgc-says-it-seized-a-third-us-drone-boat-in-hormuz-the-us-hasnt-confirmed-it-1.500785558",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "has not been independently verified."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f10",
+   "claim": "The United States says no Navy warship has been hit in the war.",
+   "value": "0",
+   "unit": "acknowledged hits on Navy warships",
+   "trueFor": "2026-02-28 to 2026-11-28",
+   "status": "attributed",
+   "attribution": "US Central Command statements on the attacks Iran has claimed",
+   "caveat": "Officials called some of September's missile attacks close calls. At least 115 sailors have been wounded in action, 29 of them added in September with no attack announced. A cruise missile hit a ship carrying Marines on 14 September; an official said it was not a Navy ship. Iran claims several hits.",
+   "pages": [
+    "forces",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+     "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it attacked US Navy ships after they targeted Iranian tanker",
+     "url": "https://www.aljazeera.com/news/2026/5/7/explosions-heard-in-iran-as-state-media-reports-clashes-with-us-navy",
+     "date": "2026-05-07",
+     "opened": true,
+     "quote": "No US assets were struck."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "US officials described some of the attacks as “close calls.”"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Navy orders commands to document Iran war injuries for future disability claims",
+     "url": "https://www.stripes.com/branches/navy/2026-12-20/navy-epic-fury-injury-report-23812424.html",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "at least 115 sailors have been wounded in action since the war began Feb. 28,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f11",
+   "claim": "About 50,000 US service members are in the Middle East, the figure Central Command itself used in November.",
+   "value": "50,000",
+   "unit": "US service members",
+   "trueFor": "2026-11-22 to 2026-12-07",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "A round number that has barely moved since spring. The Pentagon told its own watchdogs that details are not releasable, so there is no official breakdown by country or service.",
+   "pages": [
+    "now",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "CENTCOM again cited 50,000 US service members in the region (22 NOV)."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, July 1 - September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "Details about U.S. military personnel in the region are not publicly releasable."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "More than 50,000 U.S. Service Members were deployed throughout the USCENTCOM area of responsibility (AOR) in support of OEF."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f12",
+   "claim": "About 19,000 of the troops drawn into the war are normally assigned to US Pacific Command, its commander says.",
+   "value": "19,000",
+   "unit": "troops",
+   "trueFor": "2026-12",
+   "status": "attributed",
+   "attribution": "Adm. Samuel Paparo, commander of US forces in the Pacific",
+   "caveat": "It counts troops drawn into Central Command operations. It is not clear that all were there at the same time.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Military.com",
+     "title": "Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
+     "url": "https://military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "approximately 19,000 troops assigned to U.S. Pacific Command"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f13",
+   "claim": "The 82nd Airborne Division's headquarters is running the operation that escorts oil shipments through Hormuz.",
+   "value": "1",
+   "unit": "division headquarters",
+   "trueFor": "2026-10-25 to 2026-12-06",
+   "status": "attributed",
+   "attribution": "INSS",
+   "caveat": "The Pentagon has not published the command arrangement. The division's commander flew over the strait with Central Command's chief on 25 October. INSS lists the division's helicopter brigade with it: AH-64E Apaches, UH-60M Black Hawks and CH-47F Chinooks, plus artillery, air defence and engineers.",
+   "pages": [
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "US forces led by the division are running complex operations to escort oil exports through the Strait of Hormuz."
+    },
+    {
+     "publisher": "Seapower Magazine, carrying a CENTCOM release",
+     "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
+     "url": "https://seapowermagazine.org/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+     "date": "2026-10-26",
+     "opened": true,
+     "quote": "U.S. Army Maj. Gen. Brandon Tegtmeier, 82nd Airborne Division commander (right)"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f14",
+   "claim": "The US-led coalition left Iraq on 30 September, when the last of its people and equipment left Erbil.",
+   "value": "0",
+   "unit": "coalition bases left in Iraq",
+   "trueFor": "2026-09-30",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The task force's headquarters moved to Jordan. US aircraft still act over Iraq: officials told Axios that an American drone killed a militia commander and three Iranians there on 21 December.",
+   "pages": [
+    "forces",
+    "background",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "title": "US military completes withdrawal of troops from Iraq after 12-year mission",
+     "url": "https://www.foxnews.com/world/us-ends-operation-inherent-resolve-mission-iraq-final-forces-leave-erbil",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "The final removal of personnel and equipment from Erbil completed that transition on Sept. 30."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 30, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-30-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "US-led international coalition forces withdrew from Iraq on September 30"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f15",
+   "claim": "About 200 US land-based fighters were in the region in November, with no F-22s since the summer.",
+   "value": "200",
+   "unit": "land-based fighters (estimate)",
+   "trueFor": "2026-11-28",
+   "status": "attributed",
+   "attribution": "INSS, from open-source tracking",
+   "caveat": "An outside estimate from flight tracking and photographs. The Air Force does not publish squadron locations. It leaves out the jets on the two carriers.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "The estimate of about 200 land-based fighters, with no F-22s, is carried forward from the 21 NOV edition."
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 8-15, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-8-15/",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "about 200 fighters are in theater"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f16",
+   "claim": "The Air Force squadrons that trackers can name add up to 105 to 111 jets: 36 F-16Cs, 29 F-35As, 28 to 34 F-15Es and 12 A-10Cs.",
+   "value": "105-111",
+   "unit": "aircraft",
+   "trueFor": "2026-12-06",
+   "status": "attributed",
+   "attribution": "INSS graphic by wing; the addition is ours",
+   "caveat": "F-16Cs: 180th, 138th and 482nd wings. F-35As: 325th and 48th. F-15Es: 48th and 4th. A-10Cs: 23rd. It leaves out ten Marine F-35Bs, a Marine F/A-18 squadron and 12 South Dakota F-16s then on their way. INSS does not explain the gap to its own estimate of 200.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f17",
+   "claim": "No US bombers are known to be based forward for the war: the last 12 B-1Bs left Britain on 4 October.",
+   "value": "0",
+   "unit": "bombers known to be forward",
+   "trueFor": "2026-10-04 to 2026-12-05",
+   "status": "attributed",
+   "attribution": "The Pentagon and US European Command on the departure; INSS on the weeks since",
+   "caveat": "They left a week after police broke up a suspected plot to attack them with small drones. In March 18 bombers flew from Fairford. Bombers can still reach Iran from the United States, and outsiders see little of Diego Garcia.",
+   "pages": [
+    "forces",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "All B-1 Bombers Leave RAF Fairford in Hasty Departure from UK Base",
+     "url": "https://www.airandspaceforces.com/us-b-1-bombers-leave-raf-fairford-uk-base/",
+     "date": "2026-10-04",
+     "opened": true,
+     "quote": "All U.S. bombers that were deployed to RAF Fairford have redeployed to their home stations in the United States,"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "No bomber deployments to RAF Fairford, Diego Garcia or the region were identified between 29 NOV and 5 DEC."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f18",
+   "claim": "Flight trackers counted 207 US refuelling tankers in Europe and the Middle East on 1 December.",
+   "value": "207",
+   "unit": "KC-135 and KC-46 tankers",
+   "trueFor": "2026-12-01",
+   "status": "attributed",
+   "attribution": "INSS, citing the flight tracker DefenceGeek",
+   "caveat": "It counts aircraft seen by transponder across both regions, not aircraft assigned to the war. The fleet thinned to about 185 before Thanksgiving and then refilled. Tankers are the clearest outside sign of readiness for a bigger air campaign.",
+   "pages": [
+    "forces",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "one tracker counted 207 KC-135s and KC-46s in Europe and CENTCOM on 1 DEC"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 8-15, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-8-15/",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "One tracker counted 203–205 tankers on November 11, the highest number since June."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f19",
+   "claim": "The US radar, relay and patrol fleet was put at about six E-3s, six E-11As, 12 P-8As and more than two RC-135s.",
+   "value": "26+",
+   "unit": "aircraft (approximate)",
+   "trueFor": "2026-12-06",
+   "status": "attributed",
+   "attribution": "INSS graphic, from open-source tracking",
+   "caveat": "Rounded figures that INSS carries forward from week to week. Drones are not included.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f20",
+   "claim": "INSS estimates seven to nine US Patriot batteries and two or three THAAD batteries in the region.",
+   "value": "7-9 Patriot; 2-3 THAAD",
+   "unit": "batteries (estimate)",
+   "trueFor": "2026-10 to 2026-12-06",
+   "status": "attributed",
+   "attribution": "INSS graphic",
+   "caveat": "The Army publishes no number, and the graphic looks older than the report that carries it. It counts one Patriot battery sent in the autumn to a Saudi oil site and one to a Qatari gas site. A THAAD radar in Jordan was lost in the first days of the war, and officials say a Patriot radar in Bahrain was destroyed on 21 November.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "The Jerusalem Post, citing Axios",
+     "title": "US sends Patriot missile batteries to Saudi Arabia, Qatar to protect oil, gas facilities - report",
+     "url": "https://www.jpost.com/middle-east/article-910394",
+     "date": "2026-10-02",
+     "opened": true,
+     "quote": "in order to protect the countries' oil and gas facilities"
+    },
+    {
+     "publisher": "CNN via WKOW",
+     "title": "Radar bases housing key US missile interceptor hit in Jordan and UAE, satellite images show",
+     "url": "https://www.wkow.com/news/international/radar-bases-housing-key-us-missile-interceptor-hit-in-jordan-and-uae-satellite-images-show/article_00880953-1ec7-55ce-81ce-53a1ef3f329c.html",
+     "date": "2026-03-05",
+     "opened": true,
+     "quote": "The radar system for an American THAAD missile battery in Jordan was struck and apparently destroyed"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f21",
+   "claim": "US forces struck about 13,500 targets in Iran and flew about 36,000 combat sorties between 28 February and 7 April.",
+   "value": "13,500",
+   "unit": "targets struck",
+   "trueFor": "2026-02-28 to 2026-04-07",
+   "status": "attributed",
+   "attribution": "Adm. Brad Cooper and US Central Command, in the inspector general's report",
+   "caveat": "A count of targets struck, not of targets destroyed. The July campaign added more than 1,000. No total has been published for the strikes since October.",
+   "pages": [
+    "forces",
+    "timeline",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "USCENTCOM reported that it conducted approximately 36,000 combat sorties and more than 1,800 fire missions."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report: July 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
+     "date": "2026-07-25",
+     "opened": true,
+     "quote": "The United States struck 13,000 targets in 38 days during the previous phase of the war."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f22",
+   "claim": "US forces hit Iranian launch sites near Hormuz almost daily from 22 November to 2 December, mostly without announcing it, officials said.",
+   "value": "near-daily",
+   "unit": "strikes",
+   "trueFor": "2026-11-22 to 2026-12-02",
+   "status": "attributed",
+   "attribution": "Unnamed US officials, in The New York Times and NBC News",
+   "caveat": "Two institutes read the same report differently: one says near-daily, the other almost every other day. Nobody has published a list of these strikes, so the number since October is unknown. Iran said US forces struck near Jask again on 21 December.",
+   "pages": [
+    "now",
+    "forces",
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "US forces have conducted near-daily strikes on Iranian cruise missile launch sites"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "the US had struck Iran's Hormuz coast almost every other day for the previous ten days, mostly without announcing it."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update: November 18, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-18-2026",
+     "date": "2026-11-18",
+     "opened": true,
+     "quote": "The officials said that the Pentagon has not publicly acknowledged most strikes"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f23",
+   "claim": "Twenty-five US service members have died in the war, 11 of them killed by hostile action.",
+   "value": "25",
+   "unit": "US deaths",
+   "trueFor": "2026-02-28 to 2026-12-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The Pentagon splits them between two labels: 15 under Operation Epic Fury and ten under \"Overseas Operations\" since July. The hostile deaths: six at Port Shuaiba in Kuwait, one from wounds suffered in Saudi Arabia, three at Muwaffaq Salti in Jordan and one at Erbil in Iraq.",
+   "pages": [
+    "now",
+    "forces",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Senate Armed Services Committee to launch Iran war hearings in January, starting with Hegseth",
+     "url": "https://stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The Pentagon lists 25 U.S. service member deaths in operations connected to the conflict"
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Remembering America's fallen in deadliest year of combat since Afghanistan",
+     "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "At least 11 U.S. service members died due to hostile action this year"
+    },
+    {
+     "publisher": "Military Times",
+     "title": "Identities of airmen in 'non-hostile' deaths amid Iran war revealed",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "four listed as hostile and six as non-hostile"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f24",
+   "claim": "The Pentagon counts 888 US service members wounded in action.",
+   "value": "888",
+   "unit": "wounded in action",
+   "trueFor": "2026-02-28 to 2026-12-20",
+   "status": "established",
+   "attribution": "",
+   "caveat": "420 are filed under Operation Epic Fury and the rest under \"Overseas Operations\", so a reader who opens one table sees less than half. The count does not show how serious the wounds are.",
+   "pages": [
+    "now",
+    "forces",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Navy orders commands to document Iran war injuries for future disability claims",
+     "url": "https://www.stripes.com/branches/navy/2026-12-20/navy-epic-fury-injury-report-23812424.html",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "Casualties from July or later are listed under a separate category known as Overseas Operations."
+    },
+    {
+     "publisher": "NewsNation",
+     "title": "Pentagon data shows 25 US service members have died since Iran war started",
+     "url": "https://www.newsnationnow.com/us-news/military/us-military-deaths-since-iran-war-start/",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "Military Times",
+     "title": "Identities of airmen in 'non-hostile' deaths amid Iran war revealed",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/14/identities-of-airmen-in-non-hostile-deaths-amid-iran-war-revealed/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "up from 866 in early November"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f25",
+   "claim": "The Pentagon added 29 sailors and nine Marines to its wounded list in September without announcing an attack on them.",
+   "value": "38",
+   "unit": "sailors and Marines",
+   "trueFor": "2026-09",
+   "status": "established",
+   "attribution": "",
+   "caveat": "NBC found that eight of the Marines were hurt when an Iranian cruise missile hit the ship they were on in Hormuz on 14 September. The Navy says part of its own rise came from checking older records.",
+   "pages": [
+    "forces",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Navy Times",
+     "title": "38 sailors, Marines wounded this month in Middle East",
+     "url": "https://www.navytimes.com/news/your-navy/2026/09/29/38-sailors-marines-wounded-this-month-in-middle-east/",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "Twenty-nine sailors and 9 Marines were wounded in action in September."
+    },
+    {
+     "publisher": "NBC News",
+     "title": "U.S. Marines injured in recent Iranian attack",
+     "url": "https://www.nbcnews.com/politics/national-security/us-marines-injured-recent-iranian-attack-rcna600097",
+     "date": "2026-09-27",
+     "opened": true,
+     "quote": "Eight U.S. Marines were injured"
+    },
+    {
+     "publisher": "Task & Purpose",
+     "title": "More than three dozen sailors and Marines wounded this month in support of the Iran war",
+     "url": "https://taskandpurpose.com/news/iran-war-sailors-marines-wounded-september/",
+     "date": "2026-09-28",
+     "opened": true,
+     "quote": "showing nine Marines and 29 sailors"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f26",
+   "claim": "Congress's research service counts 81 US aircraft lost or damaged by early October, 45 of them MQ-9 drones.",
+   "value": "81",
+   "unit": "aircraft lost or damaged",
+   "trueFor": "2026-02-28 to 2026-10-05",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Lost and damaged are added together. It includes eight F-15Es lightly damaged in Jordan and returned to service, and six aircraft US forces blew up themselves during an April rescue inside Iran. The Congressional Budget Office, counting only what was gone by 1 August, lists 43 major items, among them 11 crewed planes, 25 drones and a THAAD radar, at $1.9 billion to $3.3 billion to replace.",
+   "pages": [
+    "forces",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Congressional Research Service",
+     "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692, version 5)",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "Some damaged aircraft may have been returned to active service."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "That is not a count of aircraft destroyed."
+    },
+    {
+     "publisher": "UPI",
+     "title": "CBO: Iran war has cost Pentagon $38B",
+     "url": "https://www.upi.com/Top_News/US/2026/09/16/Congressoinal-Budget/8981789533524/",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "including 11 fixed-wing crewed aircraft"
+    },
+    {
+     "publisher": "Army Times",
+     "title": "Iran war has cost $38 billion, depleted two-thirds of US missile interceptors, CBO says",
+     "url": "https://www.armytimes.com/news/your-army/2026/09/15/iran-war-has-cost-38-billion-depleted-two-thirds-of-us-missile-interceptors-cbo-says/",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Congressional Budget Office",
+     "title": "Estimating the Cost of Combat Operations Against Iran",
+     "url": "https://www.cbo.gov/publication/62756",
+     "date": "2026-09-15",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f27",
+   "claim": "US officials say the war has cost 51 MQ-9 Reapers and 18 MQ-1C Gray Eagles.",
+   "value": "69",
+   "unit": "large drones lost",
+   "trueFor": "2026-02-28 to 2026-12-02",
+   "status": "attributed",
+   "attribution": "US officials to The New York Times",
+   "caveat": "Officials spoke anonymously and the Pentagon has published no list. Eight were lost in November alone. Iran's Revolutionary Guards claimed 58 Reapers and 19 Gray Eagles by 21 November, not far above the American figure.",
+   "pages": [
+    "forces",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Defence Security Asia, citing The New York Times",
+     "title": "US Officials Say Iran War Losses Include 51 MQ-9 Reapers as Pentagon Shifts Drones to Hormuz",
+     "url": "https://defencesecurityasia.com/en/iran-war-us-drone-losses-mq-9-reaper-hormuz/",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "US officials say Iran war losses of 51 MQ-9 Reapers and 18 MQ-1C Gray Eagles"
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": "the IRGC's running tally (58 MQ-9s and 19 MQ-1s on 21 NOV) was not updated."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f28",
+   "claim": "Four US fighters have been shot down by friendly fire: three F-15Es by Kuwaiti forces in March and an F-16 by another US aircraft in December.",
+   "value": "4",
+   "unit": "fighters",
+   "trueFor": "2026-03-02 to 2026-12-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "All seven aircrew survived. The F-16 investigation is open, and the Air Force has not said which aircraft fired. Iranian fire is known to have brought down two US jets: an F-15E over Iran and an A-10 that was hit during the rescue that followed.",
+   "pages": [
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "Kuwaiti F/A-18 Aircraft Suspected of Shooting Down US F-15s",
+     "url": "https://www.airandspaceforces.com/kuwaiti-f-a-18s-suspected-of-shooting-down-us-f-15s/",
+     "date": "2026-03-03",
+     "opened": true,
+     "quote": "were mistakenly shot down by Kuwaiti air defenses"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "incorrect targeting by another U.S. aircraft."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "4 destroyed (3 from friendly fire and 1 from enemy fire)"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f29",
+   "claim": "Iranian strikes damaged 274 structures at 24 installations used by US forces in the war's first six months.",
+   "value": "274",
+   "unit": "damaged structures",
+   "trueFor": "2026-02-28 to 2026-08",
+   "status": "attributed",
+   "attribution": "Wall Street Journal analysis",
+   "caveat": "It counts structures seen to be damaged, not whether they mattered or have been repaired. Attacks since then are not in it.",
+   "pages": [
+    "forces",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo News, citing The Wall Street Journal",
+     "title": "Iranian Strikes Caused At Least $5 Billion In Damage To U.S. Military Bases: WSJ",
+     "url": "https://www.yahoo.com/news/us/articles/iranian-strikes-caused-least-5-151637379.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "identified 274 damaged structures at 24 installations"
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "damaged and destroyed hundreds of buildings and structures at U.S. bases"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f30",
+   "claim": "The Pentagon puts the cost of the war at $48.3 billion as of 13 November.",
+   "value": "48.3",
+   "unit": "billion US dollars",
+   "trueFor": "2026-02-28 to 2026-11-13",
+   "status": "attributed",
+   "attribution": "Pentagon estimate given to Congress",
+   "caveat": "An estimate, not an audited total. Most of it is munitions, priced at what replacements cost. It leaves out base repairs, health care and later veterans' costs. The Pentagon was still saying \"about $48 billion\" on 5 December.",
+   "pages": [
+    "now",
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Inside Defense",
+     "title": "Iran war cost has reached $48.3 billion, Navy comptroller nominee says",
+     "url": "https://insidedefense.com/insider/iran-war-cost-has-reached-483-billion-navy-comptroller-nominee-says",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "has climbed to $48.3 billion as of Nov. 13,"
+    },
+    {
+     "publisher": "Associated Press via PBS News",
+     "title": "American taxpayers' bill for Iran war grows to estimated $47.1 billion",
+     "url": "https://www.pbs.org/newshour/world/american-taxpayers-bill-for-iran-war-grows-to-estimated-47-1-billion",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "The latest estimate does not include damage to U.S. bases in the Middle East."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, July 1 - September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "estimated the cost of military activity associated with OEF to be $46.6 billion as of September 30."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f31",
+   "claim": "The Congressional Budget Office put the cost at $38.1 billion to 1 August, plus $2 billion to $3 billion for each month after.",
+   "value": "38.1",
+   "unit": "billion US dollars",
+   "trueFor": "2026-02-28 to 2026-08-01",
+   "status": "attributed",
+   "attribution": "Congressional Budget Office",
+   "caveat": "An independent estimate of military costs only. Its largest parts are $21.7 billion to replace munitions and $10.4 billion for flying hours. Carried forward to mid-November it gives $45 billion to $48 billion, close to the Pentagon's own figure.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Iran war has cost on average $246 million per day in its first five months, CBO finds",
+     "url": "https://www.cnbc.com/2026/09/15/cbo-iran-war-cost-pentagon-weapons.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "$2 billion to $3 billion for each additional month of fighting"
+    },
+    {
+     "publisher": "Army Times",
+     "title": "Iran war has cost $38 billion, depleted two-thirds of US missile interceptors, CBO says",
+     "url": "https://www.armytimes.com/news/your-army/2026/09/15/iran-war-has-cost-38-billion-depleted-two-thirds-of-us-missile-interceptors-cbo-says/",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Congressional Budget Office",
+     "title": "Estimating the Cost of Combat Operations Against Iran",
+     "url": "https://www.cbo.gov/publication/62756",
+     "date": "2026-09-15",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f32",
+   "claim": "Repairing US bases hit by Iran would cost at least $5 billion and could reach $15 billion, on top of the published war cost.",
+   "value": "5-15",
+   "unit": "billion US dollars",
+   "trueFor": "2026-10-31",
+   "status": "attributed",
+   "attribution": "Estimate reported by The Wall Street Journal",
+   "caveat": "It is not settled that every base will be rebuilt. The Pentagon's own war-cost figure says it leaves base damage out.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo News, citing The Wall Street Journal",
+     "title": "Iranian Strikes Caused At Least $5 Billion In Damage To U.S. Military Bases: WSJ",
+     "url": "https://www.yahoo.com/news/us/articles/iranian-strikes-caused-least-5-151637379.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "could reach as high as $15 billion."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f33",
+   "claim": "Congress has voted no separate money for the war; the $87.6 billion the White House asked for in June has not been approved.",
+   "value": "87.6",
+   "unit": "billion US dollars requested",
+   "trueFor": "2026-06-24 to 2026-12-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "$67.1 billion of the request was for the Pentagon, which is paying for the war from its ordinary budget. The stopgap signed on 12 December runs to 19 March and sets no limits on the war. We found no later vote on the request.",
+   "pages": [
+    "forces",
+    "analysis",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, July 1 - September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "As Congress did not appropriate funds for OEF in FY 2026, the DoW used base budget funds"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "a stop-gap funding bill that does not include any limits on the US-Israel war with Iran"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "It also includes temporary funding for most other federal agencies through March 19."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f34",
+   "claim": "About two-thirds of the prewar US stock of Patriot interceptors has been fired.",
+   "value": "two-thirds",
+   "unit": "of prewar inventory",
+   "trueFor": "2026-02-28 to 2026-11-10",
+   "status": "attributed",
+   "attribution": "CSIS (Mark Cancian and Chris Park); the Congressional Budget Office gives a similar range",
+   "caveat": "Outside estimates built from budget papers and press reports. The real numbers are classified. CSIS put the prewar stock at about 2,330 and says half the THAAD stock has gone too.",
+   "pages": [
+    "forces",
+    "analysis",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Military.com",
+     "title": "Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
+     "url": "https://military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "two-thirds of prewar Patriot stocks"
+    },
+    {
+     "publisher": "Fortune",
+     "title": "America's missile stockpiles will take years to rebuild after Iran - and a watchdog warns the Pentagon has a blind spot",
+     "url": "https://fortune.com/2026/11/26/tomahawk-patriot-missile-stockpile-gao-pentagon-replenish/",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "about two-thirds of the prewar Patriot interceptor inventory has been expended against Iranian ballistic missiles."
+    },
+    {
+     "publisher": "Army Times",
+     "title": "Iran war has cost $38 billion, depleted two-thirds of US missile interceptors, CBO says",
+     "url": "https://www.armytimes.com/news/your-army/2026/09/15/iran-war-has-cost-38-billion-depleted-two-thirds-of-us-missile-interceptors-cbo-says/",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "consumed between one-half and two-thirds of the U.S. inventory of certain missile-defense interceptors."
+    },
+    {
+     "publisher": "CSIS",
+     "title": "Munition Inventories: An Update Amid Renewed War Risk",
+     "url": "https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk",
+     "date": "2026-11-10",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f35",
+   "claim": "CSIS estimated in late July that 759 to 827 Patriot and 234 to 278 THAAD interceptors were left.",
+   "value": "759-827 Patriot; 234-278 THAAD",
+   "unit": "interceptors (estimate)",
+   "trueFor": "2026-07-27",
+   "status": "attributed",
+   "attribution": "CSIS",
+   "caveat": "Five months old: new deliveries and more firing both move the number. A Patriot round costs about $4 million, a THAAD about $12 million and an SM-3 about $28 million, by the Congressional Budget Office's figures.",
+   "pages": [
+    "forces",
+    "analysis",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Iran war has consumed nearly 67% of US Patriot interceptor stockpile, report says",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-07-30/iran-war-missile-stockpiles-patriots-22406307.html",
+     "date": "2026-07-30",
+     "opened": true,
+     "quote": "the U.S. has between 759 and 827 Patriot interceptors left, roughly a third of its prewar inventory."
+    },
+    {
+     "publisher": "CSIS",
+     "title": "Renewed Iran War Would Test Diminished Interceptor Inventories",
+     "url": "https://www.csis.org/analysis/renewed-iran-war-would-test-diminished-interceptor-inventories",
+     "date": "2026-07-27",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f36",
+   "claim": "US forces fired more than 1,000 Tomahawk and 1,100 JASSM cruise missiles in the first 39 days.",
+   "value": "1,000+ Tomahawk; 1,100+ JASSM",
+   "unit": "cruise missiles",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "CSIS, using Wall Street Journal and New York Times reporting",
+   "caveat": "That is about a third of the 3,100 Tomahawks and a quarter of the 4,400 JASSMs that CSIS thinks the US had before the war. Later use is small by comparison and has not been counted publicly.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CSIS",
+     "title": "Last Rounds? Status of Key Munitions at the Iran War Ceasefire",
+     "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-04/260424_Cancian_Park_Last_Rounds.pdf",
+     "date": "2026-04-24",
+     "opened": true,
+     "quote": "In the 39 days of the air and missile campaign before the ceasefire, U.S. forces heavily used the seven munitions in Table 1."
+    },
+    {
+     "publisher": "Fortune",
+     "title": "America's missile stockpiles will take years to rebuild after Iran - and a watchdog warns the Pentagon has a blind spot",
+     "url": "https://fortune.com/2026/11/26/tomahawk-patriot-missile-stockpile-gao-pentagon-replenish/",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "U.S. destroyers and submarines have fired about a third of the prewar Tomahawk inventory."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f37",
+   "claim": "Refilling the missile stocks used in the first 39 days takes three and a half to more than five years, depending on the type.",
+   "value": "42-64",
+   "unit": "months to deliver",
+   "trueFor": "2026-04-24",
+   "status": "attributed",
+   "attribution": "CSIS",
+   "caveat": "Months run from the money being voted to the last delivery: Patriot 42, PrSM 46, Tomahawk 47, JASSM 48, THAAD and SM-6 53, SM-3 64. Missiles already on order shorten it: CSIS puts the return to prewar levels at one to four years. It also judged that the US has enough to keep fighting this war; the risk is in a later one.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CSIS",
+     "title": "Last Rounds? Status of Key Munitions at the Iran War Ceasefire",
+     "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-04/260424_Cancian_Park_Last_Rounds.pdf",
+     "date": "2026-04-24",
+     "opened": true,
+     "quote": "Rebuilding to prewar levels for the seven munitions will take from one to four years as missiles in the pipeline are delivered."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f38",
+   "claim": "US and partner air defences in the region had shot down more than 6,000 one-way drones and 1,500 ballistic missiles by 30 June.",
+   "value": "1,500+",
+   "unit": "ballistic missiles intercepted",
+   "trueFor": "2026-02-28 to 2026-06-30",
+   "status": "attributed",
+   "attribution": "US officials, in the inspector general's report",
+   "caveat": "A military claim about interceptions, not a count of what got through. The UAE alone claimed 537 ballistic missiles and 2,256 drones engaged by 8 April. No later regional total has been published.",
+   "pages": [
+    "forces",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "more than 6,000 OWUAS and more than 1,500 ballistic missiles"
+    },
+    {
+     "publisher": "Gulf News, citing the UAE Ministry of Defence",
+     "title": "UAE air defences intercept 17 ballistic missiles and 35 drones",
+     "url": "https://gulfnews.com/uae/government/uae-air-defences-intercept-17-ballistic-missiles-and-35-uavs-1.500500178",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "engaged a total of 537 ballistic missiles"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f39",
+   "claim": "British Typhoons fly defensive patrols over Saudi Arabia under a mission announced on 20 October.",
+   "value": "not disclosed",
+   "unit": "aircraft",
+   "trueFor": "2026-10-20 to 2026-12-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "London has not said how many jets there are or where they are based. We found no announced Typhoon shoot-down over Saudi Arabia.",
+   "pages": [
+    "forces",
+    "yemen",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "title": "Operational update 20 October: UK military support to the Kingdom of Saudi Arabia",
+     "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+     "date": "2026-10-20",
+     "opened": false,
+     "quote": "These aircraft will operate in a defensive role and will not conduct offensive strikes against the Houthis."
+    },
+    {
+     "publisher": "The National",
+     "title": "Saudi Arabia steps up European defence diplomacy amid escalating Houthi attacks",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "the Typhoons' role is defensive"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f40",
+   "claim": "Italy has sent Saudi Arabia four Eurofighters, SAMP/T air-defence batteries and Kronos radars; France has pledged troops and air defences for the port of Yanbu.",
+   "value": "4",
+   "unit": "Italian Eurofighters",
+   "trueFor": "2026-09-24 to 2026-12-23",
+   "status": "attributed",
+   "attribution": "The National and Militarnyi, citing the governments",
+   "caveat": "These defend Saudi Arabia against the Houthis; they are not part of US strikes on Iran. Greece also keeps a Patriot battery in the kingdom.",
+   "pages": [
+    "forces",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Saudi Arabia steps up European defence diplomacy amid escalating Houthi attacks",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Rome's contribution includes four Eurofighter aircraft"
+    },
+    {
+     "publisher": "Militarnyi",
+     "title": "France to Deploy Troops and Air Defense to Saudi Arabia for Yanbu Port Protection",
+     "url": "https://militarnyi.com/en/news/france-to-deploy-troops-and-air-defense-to-saudi-arabia-for-yanbu-port-protection/",
+     "date": "2026-09-25",
+     "opened": true,
+     "quote": "France will deploy troops and air defense systems to Saudi Arabia to protect the Red Sea port city of Yanbu."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f41",
+   "claim": "Pakistan announced on 29 November that it is sending troops to Saudi Arabia, without saying how many.",
+   "value": "not disclosed",
+   "unit": "troops",
+   "trueFor": "2026-11-29",
+   "status": "established",
+   "attribution": "",
+   "caveat": "In May Reuters reported about 8,000 Pakistani troops, some 16 jets and an HQ-9 air-defence system already committed under the two countries' pact, citing officials it did not name. Pakistan has not confirmed those numbers.",
+   "pages": [
+    "forces",
+    "yemen",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via NBC News",
+     "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "url": "https://www.nbcnews.com/world/saudi-arabia/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-attacks-rcna611748",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses."
+    },
+    {
+     "publisher": "The Wire, carrying Reuters",
+     "title": "Pakistan Sends 8,000 Troops, Fighter Jets And Air Defence to Saudi Arabia",
+     "url": "https://m.thewire.in/article/world/pakistan-sends-8000-troops-fighter-jets-and-air-defence-to-saudi-arabia",
+     "date": "2026-05-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f42",
+   "claim": "Egypt has confirmed that its troops are in Saudi Arabia guarding what it calls sensitive sites.",
+   "value": "not disclosed",
+   "unit": "troops",
+   "trueFor": "2026-11-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Sources told The National that the troops number in the hundreds. The Rafale squadron and helicopters come from one unnamed Egyptian officer quoted by Middle East Eye.",
+   "pages": [
+    "forces",
+    "yemen",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Egyptian Foreign Minister says country's military is helping Saudi Arabia defend 'sensitive' sites",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/11/egypts-foreign-minister-says-countrys-military-is-helping-saudi-arabia-defend-sensitive-sites/",
+     "date": "2026-11-11",
+     "opened": true,
+     "quote": "We already have a military presence there at the request of our brothers and sisters in Saudi Arabia"
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Egypt deployed forces to Saudi Arabia before Sisi's public pledge of military support, sources say",
+     "url": "https://www.middleeasteye.net/news/egypt-deployed-forces-saudi-arabia-before-sisi-pledge-military-support",
+     "date": "2026-11-11",
+     "opened": true,
+     "quote": "The deployment included a squadron of Rafale fighter jets, eight helicopters and four large transport aircraft,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f43",
+   "claim": "Bahrain and Kuwait secretly bombed drone and missile sites inside Iran in July, The Wall Street Journal reported.",
+   "value": "2",
+   "unit": "Gulf air forces",
+   "trueFor": "2026-07",
+   "status": "disputed",
+   "attribution": "The Wall Street Journal, citing unnamed people",
+   "caveat": "Kuwait's ambassador in Washington denied it, and Bahrain did not comment. The report says the UAE gave intelligence and air cover. It would be the first time Bahrain or Kuwait had struck Iran directly.",
+   "pages": [
+    "forces",
+    "timeline",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The Jerusalem Post, citing The Wall Street Journal",
+     "title": "Bahrain, Kuwait secretly sent fighter jets to strike Iran earlier this month - report",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-903577",
+     "date": "2026-07-24",
+     "opened": true,
+     "quote": "Bahrain and Kuwait secretly carried out airstrikes on Iranian drone and missile sites"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report: July 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
+     "date": "2026-07-25",
+     "opened": true,
+     "quote": "Bahrain has reportedly participated in US airstrikes on Iran since July 11"
+    },
+    {
+     "publisher": "Militarnyi, citing The Wall Street Journal",
+     "title": "WSJ: Bahrain and Kuwait Secretly Carried Out Airstrikes on Iran",
+     "url": "https://militarnyi.com/en/news/bahrain-kuwait-secret-airstrikes-on-iran/",
+     "date": "2026-07-25",
+     "opened": true,
+     "quote": "later denied his country's involvement in the strikes against Iran."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f44",
+   "claim": "Saudi Arabia joined the United States in bombing Iran-backed militias in Iraq on 28 July.",
+   "value": "1",
+   "unit": "joint operation",
+   "trueFor": "2026-07-28",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Both governments announced it. Washington said the militias had launched about 30 drone attacks in 72 hours.",
+   "pages": [
+    "forces",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor",
+     "title": "US, Saudi Arabia strike Iran-aligned militias in Iraq as IRGC targets US forces in Jordan",
+     "url": "https://www.al-monitor.com/originals/2026/07/us-saudi-arabia-strike-iran-aligned-militias-iraq-irgc-targets-us-forces-jordan",
+     "date": "2026-07-28",
+     "opened": true,
+     "quote": "The United States and Saudi Arabia said late Tuesday they struck Iran-aligned Iraqi militias in eastern Iraq"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-f45",
+   "claim": "The European naval mission planned for Hormuz has not started; its ships are waiting for calmer conditions.",
+   "value": "0",
+   "unit": "European ships escorting in Hormuz under the plan",
+   "trueFor": "2026-09-28 to 2026-12-06",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Britain and France lead the plan, which depends on what they call a permissive environment. By late September British, Dutch, Italian and German ships had gone home or were on their way. The US is escorting ships without them.",
+   "pages": [
+    "forces",
+    "hormuz",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "French warships 'ready to go now' for Gulf deployment, says admiral",
+     "url": "https://www.thenationalnews.com/news/europe/2026/10/06/french-warships-ready-to-go-now-for-gulf-deployment-says-admiral/",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "We have two minehunters ready to not only be deployed but ready to operate in the Middle East,"
+    },
+    {
+     "publisher": "USNI News",
+     "title": "EU Needs More Ships for Red Sea; European Navies Adjust Hormuz Deployments",
+     "url": "https://news.usni.org/2026/09/28/eu-needs-more-ships-for-red-sea-european-navies-adjust-hormuz-deployments",
+     "date": "2026-09-28",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "no allied aircraft carrier or destroyer was confirmed in the area this week."
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "us-coalition-forces-e01",
+   "date": "2026-02-28",
+   "title": "United States opens Operation Epic Fury against Iran",
+   "what": "US forces began a 38-day air and missile campaign alongside Israel. Central Command later counted about 13,500 targets struck and 36,000 combat sorties by 7 April.",
+   "why": "It is the start of the war and the period that used up most of the missiles the US is now short of.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, April 1 - June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "USCENTCOM reported that it conducted approximately 36,000 combat sorties and more than 1,800 fire missions."
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Navy orders commands to document Iran war injuries for future disability claims",
+     "url": "https://www.stripes.com/branches/navy/2026-12-20/navy-epic-fury-injury-report-23812424.html",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "since the war began Feb. 28,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e02",
+   "date": "2026-03-01",
+   "title": "Drone strike kills six US soldiers in Kuwait",
+   "what": "A jet-powered Iranian drone hit a US command post at Port Shuaiba on the second day of the war. Six soldiers were killed; an Army inquiry later found that sensors had not picked the drone up.",
+   "why": "It is still the deadliest attack on US forces in the war.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Army"
+   ],
+   "place": "Port Shuaiba, Kuwait",
+   "lat": 29.04,
+   "lon": 48.16,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Remembering America's fallen in deadliest year of combat since Afghanistan",
+     "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "At least 11 U.S. service members died due to hostile action this year"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, December 2, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-2-2026",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "killing six US service members."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e03",
+   "date": "2026-03-02",
+   "title": "Kuwaiti forces mistakenly shoot down three US F-15Es",
+   "what": "Three US F-15E jets were shot down over Kuwait at about 7 a.m. All six crew ejected and survived. A Kuwaiti F/A-18 is the suspected shooter.",
+   "why": "One mistake cost more crewed US fighters than Iran has shot down in the whole war.",
+   "category": "strike",
+   "actors": [
+    "Kuwait",
+    "US Air Force"
+   ],
+   "place": "Kuwait",
+   "lat": 29.3,
+   "lon": 47.7,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "Kuwaiti F/A-18 Aircraft Suspected of Shooting Down US F-15s",
+     "url": "https://www.airandspaceforces.com/kuwaiti-f-a-18s-suspected-of-shooting-down-us-f-15s/",
+     "date": "2026-03-03",
+     "opened": true,
+     "quote": "were mistakenly shot down by Kuwaiti air defenses"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e04",
+   "date": "2026-03-02",
+   "title": "Satellite image shows US THAAD radar in Jordan destroyed",
+   "what": "An image taken on 2 March shows debris around a blackened THAAD radar at Muwaffaq Salti Air Base. Buildings that house similar radars were hit at two sites in the UAE.",
+   "why": "Iran went after the sensors first, a pattern it returned to in November and December.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Army"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.83,
+   "lon": 36.79,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CNN via WKOW",
+     "title": "Radar bases housing key US missile interceptor hit in Jordan and UAE, satellite images show",
+     "url": "https://www.wkow.com/news/international/radar-bases-housing-key-us-missile-interceptor-hit-in-jordan-and-uae-satellite-images-show/article_00880953-1ec7-55ce-81ce-53a1ef3f329c.html",
+     "date": "2026-03-05",
+     "opened": true,
+     "quote": "A satellite image taken on March 2, 2026, shows debris surrounding a blackened THAAD radar"
+    },
+    {
+     "publisher": "UPI",
+     "title": "CBO: Iran war has cost Pentagon $38B",
+     "url": "https://www.upi.com/Top_News/US/2026/09/16/Congressoinal-Budget/8981789533524/",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e05",
+   "date": "2026-03-04",
+   "title": "US submarine sinks Iranian frigate Dena off Sri Lanka",
+   "what": "A US attack submarine sank the frigate IRIS Dena with one torpedo about 20 nautical miles south of Galle. Sri Lankan officials put the dead at 80 or more; 32 people were rescued.",
+   "why": "The Pentagon called it the first American torpedo kill since the Second World War, far outside the Gulf.",
+   "category": "maritime",
+   "actors": [
+    "US Navy",
+    "Iranian Navy"
+   ],
+   "place": "South of Galle, Sri Lanka",
+   "lat": 5.7,
+   "lon": 80.2,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Military.com",
+     "title": "'Quiet Death': US Sub Sinks Iranian Frigate, First Torpedo Kill Since WWII",
+     "url": "https://www.military.com/daily-news/investigations-and-features/2026/03/04/quiet-death-us-submarine-sinks-iranian-frigate-first-torpedo-kill-wwii.html",
+     "date": "2026-03-04",
+     "opened": true,
+     "quote": "a single Mark 48 torpedo fired from a U.S. Navy fast-attack submarine."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e06",
+   "date": "2026-03-12",
+   "title": "Six US airmen die in tanker crash in Iraq",
+   "what": "A KC-135 refuelling plane went down in western Iraq after what is believed to be a collision with another KC-135, which landed safely. All six aboard died.",
+   "why": "It is one of the war's two deadliest days for US forces, and enemy fire had no part in it.",
+   "category": "strike",
+   "actors": [
+    "US Air Force"
+   ],
+   "place": "Western Iraq",
+   "lat": 33.0,
+   "lon": 41.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "Six Airmen Dead in KC-135 Crash, First Air Force Fatalities in Iran War",
+     "url": "https://www.airandspaceforces.com/six-airmen-confirmed-dead-kc-135-crash-iran/",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "was not caused by hostile or friendly fire."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e07",
+   "date": "2026-03-27",
+   "title": "Iranian strike wrecks US radar plane at Saudi base",
+   "what": "An attack on Prince Sultan Air Base wounded at least ten Americans and damaged tankers. Photographs show an E-3 Sentry with its rear fuselage burned out.",
+   "why": "The Air Force has very few E-3s. It has not publicly confirmed the loss.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Air Force"
+   ],
+   "place": "Prince Sultan Air Base, Saudi Arabia",
+   "lat": 24.06,
+   "lon": 47.58,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Images Show E-3 Sentry Totally Destroyed From Iranian Strike (Updated)",
+     "url": "https://www.twz.com/air/images-purportedly-show-e-3-sentry-totally-destroyed-from-iranian-strike",
+     "date": "2026-03-29",
+     "opened": true,
+     "quote": "The photos show E-3 serial #81-0005's rear fuselage totally burned out and destroyed."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e08",
+   "date": "2026-04-03",
+   "title": "F-15E shot down over Iran; both crew rescued",
+   "what": "Iran shot down an F-15E. The pilot was recovered quickly and the second officer by 5 April. US forces blew up two MC-130J transports and four small helicopters they had to leave behind.",
+   "why": "It was the only US jet lost to Iranian fire over Iran that Washington has acknowledged, and the rescue cost more aircraft than the shoot-down.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Air Force"
+   ],
+   "place": "Isfahan province, Iran",
+   "lat": 32.0,
+   "lon": 51.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "FlightGlobal",
+     "title": "Two US MC-130s destroyed on the ground inside Iran as part of pilot rescue mission",
+     "url": "https://www.flightglobal.com/archive/2026/04/two-us-mc-130s-destroyed-on-the-ground-inside-iran-as-part-of-f-15e-rescue-mission/",
+     "date": "2026-04-05",
+     "opened": true,
+     "quote": "Two US military special operations transport aircraft were abandoned and destroyed on the ground inside Iran"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e09",
+   "date": "2026-04-13",
+   "title": "US begins naval blockade of Iranian ports",
+   "what": "US forces started stopping ships going to or from Iranian ports. It followed the failure of a first round of talks on 11 and 12 April.",
+   "why": "It turned a bombing campaign into a siege, the shape the war has kept.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "On 13 April, US forces began a blockade of Iranian ports, lifted in June and reimposed on 14 July."
+    },
+    {
+     "publisher": "The Aviationist",
+     "title": "U.S. Seizes Iranian-Flagged Cargo Ship Violating Blockade",
+     "url": "https://theaviationist.com/2026/04/20/us-seizes-iranian-mv-touska/",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "A day later, CENTCOM started enforcing the blockade."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e10",
+   "date": "2026-04-19",
+   "title": "US destroyer disables and Marines seize Iranian ship Touska",
+   "what": "The destroyer Spruance fired into the engine room of the cargo ship Touska in the north Arabian Sea. Marines of the 31st Marine Expeditionary Unit then boarded and took it.",
+   "why": "It was the first seizure of the blockade.",
+   "category": "maritime",
+   "actors": [
+    "US Navy",
+    "US Marine Corps",
+    "Iran"
+   ],
+   "place": "North Arabian Sea",
+   "lat": 24.0,
+   "lon": 61.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Aviationist",
+     "title": "U.S. Seizes Iranian-Flagged Cargo Ship Violating Blockade",
+     "url": "https://theaviationist.com/2026/04/20/us-seizes-iranian-mv-touska/",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "The U.S. has seized the Iranian-flagged cargo ship M/V Touska,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e11",
+   "date": "2026-04-23",
+   "title": "Third US carrier arrives, first such gathering since 2003",
+   "what": "George H.W. Bush reached Central Command's waters and joined Abraham Lincoln and Gerald R. Ford. Together they had more than 200 aircraft and about 15,000 sailors and Marines.",
+   "why": "It was the naval high point of the war; today there are two.",
+   "category": "maritime",
+   "actors": [
+    "US Navy"
+   ],
+   "place": "Indian Ocean and Arabian Sea",
+   "lat": 15.0,
+   "lon": 62.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "3 US aircraft carriers in Middle East for first time in decades",
+     "url": "https://www.stripes.com/branches/navy/2026-04-24/bush-aircraft-carrier-middle-east-indian-ocean-21471610.html",
+     "date": "2026-04-24",
+     "opened": true,
+     "quote": "more than 200 Navy aircraft and some 15,000 sailors and Marines"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e12",
+   "date": "2026-05-07",
+   "title": "US destroyers and Iran exchange fire near Hormuz",
+   "what": "Iran fired missiles and drones at three US destroyers and claimed significant damage. Central Command said it intercepted the attack, struck back and lost nothing.",
+   "why": "It set the pattern for the rest of the year: an Iranian claim of a hit, an American denial, no outside proof.",
+   "category": "maritime",
+   "actors": [
+    "US Navy",
+    "IRGC Navy"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it attacked US Navy ships after they targeted Iranian tanker",
+     "url": "https://www.aljazeera.com/news/2026/5/7/explosions-heard-in-iran-as-state-media-reports-clashes-with-us-navy",
+     "date": "2026-05-07",
+     "opened": true,
+     "quote": "No US assets were struck."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e13",
+   "date": "2026-05-16",
+   "title": "Gerald R. Ford returns after record 326-day deployment",
+   "what": "The carrier came home to Norfolk after 326 days away, including the opening campaign against Iran.",
+   "why": "It is the longest US carrier deployment since Vietnam, and George H.W. Bush is on course to pass it.",
+   "category": "maritime",
+   "actors": [
+    "US Navy"
+   ],
+   "place": "Norfolk, Virginia",
+   "lat": 36.95,
+   "lon": -76.33,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Home at last: USS Gerald R. Ford returns after record-setting deployment",
+     "url": "https://www.stripes.com/branches/navy/2026-05-16/ford-carrier-strike-group-homecoming-21680687.html",
+     "date": "2026-05-16",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+     "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e14",
+   "date": "2026-06-08",
+   "title": "Drone boat rescues US Apache crew off Oman",
+   "what": "An AH-64 Apache went down off Oman and an unmanned Navy boat found the two soldiers in the water. A US official said an Iranian drone brought it down. US strikes on Iran followed the next day.",
+   "why": "Central Command called it the first time a sea drone had carried out such a rescue.",
+   "category": "maritime",
+   "actors": [
+    "US Army",
+    "US Navy",
+    "Iran"
+   ],
+   "place": "Off Oman, near the Strait of Hormuz",
+   "lat": 26.0,
+   "lon": 56.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "U.S. launches new attacks on Iran in response to downing of helicopter, CENTCOM says",
+     "url": "https://www.nbcnews.com/news/us-news/pilots-fine-us-military-helicopter-goes-down-strait-hormuz-rcna349137",
+     "date": "2026-06-09",
+     "opened": true,
+     "quote": "A Task Force 59 unmanned surface vessel, essentially a drone boat, found and rescued the soldiers"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e15",
+   "date": "2026-06-18",
+   "title": "US lifts blockade after signing deal with Iran",
+   "what": "Central Command said all blockade enforcement had stopped after Washington and Tehran signed a memorandum. By then 139 ships had been turned away. US forces stayed in the region.",
+   "why": "The pause lasted less than four weeks.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "DPA via Yahoo News",
+     "title": "US lifts naval blockade of Iranian ports after deal signed",
+     "url": "https://www.yahoo.com/news/politics/articles/us-lifts-naval-blockade-iranian-191341763.html",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "All US military blockade enforcement efforts have ceased,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e16",
+   "date": "2026-07-12",
+   "title": "US resumes nightly strikes on Iran",
+   "what": "US forces began nightly waves of strikes on command posts, drone stores, coastal radars and naval sites. They ran until 24 July and hit more than 1,000 targets.",
+   "why": "It ended the June truce and brought Iranian fire back onto US bases in Bahrain, Kuwait and Jordan.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Southern Iran",
+   "lat": 27.2,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report: July 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
+     "date": "2026-07-25",
+     "opened": true,
+     "quote": "The United States has conducted nightly waves of strikes in Iran since July 12"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e17",
+   "date": "2026-07-14",
+   "title": "US reimposes blockade of Iranian ports",
+   "what": "The naval blockade restarted, two days into the new round of strikes. It has run without a break since.",
+   "why": "This is the blockade still in force: 175 ships turned back and eight disabled by 22 December, on the American count.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "lifted in June and reimposed on 14 July."
+    },
+    {
+     "publisher": "ENGINE",
+     "title": "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends",
+     "url": "https://www.engine.online/news/middle-east-war-strait-of-hormuz-remains-volatile-chokepoint-as-2026-ends-85fa",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e18",
+   "date": "2026-07-18",
+   "title": "Iranian missiles kill three US soldiers in Jordan",
+   "what": "Iran hit Muwaffaq Salti Air Base with ballistic missiles on 17 and 18 July. One struck housing units. Three soldiers from air-defence battalions died.",
+   "why": "They were the first Americans killed by enemy fire since March.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Army"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.83,
+   "lon": 36.79,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report, July 21, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-21-2026",
+     "date": "2026-07-21",
+     "opened": true,
+     "quote": "The first two Iranian missiles reportedly struck a gym and an empty aircraft hangar"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Who were the 4 US soldiers killed in Iranian attacks over the weekend?",
+     "url": "https://abcnews.com/Politics/3-us-soldiers-killed-iranian-attacks-weekend/story?id=134950485",
+     "date": "2026-07-22",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Remembering America's fallen in deadliest year of combat since Afghanistan",
+     "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e19",
+   "date": "2026-07-24",
+   "title": "US pauses strikes after more than 1,000 targets",
+   "what": "The nightly strikes stopped on 24 July. The blockade stayed in place, and four days later Iran fired on US forces in Jordan again.",
+   "why": "Large-scale American bombing of Iran has not resumed since.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report: July 25, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-25-2026",
+     "date": "2026-07-25",
+     "opened": true,
+     "quote": "US forces have struck over 1,000 targets"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update Evening Special Report: July 29, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-evening-special-report-july-29-2026",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "ended a four-day pause in fighting between the United States and Iran."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e20",
+   "date": "2026-07-28",
+   "title": "US and Saudi Arabia strike Iran-backed militias in Iraq",
+   "what": "Both countries said they hit militias in eastern Iraq that had been firing drones into Saudi Arabia. The same night Iran fired missiles at US forces in Jordan; Central Command said all were intercepted.",
+   "why": "It was the first time Saudi Arabia openly joined American strikes in this war.",
+   "category": "regional",
+   "actors": [
+    "United States",
+    "Saudi Arabia",
+    "Iraqi militias",
+    "Iran"
+   ],
+   "place": "Eastern Iraq",
+   "lat": 33.3,
+   "lon": 45.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor",
+     "title": "US, Saudi Arabia strike Iran-aligned militias in Iraq as IRGC targets US forces in Jordan",
+     "url": "https://www.al-monitor.com/originals/2026/07/us-saudi-arabia-strike-iran-aligned-militias-iraq-irgc-targets-us-forces-jordan",
+     "date": "2026-07-28",
+     "opened": true,
+     "quote": "The United States and Saudi Arabia said late Tuesday they struck Iran-aligned Iraqi militias in eastern Iraq"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e21",
+   "date": "2026-08-28",
+   "title": "US says Hormuz shipping lanes are cleared of mines",
+   "what": "Adm. Brad Cooper said every mine in the shipping lanes was gone, after months of work by divers, SEALs and aircraft. He gave no number. Officials said 11 of more than 200 objects were real mines.",
+   "why": "It opened the way for the US-guarded traffic that now carries most Gulf oil out.",
+   "category": "maritime",
+   "actors": [
+    "US Navy",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "US forces 'got the job done' in clearing mines from Strait of Hormuz, CENTCOM boss says",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-08-28/cooper-hormuz-iran-mines-navy-centcom-22682672.html",
+     "date": "2026-08-28",
+     "opened": true,
+     "quote": "The circumstances were challenging and dangerous to say the least, but we got the job done."
+    },
+    {
+     "publisher": "Fox News via KOTA Radio",
+     "title": "Inside the dangerous US mission that cleared Iran's mines from Hormuz shipping lanes",
+     "url": "https://www.kotaradio.com/2026/08/31/inside-the-dangerous-us-mission-that-cleared-irans-mines-from-hormuz-shipping-lanes/",
+     "date": "2026-08-31",
+     "opened": true,
+     "quote": "11 were actual mines, and only a few had been properly deployed."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e22",
+   "date": "2026-09-01",
+   "title": "US strikes Iranian radars, coastal sites and minelaying gear",
+   "what": "Central Command said it hit air defences, radars, naval sites and mine-laying equipment on Iran's coast.",
+   "why": "It broke a month of relative quiet and began the hardest stretch of the autumn.",
+   "category": "strike",
+   "actors": [
+    "US Central Command",
+    "Iran"
+   ],
+   "place": "Hormozgan coast, Iran",
+   "lat": 26.9,
+   "lon": 56.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 2, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-2-2026",
+     "date": "2026-09-02",
+     "opened": true,
+     "quote": "CENTCOM confirmed that its September 1 strikes targeted Iranian air defense sites, radar systems, maritime assets and facilities, mine-laying capabilities, and communications sites."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e23",
+   "date": "2026-09-05",
+   "title": "Iran fires missiles at US carrier; three tankers hit",
+   "what": "Iran's Revolutionary Guards fired on a US carrier and a destroyer, which Central Command said evaded the attacks. US forces then disabled two Iranian tankers and destroyed a third.",
+   "why": "It was the start of a direct trade: missiles at warships, answered against Iran's tanker fleet.",
+   "category": "maritime",
+   "actors": [
+    "IRGC",
+    "US Navy"
+   ],
+   "place": "Gulf of Oman and Arabian Sea",
+   "lat": 24.5,
+   "lon": 59.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "U.S. strikes 3 Iranian oil tankers after Iran targets Navy warships, military says",
+     "url": "https://www.nbcnews.com/world/iran/us-strikes-3-iranian-oil-tankers-iran-targets-rcna596222",
+     "date": "2026-09-05",
+     "opened": true,
+     "quote": "A U.S. aircraft carrier and guided missile destroyer evaded multiple attacks"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 7, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-7-2026",
+     "date": "2026-09-07",
+     "opened": true,
+     "quote": "CENTCOM responded to the Iranian attacks by disabling two Iranian oil tankers and destroying a third"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e24",
+   "date": "2026-09-08",
+   "title": "US destroys five Iranian oil tankers",
+   "what": "US forces destroyed five Iranian crude tankers after more ballistic missiles were fired at a Navy warship. Iran said it then attacked ten ships near Hormuz.",
+   "why": "Reuters called it the biggest wave of attacks on shipping since the war began.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command",
+    "IRGC"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via Navy Times",
+     "title": "Iran and US hit tankers in biggest wave of attacks on shipping since war began",
+     "url": "https://www.navytimes.com/news/your-navy/2026/09/09/iran-and-us-hit-tankers-in-biggest-wave-of-attacks-on-shipping-since-war-began/",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "The Americans said they destroyed five Iranian oil tankers overnight."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "US forces destroyed five Iranian crude oil tankers on September 8."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e25",
+   "date": "2026-09-09",
+   "title": "Iranian missiles damage US jets at Jordan base",
+   "what": "Iran fired missiles, some with cluster warheads, at Muwaffaq Salti Air Base. An A-10 lost a wing and about eight F-15Es had light damage. More than 30 Patriot missiles were fired in defence.",
+   "why": "One night's defence used a visible share of a stock that takes years to refill.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "US Air Force",
+    "Jordan"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.83,
+   "lon": 36.79,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Aviationist",
+     "title": "Iranian Missile Strike Damages U.S. Aircraft at Muwaffaq Salti Air Base",
+     "url": "https://theaviationist.com/2026/09/10/iranian-strike-damages-u-s-aircraft-muwaffaq-salti-ab/",
+     "date": "2026-09-10",
+     "opened": true,
+     "quote": "more than 30 Patriot missiles were launched as part of the defensive effort against the Iranian missiles."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 9, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-9-2026",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Iran used cluster munition ballistic missiles in an attack on US forces in Jordan on September 9"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e26",
+   "date": "2026-09-14",
+   "title": "Cruise missile wounds eight US Marines in Hormuz",
+   "what": "An Iranian cruise missile hit a ship carrying US forces in the strait and hurt eight Marines. An official said it was not a Navy ship. The Pentagon said nothing until NBC reported it on 27 September.",
+   "why": "It showed that American losses were happening without being announced.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "US Marine Corps"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.4,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "NBC News",
+     "title": "U.S. Marines injured in recent Iranian attack",
+     "url": "https://www.nbcnews.com/politics/national-security/us-marines-injured-recent-iranian-attack-rcna600097",
+     "date": "2026-09-27",
+     "opened": true,
+     "quote": "Eight U.S. Marines were injured"
+    },
+    {
+     "publisher": "Task & Purpose",
+     "title": "More than three dozen sailors and Marines wounded this month in support of the Iran war",
+     "url": "https://taskandpurpose.com/news/iran-war-sailors-marines-wounded-september/",
+     "date": "2026-09-28",
+     "opened": true,
+     "quote": "showing nine Marines and 29 sailors"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e27",
+   "date": "2026-09-24",
+   "title": "France pledges troops and air defences for Yanbu",
+   "what": "President Emmanuel Macron said France would send troops, radars and air defences to protect the Saudi Red Sea port.",
+   "why": "Yanbu is the main way Saudi oil gets out without using Hormuz.",
+   "category": "regional",
+   "actors": [
+    "France",
+    "Saudi Arabia"
+   ],
+   "place": "Yanbu, Saudi Arabia",
+   "lat": 24.09,
+   "lon": 38.05,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Militarnyi",
+     "title": "France to Deploy Troops and Air Defense to Saudi Arabia for Yanbu Port Protection",
+     "url": "https://militarnyi.com/en/news/france-to-deploy-troops-and-air-defense-to-saudi-arabia-for-yanbu-port-protection/",
+     "date": "2026-09-25",
+     "opened": true,
+     "quote": "France will deploy troops and air defense systems to Saudi Arabia to protect the Red Sea port city of Yanbu."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e28",
+   "date": "2026-09-30",
+   "title": "US-led coalition leaves Iraq as Erbil base closes",
+   "what": "The last US personnel and equipment left Erbil Air Base, ending the mission against Islamic State in Iraq after 12 years. The coalition's headquarters moved to Jordan.",
+   "why": "It removed the American bases that Iraqi militias had been attacking, and one launching point near Iran.",
+   "category": "regional",
+   "actors": [
+    "United States",
+    "Iraq"
+   ],
+   "place": "Erbil Air Base, Iraq",
+   "lat": 36.24,
+   "lon": 43.96,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "title": "US military completes withdrawal of troops from Iraq after 12-year mission",
+     "url": "https://www.foxnews.com/world/us-ends-operation-inherent-resolve-mission-iraq-final-forces-leave-erbil",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "The final removal of personnel and equipment from Erbil completed that transition on Sept. 30."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, September 30, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-30-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "US-led international coalition forces withdrew from Iraq on September 30"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e29",
+   "date": "2026-10-04",
+   "title": "All US bombers leave Britain after plot arrests",
+   "what": "Twelve B-1B bombers flew home from RAF Fairford in a day, a week after arrests over a suspected plot against the base.",
+   "why": "No US bombers have been seen based forward for the war since.",
+   "category": "strike",
+   "actors": [
+    "US Air Force",
+    "United Kingdom"
+   ],
+   "place": "RAF Fairford, England",
+   "lat": 51.68,
+   "lon": -1.79,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "All B-1 Bombers Leave RAF Fairford in Hasty Departure from UK Base",
+     "url": "https://www.airandspaceforces.com/us-b-1-bombers-leave-raf-fairford-uk-base/",
+     "date": "2026-10-04",
+     "opened": true,
+     "quote": "All 12 American bombers deployed in Britain rapidly returned to the U.S. on Oct. 4"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e30",
+   "date": "2026-10-20",
+   "title": "Britain announces Typhoon patrols over Saudi Arabia",
+   "what": "The defence ministry said RAF Typhoons, a tanker, a transport aircraft and advisers would help defend Saudi Arabia, and would not strike the Houthis.",
+   "why": "It made Britain the first Western ally to put combat jets over the kingdom in the Houthi war.",
+   "category": "regional",
+   "actors": [
+    "United Kingdom",
+    "Saudi Arabia"
+   ],
+   "place": "Saudi Arabia",
+   "lat": 24.7,
+   "lon": 46.7,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "title": "Operational update 20 October: UK military support to the Kingdom of Saudi Arabia",
+     "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+     "date": "2026-10-20",
+     "opened": false,
+     "quote": "These aircraft will operate in a defensive role and will not conduct offensive strikes against the Houthis."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e31",
+   "date": "2026-10-25",
+   "title": "US counts 3,000 ships through Hormuz with its help",
+   "what": "Central Command's chief flew over the strait and said US forces had helped more than 3,000 ships through in six months, and 1.5 billion barrels of oil out since summer.",
+   "why": "The same count stood at nearly 1,500 ships in late August and 4,500 by 9 December.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.4,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Seapower Magazine, carrying a CENTCOM release",
+     "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
+     "url": "https://seapowermagazine.org/centcom-commander-visits-strait-of-hormuz-during-milestone-week/",
+     "date": "2026-10-26",
+     "opened": true,
+     "quote": "More than 3,000 commercial vessels have successfully transited the Strait of Hormuz"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e32",
+   "date": "2026-11-06",
+   "title": "US hits Iranian air defences on Qeshm Island",
+   "what": "US forces struck air-defence positions on the island in the strait, four days after an earlier raid there. Officials described a run of limited strikes over several weeks that had not been announced.",
+   "why": "It showed the bombing had quietly restarted on a small scale.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "IRGC"
+   ],
+   "place": "Qeshm Island, Iran",
+   "lat": 26.9,
+   "lon": 56.2,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, November 7, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-7-2026",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "The United States conducted limited strikes targeting Iranian air defense capabilities on Qeshm Island in the Strait of Hormuz on November 6"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e33",
+   "date": "2026-11-15",
+   "title": "Theodore Roosevelt strike group reaches the Middle East",
+   "what": "Theodore Roosevelt arrived with the cruiser Chosin and the destroyer Decatur and relieved George Washington. For a few days three carriers were in the region.",
+   "why": "It kept two carriers on station into the winter.",
+   "category": "maritime",
+   "actors": [
+    "US Navy"
+   ],
+   "place": "Arabian Sea",
+   "lat": 20.0,
+   "lon": 62.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "USS Theodore Roosevelt Arrives In The Middle East, Relieving USS George Washington",
+     "url": "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington",
+     "date": "2026-11-21",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Associated Press via PBS News",
+     "title": "Third U.S. aircraft carrier in Middle East as Trump keeps options open in Iran war",
+     "url": "https://www.pbs.org/newshour/world/third-u-s-aircraft-carrier-in-middle-east-as-trump-keeps-options-open-in-iran-war",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "A third American aircraft carrier has arrived in the Middle East."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e34",
+   "date": "2026-11-17",
+   "title": "US strikes missile launch site on Qeshm Island",
+   "what": "US fighters hit a Revolutionary Guards launch site on Qeshm hours after Iran aimed at an American radar at an air base in Bahrain. Central Command said the drones were intercepted.",
+   "why": "Iran had begun aiming at the radars that guide US air defences.",
+   "category": "strike",
+   "actors": [
+    "US Air Force",
+    "IRGC"
+   ],
+   "place": "Qeshm Island, Iran",
+   "lat": 26.9,
+   "lon": 56.2,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Air & Space Forces Magazine",
+     "title": "US Fighters Strike Iranian Missile Site After Base in Bahrain Targeted",
+     "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Using precision-guided munitions, fighters targeted the site on Qeshm Island"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update: November 18, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-18-2026",
+     "date": "2026-11-18",
+     "opened": true,
+     "quote": "after Iran targeted a US radar in Bahrain."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e35",
+   "date": "2026-11-21",
+   "title": "Iran hits US Patriot radar in Bahrain, officials say",
+   "what": "Iran said it struck two US Patriot radars in Bahrain. Central Command dismissed the claim. Eleven days later two US officials told The New York Times that one had been destroyed.",
+   "why": "It is the clearest case this autumn of an American denial that US officials later contradicted.",
+   "category": "strike",
+   "actors": [
+    "IRGC",
+    "US Army",
+    "Bahrain"
+   ],
+   "place": "Riffa, Bahrain",
+   "lat": 26.11,
+   "lon": 50.57,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "a Patriot radar in Bahrain was destroyed on 21 NOV, an IRGC claim CENTCOM had dismissed at the time."
+    },
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 22-28, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+     "date": "2026-11-28",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e36",
+   "date": "2026-11-29",
+   "title": "Pakistan says it will send troops to Saudi Arabia",
+   "what": "Pakistan's military announced a deployment to strengthen Saudi defences after Houthi attacks. It gave no number and said the troops would stay on Saudi soil.",
+   "why": "It is the most open commitment yet by a Muslim-majority ally that is also mediating with Iran.",
+   "category": "regional",
+   "actors": [
+    "Pakistan",
+    "Saudi Arabia"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.7,
+   "lon": 46.7,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Associated Press via NBC News",
+     "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "url": "https://www.nbcnews.com/world/saudi-arabia/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-attacks-rcna611748",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e37",
+   "date": "2026-12-03",
+   "title": "US destroys second Iranian minelaying sea drone in days",
+   "what": "US aircraft destroyed an unmanned Iranian boat that Central Command said was sent to lay mines in Hormuz. Another had been destroyed on 29 November.",
+   "why": "Iran is trying to put back the mines the US says it cleared in August.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command",
+    "IRGC Navy"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.4,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "INSS (Tel Aviv)",
+     "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+     "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "US aircraft destroyed IRGC unmanned surface vessels launched to lay mines in the Strait of Hormuz on 29 NOV and again on 3 DEC;"
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, December 4, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-4-2026",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "US forces have thwarted at least two Iranian attempts to remine the strait with unmanned surface vessels since November 29."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e38",
+   "date": "2026-12-04",
+   "title": "US F-16 shot down by American aircraft near Hormuz",
+   "what": "An F-16 went down off Oman; the pilot ejected and a drone boat picked him up. Central Command said two days later that another US aircraft had targeted the jet by mistake.",
+   "why": "It was the fourth US fighter lost to friendly fire in the war, against one that Washington says Iran shot down.",
+   "category": "strike",
+   "actors": [
+    "US Air Force"
+   ],
+   "place": "Off Oman, near the Strait of Hormuz",
+   "lat": 26.2,
+   "lon": 56.8,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "incorrect targeting by another U.S. aircraft."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+     "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "a Saronic Corsair drone boat was involved in the rescue."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e39",
+   "date": "2026-12-09",
+   "title": "US claims 4,500 ships moved through Hormuz under protection",
+   "what": "Central Command said about 4,500 commercial ships had crossed with American protection, taking out more than two billion barrels of crude.",
+   "why": "It is the biggest official claim for the escort operation, and no outside body can check it.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.4,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
+     "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e40",
+   "date": "2026-12-12",
+   "title": "George Washington returns to Japan after 204 days",
+   "what": "The only US carrier based abroad reached Yokosuka after serving off Iran from August to November.",
+   "why": "While it was away, the western Pacific was for a time without an American carrier.",
+   "category": "maritime",
+   "actors": [
+    "US Navy"
+   ],
+   "place": "Yokosuka, Japan",
+   "lat": 35.29,
+   "lon": 139.67,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
+     "url": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
+     "date": "2026-12-14",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "Military.com",
+     "title": "Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
+     "url": "https://military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "temporarily left the western Pacific without an American aircraft carrier."
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e41",
+   "date": "2026-12-12",
+   "title": "Stopgap budget keeps war funded without limits",
+   "what": "President Trump signed a law that funds most of the government to 19 March. A Senate attempt to bar money for offensive operations against Iran had failed the day before.",
+   "why": "It sets the next date on which Congress can use money to stop the war.",
+   "category": "internal",
+   "actors": [
+    "US Congress",
+    "Donald Trump"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.89,
+   "lon": -77.01,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "It also includes temporary funding for most other federal agencies through March 19."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "a stop-gap funding bill that does not include any limits on the US-Israel war with Iran"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e42",
+   "date": "2026-12-17",
+   "title": "George H.W. Bush's deployment extended a third time",
+   "what": "The carrier's commanding officer told families that the ship would stay on station longer. It had left Norfolk on 31 March.",
+   "why": "It suggests the Navy means to keep two carriers off Iran into the new year.",
+   "category": "maritime",
+   "actors": [
+    "US Navy"
+   ],
+   "place": "Arabian Sea",
+   "lat": 20.0,
+   "lon": 62.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+     "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "We have received official notice that our time on station has been extended again, further delaying our return to homeport,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e43",
+   "date": "2026-12-21",
+   "title": "US drone strike kills militia commander in southern Iraq",
+   "what": "A strike on a car in Dhi Qar province killed a Kataib Hezbollah commander and three Iranians tied to the Revolutionary Guards. US officials told Axios it was American; the command would not comment.",
+   "why": "It took American killing back into Iraq less than three months after the bases closed.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Kataib Hezbollah",
+    "IRGC"
+   ],
+   "place": "Al-Batha, Dhi Qar, Iraq",
+   "lat": 31.0,
+   "lon": 45.9,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "had conducted a drone strike that killed three Islamic Revolutionary Guard Corps (IRGC) officers."
+    },
+    {
+     "publisher": "Critical Threats Project and Institute for the Study of War",
+     "title": "Iran Update, December 21, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "An unnamed US official told Axios on December 21 that the United States conducted a strike"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e44",
+   "date": "2026-12-22",
+   "title": "Iran fires missiles at US Patriot site in Kuwait",
+   "what": "The Revolutionary Guards said they targeted an American Patriot battery at Ali Al Salem Air Base. Kuwait said it intercepted missiles and drones. No damage has been confirmed.",
+   "why": "It is the newest in a run of attacks on the air defences that protect US bases.",
+   "category": "strike",
+   "actors": [
+    "IRGC",
+    "US Army",
+    "Kuwait"
+   ],
+   "place": "Ali Al Salem Air Base, Kuwait",
+   "lat": 29.35,
+   "lon": 47.52,
+   "locationPrecision": "exact",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Reuters via The Korea Times",
+     "title": "Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase",
+     "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "targeted a US Patriot missile defense system at a military base in Kuwait"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
+     "url": "https://euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "launched a series of ballistic missile and drone attacks on US targets in Kuwait and Bahrain,"
+    }
+   ]
+  },
+  {
+   "id": "us-coalition-forces-e45",
+   "date": "2026-12-22",
+   "title": "US aircraft disables cargo ship Ken G",
+   "what": "A US aircraft hit the Panama-flagged bulk carrier in the Gulf of Oman and stopped its engines. Central Command said the crew was unharmed.",
+   "why": "It was the eighth ship disabled since the blockade was reimposed in July.",
+   "category": "maritime",
+   "actors": [
+    "US Central Command"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The Ken G marks the eighth commercial vessel disabled by U.S. forces since July"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "us-war-cost",
+   "label": "Pentagon estimate of the cost of the Iran war",
+   "unit": "billion US dollars, cumulative",
+   "points": [
+    [
+     "2026-06-29",
+     33.4
+    ],
+    [
+     "2026-09-30",
+     46.6
+    ],
+    [
+     "2026-11-13",
+     48.3
+    ]
+   ],
+   "source": {
+    "publisher": "Lead Inspector General for Operation Epic Fury; Inside Defense",
+    "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+    "date": "2026-12-08"
+   },
+   "note": "Operations, munitions and equipment. Leaves out repair of US bases."
+  }
+ ],
+ "disputes": [],
+ "gaps": []
+}

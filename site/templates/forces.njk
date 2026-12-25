@@ -1,0 +1,31 @@
+{% extends "base.njk" %}
+{% block main %}
+<section class="hangar" id="hangar" aria-label="Machines of the war, in 3D">
+  <div class="bay" id="bay"><img id="bayStill" src="assets/img/machines/{{ first.slug }}.webp" alt="{{ first.name }}"></div>
+  <div class="plate" id="plate">
+    <h1>The machines of this war</h1>
+    <div id="spec">
+      <p class="side">{{ first.side }}</p>
+      <h2>{{ first.name }}</h2>
+      <p class="what">{{ first.what }}</p>
+      <dl class="size">{% for d in first.dims %}<div><dt>{{ d.label }}</dt><dd>{{ d.html | safe }}</dd></div>{% endfor %}</dl>
+      <p class="did">{{ first.did }}</p>
+      <p class="src">{{ first.sourceLine | safe }}</p>
+    </div>
+  </div>
+  <div class="turn" aria-hidden="true"><button class="icon" data-zoom="1.3" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button><button class="icon" data-zoom=".77" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span>Drag to turn it</span></div>
+  <div class="rack">
+    <div class="tabs" role="group" aria-label="Whose machines">{% for g in groups %}<button type="button" data-group="{{ g.id }}"{% if loop.first %} aria-pressed="true"{% endif %}>{{ g.name }}</button>{% endfor %}</div>
+    <div class="strip" id="strip">{% for g in groups %}{% for m in g.items %}<button type="button" class="thumb" data-slug="{{ m.slug }}" data-side="{{ g.id }}"{% if loop.first %} data-first{% endif %}><img src="assets/img/machines/{{ m.slug }}-s.webp" width="160" height="100" loading="lazy" alt=""><span>{{ m.name }}</span></button>{% endfor %}{% endfor %}</div>
+  </div>
+</section>
+
+<section class="ruler" id="scale" aria-label="The machines side by side, to scale">
+  <div class="hold">
+    <div class="wrap"><h2>Next to a person</h2><p class="lede">Everything here is drawn to one scale. Scroll to pull back.</p></div>
+    <div class="field" id="field" aria-hidden="true"><canvas id="ticks"></canvas></div>
+    <div class="wrap foot"><div class="now" id="scaleNow" aria-live="polite"></div><input type="range" id="scaleSlide" min="0" max="1000" value="0" aria-label="Pull back from a person to the largest ship"></div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script type="application/json" id="arsenal">{{ arsenalData | safe }}</script><script type="module" src="{{ 'assets/js/forces.js' | v }}"></script>{% endblock %}

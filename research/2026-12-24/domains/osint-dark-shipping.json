@@ -1,0 +1,3774 @@
+{
+ "slug": "osint-dark-shipping",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "On public ship maps the Strait of Hormuz looks almost empty. The IMF’s tracker saw about three ships a day in the first twenty days of December, against 78 a day in February. That picture is wrong, and the groups that watch ships from space can show why. Most tankers now cross with their transponders off. Kpler, which adds satellite pictures and arrival checks, puts the real figure near 28 ships a day in November and 22 so far in December. The British naval office that takes ship reports could confirm about 25 a day in mid-December.\n\nThis hidden traffic grew out of the summer. In late June Oman and the UN shipping agency opened a lane along the Omani coast. Attacks on 7 and 8 July emptied it, and the US blockade of Iran returned a week later. Gulf producers then built a relay. Close to 230 tankers, most of them very large, slip out at night under US protection and pass their oil to other ships off Fujairah and Sohar. Kpler says the region’s crude exports, leaving out Iran, were back at pre-war levels by September, with two barrels in five going around the strait.\n\nIran is the loser. Its last crude stored at sea beyond the blockade ran out in October, and it loaded none in September. Analysts still argue over how much escapes through Iraq.\n\nThe relay now faces its hardest test. The UN agency had confirmed 183 incidents and 30 dead seafarers by 24 December. In early December attacks reached the anchorages off the UAE, and the week to 20 December was the worst of the war. Iran often blames sea mines, but no incident report that AFP read describes one. In the Red Sea, traffic is about a quarter below June, while container ships are returning to Suez.\n\nThree things are unsettled. December’s dip in oil may shrink as late proof arrives. Nobody outside the US military can check its full list of assisted ships. And no public count says how many ships have been damaged, as opposed to reported hit.",
+ "facts": [
+  {
+   "id": "osint-dark-shipping-f01",
+   "claim": "On the public tracking signal alone, only 3.2 commercial ships a day crossed the Strait of Hormuz in the first 20 days of December, against 78.2 a day in February.",
+   "value": "3.2",
+   "unit": "AIS-visible commercial ship crossings per day",
+   "trueFor": "2026-12-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Counted by us from IMF PortWatch daily data",
+   "caveat": "This counts only ships that broadcast a usable signal, so it is a measure of visibility, not of traffic or oil. The pre-war level itself moved between 56 and 89 a day from September 2025 to February 2026.",
+   "pages": [
+    "now",
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "IMF PortWatch",
+     "title": "Trade disruptions in the Strait of Hormuz",
+     "url": "https://portwatch.imf.org/pages/cc317ba850e34c4dadbead6f7b336fb1/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Due to the ongoing conflict in the region, there are reports of GPS jamming, AIS spoofing, and vessels going dark."
+    },
+    {
+     "publisher": "IMF PortWatch",
+     "title": "Daily Chokepoints Data (chokepoint6, Strait of Hormuz)",
+     "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "\"date\":\"2026-12-20\",\"portname\":\"Strait of Hormuz\",\"n_tanker\":0,\"n_total\":3"
+    }
+   ],
+   "method": "We downloaded every daily row for Hormuz from the PortWatch public data service (edited 22 December, data to 20 December) and averaged the total by month: 64 crossings in 20 days of December, 2,191 in 28 days of February.",
+   "confidence": "high for what it counts, because the data are public and the sum is ours; low as a guide to real traffic"
+  },
+  {
+   "id": "osint-dark-shipping-f02",
+   "claim": "UKMTO, the British naval office that takes ship reports, could corroborate 174 crossings of Hormuz in the week to 16 December, about 25 a day.",
+   "value": "174",
+   "unit": "crossings in seven days (93 out, 81 in)",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "established",
+   "attribution": "UKMTO weekly overview No. 20",
+   "caveat": "Only crossings UKMTO could match to a tracking signal or a report from the ship. It puts traffic about 80% below normal.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Maritime Trade Operations",
+     "title": "Voluntary Reporting Area Weekly Overview, 18 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": "UKMTO corroborated 174 transits in the last 7 days (93 outbound, 81 inbound)."
+    }
+   ],
+   "method": "UKMTO adds up tracking signals, reports sent in by ships, and US Navy transit information, and keeps only crossings backed by more than the US statement.",
+   "confidence": "high, a primary official count with a stated test, read through a search extract because the site refuses automated readers"
+  },
+  {
+   "id": "osint-dark-shipping-f03",
+   "claim": "The US Navy said it helped 209 ships through Hormuz in the same week, but UKMTO could match only 83% of them to any other record.",
+   "value": "209",
+   "unit": "US-facilitated transits in seven days; 35 could not be verified",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "attributed",
+   "attribution": "US Naval Cooperation and Guidance for Shipping, as reported by UKMTO",
+   "caveat": "A US statement, not an independent count. The match rate had been 94% two weeks earlier.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Maritime Trade Operations",
+     "title": "Voluntary Reporting Area Weekly Overview, 18 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": "US NCAGS reported 209 facilitated transits, of which 83% could be matched to AIS or vessel reporting. The other 35 could not be verified."
+    }
+   ],
+   "method": "The US Navy counts ships it guides or guards on the southern route from its own convoy lists. UKMTO then checks each against tracking signals and ship reports.",
+   "confidence": "moderate, the test is independent but the underlying list is not public"
+  },
+  {
+   "id": "osint-dark-shipping-f04",
+   "claim": "Naval liaison officers in Bahrain counted about 33 US-assisted crossings a day on 17 to 19 December, while a commercial tracker saw only six cargo ships with their signals on over the same three days.",
+   "value": "33 a day against 6 in three days",
+   "unit": "US-assisted transits; AIS-visible cargo ships above 1,000 deadweight tons",
+   "trueFor": "2026-12-17 to 2026-12-19",
+   "status": "attributed",
+   "attribution": "Joint Maritime Information Center, citing US Navy data and S&P tracking",
+   "caveat": "The two numbers measure different things. Roughly one ship in sixteen on the assisted route can be seen on the public signal, if both counts are right.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Joint Maritime Information Center",
+     "title": "JMIC Advisory Update 124, 20 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": "approx. 33 U.S.-facilitated transits per day from 17–19 Dec"
+    }
+   ],
+   "method": "JMIC sets the US Navy daily list beside commercial tracking of ships above 1,000 deadweight tons that kept their signals on.",
+   "confidence": "moderate, two named counts but the larger one is a US statement"
+  },
+  {
+   "id": "osint-dark-shipping-f05",
+   "claim": "Kpler, a private tracking firm, has confirmed at least 7,053 crossings by 2,259 different ships from 1 March to 20 December.",
+   "value": "7,053",
+   "unit": "crossings, all vessel types including 570 by tugs and service craft",
+   "trueFor": "2026-03-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "A minimum. Kpler adds crossings weeks later as proof arrives, and recent weeks usually rise by 40% to 50%.",
+   "pages": [
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "the Strait of Hormuz has seen at least 7,053 crossings by 2,259 different ships"
+    }
+   ],
+   "method": "Kpler joins tracking signals with satellite pictures, changes in how deep a ship sits, and checks at the destination port, then dates the crossing back to the day it happened.",
+   "confidence": "high for a minimum, one firm but a stated multi-source method"
+  },
+  {
+   "id": "osint-dark-shipping-f06",
+   "claim": "Counting ships that hide their signal as well, about 28 commercial ships a day crossed Hormuz in November and 22 a day so far in December, against roughly 100 before the war.",
+   "value": "22",
+   "unit": "commercial crossings per day, December so far (preliminary)",
+   "trueFor": "2026-12-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "The latest weeks are usually revised up by 40% to 50% as proof arrives, so the December dip is not yet settled. Tugs and service craft are left out.",
+   "pages": [
+    "now",
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Many ships cross with their trackers switched off, so these figures are a minimum, and recent weeks are still being updated."
+    }
+   ],
+   "method": "Kpler joins tracking signals with satellite pictures, changes in how deep a ship sits, and checks at the destination port. Al Jazeera published the daily average for each month: March 9, April 16, May 13, June 32, July 24, August 20, September 27, October 29, November 28, December 22.",
+   "confidence": "high for completed months, moderate for December"
+  },
+  {
+   "id": "osint-dark-shipping-f07",
+   "claim": "Windward estimates that convoys sailing dark made up 47% of Hormuz traffic in August and 52% in September.",
+   "value": "52",
+   "unit": "percent of transits, September 2026",
+   "trueFor": "2026-09-01 to 2026-09-30",
+   "status": "attributed",
+   "attribution": "Windward, a maritime intelligence company",
+   "caveat": "An estimate by one company. Its dark count is a minimum, because jamming can hide a ship that is still transmitting.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "From Dark Voyages to Defensible Claims: How Marine Insurers Are Closing the Evidence Gap",
+     "url": "https://windward.ai/blog/how-marine-insurers-are-closing-the-evidence-gap/",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "Windward estimates that dark convoy passages accounted for 47% of Hormuz traffic in August 2026 and 52% in September."
+    }
+   ],
+   "method": "Windward compares tracking signals with radar and optical satellite pictures and with radio emissions, which ships give off even when the transponder is off.",
+   "confidence": "moderate, a stated multi-sensor method but no published ship list"
+  },
+  {
+   "id": "osint-dark-shipping-f08",
+   "claim": "Going dark was no longer mainly an Iranian habit by May: ships with no Iranian link made 67% of loaded dark departures, up from 37% in March.",
+   "value": "67",
+   "unit": "percent of dark, loaded, outbound transits by non-Iranian operators",
+   "trueFor": "2026-05",
+   "status": "established",
+   "attribution": "Vortexa, a cargo-tracking company",
+   "caveat": "Counts loaded ships leaving the Gulf only. Vortexa puts dark transits at 57% of all transits from 1 March to late May.",
+   "pages": [
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Vortexa",
+     "title": "Dark Hormuz transits",
+     "url": "https://www.vortexa.com/insights/dark-hormuz-transits",
+     "date": "2026-05-29",
+     "opened": true,
+     "quote": "In March, non-Iranian operators accounted for 37% of dark outbound laden transits through the Strait."
+    }
+   ],
+   "method": "Vortexa tracks each cargo from loading terminal to buyer and marks a transit dark when the ship crosses without a tracking signal.",
+   "confidence": "moderate, one company, but the shift matches what naval and shipping bodies describe"
+  },
+  {
+   "id": "osint-dark-shipping-f09",
+   "claim": "Cargo records show how misleading the public signal has become at two Saudi Gulf terminals: tanker calls visible on tracking fell from 35 to 2 a week while real loadings fell only from 52 to 16.",
+   "value": "35 to 2 against 52 to 16",
+   "unit": "crude tanker calls or loadings per week at Ras Tanura and Juaymah",
+   "trueFor": "2026-01-10 to 2026-01-16 against 2026-09-10 to 2026-09-16",
+   "status": "established",
+   "attribution": "Windward, using Vortexa cargo data",
+   "caveat": "Two sample weeks at two Saudi terminals. It shows the size of the blind spot, not Gulf-wide exports.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Is Iran Losing Its Grip on Strait of Hormuz Traffic?",
+     "url": "https://windward.ai/blog/is-iran-losing-its-grip-on-strait-of-hormuz-traffic/",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "Actual loadings are down, but AIS-visible tanker activity has fallen far more sharply."
+    }
+   ],
+   "method": "Windward counted tankers calling with their signal on, then set that beside Vortexa cargo records, which do not depend on the signal.",
+   "confidence": "high, two independent datasets compared over the same weeks"
+  },
+  {
+   "id": "osint-dark-shipping-f10",
+   "claim": "Satellite photographs, with no ship signals involved, showed 95% fewer ships this year than last in a 25 km strip of the strait, while the Fujairah anchorage and the Kharg oil terminal were no emptier.",
+   "value": "-95",
+   "unit": "percent change in ships seen per clear satellite pass, 2025 to 2026 (10.3 to 0.5)",
+   "trueFor": "2025-01 to 2026-08",
+   "status": "established",
+   "attribution": "Wherobots, a mapping software company, using public Sentinel-2 pictures",
+   "caveat": "The strait is about 40 km across, so ships outside the strip are missed. It sees by day and in clear weather only, and dark convoys often sail at night. Fujairah rose 10% and Kharg 35%.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "Wherobots",
+     "title": "Measuring the Strait of Hormuz shutdown with Sentinel-2, WherobotsDB and Overture Maps",
+     "url": "https://wherobots.com/blog/hormuz-vessel-detection/",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "Traffic through the surveyed corridor fell 95% while loading and anchorage traffic held at 2025 levels"
+    }
+   ],
+   "method": "A program looked for bright, ship-shaped objects on dark water in 719 public Sentinel-2 scenes, dropped anything touching land and any date with less than 95% coverage, and averaged per pass.",
+   "confidence": "high for the area and hours covered, method and code are published"
+  },
+  {
+   "id": "osint-dark-shipping-f11",
+   "claim": "Six in ten recorded crossings since March were tankers: 4,431 of 7,053, ahead of 1,153 bulk carriers, 520 general cargo ships and 291 container ships.",
+   "value": "4,431",
+   "unit": "tanker crossings",
+   "trueFor": "2026-03-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "Crossings, not ships, and in both directions. The rest were 570 tugs and service vessels and 88 others.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Six in 10 crossings were tankers, the ships that typically carry crude oil, petroleum products, liquefied gases and chemicals."
+    }
+   ],
+   "method": "Kpler matches each crossing to a known ship and its type from ship registers.",
+   "confidence": "high, the parts add up to the published total"
+  },
+  {
+   "id": "osint-dark-shipping-f12",
+   "claim": "Of the loaded tankers that left the Gulf, 883 carried crude, 584 refined fuels, 352 cooking and heating gas, 160 liquefied natural gas and 160 chemicals.",
+   "value": "2,148",
+   "unit": "loaded tanker departures",
+   "trueFor": "2026-03-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "Counts cargoes, not barrels. Nine more had another or no recorded cargo. 746 of the 883 crude cargoes were on the largest class of tanker.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Of the 883 crude cargoes, 746 were carried by VLCCs."
+    }
+   ],
+   "method": "Kpler assigns cargo from the loading terminal, the change in how deep the ship sits, and checks at the destination.",
+   "confidence": "high for recorded cargoes, a minimum for real ones"
+  },
+  {
+   "id": "osint-dark-shipping-f13",
+   "claim": "No route can be confirmed for 64% of crossings since March. Of the 2,571 that can be placed, eight in ten used the lane Iran demands.",
+   "value": "64",
+   "unit": "percent of crossings with no confirmed route (4,450 of 7,053)",
+   "trueFor": "2026-03-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "This does not show that most ships obey Iran. Ships on the Omani side mostly sail with signals off and fall into the unplaced group. The known split is 2,095 on the Iranian route, 273 on Omani routes and 203 on the pre-war lanes.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Of the 7,053 recorded crossings, 64 percent have no confirmed route, many of them by ships sailing with their transponders switched off."
+    }
+   ],
+   "method": "Kpler places a crossing in a lane only when the track or a satellite picture shows the ship there, and leaves it unplaced when that proof is missing.",
+   "confidence": "high for the count, low as a measure of who controls the strait"
+  },
+  {
+   "id": "osint-dark-shipping-f14",
+   "claim": "The mix of ships has changed: vessels now under sanctions made half of the crossings in March and 7% in December.",
+   "value": "7",
+   "unit": "percent of commercial crossings by ships now under sanctions, December (preliminary)",
+   "trueFor": "2026-12-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera",
+   "caveat": "Status is as listed today, so some ships were sanctioned after they crossed. Iranian-flagged ships fell from 25% to 1% over the same period.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Half of March’s commercial crossings were by ships now under sanctions, and a quarter flew Iran’s flag."
+    }
+   ],
+   "method": "Kpler compares each crossing ship with the sanctions lists of the United States, European Union, United Kingdom and others.",
+   "confidence": "high, a simple match against public lists"
+  },
+  {
+   "id": "osint-dark-shipping-f15",
+   "claim": "Most Gulf oil that crosses the strait now rides a relay: nearly 230 tankers run dark from Gulf terminals to transfer points off the UAE and Oman, then go back for more.",
+   "value": "nearly 230",
+   "unit": "tankers in the Gulf producers’ shuttle fleet",
+   "trueFor": "2026-10-28",
+   "status": "attributed",
+   "attribution": "Windward",
+   "caveat": "Windward calls this the Arab Dark Fleet. The ships go dark for safety, not to dodge sanctions. Vortexa separately counts 231 shuttle tankers since March.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "How a new Arab dark fleet keeps Hormuz oil flowing",
+     "url": "https://windward.ai/blog/how-a-new-arab-dark-fleet-keeps-hormuz-oil-flowing/",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "Gulf oil producers have gained control of a fleet of nearly 230 tankers that have defied Iran to ship oil through the Strait of Hormuz"
+    }
+   ],
+   "method": "Windward linked ownership and charter records to ships seen loading west of Hormuz and unloading to other tankers outside it.",
+   "confidence": "high, two companies reached almost the same number by different routes"
+  },
+  {
+   "id": "osint-dark-shipping-f16",
+   "claim": "That fleet is mostly very large tankers: 80% carry about two million barrels each, 40% fly the flag of Liberia and 11% that of the Marshall Islands.",
+   "value": "80",
+   "unit": "percent of the shuttle fleet that are very large crude carriers",
+   "trueFor": "2026-10-28",
+   "status": "attributed",
+   "attribution": "Windward",
+   "caveat": "Flag shows where a ship is registered, not who owns it. Gulf state companies own 36% and one South Korean owner 28%.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "How a new Arab dark fleet keeps Hormuz oil flowing",
+     "url": "https://windward.ai/blog/how-a-new-arab-dark-fleet-keeps-hormuz-oil-flowing/",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "40% are flagged in Liberia and 11% in the Marshall Islands, the two quality open registers run by U.S.-incorporated companies."
+    }
+   ],
+   "method": "Windward read ship size, flag and beneficial owner from registry and ownership databases.",
+   "confidence": "moderate, one company’s fleet list"
+  },
+  {
+   "id": "osint-dark-shipping-f17",
+   "claim": "In August more than 70% of the crude crossing Hormuz was moved to a second tanker at sea, split almost evenly between waters off Fujairah in the UAE and Sohar in Oman.",
+   "value": "more than 70",
+   "unit": "percent of crude crossing Hormuz that changed ships",
+   "trueFor": "2026-08",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "The share was 86% in May. Kpler said in late September it was easing as more ships sailed direct. Before the war almost no Gulf crude was moved this way.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "Transfers split almost evenly between Fujairah (54%) and Sohar (45%)."
+    }
+   ],
+   "method": "Kpler records a transfer when satellite pictures show two tankers side by side, even if one is dark, and checks the cargo at its destination.",
+   "confidence": "high, imagery-based and consistent with Windward and Bloomberg"
+  },
+  {
+   "id": "osint-dark-shipping-f18",
+   "claim": "Radar satellite pictures on 15 December showed at least 20 pairs of tankers side by side, moving cargo, in the Gulf of Oman.",
+   "value": "at least 20",
+   "unit": "tanker pairs in one day of radar pictures",
+   "trueFor": "2026-12-15",
+   "status": "established",
+   "attribution": "Bloomberg, using European Sentinel-1 radar pictures",
+   "caveat": "A single snapshot. Radar shows two hulls together, not what is being moved or between whom.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Bloomberg via Rigzone",
+     "title": "Mideast Oil Flows Show Resilience Amid Rising Attacks",
+     "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "These cargo transfer hubs are the shaky foundation of the Hormuz shuttle system"
+    }
+   ],
+   "method": "Reporters counted pairs of ships lying side by side in public radar pictures, which work at night and through cloud.",
+   "confidence": "high for the count, a direct observation"
+  },
+  {
+   "id": "osint-dark-shipping-f19",
+   "claim": "Iran has put 240 ships on a public blacklist for crossing without its permission, and 130 of the 231 shuttle tankers are on it, yet the oil they move kept growing to October.",
+   "value": "130 of 231",
+   "unit": "shuttle tankers on Iran’s list (56%)",
+   "trueFor": "2026-11-02",
+   "status": "established",
+   "attribution": "Vortexa, checking the list published by Iran’s Persian Gulf Strait Authority",
+   "caveat": "Vortexa says it cannot prove the listing caused changes in any one ship’s movements. Shuttle volumes rose from 5.7 to 8.5 million barrels a day between August and October.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Vortexa",
+     "title": "Iran’s Hormuz blacklist reshapes flows, but exports hold",
+     "url": "https://www.vortexa.com/insights/irans-hormuz-blacklist-reshapes-flows",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Of the 231 tankers involved in Gulf shuttle operations since March (excluding Iran), 130 appear on the 2 November PGSA Non-Compliance List."
+    }
+   ],
+   "method": "Vortexa matched Iran’s published list against its own record of shuttle voyages and compared listed ships with unlisted ones.",
+   "confidence": "high, a public list checked against cargo records"
+  },
+  {
+   "id": "osint-dark-shipping-f20",
+   "claim": "Forty bulk carriers that loaded in Brazil made 41 calls at Iranian ports between 14 July and 4 December with their signals on, and US forces disabled none of them.",
+   "value": "41",
+   "unit": "calls at Iranian ports by 40 bulk carriers",
+   "trueFor": "2026-07-14 to 2026-12-04",
+   "status": "established",
+   "attribution": "Windward",
+   "caveat": "These look like food imports allowed under the blockade’s humanitarian exception. The study covers one trade lane, not all ships calling at Iran.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Why humanitarian ships to Iran look like enforcement evasion",
+     "url": "https://windward.ai/blog/why-humanitarian-ships-to-iran-look-like-enforcement-evasion/",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "All 95 crossings at the mouth of the Gulf of Oman were made with AIS on, as were 72 of 73 Strait of Hormuz transits."
+    }
+   ],
+   "method": "Windward followed each ship by tracking signal and read its draught on arrival and departure to tell whether it unloaded.",
+   "confidence": "high, these ships kept their signals on throughout"
+  },
+  {
+   "id": "osint-dark-shipping-f21",
+   "claim": "At least 16.5 million barrels a day of non-Iranian crude left the Gulf region from 1 to 28 September, matching the pre-war average, although the public signal showed almost no ships.",
+   "value": "at least 16.5",
+   "unit": "million barrels of crude a day, excluding Iran",
+   "trueFor": "2026-09-01 to 2026-09-28",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "Not all of it crossed Hormuz: 60% did (9.9 million), 23% was loaded on the Gulf of Oman coast and 17% left by the Red Sea. A minimum that later evidence can raise.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "At least 16.5 mbd left the region between 1 and 28 September, matching the pre-war average excluding Iran."
+    }
+   ],
+   "method": "Kpler confirms each movement from pictures, draught changes, port data and checks at the destination, and adds it only once proven.",
+   "confidence": "high, a stated method with a minimum clearly labelled"
+  },
+  {
+   "id": "osint-dark-shipping-f22",
+   "claim": "Crude leaving through Hormuz swung between 10.3, 7.5 and 9.9 million barrels a day in Kpler notes published on 11, 14 and 18 December, against 13.5 million before the war.",
+   "value": "9.9",
+   "unit": "million barrels of crude a day, Kpler note of 18 December",
+   "trueFor": "2026-12",
+   "status": "attributed",
+   "attribution": "Kpler freight analysts",
+   "caveat": "Weekly figures from one firm, revised as hidden cargoes are found. They cover crude only. Totals that add fuels, such as the 11.7 million a day the BBC quoted from Kpler for the latest month, are higher.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "MEG VLCCs slide to pre-Petroline attack levels as USG MRs hit fresh peaks",
+     "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "Hormuz clearance averaged 9.9 Mbd."
+    },
+    {
+     "publisher": "Kpler",
+     "title": "Mideast Gulf freight: A correction, not a collapse",
+     "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "Hormuz crude clearance averaged 7.5 Mbd over the week to 12 December"
+    },
+    {
+     "publisher": "Kpler",
+     "title": "VLCC rates search for a floor as MRs surge",
+     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Hormuz crude clearance averaged about 10.3 mbd last week, with preliminary data for this week slightly lower."
+    }
+   ],
+   "method": "Kpler adds up tanker cargoes it can prove passed through the strait, using pictures, draught and destination records.",
+   "confidence": "moderate, one firm, three readings a week apart that will be revised"
+  },
+  {
+   "id": "osint-dark-shipping-f23",
+   "claim": "Liquefied gas carriers crossed Hormuz 85 times in November, up from none in March, but at least five were attacked in December, about one in ten of the ships doing the work.",
+   "value": "85",
+   "unit": "gas carrier (LNG) crossings in November",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler data published by Al Jazeera; attack count by Bloomberg",
+   "caveat": "Crossings in both directions, not cargoes: 48 of the 85 left loaded. Gulf exports of this fuel are about half the pre-war level, carried by some 50 ships.",
+   "pages": [
+    "hormuz",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "LNG carriers crossed 85 times in November, the most in any month and up from none in March."
+    },
+    {
+     "publisher": "Bloomberg via gCaptain",
+     "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+     "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Two LNG tankers were attacked on Tuesday, bringing the number of vessels struck this month to at least five."
+    }
+   ],
+   "method": "Kpler identifies each ship by type. Bloomberg counted attacked gas carriers against the group it tracks on the Hormuz run.",
+   "confidence": "high, two datasets that fit together"
+  },
+  {
+   "id": "osint-dark-shipping-f24",
+   "claim": "Oil moved between ships in the Gulf of Oman has grown from 0.16 million barrels a day in 2025 to an average of 3.7 million since the war began, with a record 7.2 million in September.",
+   "value": "7.2",
+   "unit": "million barrels a day moved ship to ship, September 2026 to date",
+   "trueFor": "2026-09-01 to 2026-09-21",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "Some barrels are moved more than once, so this is not the volume that crossed the strait.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "Saudi export rerouting amid Gulf of Oman STS bottlenecks amplify VLCC intensity of MEG flows",
+     "url": "https://www.kpler.com/blog/saudi-export-rerouting-amid-gulf-of-oman-sts-bottlenecks-amplify-vlcc-intensity-of-meg-flows",
+     "date": "2026-09-21",
+     "opened": true,
+     "quote": "liquids STS activity in the GoO has risen from just 0.16 Mbd in 2025 to an average of 3.7 Mbd since the US-Iran war"
+    }
+   ],
+   "method": "Kpler records a transfer when two tankers are seen side by side and their depth in the water changes, even if one shows no signal.",
+   "confidence": "high, a large change measured the same way in both periods"
+  },
+  {
+   "id": "osint-dark-shipping-f25",
+   "claim": "Tankers that used to carry Russian or Venezuelan oil, or oil passed between ships off Malaysia, lifted about one barrel in five of Gulf crude in October, against one in twenty before the war.",
+   "value": "21",
+   "unit": "percent of non-Iranian Gulf crude cleared in October (66 of 307 million barrels)",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "The label describes past cargoes and is not a finding that anyone broke sanctions. Other ways of counting give 16%, 18% or 34%.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "Explainer: Higher-risk tankers lift a growing share of Mideast Gulf crude",
+     "url": "https://www.kpler.com/blog/explainer-higher-risk-tankers-lift-a-growing-share-of-mideast-gulf-crude",
+     "date": "2026-11-03",
+     "opened": true,
+     "quote": "In October they loaded 66 mb, about 21% of the 307 mb of crude that cleared the Mideast Gulf"
+    }
+   ],
+   "method": "Kpler took 201 screened tankers, looked up every cargo each had carried since January 2022, and matched them to loadings in the Gulf.",
+   "confidence": "high, the method, its limits and three alternative results are published"
+  },
+  {
+   "id": "osint-dark-shipping-f26",
+   "claim": "Iranian exports that actually crossed the US blockade line fell from 966,133 barrels a day in July to 49,677 in August and 50,789 in September, by the count of a US advocacy group.",
+   "value": "50,789",
+   "unit": "barrels a day past the blockade line, September 2026",
+   "trueFor": "2026-09",
+   "status": "attributed",
+   "attribution": "United Against Nuclear Iran, a US group that campaigns for sanctions on Iran",
+   "caveat": "The group counts ships when they cross the US line, not when they load. The September figure was three ships of cooking gas and methanol, with no crude.",
+   "pages": [
+    "now",
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Iran’s Offshore Oil Stockpile Nears Exhaustion as Blockade Chokes New Supply",
+     "url": "https://gcaptain.com/irans-offshore-oil-stockpile-nears-exhaustion-as-blockade-chokes-new-supply/",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "UANI tracked just three Handymax tankers crossing the blockade line during the month"
+    }
+   ],
+   "method": "The group follows named tankers by satellite and tracking signal and logs the day each one passes the declared line at the mouth of the Gulf of Oman.",
+   "confidence": "moderate, an advocacy group, but Kpler and Vortexa point the same way"
+  },
+  {
+   "id": "osint-dark-shipping-f27",
+   "claim": "Iran ran out of crude at sea beyond the blockade in mid-October, down from 88.8 million barrels on 14 July, with about 43 million barrels stuck inside the line.",
+   "value": "0",
+   "unit": "million barrels of Iranian crude at sea outside the blockade zone",
+   "trueFor": "2026-10-22",
+   "status": "established",
+   "attribution": "Kpler analysts",
+   "caveat": "Kpler said its own public platform still showed a higher number that day because recent unloadings had not been processed. Oil already ashore in China is not counted.",
+   "pages": [
+    "now",
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens",
+     "url": "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "Iranian oil on water outside the blockade zone fell to zero in mid-October, from a peak of 88.8 Mbbl on 14 July."
+    }
+   ],
+   "method": "Analysts followed each loaded tanker to its unloading, mostly in China, and subtracted cargoes as they were discharged.",
+   "confidence": "high, ship-by-ship accounting, matched by the US group’s count of shrinking storage off Malaysia"
+  },
+  {
+   "id": "osint-dark-shipping-f28",
+   "claim": "Iran loaded no crude at all in September, the first such month since 1979 in Kpler records, and satellite pictures had already shown the berths at Kharg Island, its main oil terminal, standing empty for weeks.",
+   "value": "0",
+   "unit": "crude cargoes loaded in September",
+   "trueFor": "2026-09",
+   "status": "established",
+   "attribution": "Kpler, as reported by Iran International; satellite reading by Windward",
+   "caveat": "The last crude cargo was loaded on 25 August. On 19 November TankerTrackers told Reuters one tanker was taking on Iranian crude from another in the Gulf. We found no proof that it got past the US line.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Tanker loads Iranian crude in Persian Gulf as Tehran weighs resuming exports",
+     "url": "https://www.iranintl.com/en/202611192862",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "Kpler recorded no crude or condensate loadings in September, the first full month without any since the 1979 Islamic Revolution."
+    },
+    {
+     "publisher": "Kpler",
+     "title": "Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens",
+     "url": "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "Iran has not loaded a crude or condensate cargo since 25 August"
+    },
+    {
+     "publisher": "Windward",
+     "title": "Kharg Reactivates as Iran’s Caspian Corridor Expands",
+     "url": "https://windward.ai/blog/kharg-reactivates-as-irans-caspian-corridor-expands/",
+     "date": "2026-08-13",
+     "opened": true,
+     "quote": "SAR imagery collected over Kharg Island on August 11 at 14:11 UTC confirmed all three terminals remained empty"
+    }
+   ],
+   "method": "Windward checked each berth on repeated radar and optical passes and counted the days with no ship alongside. Kpler set that beside cargo records.",
+   "confidence": "high to October, not independently confirmed since late November"
+  },
+  {
+   "id": "osint-dark-shipping-f29",
+   "claim": "Analysts disagree on whether Iranian oil still escapes through Iraq: FGE says 200,000 to 300,000 barrels a day did in November, while Kpler calls a meaningful flow nearly impossible.",
+   "value": "200,000 to 300,000",
+   "unit": "barrels a day through Iraq, FGE estimate",
+   "trueFor": "2026-11",
+   "status": "disputed",
+   "attribution": "FGE NexantECA against Kpler, as reported by Oilprice.com",
+   "caveat": "Neither firm has published ship-by-ship proof. A related FGE estimate puts all Iranian exports at 500,000 barrels a day.",
+   "pages": [
+    "hormuz",
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Oilprice.com",
+     "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "200,000 to 300,000 barrels per day (bpd) of Iranian oil were still reaching the market through Iraq"
+    }
+   ],
+   "method": "FGE relies on market contacts and trade sums. Kpler argues from what cameras would see: 250 to 500 truckloads a day, and no pipeline between the two countries.",
+   "confidence": "low, two reputable firms contradict each other and neither shows its evidence"
+  },
+  {
+   "id": "osint-dark-shipping-f30",
+   "claim": "The blockade does not stop everything: Kpler counted more than 180 cargoes of Iranian fuels, cooking gas, petrochemicals and bitumen getting out, worth about one billion dollars.",
+   "value": "more than 180",
+   "unit": "cargoes since the blockade returned",
+   "trueFor": "2026-07-14 to 2026-12",
+   "status": "attributed",
+   "attribution": "Kpler count and Wall Street Journal valuation, as reported by Oilprice.com",
+   "caveat": "By land and sea together, including across the Caspian, so not all of these ran the US line.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Oilprice.com",
+     "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Kpler counted more than 180 cargoes during the blockade, and the Journal valued them at about $1 billion."
+    }
+   ],
+   "method": "Kpler records each cargo by type and loading place. The newspaper applied market prices.",
+   "confidence": "moderate, read second-hand"
+  },
+  {
+   "id": "osint-dark-shipping-f31",
+   "claim": "US forces say they have disabled eight merchant ships since the blockade of Iran returned in July, the latest on 22 December, and had turned back 170 by 11 December.",
+   "value": "8",
+   "unit": "merchant ships disabled by US forces",
+   "trueFor": "2026-07-14 to 2026-12-22",
+   "status": "attributed",
+   "attribution": "US Central Command, as reported by gCaptain and the Joint Maritime Information Center",
+   "caveat": "US figures. The first blockade, from 13 April to 18 June, had already disabled nine. None of these include eight Iranian-linked tankers struck on 5 and 8 September in a separate action. The total of 170 was read through a search extract, so no exact quote is given for it.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+     "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "became the eighth commercial vessel disabled by U.S. forces enforcing the naval blockade of Iran since July"
+    },
+    {
+     "publisher": "Joint Maritime Information Center",
+     "title": "JMIC Advisory Update 124, 20 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": ""
+    }
+   ],
+   "method": "US Central Command announces each case. The IMO list and the German Navy list record some of the same ships as damaged.",
+   "confidence": "high that these cases happened, moderate on the running totals"
+  },
+  {
+   "id": "osint-dark-shipping-f32",
+   "claim": "No incident report describes a merchant ship hitting a sea mine: AFP read reports on some 200 attacks and found none, although Iran blamed mines more than 40 times in three months.",
+   "value": "0",
+   "unit": "of some 200 attack reports that mention a ship striking a mine",
+   "trueFor": "2026-02-28 to 2026-12-19",
+   "status": "established",
+   "attribution": "AFP analysis, backed by the shipping bodies BIMCO and Intertanko",
+   "caveat": "This does not mean the strait is free of mines. Experts told AFP they are very likely still present on the main pre-war lane. Limpet mines, fixed to a hull by hand, were used twice.",
+   "pages": [
+    "now",
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via France 24",
+     "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "AFP reviewed incident reports for some 200 attacks, but none mentions a vessel striking a mine."
+    }
+   ],
+   "method": "AFP read incident reports, counted mine claims in Revolutionary Guard statements, and had an analyst study video of one burning ship, where the hit was above the waterline.",
+   "confidence": "high, and our own reading of 164 German Navy entries found no sea mine either"
+  },
+  {
+   "id": "osint-dark-shipping-f33",
+   "claim": "The United States says it has cleared the mines from the main shipping lanes, but the German Navy wrote on 17 December that this has not been independently confirmed.",
+   "value": "not confirmed",
+   "unit": "",
+   "trueFor": "2026-12-17",
+   "status": "disputed",
+   "attribution": "US military against the German Navy’s shipping office",
+   "caveat": "No public source gives a full count of mines found and destroyed. A US headline figure of about 80 and an official reference to more than 100 suspected objects do not measure the same thing.",
+   "pages": [
+    "hormuz",
+    "iran-military",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "has not yet been independently confirmed."
+    }
+   ],
+   "method": "The German office compares US statements with reports from ships and partner navies.",
+   "confidence": "moderate, a careful official source stating what is not known"
+  },
+  {
+   "id": "osint-dark-shipping-f34",
+   "claim": "The UN shipping agency had confirmed 183 attacks and other war incidents involving ships by 24 December, with 30 seafarers killed.",
+   "value": "183",
+   "unit": "confirmed incidents",
+   "trueFor": "2026-02-28 to 2026-12-24",
+   "status": "established",
+   "attribution": "International Maritime Organization",
+   "caveat": "A floor. It covers the Gulf, Hormuz and the Gulf of Oman, includes ships disabled by US forces, and lists no Red Sea attacks. Late reports are added to earlier dates.",
+   "pages": [
+    "now",
+    "timeline",
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Number of confirmed incidents as at 24 December 2026: 183"
+    }
+   ],
+   "method": "We read the full list by script: 183 entries on 176 different ships. By month: March 20, April 9, May 12, June 8, July 14, August 13, September 15, October 35, November 28, December 29 so far.",
+   "confidence": "high, a UN body lists each case, and our count matches its total"
+  },
+  {
+   "id": "osint-dark-shipping-f35",
+   "claim": "A German Navy list names 164 merchant ships attacked by 17 December. Two in three were oil or chemical tankers, and the flags of Liberia, Panama and the Marshall Islands made up more than half.",
+   "value": "164",
+   "unit": "ships attacked (110 oil or chemical tankers)",
+   "trueFor": "2026-02-28 to 2026-12-17",
+   "status": "established",
+   "attribution": "German Navy Shipping Centre",
+   "caveat": "Our own sorting of its entries: 17 container ships, 14 dry cargo ships, 7 liquefied natural gas and 5 cooking gas carriers. Liberia 46, Panama 23, Marshall Islands 19. It leaves out ships the US disabled and adds some the IMO does not list.",
+   "pages": [
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "a total of 164 merchant vessels have been attacked in the Persian Gulf"
+    }
+   ],
+   "method": "We parsed every entry in the published brief and sorted it by type, flag and date.",
+   "confidence": "high, an official list whose entries add up to its stated total"
+  },
+  {
+   "id": "osint-dark-shipping-f36",
+   "claim": "About one ship was attacked for every 30 US-assisted crossings in November, against one in 27 in October, as assisted crossings eased from 953 to 897.",
+   "value": "1 in 30",
+   "unit": "attacks per US-assisted crossing",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Windward, from figures published by UKMTO",
+   "caveat": "A rough ratio. Some ships were hit at anchor or on the Iranian side, and not every attack is reported. It is not the odds for any one ship.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+     "url": "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "Over November, about one vessel was attacked for every 30 U.S. military-facilitated transits"
+    }
+   ],
+   "method": "Windward divided the assisted crossings by the attacks UKMTO reported in the same month.",
+   "confidence": "moderate, simple sum on two published counts that cover slightly different areas"
+  },
+  {
+   "id": "osint-dark-shipping-f37",
+   "claim": "Satellite pictures have confirmed damage on some ships but far from all: they matched the burning bulk carrier Minoan Pioneer two days after it was hit and showed the Tihamah aground with holes in its hull.",
+   "value": "2",
+   "unit": "named ships with damage described from satellite pictures in sources we opened",
+   "trueFor": "2026-08-05 to 2026-08-12",
+   "status": "established",
+   "attribution": "Windward",
+   "caveat": "Most hits are known only from the crew, the owner or a navy. Pictures also cut the other way: one tanker the US said it struck on 8 September showed no visible damage a day later.",
+   "pages": [
+    "hormuz",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "The Houthis Strike a Saudi Tanker Off Yanbu",
+     "url": "https://windward.ai/blog/the-houthis-strike-a-saudi-tanker-off-yanbu/",
+     "date": "2026-08-06",
+     "opened": true,
+     "quote": "satellite imagery identifying a dark approximately 211-meter bulk carrier with stern smoke"
+    },
+    {
+     "publisher": "Windward",
+     "title": "Three Kinetic Incidents and an Expanding Iran-Oman Corridor",
+     "url": "https://windward.ai/blog/three-kinetic-incidents-and-an-expanding-iran-oman-corridor/",
+     "date": "2026-08-12",
+     "opened": true,
+     "quote": "Satellite imagery shows the vessel grounded and beached near shore with visible hull breaches along the side profile and topside"
+    }
+   ],
+   "method": "Analysts matched hull length, deck colour and fittings in the picture to the named ship, then looked for smoke, list or holes.",
+   "confidence": "high for these ships, no overall count exists"
+  },
+  {
+   "id": "osint-dark-shipping-f38",
+   "claim": "Oil slicks seen from space covered about four times as much of the Gulf in March as a year earlier, and lately more of them trace back to damaged ships near Hormuz.",
+   "value": "4",
+   "unit": "times the area covered in March 2025",
+   "trueFor": "2026-03",
+   "status": "established",
+   "attribution": "University of South Florida, College of Marine Science, as reported by Al Jazeera",
+   "caveat": "March is the only month with a published comparison. Slicks also come from oil installations, sunken ships and normal discharges.",
+   "pages": [
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "researchers found that oil spills covered roughly four times the area in March 2026 compared with the corresponding month a year earlier"
+    }
+   ],
+   "method": "Researchers traced dark, smooth patches on the sea in satellite pictures and measured their area.",
+   "confidence": "high for March, no figure since"
+  },
+  {
+   "id": "osint-dark-shipping-f39",
+   "claim": "More than half of the merchant ships in one large monitored fleet met false satellite-navigation signals at least once this year, 3,548 events in all.",
+   "value": "53",
+   "unit": "percent of about 1,500 ships monitored by Orca AI",
+   "trueFor": "2026-02-25 to 2026-11-19",
+   "status": "established",
+   "attribution": "Orca AI, a ship-safety company, as reported by Riviera",
+   "caveat": "Worldwide, not only the Gulf. In the Gulf alerts peaked at 606 in May. In September the Red Sea had the most of any region, 42% of the total.",
+   "pages": [
+    "hormuz",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Riviera Maritime Media",
+     "title": "GPS spoofing hits more than half of monitored vessels in 2026",
+     "url": "https://www.rivieramm.com/news-content-hub/orca-ai-gps-spoofing-affects-53-of-monitored-vessels-in-2026-90862",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "detected 3,548 GPS spoofing events between 25 February and 19 November 2026"
+    }
+   ],
+   "method": "Cameras and sensors on the ships compare the position from satellites with what is really around them and log each mismatch.",
+   "confidence": "high for that fleet, which is not a random sample"
+  },
+  {
+   "id": "osint-dark-shipping-f40",
+   "claim": "Interference around the strait is falling but still heavy: UKMTO logged 8,739 impossible ship positions in its area in the week to mid-December, down from 17,976 in early November.",
+   "value": "8,739",
+   "unit": "anomalous ship positions in a week",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "attributed",
+   "attribution": "UKMTO weekly overview, as carried by the Joint Maritime Information Center",
+   "caveat": "Counts bad position messages, not ships. It rose to 12,234 in early December in between. A UK satellite institute’s figure of 970 ships jammed a day in June counts ships over a wide area, since only about 32 a day were crossing.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Joint Maritime Information Center",
+     "title": "JMIC Advisory Update 124, 20 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "The National",
+     "title": "Ship captains told to refresh navigation skills as Iran steps up jamming of satellites",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/17/ship-captains-told-to-refresh-navigation-skills-as-iran-steps-up-jamming-of-satellites/",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "In June 2026, 970 ships per day in the Strait of Hormuz were jammed"
+    }
+   ],
+   "method": "UKMTO flags tracking messages that put a ship on land or make it jump an impossible distance.",
+   "confidence": "moderate, an official series read through search extracts"
+  },
+  {
+   "id": "osint-dark-shipping-f41",
+   "claim": "More than 300 tankers flying false flags were being tracked east of Suez on 2 December, against 10 west of it, as Iran-linked traders kept the practice while Russia dropped it.",
+   "value": "more than 300",
+   "unit": "falsely flagged tankers east of Suez",
+   "trueFor": "2026-12-02",
+   "status": "attributed",
+   "attribution": "Windward",
+   "caveat": "A false flag means a ship claims a country’s registry that has not accepted it. Most of these ships are at sea far from Hormuz, many of them off Asia.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "EU Naval Forces Board Falsely Flagged Tanker SOUFIA 1 in the Arabian Sea",
+     "url": "https://windward.ai/blog/eu-naval-forces-board-falsely-flagged-tanker-soufia-1-in-the-arabian-sea/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "More than 300 falsely flagged shadow fleet tankers are tracked east of the Suez Canal on December 2"
+    }
+   ],
+   "method": "Windward compared the flag each ship broadcasts with IMO and Equasis registry records.",
+   "confidence": "moderate, one company, but the test is simple and repeatable"
+  },
+  {
+   "id": "osint-dark-shipping-f42",
+   "claim": "Seven merchant ships have been attacked in the southern Red Sea and Bab el-Mandeb since the Houthis declared an embargo on Saudi-linked shipping on 20 July, six of them before September.",
+   "value": "7",
+   "unit": "ships attacked",
+   "trueFor": "2026-07-20 to 2026-12-17",
+   "status": "established",
+   "attribution": "German Navy Shipping Centre",
+   "caveat": "There were none from September to November. The seventh, the Lilac, sank off Djibouti on 16 December and nobody has shown who hit it. Two of the seven sank and a third was destroyed. Houthi claims further north, such as a tanker off Yanbu on 5 August, are not in this list.",
+   "pages": [
+    "now",
+    "yemen",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "a total of seven (7) commercial vessels have been"
+    }
+   ],
+   "method": "We read the Red Sea section of the brief entry by entry: two in July, four in August, one in December.",
+   "confidence": "high for the count, low on blame for the December case"
+  },
+  {
+   "id": "osint-dark-shipping-f43",
+   "claim": "Bab el-Mandeb, the southern gate of the Red Sea, carried 28 ships a day in December on the public signal, about a quarter fewer than in June but nearly nine times the Hormuz figure.",
+   "value": "28.1",
+   "unit": "AIS-visible ships per day",
+   "trueFor": "2026-12-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "Counted by us from IMF PortWatch daily data",
+   "caveat": "Tankers fell most, from 13.9 a day in June to 7.6. Ships also go dark here, so the real number is higher.",
+   "pages": [
+    "yemen",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "IMF PortWatch",
+     "title": "Daily Chokepoints Data (chokepoint4, Bab el-Mandeb Strait)",
+     "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": ""
+    }
+   ],
+   "method": "We averaged every daily row for the strait by month from the PortWatch public data service.",
+   "confidence": "high for what it counts"
+  },
+  {
+   "id": "osint-dark-shipping-f44",
+   "claim": "Radar pictures on 15 December counted 19 ships waiting off Jeddah, about 40% below normal, after the Houthis told ships to leave, but the berths stayed busy with ships showing no signal.",
+   "value": "19",
+   "unit": "ships at the Jeddah anchorage in one radar pass",
+   "trueFor": "2026-12-15",
+   "status": "established",
+   "attribution": "Windward",
+   "caveat": "One pass after the threat. At the berths the public signal showed 5 ships on 12 December when pictures showed 39 more large hulls, so it caught about one in eight.",
+   "pages": [
+    "yemen",
+    "now"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Houthi threats cut ships waiting off Jeddah Port by 40 percent",
+     "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Satellite radar on December 15 counted 19 ships waiting at Jeddah’s anchorage, about 40% below normal and the lowest of 36 passes since May."
+    }
+   ],
+   "method": "Windward counted every ship of 30 metres or more on 36 radar passes since May with the same settings, and checked each against tracking signals.",
+   "confidence": "high, a consistent series with a stated normal range"
+  },
+  {
+   "id": "osint-dark-shipping-f45",
+   "claim": "Container ships are returning to the Suez Canal: half of those choosing between Suez and the Cape of Good Hope used the canal in the two weeks to 6 December, against 29% in September.",
+   "value": "50",
+   "unit": "percent of container ship passages by Suez or the Cape",
+   "trueFor": "2026-11-23 to 2026-12-06",
+   "status": "established",
+   "attribution": "Windward, consistent with our count from IMF PortWatch",
+   "caveat": "Container ships only. Other merchant traffic held at about 25%. The count stops before the Houthi threats to Jeddah on 11 and 14 December.",
+   "pages": [
+    "yemen",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Container ships return to the Suez, now using it as often as the Cape",
+     "url": "https://windward.ai/blog/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "reached 50% during the two weeks leading up to December 6"
+    }
+   ],
+   "method": "Windward counted canal passages and Cape roundings by ship type. PortWatch shows the same turn: container ships through Suez rose from 9.3 a day in August to 15.2 in December.",
+   "confidence": "high, two datasets agree"
+  }
+ ],
+ "events": [
+  {
+   "id": "osint-dark-shipping-e01",
+   "date": "2026-02-28",
+   "title": "Tanker Skylight hit as the war begins",
+   "what": "The chemical tanker Skylight was hit north of Khasab, Oman, on the first day of the war. The UN shipping agency records two dead and four injured.",
+   "why": "It is the first ship on both official lists of attacks.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker",
+    "Skylight crew"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on Feb 28th north of Khasab (OMN)."
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Two seafarer fatalities. Four seafarers injured"
+    }
+   ],
+   "method": "Both lists rest on reports from the ship, its owner and nearby navies.",
+   "confidence": "high that it happened. The IMO dates it 1 March, and only the German list says it sank"
+  },
+  {
+   "id": "osint-dark-shipping-e02",
+   "date": "2026-03-04",
+   "title": "Container ship Safeen Prestige hit, later sinks",
+   "what": "The container ship Safeen Prestige was hit off Oman and its crew left. It later sank, leaving an oil slick. A tug sent to help was hit on 6 March and four of its crew died.",
+   "why": "Rescuers became targets too, and the slick was one of the first seen from space.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Sunk. Oil slick detected. No injuries."
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on March 6th while in route to salvage the SAFEEN PRESTIGE; struck by two missiles. 4 dead, 3 injured."
+    }
+   ],
+   "method": "Ship reports, with the slick seen in satellite pictures.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e03",
+   "date": "2026-03-11",
+   "title": "Five merchant ships hit in one day",
+   "what": "Five ships were hit on 11 March, two of them tankers lying side by side to move cargo. Three of the crew of the bulk carrier Mayuree Naree died.",
+   "why": "It showed that ships stopped at sea to transfer oil were exposed from the start.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on March 11th during STS (ship-to-ship transfer) with SAFESA VISHNU; fire, one fatality."
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Three seafarer fatalities."
+    }
+   ],
+   "method": "We sorted the German Navy list by date and checked each name against the IMO list.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e04",
+   "date": "2026-04-13",
+   "title": "US naval blockade of Iranian ports begins",
+   "what": "The United States began stopping ships from entering or leaving Iranian ports. Iranian crude crossings fell close to zero by May.",
+   "why": "From here Iran’s own oil, not only its neighbours’, was cut off from the sea.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "A US naval blockade from 13 April pushed crossings close to zero by May."
+    }
+   ],
+   "method": "Kpler followed each Iranian cargo from terminal to buyer before and after the date.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e05",
+   "date": "2026-04-22",
+   "title": "Iran fires on and holds two container ships",
+   "what": "Iranian forces fired on the container ships Epaminondas and MSC Francesca near Oman and detained both.",
+   "why": "It showed Iran would seize ships as well as strike them.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Revolutionary Guard Navy"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Damaged. No pollution. No injuries. Vessel detained."
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "vessel was also ordered to anchor by the IRGC via VHF, seized by Iran."
+    }
+   ],
+   "method": "Radio calls heard by nearby ships, plus reports from the two crews.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e06",
+   "date": "2026-05-05",
+   "title": "Satellite count finds most ships near Hormuz dark",
+   "what": "Windward counted 167 commercial-size ships around the strait from space. Only 21 were sending a tracking signal.",
+   "why": "It was early proof that public ship maps no longer showed what was there.",
+   "category": "maritime",
+   "actors": [
+    "Windward"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Iran’s Hormuz transit toll mechanism and what it means",
+     "url": "https://windward.ai/blog/irans-hormuz-transit-toll-mechanism-and-what-it-means/",
+     "date": "2026-05-18",
+     "opened": true,
+     "quote": "On May 5, Windward identified 167 commercial-size vessels across the Strait of Hormuz area. Of those, 146 were operating dark."
+    }
+   ],
+   "method": "Analysts matched ships in one satellite pass with the tracking signals received at that moment.",
+   "confidence": "high for that pass"
+  },
+  {
+   "id": "osint-dark-shipping-e07",
+   "date": "2026-05-07",
+   "title": "Not one commercial ship crosses the strait",
+   "what": "Kpler found no crossing by any commercial ship on 7 May, with both Iran’s demands and the US blockade in force.",
+   "why": "It is the lowest point of the war for traffic, and the check included ships with signals off.",
+   "category": "maritime",
+   "actors": [
+    "Shipping companies"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "On May 7, not a single commercial ship crossed."
+    }
+   ],
+   "method": "Kpler looked for crossings in tracking data, pictures and later arrivals.",
+   "confidence": "high, since months of later checks added none"
+  },
+  {
+   "id": "osint-dark-shipping-e08",
+   "date": "2026-06-24",
+   "title": "Oman and the UN open a southern lane",
+   "what": "After a US-Iran memorandum, Oman and the UN shipping agency opened a corridor along the Omani coast.",
+   "why": "It gave ships a way through that did not need Iran’s permission, which Iran rejected.",
+   "category": "diplomacy",
+   "actors": [
+    "Oman",
+    "International Maritime Organization",
+    "Iran",
+    "United States"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Oman and the International Maritime Organization opened a corridor along the Omani coast on June 24."
+    }
+   ],
+   "method": "Announced by both bodies. Kpler later counted 148 crossings on it.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e09",
+   "date": "2026-07-07",
+   "title": "Attacks on ships empty the Omani lane",
+   "what": "Commercial ships were attacked on 7 and 8 July. The United States then struck Iran, and President Trump said the ceasefire was over.",
+   "why": "Open use of the southern lane collapsed, and ships began to cross in the dark.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States",
+    "Shipping companies"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "the Omani route was all but abandoned after the attacks, and traffic through the strait fell sharply."
+    }
+   ],
+   "method": "Kpler crossing data before and after the attacks.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e10",
+   "date": "2026-07-14",
+   "title": "US blockade of Iran returns",
+   "what": "The United States reimposed its blockade of Iranian ports. By Kpler’s count no new Iranian crude has since crossed the line and reached China.",
+   "why": "Iran began living off oil already at sea, which ran out in October.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Tanker loads Iranian crude in Persian Gulf as Tehran weighs resuming exports",
+     "url": "https://www.iranintl.com/en/202611192862",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "The United States reimposed its naval blockade on July 14."
+    }
+   ],
+   "method": "US announcement, checked against tanker tracking by Kpler and by a US advocacy group.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e11",
+   "date": "2026-07-20",
+   "title": "Houthis declare embargo on Saudi-linked ships",
+   "what": "The Houthis said they would stop ships linked to Saudi Arabia from using the southern Red Sea and Bab el-Mandeb. Two Saudi tankers were hit within four days.",
+   "why": "It threatened the route Saudi Arabia had been using to avoid Hormuz.",
+   "category": "maritime",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Bab el-Mandeb",
+   "lat": 12.6,
+   "lon": 43.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on July 22nd on the starboard side resulting in a fire. Fire could be extinguished with the help of a Navy vessel."
+    }
+   ],
+   "method": "Houthi statement, then ship reports collected by navies.",
+   "confidence": "high. UKMTO dates the embargo 22 July, the day of the first attack"
+  },
+  {
+   "id": "osint-dark-shipping-e12",
+   "date": "2026-08-03",
+   "title": "Bulk carrier Minoan Pioneer burns off Oman",
+   "what": "The bulk carrier was hit in the engine room and one crew member went missing. A satellite pass on 5 August found it still in place and smoking.",
+   "why": "It is one of the few attacks where outsiders could check the damage from space.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "The Houthis Strike a Saudi Tanker Off Yanbu",
+     "url": "https://windward.ai/blog/the-houthis-strike-a-saudi-tanker-off-yanbu/",
+     "date": "2026-08-06",
+     "opened": true,
+     "quote": "SAR imagery at 02:05 UTC on August 5 confirmed the vessel stationary at the same position approximately 48 hours after the strike"
+    }
+   ],
+   "method": "Analysts matched hull length, deck colour and helipad position in the picture to the ship.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e13",
+   "date": "2026-08-11",
+   "title": "Freighter Tihamah hit near Perim, crew killed",
+   "what": "A small Tanzanian-flagged cargo ship was hit off Mokha, Yemen, and ran aground. Satellite pictures showed holes in the hull.",
+   "why": "It was the first deadly attack on a ship in Yemeni waters since the embargo.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Bab el-Mandeb",
+   "lat": 12.6,
+   "lon": 43.3,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Three Kinetic Incidents and an Expanding Iran-Oman Corridor",
+     "url": "https://windward.ai/blog/three-kinetic-incidents-and-an-expanding-iran-oman-corridor/",
+     "date": "2026-08-12",
+     "opened": true,
+     "quote": "Satellite imagery shows the vessel grounded and beached near shore with visible hull breaches along the side profile and topside"
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "2 fatalities, and 4 injured."
+    }
+   ],
+   "method": "Satellite pictures of the wreck, plus reports from the crew and coast guard.",
+   "confidence": "high that it was hit. Windward counts three crew dead, the German Navy two crew and two coast guards"
+  },
+  {
+   "id": "osint-dark-shipping-e14",
+   "date": "2026-08-17",
+   "title": "Radar traces slick to a dark supertanker",
+   "what": "Radar pictures traced a slick about 118 km long to a supertanker lying still with its signal off in the waiting area by the strait.",
+   "why": "Ships parked for months without a signal had become a pollution risk that nobody reported.",
+   "category": "maritime",
+   "actors": [
+    "Unnamed tanker"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "A Fatal Hormuz Strike and Iran’s First Seizure Since June",
+     "url": "https://windward.ai/blog/a-fatal-hormuz-strike-and-irans-first-seizure-since-june/",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "The slick has grown to approximately 64 nautical miles, or 118 kilometers, extending northward."
+    }
+   ],
+   "method": "Oil smooths the sea, so it shows as a dark streak on radar that can be followed back to its source.",
+   "confidence": "high for the slick, the ship was not named"
+  },
+  {
+   "id": "osint-dark-shipping-e15",
+   "date": "2026-08-17",
+   "title": "Iran stops tanker Amara near Qeshm",
+   "what": "Iranian forces stopped the Liberian-flagged tanker Amara. Tracking showed it slow, turn off course and loiter where Iranian media said it was held.",
+   "why": "It was the first seizure since June and came as Iran began enforcing its own transit rules.",
+   "category": "maritime",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Near Qeshm Island, Iran",
+   "lat": 26.7,
+   "lon": 55.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "A Fatal Hormuz Strike and Iran’s First Seizure Since June",
+     "url": "https://windward.ai/blog/a-fatal-hormuz-strike-and-irans-first-seizure-since-june/",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "This is assessed as the first confirmed Iranian seizure since two container vessels were taken on June 22."
+    }
+   ],
+   "method": "The ship’s own tracking signal matched the time and place given by Iranian media.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e16",
+   "date": "2026-08-24",
+   "title": "Iran publishes its first shipping blacklist",
+   "what": "Iran’s strait authority named ships it said had crossed without permission or payment. By 14 September the list held 77 names, 85% of them tankers.",
+   "why": "It turned Iran’s claim over the strait into a public threat to named ships.",
+   "category": "maritime",
+   "actors": [
+    "Persian Gulf Strait Authority",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "77 ships blacklisted: Iran’s failing Hormuz toll regime",
+     "url": "https://windward.ai/blog/77-ships-blacklisted-irans-failing-hormuz-toll-regime/",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "three tranches of blacklisted vessel names, on August 24, September 2, and September 14"
+    }
+   ],
+   "method": "Windward compared the published names with each ship’s route and signal.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e17",
+   "date": "2026-08-25",
+   "title": "Iran loads its last crude cargo",
+   "what": "Kpler recorded no Iranian crude loading after 25 August. September became the first full month without one since 1979.",
+   "why": "It marks the point at which the blockade stopped Iran’s main trade at its source.",
+   "category": "economy",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Kharg Island, Iran",
+   "lat": 29.23,
+   "lon": 50.32,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "Iran’s oil on water outside the blockade zone hits zero as Tehran’s trilemma sharpens",
+     "url": "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "Iran has not loaded a crude or condensate cargo since 25 August"
+    }
+   ],
+   "method": "Terminal berths checked on repeated satellite passes and set against cargo records.",
+   "confidence": "high up to October. One loading from ship to ship was reported on 19 November"
+  },
+  {
+   "id": "osint-dark-shipping-e18",
+   "date": "2026-09-05",
+   "title": "US strikes Iranian oil tankers",
+   "what": "US forces struck three Iranian crude tankers on 5 September after missiles were fired at two US warships, and five more on 8 September. One of the first three sank.",
+   "why": "It opened a tanker-for-tanker phase in which oil ships themselves became targets for both sides.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "The Houthis Take Perim and Petroline Is Hit as Freight Rates Cross $1 Million a Day",
+     "url": "https://windward.ai/blog/houthis-take-perim-and-petroline-is-hit-as-freight-rates-soar/",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "U.S. forces struck five IRGC-linked oil tankers on September 8, and three on September 5"
+    }
+   ],
+   "method": "US statement checked against ship records and pictures. One of the five hit on 8 September showed no visible damage in a picture taken the next day.",
+   "confidence": "high that the strikes took place, moderate on the damage"
+  },
+  {
+   "id": "osint-dark-shipping-e19",
+   "date": "2026-09-10",
+   "title": "Attack on Saudi pipeline halts Yanbu loadings",
+   "what": "An attack on a pumping station shut the pipeline that feeds the Red Sea port of Yanbu. Satellite pictures on 13 September showed no tankers there. All seven berths were full again by 27 September.",
+   "why": "It pushed Saudi oil back through Hormuz, where crossings of Saudi crude nearly quadrupled.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Yanbu, Saudi Arabia",
+   "lat": 24.09,
+   "lon": 38.06,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "On 10 September, an attack on the East-West Pipeline halted Yanbu loadings altogether."
+    }
+   ],
+   "method": "Kpler counted tankers at the berths in pictures taken on 13, 20 and 27 September.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e20",
+   "date": "2026-09-11",
+   "title": "Houthis take Perim Island",
+   "what": "Houthi forces seized the port of Mokha, the Hanish Islands and then Perim, the island in the middle of Bab el-Mandeb.",
+   "why": "They now stood on both the coast and the island at the gate of the Red Sea.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Government of Yemen"
+   ],
+   "place": "Bab el-Mandeb",
+   "lat": 12.6,
+   "lon": 43.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "The Houthis Take Perim and Petroline Is Hit as Freight Rates Cross $1 Million a Day",
+     "url": "https://windward.ai/blog/houthis-take-perim-and-petroline-is-hit-as-freight-rates-soar/",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "by September 11 the island of Perim at the center of the Bab el-Mandeb"
+    }
+   ],
+   "method": "Reported from the ground and set beside ship movements.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e21",
+   "date": "2026-09-20",
+   "title": "Dark convoys carry 26.7 million barrels out",
+   "what": "Satellite detections and cargo records showed tankers leaving the Gulf in convoys from 20 to 22 September with 26.72 million barrels of crude.",
+   "why": "It shows that the largest movements of the war were almost invisible on public maps.",
+   "category": "maritime",
+   "actors": [
+    "Gulf oil producers",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Is Iran Losing Its Grip on Strait of Hormuz Traffic?",
+     "url": "https://windward.ai/blog/is-iran-losing-its-grip-on-strait-of-hormuz-traffic/",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "MIOC satellite detections and Vortexa cargo data show 26.72 million barrels of crude exited through the Strait."
+    }
+   ],
+   "method": "Ships seen on satellite passes were matched to cargoes loaded inside the Gulf.",
+   "confidence": "high for the three days, which were a peak and not a daily norm"
+  },
+  {
+   "id": "osint-dark-shipping-e22",
+   "date": "2026-09-21",
+   "title": "Radar finds five dark tankers loading off Iraq",
+   "what": "A public radar picture showed five tankers loading at once at Iraq’s Al Basrah terminal. None was sending its position there.",
+   "why": "Anyone can check this picture, which makes it one of the clearest proofs of hidden exports.",
+   "category": "maritime",
+   "actors": [
+    "Iraq",
+    "Shipping companies"
+   ],
+   "place": "Off Basra, Iraq",
+   "lat": 29.7,
+   "lon": 48.8,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-10-20",
+     "opened": true,
+     "quote": "on 21 September, Sentinel-1 imagery showed 5 tankers loading at once at the Al Basrah Oil Terminal, none broadcasting a position there."
+    }
+   ],
+   "method": "European Sentinel-1 radar, which works at night and through cloud, compared with tracking signals.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e23",
+   "date": "2026-09-23",
+   "title": "Bulk carrier Cape Dao hit and later sinks",
+   "what": "The bulk carrier was hit off Khasab, Oman, and caught fire. One of the crew died and the ship later sank.",
+   "why": "It is one of three ships the UN shipping agency lists as sunk in this war.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Damaged. No pollution. Sunk"
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on September 23rd by projectile, fire in the accommodation and bridge, 1 injured, 1 dead"
+    }
+   ],
+   "method": "Reports from ship, owner and navies, recorded on two official lists.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e24",
+   "date": "2026-10-11",
+   "title": "Six ships hit in one day",
+   "what": "Six ships were hit on 11 October, five of them tankers. Two crew of the Petro Dolphin are still missing.",
+   "why": "It fell in the month with the most attacks of the war.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on October 11th. A fire broke out on board, and the crew abandoned the vessel. Two persons remain missing."
+    }
+   ],
+   "method": "We sorted both official lists by date. The same six names appear on each.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e25",
+   "date": "2026-10-13",
+   "title": "Container ship GFS Pride sinks off Oman",
+   "what": "The container ship was hit near its stern, the whole crew was taken off, and it sank in Omani waters.",
+   "why": "It is the last of the three ships the UN agency lists as sunk.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Sunk. No pollution."
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Hit on October 13th by an unidentified projectile on the aft port side. The entire crew was evacuated."
+    }
+   ],
+   "method": "Recorded on two official lists from ship and navy reports.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e26",
+   "date": "2026-10-29",
+   "title": "Limpet mines damage the tanker Louise 1",
+   "what": "People in a small boat are thought to have fixed two charges to the hull of the tanker Louise 1 off Oman. The blast set fire to its engine room.",
+   "why": "Windward says it was the first use of limpet mines in the region since at least 2019.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "unknown persons on a small boat are suspected to have attached limpet mines to the hull of the ship"
+    },
+    {
+     "publisher": "Windward",
+     "title": "Limpet Mines Return to the Gulf as Iran Strikes Four Tankers Near the Strait of Hormuz",
+     "url": "https://windward.ai/blog/limpet-mines-return-to-the-gulf-as-iran-strikes-four-tankers/",
+     "date": "2026-11-01",
+     "opened": true,
+     "quote": "the first use of limpet mines in the Gulf region since at least 2019"
+    }
+   ],
+   "method": "Crew report recorded by the German Navy, UKMTO and the IMO.",
+   "confidence": "high on the method. Windward dates it 30 October, the two official lists 29 October"
+  },
+  {
+   "id": "osint-dark-shipping-e27",
+   "date": "2026-11-02",
+   "title": "Iran’s shipping blacklist grows to 240",
+   "what": "Iran’s strait authority added 114 ships in one day, including most of the tankers that carry Gulf oil out in the dark.",
+   "why": "More than half the shuttle fleet was now named, and exports still held near their October peak.",
+   "category": "maritime",
+   "actors": [
+    "Persian Gulf Strait Authority",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Vortexa",
+     "title": "Iran’s Hormuz blacklist reshapes flows, but exports hold",
+     "url": "https://www.vortexa.com/insights/irans-hormuz-blacklist-reshapes-flows",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "expanded its Non-Compliance List on 2 November, adding 114 vessels and bringing the published total to 240."
+    }
+   ],
+   "method": "Vortexa checked the list against its record of shuttle voyages.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e28",
+   "date": "2026-11-16",
+   "title": "Film contradicts mine claim on burning gas tanker",
+   "what": "The gas tanker Tara Gas was hit off Oman and one of its crew died. Iran said a gas carrier had struck a sea mine. Video from a lifeboat showed the damage above the waterline.",
+   "why": "It is the clearest case where pictures contradict an Iranian mine claim.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Unknown attacker"
+   ],
+   "place": "Off Khasab, Oman",
+   "lat": 26.4,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AFP via France 24",
+     "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "The footage, seen by AFP, supports British maritime security agency UKMTO’s report that strikes set the ship ablaze."
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Damaged. No pollution."
+    }
+   ],
+   "method": "AFP and an outside analyst studied film shot by the evacuated crew.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e29",
+   "date": "2026-11-19",
+   "title": "Trackers see tankers gather at Kharg",
+   "what": "Satellite pictures and ship data showed more than 14 tankers at Kharg Island with crews and Iranian flags, apparently ready to test the blockade. One was taking on crude from another.",
+   "why": "It was the first sign of new Iranian crude moving since August, though we found no proof that any of it got through.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "TankerTrackers"
+   ],
+   "place": "Kharg Island, Iran",
+   "lat": 29.23,
+   "lon": 50.32,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Iran readies tanker convoy at Kharg Island to test US oil blockade",
+     "url": "https://www.euronews.com/2026/11/20/iran-readies-tanker-convoy-at-kharg-island-to-test-us-oil-blockade",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "Iran has positioned more than 14 oil tankers at Kharg Island in a convoy poised to attempt to break the US naval blockade"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Tanker loads Iranian crude in Persian Gulf as Tehran weighs resuming exports",
+     "url": "https://www.iranintl.com/en/202611192862",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "one tanker was taking on Iranian crude from another vessel in the Persian Gulf on Thursday"
+    }
+   ],
+   "method": "TankerTrackers reads daily satellite pictures and matches hulls to ships whose signals are off.",
+   "confidence": "moderate, one specialist source for the loading"
+  },
+  {
+   "id": "osint-dark-shipping-e30",
+   "date": "2026-12-01",
+   "title": "EU navy boards a falsely flagged tanker",
+   "what": "Spanish forces of the EU naval mission boarded the tanker Soufia 1 south of Oman. It claimed the flag of Mozambique, whose registry it is not on.",
+   "why": "It was the mission’s first boarding of this kind in the Arabian Sea.",
+   "category": "maritime",
+   "actors": [
+    "EU Naval Force",
+    "Spain"
+   ],
+   "place": "Arabian Sea, south of Oman",
+   "lat": 18.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "EU Naval Forces Board Falsely Flagged Tanker SOUFIA 1 in the Arabian Sea",
+     "url": "https://windward.ai/blog/eu-naval-forces-board-falsely-flagged-tanker-soufia-1-in-the-arabian-sea/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "conducted its first flag verification boarding on December 1, targeting falsely flagged SOUFIA 1"
+    }
+   ],
+   "method": "EU statement, matched to satellite pictures from 29 November and 2 December.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e31",
+   "date": "2026-12-04",
+   "title": "UKMTO tightens how it counts crossings",
+   "what": "The British office stopped adding unverified US figures to its weekly total. Traffic went from 65% to 80% below normal in a week, mostly on paper.",
+   "why": "Anyone comparing November with December must allow for the change in method.",
+   "category": "maritime",
+   "actors": [
+    "UK Maritime Trade Operations",
+    "US Navy"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "UK Maritime Trade Operations",
+     "title": "Voluntary Reporting Area Weekly Overview, 4 December 2026",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf",
+     "date": "2026-12-04",
+     "opened": false,
+     "quote": ""
+    }
+   ],
+   "method": "The office now counts only crossings backed by a tracking signal or a ship report.",
+   "confidence": "high, though read through a search extract"
+  },
+  {
+   "id": "osint-dark-shipping-e32",
+   "date": "2026-12-06",
+   "title": "Attacks reach anchorages off the UAE",
+   "what": "Five ships were hit in three days at anchor off Fujairah, Khor Fakkan and Dibba, where Gulf oil is passed from ship to ship. One crew member was killed.",
+   "why": "Iran’s reach now covered the waters where the oil relay had felt safe.",
+   "category": "maritime",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Off Fujairah and Khor Fakkan, United Arab Emirates",
+   "lat": 25.2,
+   "lon": 56.6,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+     "url": "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "Six vessels in nine days have been struck by unknown projectiles while at anchor or in ship-to-ship transfer zones off the UAE’s east coast"
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 10 December 2026",
+     "url": "https://table.media/assets/documents/20261210_security_brief_soh.pdf",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "a total of five (5) vessels were attacked in the Gulf of Oman"
+    }
+   ],
+   "method": "Ship reports to UKMTO, with satellite pictures that found 25 tankers in the area with signals off over two days.",
+   "confidence": "high on the attacks. Windward names Iran, the official lists do not"
+  },
+  {
+   "id": "osint-dark-shipping-e33",
+   "date": "2026-12-06",
+   "title": "US aircraft disables the tanker Fogas",
+   "what": "US forces fired on the Angola-flagged gas tanker in the Gulf of Oman after it left an Iranian port and ignored warnings. No one was reported hurt.",
+   "why": "It was the seventh merchant ship the US said it had disabled since July.",
+   "category": "maritime",
+   "actors": [
+    "United States"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "US Central Command via DVIDS",
+     "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": "American forces have redirected 166 commercial vessels and disabled seven that refused to comply since July."
+    }
+   ],
+   "method": "US military statement. The IMO and German Navy lists also record the ship as hit.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e34",
+   "date": "2026-12-11",
+   "title": "Houthis tell ships to leave Jeddah",
+   "what": "The Houthis called Saudi Arabia’s main Red Sea port a legitimate target and told ships to go, then repeated it on 14 December. A day later radar counted 19 ships waiting, 40% below normal.",
+   "why": "It tested whether a threat alone could empty a port, and the berths stayed busy.",
+   "category": "maritime",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Jeddah, Saudi Arabia",
+   "lat": 21.48,
+   "lon": 39.17,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Houthi threats cut ships waiting off Jeddah Port by 40 percent",
+     "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "told ships to leave, and repeated the order on December 14."
+    }
+   ],
+   "method": "Windward compared 36 radar passes taken with the same settings since May.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e35",
+   "date": "2026-12-16",
+   "title": "Tanker Lilac sinks off Djibouti",
+   "what": "The product tanker Lilac was hit and sank near Bab el-Mandeb. Several of its crew are missing.",
+   "why": "It is the first ship attacked in this area since August, and nobody has shown who did it.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Off Djibouti",
+   "lat": 11.8,
+   "lon": 43.4,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "present, there is no confirmation that this vessel was attacked by the Houthis."
+    }
+   ],
+   "method": "Ship and navy reports. The German Navy weighs the location and Saudi link but draws no conclusion.",
+   "confidence": "high on the sinking, low on the attacker"
+  },
+  {
+   "id": "osint-dark-shipping-e36",
+   "date": "2026-12-16",
+   "title": "Three killed on the tanker Mulberry",
+   "what": "A tanker was hit in the northern Gulf and caught fire, and three of its crew died. At least three other ships were hit the same day.",
+   "why": "On the UN agency’s list no single ship had lost more crew since June.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Persian Gulf",
+   "lat": 27.0,
+   "lon": 51.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Three seafarer fatalities."
+    },
+    {
+     "publisher": "German Navy Shipping Centre",
+     "title": "Security brief, Strait of Hormuz, 17 December 2026",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "An onboard fire broke out as a result. Several crew members are missing."
+    }
+   ],
+   "method": "Recorded on two official lists. We counted the other hits that day from the German list.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e37",
+   "date": "2026-12-16",
+   "title": "Sanctioned tanker leaves the Gulf in plain sight",
+   "what": "The fuel tanker Elmo, under US sanctions and flying a false flag of Nicaragua, passed Hormuz with its signal on. Kpler matched the signal to a satellite picture.",
+   "why": "Ships tied to Iran rarely do this, so it stood out as a possible test of the blockade.",
+   "category": "maritime",
+   "actors": [
+    "Iran-linked traders"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Bloomberg via Rigzone",
+     "title": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
+     "url": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Iran-linked tankers rarely exit the Gulf with their transponders on."
+    }
+   ],
+   "method": "Tracking signal checked against satellite pictures to rule out a faked position.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e38",
+   "date": "2026-12-20",
+   "title": "Worst week of the war for ships",
+   "what": "At least 13 ships, mostly oil tankers, were attacked from 14 to 20 December, more than in any other seven days of the war.",
+   "why": "It shows attacks still rising ten months into the war.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Unknown attacker"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "BBC Verify via Yahoo News",
+     "title": "Hormuz ship attacks reach new weekly record",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    }
+   ],
+   "method": "BBC Verify counted incidents on UKMTO’s map and checked film of one burning tanker.",
+   "confidence": "high. The IMO list has 11 for the same week"
+  },
+  {
+   "id": "osint-dark-shipping-e39",
+   "date": "2026-12-22",
+   "title": "Gas carriers and tankers hit in one day",
+   "what": "Two liquefied gas carriers, the Al Shamal and the GasLog Greece, were hit, along with tankers off Iraq and a container ship off the UAE. US forces disabled a bulk carrier near Oman the same day.",
+   "why": "At least five gas carriers were now hit in December, about one in ten of those doing the run.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States",
+    "Unknown attacker"
+   ],
+   "place": "Persian Gulf",
+   "lat": 27.0,
+   "lon": 51.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+     "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "was struck by an unidentified object Tuesday in the Persian Gulf"
+    },
+    {
+     "publisher": "Bloomberg via gCaptain",
+     "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+     "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "it represents about one in 10 of the ships that have been involved in ferrying gas out of the Persian Gulf"
+    }
+   ],
+   "method": "Owner statements, UKMTO warnings and the IMO list.",
+   "confidence": "high"
+  },
+  {
+   "id": "osint-dark-shipping-e40",
+   "date": "2026-12-24",
+   "title": "Tanker Al Tarf hit, two crew missing",
+   "what": "The UN shipping agency’s newest entry is a tanker damaged in the Gulf of Oman, with three crew hurt and two missing.",
+   "why": "It brought the agency’s total to 183 on day 300 of the war.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attacker"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East: highlighted (confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Three seafarers injured. Two seafarers unaccounted for."
+    }
+   ],
+   "method": "Report confirmed by the agency before it is listed.",
+   "confidence": "high that it happened. The date may be the day it was confirmed"
+  }
+ ],
+ "series": [
+  {
+   "id": "hormuz-ais-total",
+   "label": "Hormuz: ships seen on the public signal",
+   "unit": "ships per day",
+   "points": [
+    [
+     "2025-09",
+     87.9
+    ],
+    [
+     "2025-10",
+     89.4
+    ],
+    [
+     "2025-11",
+     67.4
+    ],
+    [
+     "2025-12",
+     55.5
+    ],
+    [
+     "2026-01",
+     58.5
+    ],
+    [
+     "2026-02",
+     78.2
+    ],
+    [
+     "2026-03",
+     3.2
+    ],
+    [
+     "2026-04",
+     7.1
+    ],
+    [
+     "2026-05",
+     3.9
+    ],
+    [
+     "2026-06",
+     12.9
+    ],
+    [
+     "2026-07",
+     10.2
+    ],
+    [
+     "2026-08",
+     4.7
+    ],
+    [
+     "2026-09",
+     3.6
+    ],
+    [
+     "2026-10",
+     3.8
+    ],
+    [
+     "2026-11",
+     2.7
+    ],
+    [
+     "2026-12",
+     3.2
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "Monthly average of daily commercial ships that broadcast a usable tracking signal. NOT total traffic and NOT oil. December covers 1 to 20 December."
+  },
+  {
+   "id": "hormuz-ais-tankers",
+   "label": "Hormuz: tankers seen on the public signal",
+   "unit": "tankers per day",
+   "points": [
+    [
+     "2025-09",
+     49.8
+    ],
+    [
+     "2025-10",
+     49.5
+    ],
+    [
+     "2025-11",
+     38.4
+    ],
+    [
+     "2025-12",
+     30.4
+    ],
+    [
+     "2026-01",
+     31.1
+    ],
+    [
+     "2026-02",
+     43.5
+    ],
+    [
+     "2026-03",
+     0.9
+    ],
+    [
+     "2026-04",
+     3.2
+    ],
+    [
+     "2026-05",
+     1.3
+    ],
+    [
+     "2026-06",
+     5.4
+    ],
+    [
+     "2026-07",
+     4.8
+    ],
+    [
+     "2026-08",
+     1.9
+    ],
+    [
+     "2026-09",
+     1.1
+    ],
+    [
+     "2026-10",
+     0.7
+    ],
+    [
+     "2026-11",
+     0.6
+    ],
+    [
+     "2026-12",
+     0.9
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "The same count for tankers only. Most loaded tankers now cross with signals off and are missing here."
+  },
+  {
+   "id": "hormuz-kpler-commercial",
+   "label": "Hormuz: crossings including ships that hide their signal",
+   "unit": "commercial crossings per day",
+   "points": [
+    [
+     "2026-03",
+     9
+    ],
+    [
+     "2026-04",
+     16
+    ],
+    [
+     "2026-05",
+     13
+    ],
+    [
+     "2026-06",
+     32
+    ],
+    [
+     "2026-07",
+     24
+    ],
+    [
+     "2026-08",
+     20
+    ],
+    [
+     "2026-09",
+     27
+    ],
+    [
+     "2026-10",
+     29
+    ],
+    [
+     "2026-11",
+     28
+    ],
+    [
+     "2026-12",
+     22
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler data published by Al Jazeera",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "Commercial ships in both directions, confirmed by signal, picture, draught or arrival. A minimum. About 100 a day before the war. December covers 1 to 20 December and will be revised up."
+  },
+  {
+   "id": "hormuz-sanctioned-share",
+   "label": "Hormuz: share of crossings by ships now under sanctions",
+   "unit": "percent of commercial crossings",
+   "points": [
+    [
+     "2026-03",
+     50
+    ],
+    [
+     "2026-04",
+     39
+    ],
+    [
+     "2026-05",
+     24
+    ],
+    [
+     "2026-06",
+     17
+    ],
+    [
+     "2026-07",
+     20
+    ],
+    [
+     "2026-08",
+     13
+    ],
+    [
+     "2026-09",
+     8
+    ],
+    [
+     "2026-10",
+     6
+    ],
+    [
+     "2026-11",
+     4
+    ],
+    [
+     "2026-12",
+     7
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler data published by Al Jazeera",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "Status as listed in December, not on the day of crossing. December is preliminary."
+  },
+  {
+   "id": "hormuz-iran-flag-share",
+   "label": "Hormuz: share of crossings under Iran’s flag",
+   "unit": "percent of commercial crossings",
+   "points": [
+    [
+     "2026-03",
+     25
+    ],
+    [
+     "2026-04",
+     17
+    ],
+    [
+     "2026-05",
+     8
+    ],
+    [
+     "2026-06",
+     7
+    ],
+    [
+     "2026-07",
+     8
+    ],
+    [
+     "2026-08",
+     2
+    ],
+    [
+     "2026-09",
+     1
+    ],
+    [
+     "2026-10",
+     1
+    ],
+    [
+     "2026-11",
+     0.5
+    ],
+    [
+     "2026-12",
+     1
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler data published by Al Jazeera",
+    "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+    "date": "2026-12-21"
+   },
+   "note": "November was published as less than 1 percent and is plotted here as 0.5."
+  },
+  {
+   "id": "us-assisted-transits",
+   "label": "Crossings assisted by the US military",
+   "unit": "ships in the month",
+   "points": [
+    [
+     "2026-09",
+     800
+    ],
+    [
+     "2026-10",
+     953
+    ],
+    [
+     "2026-11",
+     897
+    ]
+   ],
+   "source": {
+    "publisher": "Windward, from US Navy figures reported by UKMTO",
+    "url": "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+    "date": "2026-12-08"
+   },
+   "note": "A US statement of ships helped on the southern route. September is rounded. UKMTO could match 83 to 94 percent in December."
+  },
+  {
+   "id": "attacks-imo",
+   "label": "Confirmed incidents by month, UN shipping agency",
+   "unit": "incidents",
+   "points": [
+    [
+     "2026-03",
+     20
+    ],
+    [
+     "2026-04",
+     9
+    ],
+    [
+     "2026-05",
+     12
+    ],
+    [
+     "2026-06",
+     8
+    ],
+    [
+     "2026-07",
+     14
+    ],
+    [
+     "2026-08",
+     13
+    ],
+    [
+     "2026-09",
+     15
+    ],
+    [
+     "2026-10",
+     35
+    ],
+    [
+     "2026-11",
+     28
+    ],
+    [
+     "2026-12",
+     29
+    ]
+   ],
+   "source": {
+    "publisher": "International Maritime Organization",
+    "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+    "date": "2026-12-24"
+   },
+   "note": "Our count from its list, by the date it gives. Gulf, Hormuz and Gulf of Oman. Includes ships disabled by US forces. December runs to the 24th."
+  },
+  {
+   "id": "attacks-german-navy",
+   "label": "Ships attacked by month, German Navy list",
+   "unit": "ships",
+   "points": [
+    [
+     "2026-02",
+     1
+    ],
+    [
+     "2026-03",
+     19
+    ],
+    [
+     "2026-04",
+     7
+    ],
+    [
+     "2026-05",
+     5
+    ],
+    [
+     "2026-06",
+     4
+    ],
+    [
+     "2026-07",
+     12
+    ],
+    [
+     "2026-08",
+     12
+    ],
+    [
+     "2026-09",
+     13
+    ],
+    [
+     "2026-10",
+     36
+    ],
+    [
+     "2026-11",
+     31
+    ],
+    [
+     "2026-12",
+     21
+    ]
+   ],
+   "source": {
+    "publisher": "German Navy Shipping Centre",
+    "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+    "date": "2026-12-17"
+   },
+   "note": "Our count from its list, by the date it gives. Leaves out ships the US disabled. Three of its 164 entries carry no usable date and are left out here. December runs to the 17th."
+  },
+  {
+   "id": "red-sea-attacks",
+   "label": "Ships attacked in the southern Red Sea and Bab el-Mandeb",
+   "unit": "ships",
+   "points": [
+    [
+     "2026-07",
+     2
+    ],
+    [
+     "2026-08",
+     4
+    ],
+    [
+     "2026-09",
+     0
+    ],
+    [
+     "2026-10",
+     0
+    ],
+    [
+     "2026-11",
+     0
+    ],
+    [
+     "2026-12",
+     1
+    ]
+   ],
+   "source": {
+    "publisher": "German Navy Shipping Centre",
+    "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+    "date": "2026-12-17"
+   },
+   "note": "Since the Houthi embargo on Saudi-linked ships of 20 July."
+  },
+  {
+   "id": "bab-ais-total",
+   "label": "Bab el-Mandeb: ships seen on the public signal",
+   "unit": "ships per day",
+   "points": [
+    [
+     "2025-09",
+     33.9
+    ],
+    [
+     "2025-10",
+     36.1
+    ],
+    [
+     "2025-11",
+     37.8
+    ],
+    [
+     "2025-12",
+     32.7
+    ],
+    [
+     "2026-01",
+     33.5
+    ],
+    [
+     "2026-02",
+     36.8
+    ],
+    [
+     "2026-03",
+     35.5
+    ],
+    [
+     "2026-04",
+     36.7
+    ],
+    [
+     "2026-05",
+     36.1
+    ],
+    [
+     "2026-06",
+     36.6
+    ],
+    [
+     "2026-07",
+     33.6
+    ],
+    [
+     "2026-08",
+     27.4
+    ],
+    [
+     "2026-09",
+     26.6
+    ],
+    [
+     "2026-10",
+     27.9
+    ],
+    [
+     "2026-11",
+     26.4
+    ],
+    [
+     "2026-12",
+     28.1
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "Monthly average. Ships that go dark are missing. December covers 1 to 20 December."
+  },
+  {
+   "id": "bab-ais-tankers",
+   "label": "Bab el-Mandeb: tankers seen on the public signal",
+   "unit": "tankers per day",
+   "points": [
+    [
+     "2026-01",
+     11.5
+    ],
+    [
+     "2026-02",
+     13.8
+    ],
+    [
+     "2026-03",
+     15.0
+    ],
+    [
+     "2026-04",
+     14.6
+    ],
+    [
+     "2026-05",
+     13.9
+    ],
+    [
+     "2026-06",
+     13.8
+    ],
+    [
+     "2026-07",
+     11.7
+    ],
+    [
+     "2026-08",
+     8.5
+    ],
+    [
+     "2026-09",
+     8.0
+    ],
+    [
+     "2026-10",
+     9.0
+    ],
+    [
+     "2026-11",
+     8.2
+    ],
+    [
+     "2026-12",
+     7.6
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "The same count for tankers only."
+  },
+  {
+   "id": "suez-containers",
+   "label": "Suez Canal: container ships",
+   "unit": "ships per day",
+   "points": [
+    [
+     "2026-01",
+     9.0
+    ],
+    [
+     "2026-02",
+     8.7
+    ],
+    [
+     "2026-03",
+     9.0
+    ],
+    [
+     "2026-04",
+     8.2
+    ],
+    [
+     "2026-05",
+     8.0
+    ],
+    [
+     "2026-06",
+     8.4
+    ],
+    [
+     "2026-07",
+     9.2
+    ],
+    [
+     "2026-08",
+     9.3
+    ],
+    [
+     "2026-09",
+     10.8
+    ],
+    [
+     "2026-10",
+     13.2
+    ],
+    [
+     "2026-11",
+     14.4
+    ],
+    [
+     "2026-12",
+     15.2
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "Monthly average on the public signal. December covers 1 to 20 December."
+  },
+  {
+   "id": "cape-containers",
+   "label": "Cape of Good Hope: container ships",
+   "unit": "ships per day",
+   "points": [
+    [
+     "2026-01",
+     20.4
+    ],
+    [
+     "2026-02",
+     19.8
+    ],
+    [
+     "2026-03",
+     20.2
+    ],
+    [
+     "2026-04",
+     20.7
+    ],
+    [
+     "2026-05",
+     20.8
+    ],
+    [
+     "2026-06",
+     20.8
+    ],
+    [
+     "2026-07",
+     20.3
+    ],
+    [
+     "2026-08",
+     18.4
+    ],
+    [
+     "2026-09",
+     15.7
+    ],
+    [
+     "2026-10",
+     15.0
+    ],
+    [
+     "2026-11",
+     11.5
+    ],
+    [
+     "2026-12",
+     10.9
+    ]
+   ],
+   "source": {
+    "publisher": "IMF PortWatch",
+    "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+    "date": "2026-12-22"
+   },
+   "note": "Monthly average on the public signal. December covers 1 to 20 December."
+  },
+  {
+   "id": "iran-exports-line",
+   "label": "Iranian exports past the US blockade line",
+   "unit": "barrels a day",
+   "points": [
+    [
+     "2026-07",
+     966133
+    ],
+    [
+     "2026-08",
+     49677
+    ],
+    [
+     "2026-09",
+     50789
+    ]
+   ],
+   "source": {
+    "publisher": "United Against Nuclear Iran, as reported by gCaptain",
+    "url": "https://gcaptain.com/irans-offshore-oil-stockpile-nears-exhaustion-as-blockade-chokes-new-supply/",
+    "date": "2026-10-06"
+   },
+   "note": "An advocacy group’s count of oil, gas and fuels at the moment ships cross the line, not when they load."
+  },
+  {
+   "id": "iran-crude-loadings",
+   "label": "Iranian crude loaded onto tankers",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-03",
+     2.0
+    ],
+    [
+     "2026-07",
+     0.74
+    ],
+    [
+     "2026-08",
+     0.22
+    ],
+    [
+     "2026-09",
+     0
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler and Vortexa estimates, as reported by Iran International",
+    "url": "https://www.iranintl.com/en/202611192862",
+    "date": "2026-11-19"
+   },
+   "note": "Loading is not exporting: much of the August oil never crossed the blockade line. August is the low end of a published range of 0.22 to 0.255. April to June were not given."
+  },
+  {
+   "id": "gulf-crude-hormuz-dec",
+   "label": "Crude leaving through Hormuz, successive Kpler notes",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-12-11",
+     10.3
+    ],
+    [
+     "2026-12-14",
+     7.5
+    ],
+    [
+     "2026-12-18",
+     9.9
+    ]
+   ],
+   "source": {
+    "publisher": "Kpler",
+    "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks",
+    "date": "2026-12-18"
+   },
+   "note": "Dates are those of publication. Each covers roughly the week before. About 13.5 before the war. Provisional."
+  },
+  {
+   "id": "anchorages-east",
+   "label": "Ships waiting east of the strait",
+   "unit": "ships at anchor",
+   "points": [
+    [
+     "2026-11-08",
+     208
+    ],
+    [
+     "2026-12-11",
+     182
+    ],
+    [
+     "2026-12-20",
+     147
+    ]
+   ],
+   "source": {
+    "publisher": "Joint Maritime Information Center",
+    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
+    "date": "2026-12-20"
+   },
+   "note": "Fujairah, Khor Fakkan, Sohar and Musandam together. Read through search extracts."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "How many ships cross Hormuz each day in December?",
+   "positions": [
+    {
+     "who": "IMF PortWatch",
+     "says": "3.2 a day on the public signal, 1 to 20 December",
+     "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+    },
+    {
+     "who": "S&P tracking, quoted by the Joint Maritime Information Center",
+     "says": "6 cargo ships in three days, 17 to 19 December",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf"
+    },
+    {
+     "who": "UKMTO",
+     "says": "174 in the week to 16 December, about 25 a day",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf"
+    },
+    {
+     "who": "US Navy",
+     "says": "209 assisted in the same week, about 30 a day, and 33 a day on 17 to 19 December",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf"
+    },
+    {
+     "who": "Kpler, via Al Jazeera",
+     "says": "22 commercial ships a day so far in December, but about 12 a day in the latest week",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+    }
+   ],
+   "whyTheyDiffer": "They count different things. The first two see only ships that broadcast. UKMTO adds ship reports and keeps what it can check. The US counts ships it helped, without publishing a list. Kpler adds pictures and arrivals, and its newest weeks are low until proof comes in. None of them is a count of oil."
+  },
+  {
+   "question": "Did traffic fall in December, from 65% below normal to 80% below?",
+   "positions": [
+    {
+     "who": "UKMTO, 27 November",
+     "says": "339 crossings in a week, about 65% below normal",
+     "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
+    },
+    {
+     "who": "UKMTO, 18 December",
+     "says": "174 crossings in a week, about 80% below normal",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf"
+    },
+    {
+     "who": "US Navy, via the Joint Maritime Information Center",
+     "says": "Assisted crossings steady at 32 to 36 a day from late November to 19 December",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf"
+    }
+   ],
+   "whyTheyDiffer": "Mostly a change of method. Until late November UKMTO added US-stated crossings to its own. From 4 December it dropped those it could not check. Kpler does show some real decline, from 28 a day in November to 22, but that figure is not final."
+  },
+  {
+   "question": "Did 40 ships really cross on 1 September, as US officials said?",
+   "positions": [
+    {
+     "who": "Two US officials, to CNN",
+     "says": "40 commercial ships with some 18 million barrels under US escort",
+     "url": "https://www.aljazeera.com/news/2026/9/3/how-much-oil-is-going-through-hormuz-how-data-doesnt-match-us-claims"
+    },
+    {
+     "who": "Kpler, on 3 September",
+     "says": "11 ships that day, and 13 a day over ten days",
+     "url": "https://www.aljazeera.com/news/2026/9/3/how-much-oil-is-going-through-hormuz-how-data-doesnt-match-us-claims"
+    },
+    {
+     "who": "Kpler, by December",
+     "says": "27 a day on average for the whole of September, once later proof was added",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+    }
+   ],
+   "whyTheyDiffer": "The US counted at once, from its own escort list. Kpler counts only what it can prove, and proof for dark ships arrives late. Its September figure roughly doubled afterwards. That narrows the gap but does not prove the one-day US claim."
+  },
+  {
+   "question": "What share of ships crosses in the dark?",
+   "positions": [
+    {
+     "who": "Windward",
+     "says": "47% in August and 52% in September sailed in dark convoys",
+     "url": "https://windward.ai/blog/how-marine-insurers-are-closing-the-evidence-gap/"
+    },
+    {
+     "who": "Vortexa",
+     "says": "57% of all transits from March to late May, and 58.5%, 54% and 65.2% of loaded departures in March, April and May",
+     "url": "https://www.vortexa.com/insights/dark-hormuz-transits"
+    },
+    {
+     "who": "Kpler, via Al Jazeera",
+     "says": "64% of crossings since March have no confirmed route, 71% in August",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/"
+    },
+    {
+     "who": "UKMTO, by our arithmetic",
+     "says": "The signal caught 93 of 339 crossings in the week to 25 November, so about 73% were not seen on it",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf"
+    }
+   ],
+   "whyTheyDiffer": "The top and bottom of the fraction both change. Windward counts convoys, Vortexa counts cargo ships, Kpler counts missing routes, which is not quite the same as a missing signal, and jamming can hide a ship that never switched off."
+  },
+  {
+   "question": "How much oil is leaving through Hormuz in December?",
+   "positions": [
+    {
+     "who": "Kpler freight notes",
+     "says": "10.3, 7.5 and 9.9 million barrels of crude a day in notes of 11, 14 and 18 December",
+     "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks"
+    },
+    {
+     "who": "Kpler, via the BBC",
+     "says": "11.7 million barrels of oil a day over the latest month, 68% of pre-war",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
+    },
+    {
+     "who": "US Central Command, via The Defense Post",
+     "says": "More than 4,000 ships with over two billion barrels crossed under US protection in recent months",
+     "url": "https://thedefensepost.com/2026/12/23/strait-hormuz-guide/"
+    }
+   ],
+   "whyTheyDiffer": "Crude alone against crude plus fuels, a single week against a month, and figures frozen on the day of publication against figures later raised."
+  },
+  {
+   "question": "How many ships were attacked in October?",
+   "positions": [
+    {
+     "who": "International Maritime Organization",
+     "says": "35 on its list as it stands on 24 December, 34 when gCaptain counted on 3 December",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+    },
+    {
+     "who": "German Navy",
+     "says": "36 by the date of the hit",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+    },
+    {
+     "who": "Lloyd’s List Intelligence",
+     "says": "37",
+     "url": "https://en.sedaily.com/world/2026/11/14/ship-attacks-near-hormuz-hit-wartime-high-in-october"
+    },
+    {
+     "who": "Anadolu, from UKMTO and Iranian statements",
+     "says": "37",
+     "url": "https://www.aa.com.tr/en/middle-east/150-ships-targeted-26-killed-in-attacks-in-around-strait-of-hormuz/4146956"
+    },
+    {
+     "who": "The National",
+     "says": "29 ships struck",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/17/ship-captains-told-to-refresh-navigation-skills-as-iran-steps-up-jamming-of-satellites/"
+    }
+   ],
+   "whyTheyDiffer": "Lists differ on the area covered, whether near misses, small wooden boats, tugs and ships disabled by US forces count, and on late reports that are added weeks later."
+  },
+  {
+   "question": "Are sea mines hitting ships?",
+   "positions": [
+    {
+     "who": "Iran’s Revolutionary Guard",
+     "says": "More than 40 statements in three months blamed mines",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+    },
+    {
+     "who": "AFP, BIMCO, Orbital Risk Intelligence",
+     "says": "No report among some 200 describes a mine strike, and damage is above the waterline",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+    },
+    {
+     "who": "German Navy",
+     "says": "None of its 164 entries names a sea mine. US clearance is not independently confirmed",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+    }
+   ],
+   "whyTheyDiffer": "Iran benefits if shippers fear the lane it does not control. Independent readers rely on where the damage is. Both sides agree that mines may still lie on the old main lane."
+  },
+  {
+   "question": "Is Iranian crude still getting out?",
+   "positions": [
+    {
+     "who": "Kpler",
+     "says": "Zero crude at sea outside the blockade since mid-October, and exports through Iraq nearly impossible",
+     "url": "https://www.kpler.com/blog/irans-oil-on-water-outside-the-blockade-zone-hits-zero-as-tehrans-trilemma-sharpens"
+    },
+    {
+     "who": "FGE NexantECA",
+     "says": "200,000 to 300,000 barrels a day through Iraq, and 500,000 in all",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html"
+    },
+    {
+     "who": "United Against Nuclear Iran",
+     "says": "50,789 barrels a day past the line in September, none of it crude",
+     "url": "https://gcaptain.com/irans-offshore-oil-stockpile-nears-exhaustion-as-blockade-chokes-new-supply/"
+    },
+    {
+     "who": "TankerTrackers, via Euronews",
+     "says": "Data confirmed Iran was resuming exports, 20 November",
+     "url": "https://www.euronews.com/2026/11/20/iran-readies-tanker-convoy-at-kharg-island-to-test-us-oil-blockade"
+    }
+   ],
+   "whyTheyDiffer": "They measure at different points: at the loading berth, at the US line, at sea, or in the trade of a neighbour. Oil relabelled as Iraqi would not show in the first three. The November loading has no confirmed arrival."
+  },
+  {
+   "question": "How many ships suffer satellite-signal jamming?",
+   "positions": [
+    {
+     "who": "Satellite Applications Catapult, via The National",
+     "says": "970 ships a day in June in the Strait of Hormuz",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/17/ship-captains-told-to-refresh-navigation-skills-as-iran-steps-up-jamming-of-satellites/"
+    },
+    {
+     "who": "Orca AI, via Riviera",
+     "says": "606 events in the Gulf in May, its peak, on its own fleet",
+     "url": "https://www.rivieramm.com/news-content-hub/orca-ai-gps-spoofing-affects-53-of-monitored-vessels-in-2026-90862"
+    },
+    {
+     "who": "Windward",
+     "says": "124,235 ships worldwide affected at least once in the third quarter",
+     "url": "https://windward.ai/blog/how-marine-insurers-are-closing-the-evidence-gap/"
+    }
+   ],
+   "whyTheyDiffer": "One counts ships per day within reach of a jammer, one counts events on ships carrying its equipment, one counts ships worldwide over three months. The 970 cannot be ships crossing the strait, since about 32 a day crossed in June."
+  },
+  {
+   "question": "Which ships have sunk near Hormuz, and when was the first one hit?",
+   "positions": [
+    {
+     "who": "International Maritime Organization",
+     "says": "Safeen Prestige, Cape Dao and GFS Pride sank. Skylight was hit on 1 March and is listed with two dead",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+    },
+    {
+     "who": "German Navy",
+     "says": "Skylight was hit on 28 February and sank. Later the same list has it hit again at anchor on 29 November",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+    }
+   ],
+   "whyTheyDiffer": "Late or conflicting ship reports. The German list contradicts itself on Skylight, so we use the UN agency’s list for ships sunk."
+  },
+  {
+   "question": "How many people died on the Tihamah on 11 August?",
+   "positions": [
+    {
+     "who": "Windward",
+     "says": "Three crew",
+     "url": "https://windward.ai/blog/three-kinetic-incidents-and-an-expanding-iran-oman-corridor/"
+    },
+    {
+     "who": "German Navy",
+     "says": "Two crew, plus two Yemeni coast guards who came to help",
+     "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+    }
+   ],
+   "whyTheyDiffer": "Windward wrote the next day. The German Navy list was updated for months afterwards with UKMTO reports."
+  }
+ ],
+ "gaps": [
+  "No public count exists of how many ships were damaged as confirmed from satellite pictures. Most hits are known only from crews, owners and navies. We found picture evidence described for a handful.",
+  "No independent count of sea mines found and destroyed could be found, and the US has not published one.",
+  "UKMTO, the Joint Maritime Information Center, United Against Nuclear Iran, USNI and AP refuse automated readers, so their figures were read through search extracts or other publishers and are marked as not opened.",
+  "We did not find usable public December figures from Ambrey, EOS Risk, Pole Star, Starboard, Spire, SynMax, Global Fishing Watch, SkyTruth or CREA. The shared search allowance ran out before these could be checked properly, so this is a limit of our search and not proof that nothing exists.",
+  "The US has not published the list behind its assisted crossings, so 35 of 209 in one week remain unchecked.",
+  "No open source shows whether the Iranian tankers seen gathering at Kharg on 19 and 20 November sailed.",
+  "Who attacked the Lilac off Djibouti on 16 December is not established.",
+  "Flags and owners are published for the shuttle fleet, attacked ships and blacklisted ships, but not for all 7,053 crossings."
+ ],
+ "methods": [
+  {
+   "technique": "Tracking signals (AIS)",
+   "who": "IMF PortWatch, MarineTraffic, S&P, Lloyd’s List Intelligence",
+   "whatItCanShow": "Name, position, speed and destination of any ship that keeps its transponder on. Good for long comparisons.",
+   "whatItCannotShow": "Ships that switch off. False positions. The destination is typed in by the crew.",
+   "url": "https://portwatch.imf.org/pages/cc317ba850e34c4dadbead6f7b336fb1/"
+  },
+  {
+   "technique": "Radar satellites (SAR)",
+   "who": "Windward, Kpler, Bloomberg, using Sentinel-1 and commercial radar",
+   "whatItCanShow": "Hulls at night and through cloud, ships side by side, oil slicks. Counts can be repeated with the same settings.",
+   "whatItCannotShow": "The name of a ship. Radar sees each place only when a satellite passes, often once a day or less.",
+   "url": "https://windward.ai/blog/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-percent/"
+  },
+  {
+   "technique": "Optical satellites",
+   "who": "Wherobots with Sentinel-2, TankerTrackers, Windward",
+   "whatItCanShow": "Deck layout, colour, smoke, list, berths in use. Enough to match a hull to a named ship.",
+   "whatItCannotShow": "Anything at night or under cloud. A daytime pass misses convoys that cross in the dark.",
+   "url": "https://wherobots.com/blog/hormuz-vessel-detection/"
+  },
+  {
+   "technique": "Signal against picture",
+   "who": "Windward",
+   "whatItCanShow": "A hull in the picture with no matching signal is a dark ship. Gives a share, such as 146 of 167 on 5 May.",
+   "whatItCannotShow": "Whether the ship switched off on purpose or was jammed.",
+   "url": "https://windward.ai/blog/irans-hormuz-transit-toll-mechanism-and-what-it-means/"
+  },
+  {
+   "technique": "Cargo records and draught",
+   "who": "Kpler, Vortexa",
+   "whatItCanShow": "How deep a ship sits shows if it is loaded. Matching loading and unloading ports proves a crossing after the fact.",
+   "whatItCannotShow": "The present. Proof can take weeks, so the newest figures are always too low.",
+   "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels"
+  },
+  {
+   "technique": "Ship reports and matching",
+   "who": "UKMTO, Joint Maritime Information Center, German Navy, IMO",
+   "whatItCanShow": "Attacks, casualties and crossings confirmed by those involved.",
+   "whatItCannotShow": "What crews and owners choose not to report. Who fired, unless evidence is found.",
+   "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf"
+  },
+  {
+   "technique": "Damage reading from film",
+   "who": "AFP with Orbital Risk Intelligence",
+   "whatItCanShow": "Whether a hit is above the waterline, which argues against a sea mine.",
+   "whatItCannotShow": "The exact weapon, or who used it.",
+   "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+  },
+  {
+   "technique": "Position checks on board",
+   "who": "Orca AI",
+   "whatItCanShow": "False satellite positions, by comparing them with cameras and radar on the ship.",
+   "whatItCannotShow": "Ships without the equipment. It is not a random sample.",
+   "url": "https://www.rivieramm.com/news-content-hub/orca-ai-gps-spoofing-affects-53-of-monitored-vessels-in-2026-90862"
+  },
+  {
+   "technique": "Registry checks",
+   "who": "Windward, using IMO and Equasis records",
+   "whatItCanShow": "False flags and ships using the number of a scrapped vessel.",
+   "whatItCannotShow": "The true owner, when it is hidden behind shell companies.",
+   "url": "https://windward.ai/blog/eu-naval-forces-board-falsely-flagged-tanker-soufia-1-in-the-arabian-sea/"
+  }
+ ],
+ "openData": [
+  {
+   "name": "IMF PortWatch daily chokepoints",
+   "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+   "coverage": "Daily ships and cargo capacity by type for 28 straits and canals since 2019, updated weekly, no account needed",
+   "whatWeCouldMeasureOurselves": "The visible part of traffic for Hormuz, Bab el-Mandeb, Suez and the Cape, by ship type. We did this here."
+  },
+  {
+   "name": "Sentinel-1 radar (Copernicus)",
+   "url": "https://dataspace.copernicus.eu/",
+   "coverage": "Free radar pictures of the Gulf and Red Sea every few days, day and night",
+   "whatWeCouldMeasureOurselves": "Our own count of ships in the strait, at Kharg and Basrah berths, and of tanker pairs off Fujairah and Sohar, compared with PortWatch for the same day. Publish totals only."
+  },
+  {
+   "name": "Sentinel-2 optical (Copernicus)",
+   "url": "https://dataspace.copernicus.eu/",
+   "coverage": "Free 10 m pictures every five days or so, clear weather and daylight only",
+   "whatWeCouldMeasureOurselves": "Berths in use at Kharg, Yanbu and Ras Tanura, burning or grounded ships, and slicks. Wherobots has published code to start from."
+  },
+  {
+   "name": "IMO list of confirmed incidents",
+   "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "coverage": "Every confirmed attack around Hormuz with ship, date, place and casualties, updated within days",
+   "whatWeCouldMeasureOurselves": "Attacks by month, ship type and area. We did this here by script."
+  },
+  {
+   "name": "German Navy Shipping Centre brief",
+   "url": "https://table.media/assets/documents/20261217_security_brief_soh.pdf",
+   "coverage": "Weekly PDF listing every attacked ship with flag, type and damage, plus the Red Sea",
+   "whatWeCouldMeasureOurselves": "Attacks by flag, type and part of the ship, and a cross-check on the IMO list. We did this here."
+  },
+  {
+   "name": "Global Fishing Watch radar detections",
+   "url": "https://globalfishingwatch.org/data-download/",
+   "coverage": "Worldwide ship detections from Sentinel-1 with a mark for those that match a signal",
+   "whatWeCouldMeasureOurselves": "The monthly share of unmatched ships in the Gulf and Gulf of Oman. Needs a free account. Not tested by us."
+  },
+  {
+   "name": "NASA FIRMS fire detections",
+   "url": "https://firms.modaps.eosdis.nasa.gov/",
+   "coverage": "Heat spots worldwide several times a day",
+   "whatWeCouldMeasureOurselves": "Fires on ships or at terminals on a given date. Windward used it on 30 October and found nothing, so absence proves little."
+  },
+  {
+   "name": "hormuz.now",
+   "url": "https://hormuz.now/traffic",
+   "coverage": "A volunteer tracker of ships over 80 m, by route and direction, free to reuse with credit",
+   "whatWeCouldMeasureOurselves": "A second visible-traffic count to set beside PortWatch. It warns that it can miss nine ships in ten."
+  }
+ ]
+}

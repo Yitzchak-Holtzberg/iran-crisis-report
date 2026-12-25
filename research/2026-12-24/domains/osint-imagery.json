@@ -1,0 +1,1336 @@
+{
+ "slug": "osint-imagery",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Most of what the public knows about this war was found from above. Since July, three things stand out. First, Iran is digging and rebuilding while the war goes on. Institutes using commercial images have shown Iran covering and rebuilding the bombed Taleghan 2 hall at Parchin, restarting work at the Minzadayi compound near Tehran, and driving new tunnels into mountains north of Isfahan, a site one analyst reads as a missile base and another institute will not rule out as nuclear. Second, the famous target is quiet. Pickaxe Mountain, near Natanz, was busier in 2026 than in any earlier year, but its roads have been blocked with earth since about the start of August, and the last published close-up, from 7 October, showed no vehicles getting in. No image has shown enrichment anywhere. Third, damage on the other side was larger than officials said. The Associated Press tied more than 115 strikes to 26 bases and sites used by American forces, and the Wall Street Journal counted 274 damaged structures. In the south, images show the Houthis fortifying Mokha and the coast near Bab el-Mandeb, and unexplained destruction on Perim Island. In the Gulf, heat readings suggest about ten of Qatar’s gas trains are running. All of this comes with a warning. American firms have held back or delayed images of the war at Washington’s request since March, so researchers lean on European satellites, free radar and pictures that Iran chooses to release. Pictures show that something was built, burned or buried. They rarely show who did it, and never what is inside a mountain. What remains unsettled is what the new tunnels are for, how much missile production has truly restarted, and how badly bases were hit after August, where the public record stops.",
+ "facts": [
+  {
+   "id": "osint-imagery-f01",
+   "claim": "Iran showed no sign of enriching uranium, and its centrifuge programme remained destroyed, in imagery taken after the April ceasefire.",
+   "value": "0",
+   "unit": "enrichment sites seen working",
+   "trueFor": "2026-06-10",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Imagery cannot see inside tunnels. It rules out visible activity, not a small hidden plant. Newest enrichment-wide review is from June.",
+   "pages": [
+    "nuclear",
+    "analysis"
+   ],
+   "method": "Review of commercial high-resolution images of every known enrichment and centrifuge-manufacturing site, compared with pre-war images.",
+   "confidence": "moderate: many sites and dates, but one institute and no inspectors on the ground",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Comprehensive Imagery Report on Nuclear Enrichment Related Sites, Post-April Ceasefire",
+     "url": "https://isis-online.org/isis-reports/comprehensive-imagery-report-on-nuclear-enrichment-related-sites-post-april-ceasefire",
+     "date": "2026-06-10",
+     "opened": true,
+     "quote": "There is no evidence of any uranium enrichment, and the centrifuge program remains destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f02",
+   "claim": "Six to nine nuclear-related sites were attacked in the war’s second phase, but the already destroyed enrichment plants took no significant new damage.",
+   "value": "6-9",
+   "unit": "sites",
+   "trueFor": "2026-02-28 to 2026-05-07",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "The range reflects sites whose nuclear role is itself debated. It counts sites, not strikes.",
+   "pages": [
+    "nuclear",
+    "background"
+   ],
+   "method": "Before-and-after comparison of Vantor and Airbus images, matched with Israeli military statements naming targets.",
+   "confidence": "moderate: damage is visible, the nuclear purpose of some sites rests on Israeli claims",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Comprehensive Analysis of Nuclear Facilities Targeted During the Second Phase of the Iran War",
+     "url": "https://isis-online.org/isis-reports/comprehensive-analysis-of-nuclear-facilities-targeted-during-the-second-phase-of-the-iran-war",
+     "date": "2026-05-07",
+     "opened": true,
+     "quote": "In total, six to nine sites were attacked that were nuclear related."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f03",
+   "claim": "The Arak heavy water plant and the Ardakan yellowcake plant were both knocked out of production by strikes in late March.",
+   "value": "2",
+   "unit": "production plants",
+   "trueFor": "2026-03-28/29",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Inoperable on the image dates. The report does not say how long repair would take.",
+   "pages": [
+    "nuclear",
+    "timeline"
+   ],
+   "method": "High-resolution images of 28 March (Ardakan) and 29 March (Arak) showing which process buildings were hit.",
+   "confidence": "high: distinctive process buildings, clear images within a day or two of the strikes",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Comprehensive Analysis of Nuclear Facilities Targeted During the Second Phase of the Iran War",
+     "url": "https://isis-online.org/isis-reports/comprehensive-analysis-of-nuclear-facilities-targeted-during-the-second-phase-of-the-iran-war",
+     "date": "2026-05-07",
+     "opened": true,
+     "quote": "The attack has rendered the heavy water production plant completely inoperable."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f04",
+   "claim": "Vehicles could no longer reach any of the four tunnel entrances at Pickaxe Mountain by mid-September, and the site still looked dormant on 7 October.",
+   "value": "4",
+   "unit": "tunnel entrances blocked or partly filled",
+   "trueFor": "2026-10-07",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Shows vehicle access only. Work inside, or access on foot, would not be visible. Newest published image is eleven weeks old.",
+   "pages": [
+    "nuclear",
+    "now"
+   ],
+   "method": "High-resolution Vantor images of 21 August, 11 September and 7 October showing earth piles across the western roads and fill in the eastern portals.",
+   "confidence": "high for the roadblocks, moderate for the conclusion that work stopped",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Imagery Update: Iran Limits Access to Tunnel Entrances at Pickaxe Mountain",
+     "url": "https://isis-online.org/isis-reports/imagery-update-iran-limits-access-to-tunnel-entrances-at-pickaxe-mountain",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "Now, with ground access to the pair of Western tunnel entrances also blocked, Iran appears unable to enter the underground facility with vehicles."
+    },
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Activity Remains Dormant at Pickaxe Mountain",
+     "url": "https://isis-online.org/isis-reports/activity-remains-dormant-at-pickaxe-mountain",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "The two-month-long restricted access reinforces the assessment that the facility is currently neither operational nor continuing major construction."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f05",
+   "claim": "Pickaxe Mountain saw more road activity in 2026 than in any earlier year of its construction.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2020 to 2026-08-09",
+   "status": "attributed",
+   "attribution": "Center for Strategic and International Studies",
+   "caveat": "Covers the year to early August, before the roadblocks took effect. Road activity does not show what is being built or moved.",
+   "pages": [
+    "nuclear",
+    "analysis"
+   ],
+   "method": "Six years of free Sentinel-1 radar and Sentinel-2 optical images compared for ground change, checked against Airbus (9 July) and Satellogic (9 August) close-ups.",
+   "confidence": "moderate: strong long record, but radar change is an indirect measure",
+   "sources": [
+    {
+     "publisher": "Center for Strategic and International Studies",
+     "title": "New Satellite Imagery Analysis Reveals an Uptick in 2026 Construction Activity at Pickaxe Mountain",
+     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Together, these images reveal more road activity at Pickaxe Mountain in 2026 than at any point in the site’s history."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f06",
+   "claim": "Satellite images cannot confirm or refute the Israeli claim that Iran moved centrifuges into Pickaxe Mountain.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-09",
+   "status": "attributed",
+   "attribution": "Center for Strategic and International Studies",
+   "caveat": "The claim comes from Israeli intelligence reported by the Wall Street Journal in July; no public image shows centrifuges.",
+   "pages": [
+    "nuclear"
+   ],
+   "method": "The same radar and optical series, searched for deliveries or traffic that would single out centrifuges.",
+   "confidence": "high: the authors state the limit of their own evidence",
+   "sources": [
+    {
+     "publisher": "Center for Strategic and International Studies",
+     "title": "New Satellite Imagery Analysis Reveals an Uptick in 2026 Construction Activity at Pickaxe Mountain",
+     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "This assessment can neither refute nor substantiate the Israeli intelligence claim that Iran moved centrifuges into Pickaxe Mountain."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f07",
+   "claim": "Iran is rebuilding the Taleghan 2 site at Parchin for a second time and has put a cover over the work.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-13",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "The images show building work. That the site served nuclear weapons research is the institute’s and Israel’s assessment; Iran denies seeking a weapon.",
+   "pages": [
+    "nuclear",
+    "iran-military"
+   ],
+   "method": "Vantor image of 13 September compared with images of March, June and July: holes covered first, then a full cover over the ruined hall.",
+   "confidence": "high for reconstruction, moderate for its purpose",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Iran is Rapidly Reconstructing Taleghan 2",
+     "url": "https://isis-online.org/isis-reports/iran-is-rapidly-reconstructing-taleghan-2",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "Iran has erected a tarp above the destroyed hardened buried facility, hiding the reconstruction activity that is occurring underneath from satellite view or aerial reconnaissance"
+    },
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Repair and Rehabilitation Activity Identified at Taleghan 2",
+     "url": "https://isis-online.org/isis-reports/repair-and-rehabilitation-activity-identified-at-taleghan-2",
+     "date": "2026-07-10",
+     "opened": true,
+     "quote": "As of June 12, 2026, Iran had temporarily covered the three penetration holes on top of the main hardened facility"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f08",
+   "claim": "Building work resumed in September and October at Minzadayi, a compound northeast of Tehran that Israel bombed on 3 March as a secret weapons site.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09 to 2026-10",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "The nuclear weapons label comes from the Israeli military. Images show activity, not its purpose.",
+   "pages": [
+    "nuclear"
+   ],
+   "method": "High-resolution Vantor images from September and October compared with the damage image of 4 March.",
+   "confidence": "moderate: activity is clear, purpose is inferred",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Significant Activity Identified at Minzadayi, an Iranian Nuclear Weapons Development Site",
+     "url": "https://isis-online.org/isis-reports/significant-activity-identified-at-minzadayi-an-iranian-nuclear-weapons-development-site",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "High resolution VANTOR Technologies satellite imagery from September and October 2026 shows significant renewed activity at Minzadayi"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f09",
+   "claim": "A building at Natanz judged to be a probable uranium store was not visibly hit in either the 2025 or the 2026 strikes.",
+   "value": "1",
+   "unit": "building",
+   "trueFor": "2026-06-30",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Uranium storage is a judgement from design and history. No inspector has confirmed what is inside.",
+   "pages": [
+    "nuclear"
+   ],
+   "method": "Image of 30 June 2026 checked against years of archive images for building design, fencing and vehicle traffic.",
+   "confidence": "moderate: undamaged state is visible, contents are not",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Probable Uranium Storage Facility Identified at the Natanz Nuclear Complex",
+     "url": "https://isis-online.org/isis-reports/probable-uranium-storage-facility-identified-at-the-natanz-nuclear-complex",
+     "date": "2026-08-25",
+     "opened": true,
+     "quote": "The facility does not appear to have been targeted in the military actions of either 2025 or 2026."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f10",
+   "claim": "All three tunnel entrances at the Isfahan nuclear complex were still filled with earth on 8 April, with new roadblocks in front of them.",
+   "value": "3",
+   "unit": "tunnel entrances",
+   "trueFor": "2026-04-08",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Later reports to June saw no reopening. This says nothing about what is stored inside.",
+   "pages": [
+    "nuclear"
+   ],
+   "method": "Airbus high-resolution image of 8 April compared with one of 18 March.",
+   "confidence": "high: fill and barriers are directly visible",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Imagery Update: Makeshift Roadblocks Installed in Front of the Esfahan Underground Complex Tunnel Entrances",
+     "url": "https://isis-online.org/isis-reports/imagery-update-makeshift-roadblocks-installed-in-front-of-the-esfahan-underground-complex-tunnel-entrances",
+     "date": "2026-04-09",
+     "opened": true,
+     "quote": "All three tunnel portals remain backfilled with dirt and no effort has been made by Iran or anyone else to clear them and regain access."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f11",
+   "claim": "A projectile struck 350 metres from the reactor at the Bushehr nuclear power plant in March.",
+   "value": "350",
+   "unit": "metres",
+   "trueFor": "2026-03-18",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Who fired it was not established. A crater does not show the reactor was damaged.",
+   "pages": [
+    "nuclear",
+    "timeline"
+   ],
+   "method": "Airbus image of 18 March; distance measured from crater to reactor building.",
+   "confidence": "high for the crater and distance, low for who fired it",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Impact Site Identified Near the Iranian Bushehr Nuclear Power Plant",
+     "url": "https://isis-online.org/isis-reports/impact-site-identified-near-the-iranian-bushehr-nuclear-power-plant",
+     "date": "2026-03-19",
+     "opened": true,
+     "quote": "confirming a projectile impact crater 350 meters away from the power reactor"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f12",
+   "claim": "Iran began digging a new underground site at Behjatabad, just north of Isfahan, about twelve weeks before the war and was still digging in late November.",
+   "value": "4",
+   "unit": "tunnel entrances",
+   "trueFor": "2026-11-24",
+   "status": "attributed",
+   "attribution": "Institute for Science and International Security",
+   "caveat": "Purpose is unknown. The institute thinks it is military and does not rule out a nuclear use.",
+   "pages": [
+    "nuclear",
+    "iran-military",
+    "now"
+   ],
+   "method": "High-resolution image of 24 November plus Vantor review of free Sentinel-2 images back to December 2025.",
+   "confidence": "high that it exists and is growing, low on what it is for",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Behjatabad Underground Facility",
+     "url": "https://isis-online.org/isis-reports/behjatabad-underground-facility",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "As of November 24, 2026, the site has four tunnel entrances targeting two separate mountain peaks within the same mountain range and ongoing excavation."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f13",
+   "claim": "Researcher Sam Lair judges the same new site north of Isfahan to be a missile base for the Revolutionary Guards.",
+   "value": "5",
+   "unit": "tunnel entrances expected",
+   "trueFor": "2026-11-19",
+   "status": "attributed",
+   "attribution": "Sam Lair, Arms Control Wonk",
+   "caveat": "He says a firmer judgement must wait for permanent buildings above ground.",
+   "pages": [
+    "iran-military",
+    "nuclear"
+   ],
+   "method": "Planet daily images at about three metres a pixel, following roads, spoil heaps and tunnel mouths month by month.",
+   "confidence": "moderate: work is clear, purpose is an expert reading",
+   "sources": [
+    {
+     "publisher": "Arms Control Wonk",
+     "title": "A New UGF Near Isfahan",
+     "url": "https://www.armscontrolwonk.com/archive/1222526/a-new-ugf-near-isfahan/",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "My guess is that this is a new IRGC missile base."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f14",
+   "claim": "Iran had reopened 50 of the 69 tunnel entrances hit by US and Israeli strikes at 18 underground missile sites by late May.",
+   "value": "50 of 69",
+   "unit": "tunnel entrances",
+   "trueFor": "2026-05-31",
+   "status": "attributed",
+   "attribution": "CNN",
+   "caveat": "Counts entrances, not missiles or launchers. It predates the fighting that resumed in July.",
+   "pages": [
+    "iran-military",
+    "analysis"
+   ],
+   "method": "Airbus high-resolution images of 18 bases, comparing blocked and cleared entrances over time.",
+   "confidence": "high for May: large sample, directly visible",
+   "sources": [
+    {
+     "publisher": "CNN",
+     "title": "Iran’s reopened underground missile sites show limits of US bombing plan",
+     "url": "https://www.cnn.com/2026/05/31/us/iran-tunnels-reopened-us-strategy-bombing-invs",
+     "date": "2026-05-31",
+     "opened": true,
+     "quote": "CNN found that Iran has now unblocked 50 out of the 69 tunnel entrances struck by the US and Israel at 18 underground missile facilities."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f15",
+   "claim": "At least 14 Iranian military sites showed repairs or new building in November imagery, including digging at Garmdareh and Shahroud.",
+   "value": "14",
+   "unit": "sites (2 major plus at least 12 others)",
+   "trueFor": "2026-11-06",
+   "status": "attributed",
+   "attribution": "BBC Verify and the British firm MAIAR, as reported by Iran International",
+   "caveat": "We could not open the BBC original. New roofs and digging do not show that missile production has restarted.",
+   "pages": [
+    "iran-military",
+    "now"
+   ],
+   "method": "MAIAR analysts and BBC Verify compared satellite images of bases for new roofs, excavation and cleared debris.",
+   "confidence": "moderate: strong team, but read here through a second outlet",
+   "sources": [
+    {
+     "publisher": "Iran International, reporting a BBC Verify investigation",
+     "title": "Iran presses ahead with military, nuclear rebuilding despite economic woes",
+     "url": "https://www.iranintl.com/en/202611062898",
+     "date": "2026-11-07",
+     "opened": true,
+     "quote": "At least 12 other military installations, including missile complexes and air bases, also showed signs of repairs."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f16",
+   "claim": "At least 80 police and Basij sites in Iran were damaged or destroyed in the first three weeks of the war.",
+   "value": "80",
+   "unit": "sites",
+   "trueFor": "2026-02-28 to 2026-03-21",
+   "status": "attributed",
+   "attribution": "Bellingcat",
+   "caveat": "A minimum. It relied on footage people managed to post and on low-resolution images, so towns with little footage are undercounted.",
+   "pages": [
+    "inside-iran",
+    "human-cost"
+   ],
+   "method": "Photos and videos matched to map data, then checked in Sentinel-2 and Planet images; data published site by site.",
+   "confidence": "high that each listed site was hit, low that the list is complete",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "“Make Iran Ungovernable” – Tracking Efforts To Destroy Iran’s Police Infrastructure",
+     "url": "https://www.bellingcat.com/news/2026/04/24/make-iran-ungovernable-tracking-efforts-to-destroy-irans-police-infrastructure/",
+     "date": "2026-04-24",
+     "opened": true,
+     "quote": "Bellingcat has identified at least 80 police stations or infrastructure related to law enforcement agencies and the Basij paramilitary group"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f17",
+   "claim": "A US Tomahawk missile hit the Guards compound beside the girls’ school in Minab on 28 February, the day the school was destroyed.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-02-28",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The video shows a hit on the compound. It does not show the missile that struck the school itself.",
+   "pages": [
+    "human-cost",
+    "timeline"
+   ],
+   "method": "Mehr News video placed on the map by sightlines, missile identified by shape, damage checked in Planet images.",
+   "confidence": "high: several newsrooms reached the same result separately",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "Video Shows US Tomahawk Missile Strike Next to Girls’ School in Iran",
+     "url": "https://www.bellingcat.com/news/2026/03/08/video-shows-us-tomahawk-missile-strike-next-to-girls-school-in-iran/",
+     "date": "2026-03-08",
+     "opened": true,
+     "quote": "New video footage shows a US Tomahawk missile hitting an Islamic Revolutionary Guard Corps (IRGC) facility in Minab, Iran, on Feb 28"
+    },
+    {
+     "publisher": "Bellingcat",
+     "title": "Two Waves of Bombing: New Videos Reveal Further Details About Iran School Strike",
+     "url": "https://www.bellingcat.com/news/2026/03/27/new-videos-reveal-more-details-about-iran-girls-school-strike/",
+     "date": "2026-03-27",
+     "opened": true,
+     "quote": "Visual and solar analysis of the videos appears to show there was a time gap between when each was filmed"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f18",
+   "claim": "AP matched more than 115 strikes to damage on 26 bases and other sites used by US forces between February and August.",
+   "value": "115+ strikes, 26 sites",
+   "unit": "strikes and sites",
+   "trueFor": "2026-02-28 to 2026-08-31",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Counts strikes confirmed by images, not all strikes. Nothing after August is included.",
+   "pages": [
+    "forces",
+    "analysis"
+   ],
+   "method": "Airbus and other commercial images reviewed for each strike claimed by Iran or allied militias; damaged structures counted.",
+   "confidence": "high: strike-by-strike check, but image gaps mean it is a floor",
+   "sources": [
+    {
+     "publisher": "Associated Press (via Yahoo News)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.yahoo.com/news/us/articles/iran-strikes-damaged-destroyed-us-141307706.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "more than 115 drone or missile strikes claimed by Iran or Iranian-backed militias damaged or destroyed structures on 26 military bases and other sites"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f19",
+   "claim": "The Wall Street Journal counted 274 damaged structures at 24 installations with a US presence in the war’s first six months.",
+   "value": "274",
+   "unit": "structures",
+   "trueFor": "2026-02-28 to 2026-08-31",
+   "status": "attributed",
+   "attribution": "The Wall Street Journal, as reported by HuffPost",
+   "caveat": "We read this through a second outlet. Structures are not strikes, so the figure cannot be compared with AP’s 115.",
+   "pages": [
+    "forces"
+   ],
+   "method": "Satellite images of each base compared before and after; each damaged building or radar counted once.",
+   "confidence": "moderate: method described second-hand",
+   "sources": [
+    {
+     "publisher": "HuffPost (via AOL), reporting a Wall Street Journal analysis",
+     "title": "Iranian Strikes Caused At Least $5 Billion In Damage To U.S. Military Bases: WSJ",
+     "url": "https://www.aol.ca/articles/iranian-strikes-caused-least-5-151637000.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "identified 274 damaged structures at 24 installations with an American military presence during the war’s first six months"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f20",
+   "claim": "More than 30 structures at Camp Buehring in Kuwait were damaged or destroyed while images of it were being withheld.",
+   "value": "30+",
+   "unit": "structures",
+   "trueFor": "2026-03 to 2026-08",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The images cannot say on which days between March and August each building was hit.",
+   "pages": [
+    "forces",
+    "sources"
+   ],
+   "method": "AP compared the last image before the halt in early March with the first available in August.",
+   "confidence": "high for the damage, low for exact dates",
+   "sources": [
+    {
+     "publisher": "Associated Press (via Yahoo News)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.yahoo.com/news/us/articles/iran-strikes-damaged-destroyed-us-141307706.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "From the halt of imagery in early March to its reemergence in August, more than 30 structures on the base were damaged or destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f21",
+   "claim": "Major US-contracted satellite firms have blocked or delayed images of the war at the request of American officials.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03 to 2026-10-31",
+   "status": "established",
+   "attribution": "",
+   "caveat": "European and Chinese firms were not bound by the request, and some images still reach researchers.",
+   "pages": [
+    "sources",
+    "analysis"
+   ],
+   "method": "AP tested what images it could buy and asked the companies; it relied on Airbus instead.",
+   "confidence": "high: confirmed by the firms’ own notices",
+   "sources": [
+    {
+     "publisher": "Associated Press (via Yahoo News)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.yahoo.com/news/us/articles/iran-strikes-damaged-destroyed-us-141307706.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "Major providers with U.S. contracts have blocked or delayed public release of satellite imagery at the request of American officials"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f22",
+   "claim": "Bellingcat released a free radar damage map of Iran and the Gulf that does not depend on commercial satellites.",
+   "value": "0.87",
+   "unit": "accuracy score (AUC, 1.0 is perfect)",
+   "trueFor": "2026-04-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It gives a probability, not proof. The Institute for Science and International Security found false signals near Fordow.",
+   "pages": [
+    "sources"
+   ],
+   "method": "Statistical comparison of Sentinel-1 radar echoes before and after the war began, tested on UN-labelled buildings in 30 cities.",
+   "confidence": "moderate: tested, but single buildings can be misread",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "When Satellite Imagery Goes Dark: New Tool Shows Damage in Iran and the Gulf",
+     "url": "https://www.bellingcat.com/resources/2026/04/07/tool-damage-assessment-destruction-sentinel-satellite-imagery-iran-us-gulf/",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "just because the tool may show a high probability of a building or buildings being damaged or destroyed, that doesn’t make it definite"
+    },
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Comprehensive Imagery Report on Nuclear Enrichment Related Sites, Post-April Ceasefire",
+     "url": "https://isis-online.org/isis-reports/comprehensive-imagery-report-on-nuclear-enrichment-related-sites-post-april-ceasefire",
+     "date": "2026-06-10",
+     "opened": true,
+     "quote": "Additional signatures seem to be false positives."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f23",
+   "claim": "Satellite images contradicted UAE statements that a March fire at Fujairah oil port came only from debris; at least three tanks were destroyed.",
+   "value": "3",
+   "unit": "storage tanks destroyed",
+   "trueFor": "2026-03-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Covers one early attack. Later strikes on Fujairah are not included.",
+   "pages": [
+    "hormuz",
+    "reactions"
+   ],
+   "method": "Video of a drone arriving intact, NASA fire detections on 3 to 5 March, and a Planet image of 7 March.",
+   "confidence": "high: three independent kinds of evidence agree",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "The War You’re Not Allowed to See: How the UAE Rewrites the Story of Iranian Strikes",
+     "url": "https://www.bellingcat.com/news/2026/04/02/war-uae-iran-infuencer-dubai-conflict-drone-successful-strike-intercept-fire/",
+     "date": "2026-04-02",
+     "opened": true,
+     "quote": "By March 7, satellite imagery shows at least three storage tanks fully destroyed"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f24",
+   "claim": "An attack burned a pumping station on Saudi Arabia’s east-west oil pipeline in September; satellite fire alerts overstated how widespread it was.",
+   "value": "9 fires seen, at least 6 at flare pits",
+   "unit": "heat detections",
+   "trueFor": "2026-09-10/13",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Flare pits burn gas on purpose when a line shuts down. Images do not show flow or repair time.",
+   "pages": [
+    "yemen",
+    "hormuz",
+    "timeline"
+   ],
+   "method": "Fire-detection satellites, weather-satellite smoke images and high-resolution pictures of the station.",
+   "confidence": "high for one station, moderate for others",
+   "sources": [
+    {
+     "publisher": "CNN",
+     "title": "Saudi oil pipeline shut down after attack triggers fires",
+     "url": "https://www.cnn.com/2026/09/11/politics/saudi-arabian-oil-pipeline-hit-by-projectiles-triggering-fires",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "the locations of at least six of the fires appeared to correspond to flare pits"
+    },
+    {
+     "publisher": "The Guardian (via AOL)",
+     "title": "Satellite images show extent of damage to major Saudi pipeline, amid global oil supply fears",
+     "url": "https://www.aol.co.uk/articles/satellite-images-show-extent-damage-024412000.html",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "Satellite photos released on Sunday night appeared to show a pumping station on the key 1,200km (745-mile) Saudi east-west pipeline charred and badly damaged"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f25",
+   "claim": "Ten gas-processing trains at Ras Laffan were giving off heat on 21 December, slightly fewer than earlier in the month.",
+   "value": "10",
+   "unit": "LNG trains with thermal activity",
+   "trueFor": "2026-12-21",
+   "status": "attributed",
+   "attribution": "Bloomberg analysis of satellite data",
+   "caveat": "Heat shows a train is running, not how much gas it makes or ships.",
+   "pages": [
+    "hormuz",
+    "now"
+   ],
+   "method": "Infrared satellite readings of each liquefaction train, compared from day to day.",
+   "confidence": "moderate: good on-off signal, weak on volume",
+   "sources": [
+    {
+     "publisher": "gCaptain, carrying Bloomberg",
+     "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+     "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Ten trains at the country’s Ras Laffan LNG facility were showing thermal activity as of Monday, according to satellite data analyzed by Bloomberg"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f26",
+   "claim": "Houthi forces ringed the Yemeni port city of Mokha with trenches, earth walls and roadblocks between August and late October.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-28",
+   "status": "attributed",
+   "attribution": "INSS and ImageSat International",
+   "caveat": "The authors say the images do not prove full Houthi control beyond the city. INSS is an Israeli institute.",
+   "pages": [
+    "yemen",
+    "now"
+   ],
+   "method": "High-resolution images of 19 August and 28 October compared: a double trench in the south, a single one elsewhere, camps empty, runway cratered.",
+   "confidence": "high for the earthworks, moderate for who controls the wider area",
+   "sources": [
+    {
+     "publisher": "INSS and ImageSat International",
+     "title": "The Campaign in Yemen: Al-Mokha as a Case Study for Houthi Entrenchment and the Limits of Saudi Power",
+     "url": "https://www.inss.org.il/publication/mokha-yemen/",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "However, the satellite image from October 28 shows extensive fortification activity, consistent with Houthi entrenchment and preparations to hold the city"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f27",
+   "claim": "New trench lines, one about 29 km long, appeared on Yemen’s southwest coast near Bab el-Mandeb between September and late November.",
+   "value": "29",
+   "unit": "km (longest line)",
+   "trueFor": "2026-09-19 to 2026-11-27",
+   "status": "attributed",
+   "attribution": "Garowe Online, citing Planet images and analysts",
+   "caveat": "A single outlet. A line in the sand may be a track, a trench or both.",
+   "pages": [
+    "yemen"
+   ],
+   "method": "Planet images of the same ground on dates in September, October and November, looking for new lines.",
+   "confidence": "moderate: consistent with the INSS study further north",
+   "sources": [
+    {
+     "publisher": "Garowe Online",
+     "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab",
+     "url": "https://www.garoweonline.com/en/news/world/satellite-images-show-houthis-digging-trenches-around-bab-al-mandab",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "No such line was visible on Oct. 22, and it had reached Huwayrib by Nov. 3."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f28",
+   "claim": "Three hangars on Perim Island, in the Bab el-Mandeb strait, were destroyed between 12 and 27 October; the runway was not damaged.",
+   "value": "3",
+   "unit": "hangars",
+   "trueFor": "2026-10-12 to 2026-10-27",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Who destroyed them is not established. A Saudi-led air strike is thought most likely.",
+   "pages": [
+    "yemen"
+   ],
+   "method": "Planet images: hangars standing on 10 and 12 October, gone on 27 October.",
+   "confidence": "high for destruction and date window, low for who did it",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Hangars On Highly Strategic Red Sea Island Airfield Obliterated",
+     "url": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "The exact date the hangars were obliterated is unclear from the images we obtained."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f29",
+   "claim": "No tanker carrying Iranian crude was seen getting past the US blockade in November.",
+   "value": "0",
+   "unit": "crude cargoes past the blockade line",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "United Against Nuclear Iran",
+   "caveat": "The group campaigns against Iran. Others recorded small fuel and product cargoes reaching the UAE.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "method": "Free Copernicus images of terminals and anchorages combined with ship transponder data.",
+   "confidence": "moderate: advocacy group, but it publishes its images",
+   "sources": [
+    {
+     "publisher": "United Against Nuclear Iran",
+     "title": "November 2026 Tanker Tracker",
+     "url": "https://www.unitedagainstnucleariran.com/analysis/november-2026-tanker-tracker",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "Throughout November, United Against Nuclear Iran (UANI) observed zero Iranian crude oil transiting beyond the U.S. blockade."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f30",
+   "claim": "Only nine of at least 64 Iranian oil and petrochemical loadings tracked since mid-July were at Kharg Island, once the main export terminal.",
+   "value": "9 of 64",
+   "unit": "loadings",
+   "trueFor": "2026-07-14 to 2026-11-24",
+   "status": "attributed",
+   "attribution": "United Against Nuclear Iran",
+   "caveat": "Loading is not exporting: most loaded ships stayed near the coast.",
+   "pages": [
+    "hormuz"
+   ],
+   "method": "Satellite images of loading berths counted by date and matched to known tankers.",
+   "confidence": "moderate: ships loading at night or under cloud can be missed",
+   "sources": [
+    {
+     "publisher": "United Against Nuclear Iran",
+     "title": "Iran Shipping Update: November 24, 2026",
+     "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-november-24-2026",
+     "date": "2026-11-24",
+     "opened": true,
+     "quote": "UANI has tracked at least 64 Iranian oil and petrochemical loadings, only nine of which originated from Kharg Island, Iran."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-f31",
+   "claim": "An oil slick of about 45 square kilometres lay west of Kharg Island from 6 to 8 May; its source was never confirmed.",
+   "value": "45",
+   "unit": "square km",
+   "trueFor": "2026-05-06 to 2026-05-08",
+   "status": "disputed",
+   "attribution": "",
+   "caveat": "Estimates ranged up to about 71 square km. Iran blamed a foreign tanker. The National misprinted the area as 45,000 square km.",
+   "pages": [
+    "hormuz"
+   ],
+   "method": "Sentinel-1 radar and Sentinel-2 and -3 optical images over three days.",
+   "confidence": "high that the slick existed, low on the source",
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Oil slick near Iran’s Kharg Island sparks concerns – but where did it come from?",
+     "url": "https://www.thenationalnews.com/business/energy/2026/05/13/oil-spill-near-irans-kharg-island-raises-questions-over-its-source/",
+     "date": "2026-05-13",
+     "opened": true,
+     "quote": "it covered an area of about 45 square kilometres based on the Copernicus data"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "osint-imagery-e01",
+   "date": "2026-03-02",
+   "title": "Images show Natanz entrances hit",
+   "what": "Satellite images dated 2 March showed strikes on the personnel entrances and the only vehicle entrance of the underground Natanz plant.",
+   "why": "It was the first visual proof that the 2026 war had reached Iran’s main enrichment site.",
+   "category": "nuclear",
+   "actors": [
+    "Iran",
+    "Israel",
+    "United States"
+   ],
+   "place": "Natanz, Iran",
+   "lat": 33.72,
+   "lon": 51.73,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "High-resolution images of 2 March compared with earlier ones.",
+   "confidence": "high: damage is directly visible",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Damage at the Natanz Uranium Enrichment Plant",
+     "url": "https://isis-online.org/isis-reports/damage-at-the-natanz-uranium-enrichment-plant",
+     "date": "2026-03-03",
+     "opened": true,
+     "quote": "The images dated March 2, 2026, show that personnel entrances and the sole vehicle entrance to the non-operational, underground Natanz enrichment plant were targeted."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e02",
+   "date": "2026-03-11",
+   "title": "Image shows three holes in Taleghan 2",
+   "what": "A Vantor image showed three bunker-buster holes in the roof of the Taleghan 2 site at Parchin, which Israel said it had struck.",
+   "why": "It is the baseline against which later rebuilding is measured.",
+   "category": "nuclear",
+   "actors": [
+    "Israel",
+    "Iran"
+   ],
+   "place": "Parchin, southeast of Tehran, Iran",
+   "lat": 35.53,
+   "lon": 51.77,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Post-strike image laid over a pre-strike image to show where the bombs entered.",
+   "confidence": "high: holes line up with the building",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Post-Attack Assessment of Precision Strikes on the Bunkered Taleghan 2 Facility",
+     "url": "https://isis-online.org/isis-reports/post-attack-assessment-of-precision-strikes-on-the-bunkered-taleghan-2-facility",
+     "date": "2026-03-12",
+     "opened": true,
+     "quote": "Imagery shows three large bunker buster penetration holes entering the top of the facility"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e03",
+   "date": "2026-03-18",
+   "title": "Crater found near Bushehr reactor",
+   "what": "An Airbus image confirmed a crater 350 metres from Iran’s only power reactor. Who fired was not established.",
+   "why": "A direct hit could have released radiation across the Gulf.",
+   "category": "nuclear",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Bushehr, Iran",
+   "lat": 28.92,
+   "lon": 50.84,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Airbus high-resolution image of 18 March; distance measured on the image.",
+   "confidence": "high for the crater, low for responsibility",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Impact Site Identified Near the Iranian Bushehr Nuclear Power Plant",
+     "url": "https://isis-online.org/isis-reports/impact-site-identified-near-the-iranian-bushehr-nuclear-power-plant",
+     "date": "2026-03-19",
+     "opened": true,
+     "quote": "confirming a projectile impact crater 350 meters away from the power reactor"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e04",
+   "date": "2026-04-07",
+   "title": "Bellingcat opens free radar damage map",
+   "what": "As commercial images dried up, Bellingcat published a free tool that estimates building damage in Iran and the Gulf from European radar satellites.",
+   "why": "It gave the public a way to check strike claims that does not depend on US-licensed firms.",
+   "category": "regional",
+   "actors": [
+    "Bellingcat"
+   ],
+   "place": "Amsterdam, Netherlands",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 1,
+   "method": "Sentinel-1 radar statistics; accuracy tested against UN damage labels.",
+   "confidence": "high that it exists, moderate for any single building",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "When Satellite Imagery Goes Dark: New Tool Shows Damage in Iran and the Gulf",
+     "url": "https://www.bellingcat.com/resources/2026/04/07/tool-damage-assessment-destruction-sentinel-satellite-imagery-iran-us-gulf/",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "just because the tool may show a high probability of a building or buildings being damaged or destroyed, that doesn’t make it definite"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e05",
+   "date": "2026-05-31",
+   "title": "CNN: Iran reopened most missile tunnel entrances",
+   "what": "CNN’s image review found Iran had cleared 50 of 69 bombed tunnel entrances at 18 missile bases within weeks of the April ceasefire.",
+   "why": "It showed that blocking tunnel mouths delays missile forces but does not remove them.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Israel"
+   ],
+   "place": "Missile bases across Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 3,
+   "method": "Airbus images of 18 bases, each entrance scored blocked or open.",
+   "confidence": "high for late May",
+   "sources": [
+    {
+     "publisher": "CNN",
+     "title": "Iran’s reopened underground missile sites show limits of US bombing plan",
+     "url": "https://www.cnn.com/2026/05/31/us/iran-tunnels-reopened-us-strategy-bombing-invs",
+     "date": "2026-05-31",
+     "opened": true,
+     "quote": "CNN found that Iran has now unblocked 50 out of the 69 tunnel entrances struck by the US and Israel at 18 underground missile facilities."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e06",
+   "date": "2026-09-09",
+   "title": "CSIS charts six years at Pickaxe Mountain",
+   "what": "A CSIS study of radar and optical images found 2026 the busiest year yet for road work at the tunnel complex near Natanz, but could not say whether centrifuges were inside.",
+   "why": "It set the public evidence base for the debate over striking the site.",
+   "category": "nuclear",
+   "actors": [
+    "CSIS",
+    "Iran"
+   ],
+   "place": "Near Natanz, Iran",
+   "lat": 33.72,
+   "lon": 51.73,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Sentinel-1 and Sentinel-2 change maps from 2020, plus Airbus and Satellogic close-ups.",
+   "confidence": "moderate: indirect measure of work",
+   "sources": [
+    {
+     "publisher": "Center for Strategic and International Studies",
+     "title": "New Satellite Imagery Analysis Reveals an Uptick in 2026 Construction Activity at Pickaxe Mountain",
+     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Together, these images reveal more road activity at Pickaxe Mountain in 2026 than at any point in the site’s history."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e07",
+   "date": "2026-09-10",
+   "title": "Attack burns Saudi east-west pipeline station",
+   "what": "Projectiles set fire to pumping facilities on the Saudi pipeline that bypasses Hormuz. Satellite images showed one station charred. Riyadh blamed drones from Iraq.",
+   "why": "The line was the main detour for Saudi crude while Hormuz was contested.",
+   "category": "strike",
+   "actors": [
+    "Saudi Arabia",
+    "Iraqi militias (accused)"
+   ],
+   "place": "Medina region, Saudi Arabia",
+   "lat": 24.5,
+   "lon": 39.6,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "method": "Weather-satellite smoke images, fire-detection satellites and a high-resolution picture taken the next day.",
+   "confidence": "high for the fire and damage, moderate for who launched it",
+   "sources": [
+    {
+     "publisher": "CNN",
+     "title": "Saudi oil pipeline shut down after attack triggers fires",
+     "url": "https://www.cnn.com/2026/09/11/politics/saudi-arabian-oil-pipeline-hit-by-projectiles-triggering-fires",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "A satellite image taken Friday appears to show extensive fire damage at one pumping station"
+    },
+    {
+     "publisher": "The Guardian (via AOL)",
+     "title": "Satellite images show extent of damage to major Saudi pipeline, amid global oil supply fears",
+     "url": "https://www.aol.co.uk/articles/satellite-images-show-extent-damage-024412000.html",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "Satellite photos released on Sunday night appeared to show a pumping station on the key 1,200km (745-mile) Saudi east-west pipeline charred and badly damaged"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e08",
+   "date": "2026-09-13",
+   "title": "Iran hides Taleghan 2 rebuild under cover",
+   "what": "A Vantor image showed a tarp over the bombed hall at Parchin, with construction continuing beneath it.",
+   "why": "It is the clearest public sign that Iran is restoring a site tied to past weapons research.",
+   "category": "nuclear",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Parchin, southeast of Tehran, Iran",
+   "lat": 35.53,
+   "lon": 51.77,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Vantor image of 13 September compared with images since June.",
+   "confidence": "high for the rebuild, moderate for its purpose",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Iran is Rapidly Reconstructing Taleghan 2",
+     "url": "https://isis-online.org/isis-reports/iran-is-rapidly-reconstructing-taleghan-2",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "Iran has erected a tarp above the destroyed hardened buried facility, hiding the reconstruction activity that is occurring underneath from satellite view or aerial reconnaissance"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e09",
+   "date": "2026-10-07",
+   "title": "Pickaxe Mountain still sealed to vehicles",
+   "what": "An image of 7 October showed the road barriers at Pickaxe Mountain still in place after about two months.",
+   "why": "It weighs against claims that Iran is using the site now.",
+   "category": "nuclear",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Near Natanz, Iran",
+   "lat": 33.72,
+   "lon": 51.73,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Vantor high-resolution image compared with 21 August and 11 September.",
+   "confidence": "high for the barriers, moderate for the inference",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Activity Remains Dormant at Pickaxe Mountain",
+     "url": "https://isis-online.org/isis-reports/activity-remains-dormant-at-pickaxe-mountain",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "The two-month-long restricted access reinforces the assessment that the facility is currently neither operational nor continuing major construction."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e10",
+   "date": "2026-10-27",
+   "title": "Perim Island hangars found destroyed",
+   "what": "Planet images showed three hangars on Perim Island standing on 12 October and gone by 27 October.",
+   "why": "The island sits in the middle of the Bab el-Mandeb strait.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi-led coalition (suspected)"
+   ],
+   "place": "Perim Island, Yemen",
+   "lat": 12.66,
+   "lon": 43.42,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "method": "Planet images on four dates.",
+   "confidence": "high for the damage, low for who did it",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Hangars On Highly Strategic Red Sea Island Airfield Obliterated",
+     "url": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "The exact date the hangars were obliterated is unclear from the images we obtained."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e11",
+   "date": "2026-10-28",
+   "title": "Mokha ringed by Houthi trenches",
+   "what": "An ImageSat image showed trenches, earth walls and roadblocks around Mokha, a double line in the south, and a cratered airport runway.",
+   "why": "It suggested the Houthis meant to stay on the coast near Bab el-Mandeb.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia",
+    "Yemeni government"
+   ],
+   "place": "Mokha, Yemen",
+   "lat": 13.32,
+   "lon": 43.25,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Images of 19 August and 28 October compared.",
+   "confidence": "high for the earthworks",
+   "sources": [
+    {
+     "publisher": "INSS and ImageSat International",
+     "title": "The Campaign in Yemen: Al-Mokha as a Case Study for Houthi Entrenchment and the Limits of Saudi Power",
+     "url": "https://www.inss.org.il/publication/mokha-yemen/",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "However, the satellite image from October 28 shows extensive fortification activity, consistent with Houthi entrenchment and preparations to hold the city"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e12",
+   "date": "2026-10-31",
+   "title": "AP maps strikes on 26 US-used sites",
+   "what": "AP published an image review tying more than 115 strikes to damage at 26 bases and other sites, with radars hit first and Kuwait hit most.",
+   "why": "It was the fullest public count of damage the Pentagon had declined to describe.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Iraqi militias",
+    "United States"
+   ],
+   "place": "Bases in the Gulf, Iraq and Jordan",
+   "lat": 29.3,
+   "lon": 47.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "method": "Commercial images, mostly Airbus, checked against each claimed strike to August.",
+   "confidence": "high as a minimum",
+   "sources": [
+    {
+     "publisher": "Associated Press (via Yahoo News)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.yahoo.com/news/us/articles/iran-strikes-damaged-destroyed-us-141307706.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "more than 115 drone or missile strikes claimed by Iran or Iranian-backed militias damaged or destroyed structures on 26 military bases and other sites"
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e13",
+   "date": "2026-11-19",
+   "title": "New tunnel site near Isfahan made public",
+   "what": "Researcher Sam Lair published images of a large underground site begun in January, which he believes is a Guards missile base.",
+   "why": "It showed Iran digging new tunnels while the war was going on.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Sam Lair"
+   ],
+   "place": "North of Isfahan, Iran",
+   "lat": 33.1,
+   "lon": 51.8,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "method": "Planet daily images followed from January to November.",
+   "confidence": "high for the digging, moderate for the purpose",
+   "sources": [
+    {
+     "publisher": "Arms Control Wonk",
+     "title": "A New UGF Near Isfahan",
+     "url": "https://www.armscontrolwonk.com/archive/1222526/a-new-ugf-near-isfahan/",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "My guess is that this is a new IRGC missile base."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e14",
+   "date": "2026-12-01",
+   "title": "Behjatabad tunnel site still growing",
+   "what": "A second institute published a close-up of 24 November showing four tunnel entrances and continuing excavation at the same site, Behjatabad, north of Isfahan.",
+   "why": "Its purpose is unknown, and the institute would not rule out a nuclear role.",
+   "category": "nuclear",
+   "actors": [
+    "Iran"
+   ],
+   "place": "North of Isfahan, Iran",
+   "lat": 33.1,
+   "lon": 51.8,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "One high-resolution image plus a year of free Sentinel-2 images.",
+   "confidence": "high that it exists, low on purpose",
+   "sources": [
+    {
+     "publisher": "Institute for Science and International Security",
+     "title": "Behjatabad Underground Facility",
+     "url": "https://isis-online.org/isis-reports/behjatabad-underground-facility",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "The site looks like a military site, but new nuclear facilities may also be operated as military sites."
+    }
+   ]
+  },
+  {
+   "id": "osint-imagery-e15",
+   "date": "2026-12-09",
+   "title": "Kingdom Tower in Riyadh damaged",
+   "what": "A Houthi strike at 1.27am damaged Riyadh’s Kingdom Tower and injured 13 people. A Reuters photograph later showed a hole in the facade.",
+   "why": "It was the sixth strike on a tall Saudi building since November.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "method": "Owner’s statement, social media video that could not be verified at first, then a news agency photograph.",
+   "confidence": "high for the damage, low for the type of weapon",
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "At least 13 injured as Houthi attack damages Kingdom Tower in Riyadh",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/latest-saudi-arabia-photos-kingdom-tower-riyadh-houthi-strike/",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "The footage could not be independently verified."
+    },
+    {
+     "publisher": "ABC News (Australia), with Reuters",
+     "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+     "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "onlookers could not find any visible signs of damage to Kingdom Tower itself"
+    }
+   ]
+  }
+ ],
+ "series": [],
+ "disputes": [
+  {
+   "question": "Is Pickaxe Mountain active or dormant?",
+   "positions": [
+    {
+     "who": "CSIS",
+     "says": "2026 brought more road activity than any earlier year.",
+     "url": "https://www.csis.org/analysis/satellite-imagery-pickaxe-mountain"
+    },
+    {
+     "who": "Institute for Science and International Security",
+     "says": "Roads were blocked from about August and the site looked dormant on 7 October.",
+     "url": "https://isis-online.org/isis-reports/activity-remains-dormant-at-pickaxe-mountain"
+    }
+   ],
+   "whyTheyDiffer": "Different windows and tools. CSIS adds up radar change across the whole year to early August; the institute reads close-ups from late August to October. Both can be true: a busy spring, then a shutdown."
+  }
+ ],
+ "gaps": [
+  "No public high-resolution image of Pickaxe Mountain after 7 October 2026 was found."
+ ],
+ "methods": [],
+ "openData": []
+}

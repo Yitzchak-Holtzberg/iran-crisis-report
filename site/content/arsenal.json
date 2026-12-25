@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "us",
+  "name": "United States",
+  "items": [
+   {
+    "slug": "nimitz",
+    "fact": "platforms-f01",
+    "name": "Nimitz-class carrier",
+    "what": "A floating airfield with a crew of about 5,000.",
+    "did": "USS Abraham Lincoln was there when the war began. On December 21, USS George H.W. Bush and USS Theodore Roosevelt were in the Arabian Sea.",
+    "sure": "confirmed",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      332.8,
+      false
+     ],
+     [
+      "Deck width",
+      76.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "The War Zone",
+      "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush's Middle East Combat Deployment Extended",
+      "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+      "date": "2026-12-21"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "Weapons of Epic Fury: Fighters, Missiles, and Special Capabilities",
+      "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities/",
+      "date": "2026-03-01"
+     },
+     {
+      "publisher": "Seaforces.org",
+      "title": "Nimitz class Aircraft Carrier - CVN (undated page)",
+      "url": "https://www.seaforces.org/usnships/cvn/Nimitz-class.htm",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "b2",
+    "fact": "platforms-f12",
+    "name": "B-2 Spirit",
+    "what": "Stealth bomber, shaped like one huge wing.",
+    "did": "Four hit Iran’s hardened missile sites with 2,000-pound bombs on the first night.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      21.0,
+      false
+     ],
+     [
+      "Wingspan",
+      52.4,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "Weapons of Epic Fury: Fighters, Missiles, and Special Capabilities",
+      "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities/",
+      "date": "2026-03-01"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "B-2 Spirit (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-2/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "f35a",
+    "fact": "platforms-f06",
+    "name": "F-35A Lightning II",
+    "what": "Stealth fighter that also bombs.",
+    "did": "About 30 were in the region when the war began. Iranian ground fire damaged one over Iran on March 19.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      15.7,
+      false
+     ],
+     [
+      "Wingspan",
+      10.7,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "Weapons of Epic Fury: Fighters, Missiles, and Special Capabilities",
+      "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities/",
+      "date": "2026-03-01"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "F-35 Lightning II (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-35/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "f15e",
+    "fact": "platforms-f09",
+    "name": "F-15E Strike Eagle",
+    "what": "Two-seat strike fighter.",
+    "did": "Friendly fire destroyed three over Kuwait in the first days. A fourth was lost over Iran in early April.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      19.4,
+      false
+     ],
+     [
+      "Wingspan",
+      13.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "F-15E Strike Eagle (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-15e/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "f16c",
+    "fact": "platforms-f10",
+    "name": "F-16C Fighting Falcon",
+    "what": "Small single-engine fighter that now covers shipping lanes.",
+    "did": "One went down near the Strait of Hormuz on December 4 after another U.S. aircraft targeted it by mistake.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      15.0,
+      false
+     ],
+     [
+      "Wingspan",
+      10.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CBS News",
+      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
+      "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+      "date": "2026-12-06"
+     },
+     {
+      "publisher": "Institute for National Security Studies (INSS), Tel Aviv",
+      "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+      "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+      "date": "2026-12-06"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "F-16 Fighting Falcon (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-16/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "fa18e",
+    "fact": "platforms-f08",
+    "name": "F/A-18E Super Hornet",
+    "what": "The Navy’s main carrier fighter.",
+    "did": "On May 6 one stopped the tanker Hasna in the Gulf of Oman by shooting out its rudder.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      18.4,
+      false
+     ],
+     [
+      "Wingspan",
+      13.68,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "The War Zone",
+      "title": "F/A-18 Super Hornet Blasts Blockade-Running Iranian Ship's Rudder With 20mm Cannon",
+      "url": "https://www.twz.com/news-features/f-a-18-super-hornet-blasts-blockade-running-iranian-ships-rudder-with-20mm-cannon",
+      "date": "2026-05-06"
+     },
+     {
+      "publisher": "Naval Air Systems Command (US Navy)",
+      "title": "F/A-18E/F Super Hornet (undated page)",
+      "url": "https://www.navair.navy.mil/product/FA-18EF-Super-Hornet",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "mq9",
+    "fact": "platforms-f14",
+    "name": "MQ-9 Reaper",
+    "what": "Armed surveillance drone, flown from the ground.",
+    "did": "The aircraft the United States has lost most often: 51 by early December, U.S. officials say.",
+    "sure": "one side says",
+    "kind": "uncrewed aircraft",
+    "size": [
+     [
+      "Length",
+      11.0,
+      false
+     ],
+     [
+      "Wingspan",
+      20.1,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "Defence Security Asia, citing The New York Times",
+      "title": "Iran war: US drone losses, MQ-9 Reaper, Hormuz",
+      "url": "https://defencesecurityasia.com/en/iran-war-us-drone-losses-mq-9-reaper-hormuz/",
+      "date": "2026-12-04"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "MQ-9 Reaper (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/mq-9/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "e3",
+    "fact": "platforms-f16",
+    "name": "E-3 Sentry",
+    "what": "Flying radar station.",
+    "did": "An Iranian strike hit one on the ground at Prince Sultan Air Base, Saudi Arabia, on March 27.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      46.6,
+      false
+     ],
+     [
+      "Wingspan",
+      44.4,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "The War Zone",
+      "title": "Images Purportedly Show E-3 Sentry Totally Destroyed From Iranian Strike",
+      "url": "https://www.twz.com/air/images-purportedly-show-e-3-sentry-totally-destroyed-from-iranian-strike",
+      "date": "2026-03-29"
+     },
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "US Air Force",
+      "title": "E-3 Sentry (AWACS) fact sheet (undated page)",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/article/104504/e-3-sentry-awacs/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "kc135",
+    "fact": "platforms-f17",
+    "name": "KC-135 Stratotanker",
+    "what": "Refuels other aircraft in flight.",
+    "did": "One crashed in Iraq on March 12, killing all six crew. An attack reportedly damaged five more in Saudi Arabia.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      41.5,
+      false
+     ],
+     [
+      "Wingspan",
+      39.9,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "KC-135 Stratotanker (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/kc-135/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "ah64e",
+    "fact": "platforms-f19",
+    "name": "AH-64E Apache",
+    "what": "Attack helicopter.",
+    "did": "One was shot down over the Strait of Hormuz on June 8. An uncrewed boat picked up its crew of two.",
+    "sure": "confirmed",
+    "kind": "helicopter",
+    "size": [
+     [
+      "Length",
+      14.7,
+      false
+     ],
+     [
+      "Rotor",
+      14.6,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CBS News",
+      "title": "U.S. Apache helicopter crash in Strait of Hormuz, first sea drone rescue",
+      "url": "https://www.cbsnews.com/news/us-apache-helicopter-crash-strait-of-hormuz-first-sea-drone-rescue/",
+      "date": "2026-06-09"
+     },
+     {
+      "publisher": "Congressional Research Service",
+      "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12692/IN12692.5.pdf",
+      "date": "2026-10-05"
+     },
+     {
+      "publisher": "Boeing",
+      "title": "AH-64 Apache (undated page)",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/ah-64-apache",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "burke",
+    "fact": "platforms-f03",
+    "name": "Arleigh Burke-class destroyer",
+    "what": "Warship with 96 vertical missile cells.",
+    "did": "Has fired Tomahawks at Iran since day 1. Twelve U.S. destroyers were in the region in early December.",
+    "sure": "confirmed",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      155.3,
+      false
+     ],
+     [
+      "Width",
+      18.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "Weapons of Epic Fury: Fighters, Missiles, and Special Capabilities",
+      "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities/",
+      "date": "2026-03-01"
+     },
+     {
+      "publisher": "Institute for National Security Studies (INSS), Tel Aviv",
+      "title": "US Force Posture in the Middle East vis-a-vis Iran: Situation Report, November 29 - December 6, 2026",
+      "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+      "date": "2026-12-06"
+     },
+     {
+      "publisher": "Seaforces.org",
+      "title": "Arleigh Burke class Guided Missile Destroyer - DDG (undated page)",
+      "url": "https://www.seaforces.org/usnships/ddg/Arleigh-Burke-class.htm",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "corsair",
+    "fact": "platforms-f20",
+    "name": "Saronic Corsair",
+    "what": "Uncrewed 24-foot speedboat.",
+    "did": "Three struck the naval port at Bandar Abbas in July, the first U.S. combat use of sea drones. Corsairs also picked up the crew of a lost Apache and an F-16 pilot.",
+    "sure": "confirmed",
+    "kind": "uncrewed boat",
+    "size": [
+     [
+      "Length",
+      7.3,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "The War Zone",
+      "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz",
+      "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+      "date": "2026-12-05"
+     },
+     {
+      "publisher": "Naval News",
+      "title": "CENTCOM: Saronic Corsair USVs strike Iranian submarine at Bandar Abbas",
+      "url": "https://www.navalnews.com/naval-news/2026/07/centcom-saronic-corsair-usv-strike-iran-submarine-bandar-abbas/",
+      "date": "2026-07-13"
+     }
+    ]
+   },
+   {
+    "slug": "tomahawk",
+    "fact": "platforms-f21",
+    "name": "Tomahawk",
+    "what": "Cruise missile fired from ships and submarines.",
+    "did": "U.S. forces have fired more than 1,000 at Iran, about a third of the prewar stock, by CSIS’s count.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      5.55,
+      false
+     ],
+     [
+      "Wingspan",
+      2.67,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Center for Strategic and International Studies",
+      "title": "Last Rounds? Status of Key Munitions at the Iran War Ceasefire",
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-04/260424_Cancian_Park_Last_Rounds.pdf",
+      "date": "2026-04-24"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Tomahawk",
+      "url": "https://missilethreat.csis.org/missile/tomahawk/",
+      "date": "2024-04-23"
+     }
+    ]
+   },
+   {
+    "slug": "gbu57",
+    "fact": "platforms-f22",
+    "name": "GBU-57 bunker buster",
+    "what": "A 30,000-pound bomb that only the B-2 carries.",
+    "did": "The Wall Street Journal reported in April that B-2s dropped it on an underground Guard bunker in Tehran.",
+    "sure": "one side says",
+    "kind": "bomb",
+    "size": [
+     [
+      "Length",
+      6.25,
+      false
+     ],
+     [
+      "Body width",
+      0.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Army Recognition",
+      "title": "U.S. B-2 bombers hit underground IRGC command bunker in Tehran with 30,000-lb GBU-57 bunker-buster bombs",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-b-2-bombers-hit-underground-irgc-command-bunker-in-tehran-with-30-000-lb-gbu-57-bunker-buster-bombs",
+      "date": "2026-04-08"
+     },
+     {
+      "publisher": "Air & Space Forces Magazine",
+      "title": "GBU-57 Massive Ordnance Penetrator (Weapons & Platforms almanac) (undated page)",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/gbu-57-mop/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "patriot",
+    "fact": "platforms-f23",
+    "name": "Patriot launcher",
+    "what": "Shoots down missiles close to their target.",
+    "did": "The main shield for U.S. bases and Gulf states. CSIS estimates about two-thirds of the prewar U.S. interceptor stock has been fired.",
+    "sure": "one side says",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      12.2,
+      false
+     ],
+     [
+      "Width",
+      2.6,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Center for Strategic and International Studies",
+      "title": "Munition Inventories: Update Amid Renewed War Risk",
+      "url": "https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk",
+      "date": "2026-11-10"
+     },
+     {
+      "publisher": "US Department of War",
+      "title": "Operation Epic Fury Fact Sheet",
+      "url": "https://media.defense.gov/2026/Apr/06/2003907108/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET-APRIL-6-2026.PDF",
+      "date": "2026-04-06"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "M901 launching unit Patriot",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/m901-launcher-unit-patriot",
+      "date": "2026-08-06"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Patriot",
+      "url": "https://missilethreat.csis.org/system/patriot/",
+      "date": "2023-08-23"
+     }
+    ]
+   },
+   {
+    "slug": "thaad",
+    "fact": "platforms-f24",
+    "name": "THAAD launcher",
+    "what": "Shoots down missiles high above their target.",
+    "did": "Satellite images showed a THAAD radar in Jordan hit in the war’s first days.",
+    "sure": "confirmed",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      12.0,
+      false
+     ],
+     [
+      "Width",
+      3.25,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CNN",
+      "title": "Radar bases linked to US missile defense hit in Iran war",
+      "url": "https://www.cnn.com/2026/03/05/middleeast/radar-bases-us-missile-defense-iran-war-intl-invs",
+      "date": "2026-03-05"
+     },
+     {
+      "publisher": "Army Technology",
+      "title": "THAAD Terminal High Altitude Area Defense",
+      "url": "https://www.army-technology.com/projects/thaad/",
+      "date": "2026-03-19"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Terminal High Altitude Area Defense (THAAD)",
+      "url": "https://missilethreat.csis.org/system/thaad/",
+      "date": "2021-06-30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "il",
+  "name": "Israel",
+  "items": [
+   {
+    "slug": "arrow3",
+    "fact": "platforms-f27",
+    "name": "Arrow 3 launcher",
+    "what": "Israel’s highest-reaching interceptor, which hits missiles in space.",
+    "did": "Used throughout the war. RUSI estimated that most of the stock was spent by late March; Israeli officials dispute that.",
+    "sure": "one side says",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      12.425,
+      true
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Al-Monitor",
+      "title": "Questions over Israel's interceptor stockpiles as Mideast war drags on",
+      "url": "https://www.al-monitor.com/originals/2026/03/questions-over-israels-interceptor-stockpiles-mideast-war-drags",
+      "date": "2026-03-31"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "Arrow 3 or Hetz 3",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/arrow-3-or-hetz-3",
+      "date": "2026-07-01"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Arrow 3 (Israel)",
+      "url": "https://missilethreat.csis.org/defsys/arrow-3/",
+      "date": "2026-10-13"
+     }
+    ]
+   },
+   {
+    "slug": "irondome",
+    "fact": "platforms-f28",
+    "name": "Iron Dome launcher",
+    "what": "Shoots down rockets and drones at short range.",
+    "did": "Israel sent a battery and troops to the United Arab Emirates early in the war, Axios reported.",
+    "sure": "one side says",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      6.57,
+      true
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Axios",
+      "title": "Israel sent Iron Dome battery to UAE during Iran war",
+      "url": "https://www.axios.com/2026/04/26/israel-iron-dome-uae",
+      "date": "2026-04-26"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "Iron Dome",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/iron-dome",
+      "date": "2026-08-06"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Iron Dome (Israel)",
+      "url": "https://missilethreat.csis.org/defsys/iron-dome/",
+      "date": "2021-07-13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "uk",
+  "name": "Britain",
+  "items": [
+   {
+    "slug": "typhoon",
+    "fact": "platforms-f30",
+    "name": "Eurofighter Typhoon",
+    "what": "The Royal Air Force’s main fighter.",
+    "did": "Since October, RAF Typhoons have helped defend Saudi airspace against Houthi missiles and drones.",
+    "sure": "confirmed",
+    "kind": "aircraft",
+    "size": [
+     [
+      "Length",
+      15.96,
+      false
+     ],
+     [
+      "Wingspan",
+      10.95,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "UK Ministry of Defence",
+      "title": "Operational update, 20 October: UK military support to the Kingdom of Saudi Arabia",
+      "url": "https://www.gov.uk/government/news/operational-update-20-october-uk-military-support-to-the-kingdom-of-saudi-arabia",
+      "date": "2026-10-20"
+     },
+     {
+      "publisher": "Royal Air Force",
+      "title": "Typhoon FGR4 (undated page)",
+      "url": "https://www.raf.mod.uk/aircraft/current-aircraft/typhoon-fgr41/",
+      "date": ""
+     },
+     {
+      "publisher": "Eurofighter",
+      "title": "Eurofighter Typhoon technical data (undated page)",
+      "url": "https://www.eurofighter.com/",
+      "date": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ir",
+  "name": "Iran",
+  "items": [
+   {
+    "slug": "shahed136",
+    "fact": "platforms-f31",
+    "name": "Shahed-136",
+    "what": "One-way attack drone with a small propeller engine.",
+    "did": "Iran launched more than 2,000 drones at Gulf states in the first days, most of them from this family.",
+    "sure": "confirmed",
+    "kind": "uncrewed aircraft",
+    "size": [
+     [
+      "Length",
+      3.5,
+      false
+     ],
+     [
+      "Wingspan",
+      2.5,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Bulletin of the Atomic Scientists",
+      "title": "The Iran conflict edges the world closer to a new drone arms race",
+      "url": "https://thebulletin.org/2026/03/the-iran-conflict-edges-the-world-closer-to-a-new-drone-arms-race/",
+      "date": "2026-03-10"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Shahed-131 and Shahed-136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02"
+     }
+    ]
+   },
+   {
+    "slug": "shahed238",
+    "fact": "platforms-f32",
+    "name": "Shahed-238",
+    "what": "The same drone with a jet engine: faster and harder to stop.",
+    "did": "Human Rights Watch identified one as the drone that hit a hotel forecourt in Dubai on February 28.",
+    "sure": "confirmed",
+    "kind": "uncrewed aircraft",
+    "size": [
+     [
+      "Length",
+      3.5,
+      false
+     ],
+     [
+      "Wingspan",
+      3.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02"
+     }
+    ]
+   },
+   {
+    "slug": "kheibar-shekan",
+    "fact": "platforms-f33",
+    "name": "Kheibar Shekan",
+    "what": "Solid-fuel ballistic missile that can be fired at short notice.",
+    "did": "The Revolutionary Guard says it has fired the type at Israel in this war.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      10.5,
+      false
+     ],
+     [
+      "Body width",
+      0.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Press TV via GlobalSecurity.org",
+      "title": "IRGC statement on wave 54 of Operation True Promise 4",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260315-presstv08.htm",
+      "date": "2026-03-15"
+     },
+     {
+      "publisher": "Open Source Munitions Portal",
+      "title": "Kheibar Shekan / Fattah-1, Syria (OSMP2000)",
+      "url": "https://osmp.ngo/osmp2000/",
+      "date": "2026-02-28"
+     },
+     {
+      "publisher": "Janes",
+      "title": "Iran unveils Kheibar Shekan ballistic missile",
+      "url": "https://janes.com/osint-insights/defence-news/weapons/iran-unveils-kheibar-shekan-ballistic-missile",
+      "date": "2022-02-10"
+     },
+     {
+      "publisher": "GlobalMilitary.net",
+      "title": "Kheibar Shekan (undated page)",
+      "url": "https://www.globalmilitary.net/missiles/kheibar-shekan/",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "fattah",
+    "fact": "platforms-f34",
+    "name": "Fattah-1",
+    "what": "The missile Iran calls hypersonic.",
+    "did": "The Guard says it was used against Israel. We found no independent confirmation.",
+    "sure": "not confirmed",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      11.5,
+      false
+     ],
+     [
+      "Body width",
+      0.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Aerospace Global News",
+      "title": "US missile defence and Iran's hypersonic claims",
+      "url": "https://aerospaceglobalnews.com/news/us-missile-defence-iran-hypersonic/",
+      "date": "2026-03-10"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "Fattah-1 hypersonic missile",
+      "url": "https://armyrecognition.com/military-products/army/missiles/hypersonic-missiles/fattah-1-hypersonic-missile",
+      "date": "2026-01-24"
+     }
+    ]
+   },
+   {
+    "slug": "sejjil",
+    "fact": "platforms-f35",
+    "name": "Sejjil",
+    "what": "Two-stage solid-fuel ballistic missile.",
+    "did": "The Guard says it fired one at Israel for the first time on March 15.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      18.0,
+      false
+     ],
+     [
+      "Body width",
+      1.25,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Press TV via GlobalSecurity.org",
+      "title": "IRGC statement on wave 54 of Operation True Promise 4",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260315-presstv08.htm",
+      "date": "2026-03-15"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Sejjil",
+      "url": "https://missilethreat.csis.org/missile/sejjil/",
+      "date": "2026-05-21"
+     }
+    ]
+   },
+   {
+    "slug": "khorramshahr",
+    "fact": "platforms-f36",
+    "name": "Khorramshahr-4",
+    "what": "Liquid-fuel ballistic missile with a very heavy warhead.",
+    "did": "The Guard named the type among those fired at Israel on March 15.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      13.0,
+      false
+     ],
+     [
+      "Body width",
+      1.5,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Press TV via GlobalSecurity.org",
+      "title": "IRGC statement on wave 54 of Operation True Promise 4",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260315-presstv08.htm",
+      "date": "2026-03-15"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "Khorramshahr-4 MRBM",
+      "url": "https://armyrecognition.com/military-products/army/missiles/ballistic-missiles/khorramshahr-4-mrbm",
+      "date": "2026-03-22"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Khorramshahr",
+      "url": "https://missilethreat.csis.org/missile/khorramshahr/",
+      "date": "2024-04-23"
+     }
+    ]
+   },
+   {
+    "slug": "emad",
+    "fact": "platforms-f37",
+    "name": "Emad",
+    "what": "Liquid-fuel ballistic missile with a warhead that can steer.",
+    "did": "The Guard named it among the types fired at Israel on March 15.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      16.0,
+      false
+     ],
+     [
+      "Body width",
+      1.25,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Press TV via GlobalSecurity.org",
+      "title": "IRGC statement on wave 54 of Operation True Promise 4",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260315-presstv08.htm",
+      "date": "2026-03-15"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Emad, Ghadr",
+      "url": "https://missilethreat.csis.org/missile/emad/",
+      "date": "2024-04-23"
+     }
+    ]
+   },
+   {
+    "slug": "qassem-basir",
+    "fact": "platforms-f38",
+    "name": "Qassem Basir",
+    "what": "Ballistic missile with a camera in the nose.",
+    "did": "The Guard says it fired them at U.S. warships on September 5 and 6. U.S. Central Command says every one was stopped.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      11.0,
+      false
+     ],
+     [
+      "Body width",
+      0.9,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Defence Security Asia",
+      "title": "Iran's Qasem Basir first combat use against US aircraft carrier",
+      "url": "https://defencesecurityasia.com/en/iran-qasem-basir-first-combat-use-us-nuclear-aircraft-carrier/",
+      "date": "2026-09-07"
+     },
+     {
+      "publisher": "Mehr News Agency",
+      "title": "Why is Iran's Qassem Basir missile a military asset",
+      "url": "https://en.mehrnews.com/news/231537/Why-is-Iran-s-Qassem-Basir-missile-is-a-military-asset",
+      "date": "2025-05-05"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "Zolfaghar, Dezful, Qasem",
+      "url": "https://missilethreat.csis.org/missile/zolfaghar/",
+      "date": "2024-04-23"
+     }
+    ]
+   },
+   {
+    "slug": "paveh",
+    "fact": "platforms-f39",
+    "name": "Paveh",
+    "what": "Long-range cruise missile that flies low.",
+    "did": "Israel’s Alma center reported that Hezbollah launched one on March 17.",
+    "sure": "one side says",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      5.6,
+      false
+     ],
+     [
+      "Body width",
+      0.35,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Alma Research and Education Center",
+      "title": "Iranian Paveh cruise missile (351) supplied to Lebanese Hezbollah",
+      "url": "https://israel-alma.org/iranian-paveh-cruise-missile-351-supplied-to-lebanese-hezbollah/",
+      "date": "2026-03-18"
+     },
+     {
+      "publisher": "Tehran Times",
+      "title": "IRGC unveils upgraded Paveh cruise missile with swarm attack",
+      "url": "https://www.tehrantimes.com/news/532863/IRGC-unveils-upgraded-Paveh-cruise-missile-with-swarm-attack",
+      "date": "2026-12-05"
+     },
+     {
+      "publisher": "United Nations Security Council, Panel of Experts on Yemen",
+      "title": "Final report of the Panel of Experts on Yemen, S/2020/326",
+      "url": "https://documents.un.org/doc/undoc/gen/n20/106/86/pdf/n2010686.pdf",
+      "date": "2020-04-28"
+     }
+    ]
+   },
+   {
+    "slug": "noor",
+    "fact": "platforms-f40",
+    "name": "Noor coastal launcher",
+    "what": "Truck that fires anti-ship cruise missiles from the shore.",
+    "did": "A U.S. official says Iran has fired anti-ship cruise missiles at tankers in Hormuz since November, without naming the type.",
+    "sure": "one side says",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      9.98,
+      true
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Axios",
+      "title": "Iran's tanker attacks in Hormuz",
+      "url": "https://www.axios.com/2026/09/02/iran-tankers-hormuz-attacks-oil",
+      "date": "2026-09-02"
+     },
+     {
+      "publisher": "House of Saud",
+      "title": "Iran anti-ship cruise missiles in Hormuz",
+      "url": "https://houseofsaud.com/iran-ascm-hormuz-nov29/",
+      "date": "2026-11-29"
+     },
+     {
+      "publisher": "WeaponSystems.net",
+      "title": "C-802 (undated page)",
+      "url": "https://weaponsystems.net/system/1216-C-802",
+      "date": ""
+     },
+     {
+      "publisher": "Nuclear Threat Initiative",
+      "title": "Design Characteristics of Iran's Ballistic and Cruise Missiles",
+      "url": "https://www.nti.org/media/pdfs/design_characteristics_iran_missiles_3.pdf",
+      "date": "2013-01-01"
+     }
+    ]
+   },
+   {
+    "slug": "bavar373",
+    "fact": "platforms-f41",
+    "name": "Bavar-373 launcher",
+    "what": "Iran’s own long-range air defense.",
+    "did": "Footage of U.S. Army strikes appears to show an early model being destroyed.",
+    "sure": "not confirmed",
+    "kind": "launcher",
+    "size": [
+     [
+      "Length",
+      10.5,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Military Watch Magazine",
+      "title": "Footage of US Army ATACMS strikes in Iran",
+      "url": "https://militarywatchmagazine.com/article/footage-us-army-atacms-strikes-iran",
+      "date": "2026-03-31"
+     },
+     {
+      "publisher": "Army Recognition",
+      "title": "Bavar-373 air defense system",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/bavar-373-air-defense-system",
+      "date": "2026-08-02"
+     }
+    ]
+   },
+   {
+    "slug": "s300",
+    "fact": "platforms-f42",
+    "name": "S-300 launcher",
+    "what": "Long-range air defense bought from Russia.",
+    "did": "Israeli footage appears to show one destroyed. Analysts say it may have been a decoy.",
+    "sure": "not confirmed",
+    "kind": "launcher",
+    "size": [
+     [
+      "Truck length",
+      9.4,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Arms Control Wonk",
+      "title": "Whither the Iranian S-300? (undated page)",
+      "url": "https://www.armscontrolwonk.com/archive/1221458/whither-the-iranian-s-300/",
+      "date": ""
+     },
+     {
+      "publisher": "UNITED24 Media",
+      "title": "S-300PMU-2 didn't fire once: what happened to Russia's air defense in Iran",
+      "url": "https://united24media.com/latest-news/s-300pmu-2-didnt-fire-once-so-what-happened-to-russias-air-defense-in-iran-17730",
+      "date": "2026-04-08"
+     },
+     {
+      "publisher": "CSIS Missile Threat",
+      "title": "S-300",
+      "url": "https://missilethreat.csis.org/defsys/s-300/",
+      "date": "2021-07-06"
+     }
+    ]
+   },
+   {
+    "slug": "ghadir",
+    "fact": "platforms-f43",
+    "name": "Ghadir-class submarine",
+    "what": "Small coastal submarine for shallow water.",
+    "did": "Iran’s navy said in May that the class was deployed in the Strait of Hormuz. Analysts say U.S. drone boats targeted one at Bandar Abbas in July.",
+    "sure": "one side says",
+    "kind": "submarine",
+    "size": [
+     [
+      "Length",
+      29.0,
+      false
+     ],
+     [
+      "Width",
+      2.75,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Army Recognition",
+      "title": "Iran confirms deployment of Ghadir-class midget submarines in Strait of Hormuz to counter US Navy",
+      "url": "https://armyrecognition.com/news/navy-news/2026/iran-confirms-ghadir-midget-submarine-deployment-strait-of-hormuz-counter-us-navy",
+      "date": "2026-05-12"
+     },
+     {
+      "publisher": "Naval News",
+      "title": "CENTCOM: Saronic Corsair USVs strike Iranian submarine at Bandar Abbas",
+      "url": "https://www.navalnews.com/naval-news/2026/07/centcom-saronic-corsair-usv-strike-iran-submarine-bandar-abbas/",
+      "date": "2026-07-13"
+     }
+    ]
+   },
+   {
+    "slug": "peykaap",
+    "fact": "platforms-f44",
+    "name": "Peykaap fast boat",
+    "what": "Small missile boat that attacks in swarms.",
+    "did": "U.S. helicopters sank six Iranian fast boats near the strait on May 4, Central Command says.",
+    "sure": "one side says",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      17.3,
+      false
+     ],
+     [
+      "Width",
+      3.75,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Army Recognition",
+      "title": "US Apache and Seahawk helicopters destroy 6 Iranian fast boats to protect shipping in Strait of Hormuz",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/us-apache-and-seahawk-helicopters-destroy-6-iranian-fast-boats-to-protect-shipping-in-strait-of-hormuz",
+      "date": "2026-05-05"
+     },
+     {
+      "publisher": "Navypedia",
+      "title": "Peykaap II missile boats (Iran) (undated page)",
+      "url": "https://navypedia.org/ships/iran/iran_cf_peykaapii.htm",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "mine-maham3",
+    "fact": "platforms-f46",
+    "name": "Maham 3 mine",
+    "what": "Floats below the surface on a cable and senses a passing ship.",
+    "did": "U.S. officials told CBS News in March that Iran had laid this type in the strait.",
+    "sure": "one side says",
+    "kind": "mine",
+    "size": [
+     [
+      "Height",
+      1.324,
+      false
+     ],
+     [
+      "Width",
+      0.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CBS News",
+      "title": "Amid Iran talks, Strait of Hormuz dotted with about a dozen Iranian mines, U.S. officials say",
+      "url": "https://www.cbsnews.com/news/strait-of-hormuz-mines-iran-talks-officials/",
+      "date": "2026-03-23"
+     },
+     {
+      "publisher": "Covert Shores (H I Sutton)",
+      "title": "Iranian Naval Mines",
+      "url": "https://www.hisutton.com/Iranian-Naval-Mines.html",
+      "date": "2026-03-16"
+     }
+    ]
+   },
+   {
+    "slug": "mine-maham7",
+    "fact": "platforms-f47",
+    "name": "Maham 7 mine",
+    "what": "Lies on the seabed and senses a ship above.",
+    "did": "The second of two types U.S. officials say Iran laid in the strait.",
+    "sure": "one side says",
+    "kind": "mine",
+    "size": [
+     [
+      "Width",
+      0.98,
+      false
+     ],
+     [
+      "Height",
+      0.44,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "CBS News",
+      "title": "Amid Iran talks, Strait of Hormuz dotted with about a dozen Iranian mines, U.S. officials say",
+      "url": "https://www.cbsnews.com/news/strait-of-hormuz-mines-iran-talks-officials/",
+      "date": "2026-03-23"
+     },
+     {
+      "publisher": "World Defense News",
+      "title": "US Intelligence Claim Iran Deploys Dozen Maham-3, Maham-7 Naval Mines in Strait of Hormuz",
+      "url": "https://www.thedefensenews.com/US-Intelligence-Claim-Iran-Deploys-Dozen-Maham-3-Maham-7-Naval-Mines-in-Strait-of-Hormuz/",
+      "date": "2026-03-24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ye",
+  "name": "Houthis",
+  "items": [
+   {
+    "slug": "zulfiqar",
+    "fact": "platforms-f48",
+    "name": "Zulfiqar",
+    "what": "Long-range ballistic missile, based on an Iranian design.",
+    "did": "Ballistic missiles have hit Riyadh and other Saudi targets since July. No report we found names the type.",
+    "sure": "not confirmed",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      11.0,
+      false
+     ],
+     [
+      "Body width",
+      0.88,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Al Jazeera",
+      "title": "Are Houthis using new modified cruise missiles in Yemen's war?",
+      "url": "https://www.aljazeera.com/features/2026/9/29/are-houthis-using-new-modified-cruise-missiles-in-yemens-war",
+      "date": "2026-09-29"
+     },
+     {
+      "publisher": "Breaking Defense",
+      "title": "Houthis have previously used modified Scud missiles to strike Israel: exclusive analysis",
+      "url": "https://breakingdefense.com/2025/06/houthis-have-previously-used-modified-scud-missiles-to-strike-israel-exclusive-analysis/",
+      "date": "2025-06-13"
+     },
+     {
+      "publisher": "US Defense Intelligence Agency via Iran Watch",
+      "title": "Iran: Enabling Houthi Attacks Across the Middle East",
+      "url": "https://www.iranwatch.org/sites/default/files/iran_enabling_houthi_attacks_across_the_middle_east.pdf",
+      "date": "2024-02-01"
+     }
+    ]
+   },
+   {
+    "slug": "samad3",
+    "fact": "platforms-f49",
+    "name": "Samad-3",
+    "what": "Long-range one-way attack drone.",
+    "did": "Houthi drones have reached Riyadh, including the Faisaliah Tower on December 6. No report we found names the model.",
+    "sure": "not confirmed",
+    "kind": "uncrewed aircraft",
+    "size": [
+     [
+      "Length",
+      2.8,
+      false
+     ],
+     [
+      "Wingspan",
+      4.5,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Al Jazeera",
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "date": "2026-12-06"
+     },
+     {
+      "publisher": "United Nations Security Council, Panel of Experts on Yemen",
+      "title": "Final report of the Panel of Experts on Yemen, S/2019/83",
+      "url": "https://www.ecoi.net/en/file/local/2002889/S_2019_83_E.pdf",
+      "date": "2019-01-25"
+     },
+     {
+      "publisher": "United Nations Security Council, Panel of Experts on Yemen",
+      "title": "Final report of the Panel of Experts on Yemen, S/2020/326",
+      "url": "https://documents.un.org/doc/undoc/gen/n20/106/86/pdf/n2010686.pdf",
+      "date": "2020-04-28"
+     }
+    ]
+   },
+   {
+    "slug": "quds",
+    "fact": "platforms-f50",
+    "name": "Quds",
+    "what": "Cruise missile built from Iranian parts.",
+    "did": "A Houthi cruise missile was shot down over Riyadh on December 3 and its debris hurt four people. The type was not named.",
+    "sure": "not confirmed",
+    "kind": "missile",
+    "size": [
+     [
+      "Length",
+      5.6,
+      false
+     ],
+     [
+      "Body width",
+      0.35,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Al Jazeera",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "date": "2026-12-03"
+     },
+     {
+      "publisher": "United Nations Security Council, Panel of Experts on Yemen",
+      "title": "Final report of the Panel of Experts on Yemen, S/2020/326",
+      "url": "https://documents.un.org/doc/undoc/gen/n20/106/86/pdf/n2010686.pdf",
+      "date": "2020-04-28"
+     }
+    ]
+   },
+   {
+    "slug": "toofan-boat",
+    "fact": "platforms-f51",
+    "name": "Toofan drone boat",
+    "what": "Remote-controlled boat packed with explosives.",
+    "did": "Yemen’s government said on August 31 that it destroyed a boat like this in the Red Sea.",
+    "sure": "one side says",
+    "kind": "uncrewed boat",
+    "size": [
+     [
+      "Length",
+      5.28,
+      false
+     ],
+     [
+      "Width",
+      2.44,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Xinhua",
+      "title": "Yemeni gov't says forces destroy Houthi explosive-laden boat in Red Sea",
+      "url": "https://english.news.cn/20260831/9d6b10ac6cd14143b01738af7ad4bbac/c.html",
+      "date": "2026-08-31"
+     },
+     {
+      "publisher": "Covert Shores (H I Sutton)",
+      "title": "Houthi's Blowfish: Guide To Explosive USV Threat In Red Sea",
+      "url": "https://www.hisutton.com/Yemen-Houthi-USV-Guide.html",
+      "date": "2024-06-30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sea",
+  "name": "Merchant ships",
+  "items": [
+   {
+    "slug": "vlcc",
+    "fact": "platforms-f52",
+    "name": "Supertanker (VLCC)",
+    "what": "Carries about two million barrels of crude.",
+    "did": "Kuwait’s Kazimah III was hit and set on fire in the strait on October 1. Its crew was evacuated.",
+    "sure": "confirmed",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      333.1,
+      false
+     ],
+     [
+      "Width",
+      60.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Riviera Maritime Media",
+      "title": "Kuwait-flagged VLCC, Panama-flagged tanker reported hit in Strait of Hormuz, with fires on board",
+      "url": "https://www.rivieramm.com/news-content-hub/kuwait-flagged-vlcc-reported-hit-in-strait-of-hormuz-fire-on-board-crew-evacuated-90178",
+      "date": "2026-10-02"
+     },
+     {
+      "publisher": "VesselFinder",
+      "title": "Kazimah III (IMO 9329693) vessel particulars (undated page)",
+      "url": "https://www.vesselfinder.com/vessels/details/9329693",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "qmax",
+    "fact": "platforms-f54",
+    "name": "Q-Max gas carrier",
+    "what": "The largest gas carrier ever built, made for Qatar.",
+    "did": "The Umm Slal was hit in the strait on December 7.",
+    "sure": "confirmed",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      345.3,
+      false
+     ],
+     [
+      "Width",
+      53.8,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Riviera Maritime Media",
+      "title": "Fourth Nakilat LNG carrier hit in Strait of Hormuz",
+      "url": "https://www.rivieramm.com/news-content-hub/fourth-nakilat-lng-carrier-hit-in-strait-of-hormuz-90886",
+      "date": "2026-12-15"
+     },
+     {
+      "publisher": "VesselFinder",
+      "title": "Umm Slal (IMO 9372731) vessel particulars (undated page)",
+      "url": "https://www.vesselfinder.com/vessels/details/9372731",
+      "date": ""
+     }
+    ]
+   },
+   {
+    "slug": "moss",
+    "fact": "platforms-f57",
+    "name": "Moss-type gas carrier",
+    "what": "Holds liquid gas in four giant spheres.",
+    "did": "One was reported in April as the first loaded gas carrier through the strait since the war began.",
+    "sure": "one side says",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      290.1,
+      false
+     ],
+     [
+      "Width",
+      48.1,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "MarineLink",
+      "title": "ADNOC LNG Tanker Crosses Strait of Hormuz",
+      "url": "https://www.marinelink.com/news/adnoc-lng-tanker-crosses-strait-hormuz-538515",
+      "date": "2026-04-27"
+     },
+     {
+      "publisher": "VesselFinder",
+      "title": "Umm Al Ashtan (IMO 9074652) vessel particulars (undated page)",
+      "url": "https://www.vesselfinder.com/vessels/details/9074652",
+      "date": ""
+     },
+     {
+      "publisher": "Maritime Reporter",
+      "title": "Al Hamra, third of four LNG carriers for ADNOC",
+      "url": "https://magazines.marinelink.com/Magazines/MaritimeReporter/199703/page/36",
+      "date": "1997-03-01"
+     }
+    ]
+   },
+   {
+    "slug": "capesize",
+    "fact": "platforms-f58",
+    "name": "Capesize ore carrier",
+    "what": "Carries ore and coal.",
+    "did": "The Cape Dao was hit leaving the strait on September 23. One crew member died, and it sank off Oman on October 14.",
+    "sure": "confirmed",
+    "kind": "ship",
+    "size": [
+     [
+      "Length",
+      289.0,
+      false
+     ],
+     [
+      "Width",
+      45.0,
+      false
+     ]
+    ],
+    "sources": [
+     {
+      "publisher": "Riviera Maritime Media",
+      "title": "Vessel 'on fire and adrift' after deadly attack in Strait of Hormuz",
+      "url": "https://www.rivieramm.com/news-content-hub/vessel-on-fire-and-adrift-after-attack-in-strait-of-hormuz-90086",
+      "date": "2026-09-23"
+     },
+     {
+      "publisher": "Lloyd's List",
+      "title": "Bulk carrier Cape Dao sinks after Hormuz attack",
+      "url": "https://www.lloydslist.com/LL1158812/Bulk-carrier-Cape-Dao-sinks-after-Hormuz-attack",
+      "date": "2026-10-15"
+     },
+     {
+      "publisher": "VesselFinder",
+      "title": "Cape Dao (IMO 9219020) vessel particulars (undated page)",
+      "url": "https://www.vesselfinder.com/vessels/details/9219020",
+      "date": ""
+     }
+    ]
+   }
+  ]
+ }
+]

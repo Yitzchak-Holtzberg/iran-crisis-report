@@ -1,0 +1,3401 @@
+{
+ "slug": "chronology",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "On day 300 the war between the United States, Israel and Iran is a siege at sea with occasional strikes on land. The U.S. Navy has blockaded Iran's ports since 14 July and says it has turned back 175 ships. Iran attacks tankers in and around the Strait of Hormuz, at least eight of them within a day in mid-December, and says its forces have orders to break the blockade. Donald Trump says he no longer needs a deal and has \"no immediate plan\" to strike. Iran says its offer to reopen the strait over two days still stands if Washington meets its demands.\n\nThe war has moved through nine phases. The opening campaign (28 February to 7 April) killed Supreme Leader Ali Khamenei and led Iran to close Hormuz from 2 March. The April ceasefire and Islamabad talks (7 to 12 April) stopped the bombing but settled nothing. The first blockade (13 April to 13 June) brought clashes at sea. The June memorandum (14 June to 6 July) reopened the strait and lifted the blockade. The July collapse (7 July to 1 August) began with attacks on three tankers; the United States bombed Iran for 13 nights, and the Houthis fired on Saudi Arabia for the first time since the 2022 truce. The August siege (2 to 29 August) replaced bombs with sanctions. The tanker war and Houthi offensive (30 August to 30 September) shut Saudi Arabia's bypass pipeline and put the Houthis on the shore of Bab el-Mandeb. Autumn attrition (1 October to 30 November) brought the worst month for shipping, a deadly strike on Riyadh's airport, and elections that cost Netanyahu his majority and Republicans both houses of Congress. December (from 1 December) has brought a new Israeli prime minister, Gadi Eisenkot, and attacks on ships at anchor off Oman.\n\nThree things are unsettled. No signed text has governed the war since the memorandum's 60-day window closed on 17 August. The two sides disagree about what is hitting ships: Iran says mines, the United States says Iranian fire. And the war in Yemen now has its own front lines, its own blockade and no agreed path to a ceasefire.",
+ "facts": [
+  {
+   "id": "chronology-f01",
+   "claim": "The war began on 28 February 2026 at 1:15 a.m. Eastern time, so 24 December is day 300.",
+   "value": "300",
+   "unit": "days",
+   "trueFor": "2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Counts 28 February as day 1. Truces and pauses are included in the count.",
+   "pages": [
+    "now",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Forces Launch Operation Epic Fury",
+     "url": "https://www.dvidshub.net/news/559169/us-forces-launch-operation-epic-fury",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "U.S. and partner forces began striking targets at 1:15 am ET"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The call came as the US-Israel war on Iran, which began in February, remains deadlocked."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f02",
+   "claim": "Supreme Leader Ali Khamenei was killed at his office on 28 February, and Iranian state media confirmed it early on 1 March.",
+   "value": "28 February 2026",
+   "unit": "date",
+   "trueFor": "2026-02-28",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Trump announced the death on 28 February, before Tehran did, so some accounts give 1 March.",
+   "pages": [
+    "timeline",
+    "inside-iran",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "Iran leader Khamenei killed in massive US and Israeli attack",
+     "url": "https://www.al-monitor.com/originals/2026/02/iran-leader-khamenei-killed-massive-us-and-israeli-attack",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "Iranian state television confirmed Khamenei's death early Sunday"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran confirms Supreme Leader Ali Khamenei dead after US-Israeli attacks",
+     "url": "https://www.aljazeera.com/news/2026/2/28/irans-supreme-leader-ali-khamenei-killed-in-us-israeli-attacks-reports",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "Iranian state media have confirmed that Supreme Leader Ayatollah Ali Khamenei was killed at his office"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f03",
+   "claim": "The main bombing campaign lasted 39 days, from 28 February to the ceasefire announced in Washington on 7 April.",
+   "value": "39",
+   "unit": "days",
+   "trueFor": "2026-02-28 to 2026-04-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Our count, both dates included. In Tehran it was already 8 April when the truce was announced.",
+   "pages": [
+    "timeline",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Trump frequently announces he's halting strikes in Iran. But they keep happening",
+     "url": "https://www.pbs.org/newshour/politics/trump-frequently-announces-hes-halting-strikes-in-iran-but-they-keep-happening",
+     "date": "2026-08-02",
+     "opened": true,
+     "quote": "The United States and Iran agree to a two-week ceasefire to end the intense fighting that began on Feb. 28"
+    },
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Trump agrees to two-week ceasefire, Iran says safe passage through Hormuz possible",
+     "url": "https://www.al-monitor.com/originals/2026/04/trump-agrees-two-week-ceasefire-iran-says-safe-passage-through-hormuz-possible",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "double sided CEASEFIRE!"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f04",
+   "claim": "The first U.S. blockade of Iranian ports ran from 13 April to 18 June, 66 days.",
+   "value": "66",
+   "unit": "days",
+   "trueFor": "2026-04-13 to 2026-06-18",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Counted from the start of enforcement to the day it was lifted. It covered Iranian ports, not the strait itself.",
+   "pages": [
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US military says blockade of Iran ports 'completely' halts economic trade",
+     "url": "https://www.aljazeera.com/economy/2026/4/15/us-military-says-blockade-of-iran-ports-completely-halts-economic-trade",
+     "date": "2026-04-15",
+     "opened": true,
+     "quote": "no ships have made it past the US blockade since it went into effect on Monday at 10am in Washington, DC (14:00 GMT)."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US military says it has lifted naval blockade of Iranian ports",
+     "url": "https://www.aljazeera.com/news/2026/6/18/us-military-says-it-has-lifted-naval-blockade-of-iranian-ports",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "All US military blockade enforcement efforts have ceased,"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f05",
+   "claim": "The June memorandum was signed twice: electronically on 14 June, and formally by Presidents Trump and Pezeshkian on 17 June.",
+   "value": "14 and 17 June 2026",
+   "unit": "dates",
+   "trueFor": "2026-06-14 to 2026-06-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "On 14 June U.S. officials named Trump, Vance and Ghalibaf as signatories; Iran did not confirm Ghalibaf's signature at the time.",
+   "pages": [
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor",
+     "title": "Trump, Vance sign Iran-US framework",
+     "url": "https://www.al-monitor.com/originals/2026/06/trump-vance-sign-iran-us-framework",
+     "date": "2026-06-15",
+     "opened": true,
+     "quote": "signed the memorandum of understanding electronically on Sunday."
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Trump formally signs U.S.-Iran deal as questions linger about nuclear program, missiles",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "the immediate and permanent end to military operations on all fronts, including in Lebanon."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f06",
+   "claim": "The White House told Congress that new hostilities with Iran 'commenced on July 7', the best single date for the collapse of the truce.",
+   "value": "7 July 2026",
+   "unit": "date",
+   "trueFor": "2026-07-07",
+   "status": "attributed",
+   "attribution": "The Trump administration, in a letter to Congress",
+   "caveat": "Trump called the ceasefire finished on 8 July and 'OVER' on 10 July. Iran dates U.S. violations earlier.",
+   "pages": [
+    "timeline",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "commenced on July 7"
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Trump frequently announces he's halting strikes in Iran. But they keep happening",
+     "url": "https://www.pbs.org/newshour/politics/trump-frequently-announces-hes-halting-strikes-in-iran-but-they-keep-happening",
+     "date": "2026-08-02",
+     "opened": true,
+     "quote": "After Iranian attacks on commercial ships in the strait, Trump launches new strikes on Iran"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f07",
+   "claim": "U.S. strikes in July ran for 13 nights before a pause that began on Friday 24 July.",
+   "value": "13",
+   "unit": "nights",
+   "trueFor": "2026-07-11 to 2026-07-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Counts nights with U.S. strikes on Iran. Other attacks in the region continued after the pause.",
+   "pages": [
+    "timeline",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Why has the US halted its bombing of Iran?",
+     "url": "https://www.aljazeera.com/news/2026/7/27/why-has-the-us-halted-its-bombing-of-iran",
+     "date": "2026-07-27",
+     "opened": true,
+     "quote": "The United States paused strikes on Iran on Friday after nearly two weeks of bombardments"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f08",
+   "claim": "The first Houthi attack on Saudi Arabia since the 2022 truce came on 13 July, at Abha.",
+   "value": "13 July 2026",
+   "unit": "date",
+   "trueFor": "2026-07-13",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Saudi Arabia said it intercepted the missiles and drones. Who bombed Sanaa airport earlier that day is disputed.",
+   "pages": [
+    "yemen",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Houthis fire missiles at Saudi Arabia, breaking years of calm",
+     "url": "https://www.al-monitor.com/originals/2026/07/houthis-accuse-saudi-arabia-striking-sanaa-airport-vow-retaliation",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": "an informal truce went into effect in March 2022"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f09",
+   "claim": "The current U.S. blockade began on 14 July at 4 p.m. Eastern time and is still in force.",
+   "value": "14 July 2026",
+   "unit": "date",
+   "trueFor": "2026-07-14 to 2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It applies to ships going to or from Iranian ports, not to all traffic in the strait.",
+   "pages": [
+    "hormuz",
+    "now",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "A U.S. military blockade on Iranian ports resumed at 4 p.m. ET, at President Trump's orders."
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "The Ken G marks the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated its naval blockade of Iran."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f10",
+   "claim": "U.S. Central Command says it has redirected 175 commercial ships since the blockade resumed in July.",
+   "value": "175",
+   "unit": "ships redirected",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "U.S. Central Command",
+   "caveat": "The military's own running count. It does not show how many ships got through or never tried.",
+   "pages": [
+    "hormuz",
+    "now",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "CENTCOM said its forces have also redirected 175 commercial vessels attempting to run the blockade."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f11",
+   "claim": "At least 150 incidents involving commercial ships had been confirmed by the UN's shipping agency by 2 December.",
+   "value": "150",
+   "unit": "incidents",
+   "trueFor": "2026-02-28 to 2026-12-02",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Counts confirmed incidents across the region, not ships sunk. Other trackers use wider or narrower lists.",
+   "pages": [
+    "hormuz",
+    "timeline",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "At least 150 incidents involving commercial vessels had been confirmed by the International Maritime Organization as of December 2, 2026."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f12",
+   "claim": "October was the worst month for commercial shipping, with 35 confirmed incidents.",
+   "value": "35",
+   "unit": "incidents",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Covers February to 2 December. December's own total was not available when this was written.",
+   "pages": [
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "The incidents were spread across the nine-month period of the war, with October recording the highest number at 35."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f13",
+   "claim": "At least 26 seafarers have been killed since the war began, according to the UN's shipping agency.",
+   "value": "26",
+   "unit": "seafarers killed",
+   "trueFor": "2026-02-28 to 2026-12-02",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A floor, not a total. It does not include deaths and missing crew reported since 2 December.",
+   "pages": [
+    "human-cost",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "At least 26 sailors have been killed since the conflict began, according to the IMO."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f14",
+   "claim": "At least eight tankers were hit within about 24 hours on 16 and 17 December, the most in a day since the war began.",
+   "value": "8",
+   "unit": "tankers hit",
+   "trueFor": "2026-12-16 to 2026-12-17",
+   "status": "attributed",
+   "attribution": "Maritime security sources, to Reuters",
+   "caveat": "Iran attributes some of the damage to mines. Hit does not mean sunk.",
+   "pages": [
+    "hormuz",
+    "now",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "the biggest number of strikes in a single day since the US-Israeli war"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran attacks most tankers in single day since start of war",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Maritime security sources told Reuters that at least eight of the tankers were hit by Iran"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f15",
+   "claim": "The IAEA board voted 23 to 3, with eight abstentions, to report Iran to the UN Security Council on 9 September.",
+   "value": "23-3-8",
+   "unit": "votes",
+   "trueFor": "2026-09-09",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A referral does not itself impose anything. Russia and China hold vetoes in the council.",
+   "pages": [
+    "nuclear",
+    "diplomatic",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "IAEA board passes resolution reporting Iran to UN Security Council",
+     "url": "https://www.al-monitor.com/originals/2026/09/iaea-board-passes-resolution-reporting-iran-un-security-council",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "The resolution text, proposed by the U.S., Britain, France and Germany, passed with 23 votes in favour, three against and eight abstentions"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "IAEA board refers Iran to UN Security Council over nuclear 'non-compliance'",
+     "url": "https://www.aljazeera.com/news/2026/9/9/iaea-board-resolves-to-report-iran-to-security-council-over-nuclear-program",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Wednesday's move is the first time in 20 years that the board, made up of 35 member countries, has passed such a resolution."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f16",
+   "claim": "Israel's 27 October election gave Netanyahu's bloc 53 of 120 seats, the opposition bloc 48 and Arab-led parties 19.",
+   "value": "53-48-19",
+   "unit": "seats",
+   "trueFor": "2026-10-29",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Bloc totals as reported when counting finished. Blocs are not single parties.",
+   "pages": [
+    "reactions",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel election result shows no overall majority as vote count complete",
+     "url": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "Netanyahu's bloc held 53 seats in the 120-member Knesset while the opposition bloc led by Gadi Eisenkot secured 48 seats"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f17",
+   "claim": "Gadi Eisenkot became Israel's prime minister on 10 December after a 58 to 50 confidence vote.",
+   "value": "58-50",
+   "unit": "votes",
+   "trueFor": "2026-12-10",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It is a minority government: 58 votes is short of a majority in the 120-seat Knesset.",
+   "pages": [
+    "reactions",
+    "timeline",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "Lawmakers in the Knesset, or Israeli parliament, voted in favor of Eisenkot's government 58 to 50."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f18",
+   "claim": "Iran says its offer to reopen Hormuz over two days still stands if the United States meets its demands.",
+   "value": "2",
+   "unit": "days",
+   "trueFor": "2026-11-30",
+   "status": "attributed",
+   "attribution": "Foreign Minister Abbas Araghchi",
+   "caveat": "An offer, not an agreement. Trump has not accepted it.",
+   "pages": [
+    "diplomatic",
+    "scenarios",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran's two-day proposal to open Strait of Hormuz on table, Araghchi says",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+     "date": "2026-11-30",
+     "opened": true,
+     "quote": "the two-day proposal to reopen the Strait of Hormuz is still on the table if the United States meets Tehran's demands."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "The indirect talks centre on an Iranian proposal to reopen the waterway over two days, if the US meets Tehran's seven demands"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f19",
+   "claim": "Trump said on 2 December that the United States no longer needs an agreement with Iran.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-02",
+   "status": "attributed",
+   "attribution": "President Donald Trump",
+   "caveat": "A statement of position on one day. He has changed course on talks several times.",
+   "pages": [
+    "diplomatic",
+    "now",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "We don't think we need an agreement any longer."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f20",
+   "claim": "The Pentagon counts 23 U.S. service members dead in operations related to the war.",
+   "value": "23",
+   "unit": "deaths",
+   "trueFor": "2026-10-29",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Includes deaths that were not caused by enemy fire. Nothing newer was found.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Pentagon revises number of troops who died in Iran war operations",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-10-29/pentagon-iran-war-troops-deaths-23299434.html",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "The Pentagon has revised the number of U.S. troops who have died during operations related to the war against Iran to 23."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f21",
+   "claim": "The Pentagon counts 865 U.S. service members wounded.",
+   "value": "865",
+   "unit": "wounded",
+   "trueFor": "2026-10-29",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Most had returned to duty in earlier counts. Split between two operations at 7 July.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "Pentagon revises number of troops who died in Iran war operations",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-10-29/pentagon-iran-war-troops-deaths-23299434.html",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "Additionally, 865 American service members have been wounded."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f22",
+   "claim": "A UN-mandated mission says the 28 February strike on a school in Minab killed more than 150 people, about 120 of them children.",
+   "value": "150",
+   "unit": "deaths (more than)",
+   "trueFor": "2026-02-28",
+   "status": "attributed",
+   "attribution": "UN fact-finding mission on Iran",
+   "caveat": "Iranian officials gave higher early figures. Washington has not published its own investigation.",
+   "pages": [
+    "human-cost",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "killed over 150 people – including approximately 120 children –"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f23",
+   "claim": "Iranian missiles on 18 and 19 March took 12.8 million tonnes a year of Qatari LNG output offline for three to five years.",
+   "value": "12.8",
+   "unit": "million tonnes a year",
+   "trueFor": "2026-03-24",
+   "status": "attributed",
+   "attribution": "QatarEnergy",
+   "caveat": "The company's own estimate, about 17 percent of its export capacity.",
+   "pages": [
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "QatarEnergy declares force majeure on some LNG contracts due to Iran war",
+     "url": "https://www.aljazeera.com/news/2026/3/24/qatarenergy-declares-force-majeure-on-some-lng-contracts",
+     "date": "2026-03-24",
+     "opened": true,
+     "quote": "The repairs will sideline 12.8 million tonnes of LNG production per year for three to five years"
+    }
+   ]
+  },
+  {
+   "id": "chronology-f24",
+   "claim": "The Saudi East-West pipeline shut on 10 September can carry up to 7 million barrels a day.",
+   "value": "7",
+   "unit": "million barrels a day",
+   "trueFor": "2026-09-14",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Full capacity, not what it was carrying when hit.",
+   "pages": [
+    "hormuz",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks",
+     "url": "https://www.pbs.org/newshour/world/saudi-oil-pipeline-hit-in-strikes-will-be-mostly-out-of-service-for-several-weeks",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "The pipeline has a total capacity to carry up to 7 million barrels of oil a day."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f25",
+   "claim": "IEA members agreed on 11 March to release 400 million barrels from emergency oil stocks, the largest release ever.",
+   "value": "400",
+   "unit": "million barrels",
+   "trueFor": "2026-03-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A pledge made available over time, not oil delivered that day.",
+   "pages": [
+    "hormuz",
+    "reactions",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "IEA to launch largest-ever release of oil reserves",
+     "url": "https://www.al-monitor.com/originals/2026/03/iea-says-members-release-400-mn-barrels-oil-reserves",
+     "date": "2026-03-11",
+     "opened": true,
+     "quote": "IEA countries have unanimously decided to launch the largest-ever release of emergency oil stocks in our agency's history."
+    }
+   ]
+  },
+  {
+   "id": "chronology-f26",
+   "claim": "Brent crude touched about 126 dollars a barrel on 30 April, the wartime high.",
+   "value": "126",
+   "unit": "US dollars a barrel",
+   "trueFor": "2026-04-30",
+   "status": "established",
+   "attribution": "",
+   "caveat": "An intraday high for the June contract, not a closing price.",
+   "pages": [
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Oil temporarily hits $126 wartime high as US-Iran standoff fuels supply fears",
+     "url": "https://www.euronews.com/business/2026/04/30/oil-temporarily-surges-above-126-per-barrel-as-us-iran-conflict-seemingly-intensifies",
+     "date": "2026-04-30",
+     "opened": true,
+     "quote": "Benchmark Brent crude for June delivery reached as much as $126 a barrel in trading on Thursday"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "chronology-e01",
+   "date": "2026-02-28",
+   "title": "United States and Israel open the war",
+   "what": "U.S. and Israeli forces began striking Iran at 1:15 a.m. Eastern time (09:45 in Tehran). Central Command said the first targets were Revolutionary Guard command posts, air defences, missile and drone launch sites and military airfields.",
+   "why": "This is day 1 of the war, and every count on this site runs from it.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "place": "Tehran and sites across Iran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Forces Launch Operation Epic Fury",
+     "url": "https://www.dvidshub.net/news/559169/us-forces-launch-operation-epic-fury",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "U.S. and partner forces began striking targets at 1:15 am ET"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran confirms Supreme Leader Ali Khamenei dead after US-Israeli attacks",
+     "url": "https://www.aljazeera.com/news/2026/2/28/irans-supreme-leader-ali-khamenei-killed-in-us-israeli-attacks-reports",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "86-year-old Khamenei was killed in the joint US-Israeli strikes, which began early on Saturday"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e02",
+   "date": "2026-02-28",
+   "title": "Supreme Leader Ali Khamenei is killed",
+   "what": "Khamenei, 86, was killed at his office in the first day of strikes. Iranian state media confirmed the death early on Sunday 1 March, hours after President Trump announced it.",
+   "why": "The man who had ruled Iran since 1989 was gone within hours, and the war became a succession crisis as well.",
+   "category": "leadership",
+   "actors": [
+    "Ali Khamenei",
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran confirms Supreme Leader Ali Khamenei dead after US-Israeli attacks",
+     "url": "https://www.aljazeera.com/news/2026/2/28/irans-supreme-leader-ali-khamenei-killed-in-us-israeli-attacks-reports",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "Iranian state media have confirmed that Supreme Leader Ayatollah Ali Khamenei was killed at his office"
+    },
+    {
+     "publisher": "NPR",
+     "title": "Iran's supreme leader, Ayatollah Ali Khamenei, has been killed",
+     "url": "https://www.npr.org/2026/02/28/nx-s1-5730158/israel-iran-strikes-trump-us",
+     "date": "2026-02-28",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e03",
+   "date": "2026-02-28",
+   "title": "Strike hits a girls' school in Minab",
+   "what": "A strike destroyed the Shajareh Tayyebeh primary school in Minab on the first day. A UN-mandated fact-finding mission said in September that U.S. forces hit it and that more than 150 people died, about 120 of them children.",
+   "why": "It is the deadliest single strike on civilians documented in the war and the core of the war-crimes allegation against Washington.",
+   "category": "humanitarian",
+   "actors": [
+    "United States",
+    "Iran",
+    "UN fact-finding mission"
+   ],
+   "place": "Minab, Hormozgan",
+   "lat": 27.1311,
+   "lon": 57.0872,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN fact-finding mission says US committed possible war crimes in Iran",
+     "url": "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "killed over 150 people – including approximately 120 children –"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran says a girls' school was hit by a deadly air strike. Here's what we know.",
+     "url": "https://www.cbsnews.com/news/iran-girls-school-alleged-strike/",
+     "date": "2026-02-28",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e04",
+   "date": "2026-03-01",
+   "title": "Iranian drone kills six U.S. soldiers in Kuwait",
+   "what": "An Iranian drone hit a U.S. Army operations centre at Port Shuaiba and killed six reservists of the 103rd Sustainment Command.",
+   "why": "It remained the deadliest attack on U.S. troops of the war and exposed how thinly rear bases were defended.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Kuwait"
+   ],
+   "place": "Port Shuaiba, Kuwait",
+   "lat": 29.04,
+   "lon": 48.16,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Army review of Iran conflict's deadliest attack on U.S. soldiers to be shared with families",
+     "url": "https://www.cbsnews.com/news/iran-strike-us-troops-kuwait-investigation-findings-families/",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "Six Americans were killed in the March 1 strike on a tactical operations center at the Port of Shuaiba in Kuwait"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e05",
+   "date": "2026-03-02",
+   "title": "Revolutionary Guard declares the Strait of Hormuz closed",
+   "what": "A senior adviser to the Guard's commander said the strait was closed and that any ship trying to pass would be set ablaze.",
+   "why": "About a fifth of the world's oil normally used this channel, so a regional war became a global economic one.",
+   "category": "maritime",
+   "actors": [
+    "Iran (IRGC)"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says will attack any ship trying to pass through Strait of Hormuz",
+     "url": "https://www.aljazeera.com/news/2026/3/2/iran-says-will-attack-any-ship-trying-to-pass-through-strait-of-hormuz",
+     "date": "2026-03-02",
+     "opened": true,
+     "quote": "If anyone tries to pass, the heroes of the Revolutionary Guard and the regular navy will set those ships ablaze"
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Historic U.S. and Iran negotiations in Pakistan end without agreement",
+     "url": "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement",
+     "date": "2026-04-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e06",
+   "date": "2026-03-04",
+   "title": "U.S. submarine sinks an Iranian frigate off Sri Lanka",
+   "what": "A U.S. submarine torpedoed the frigate IRIS Dena in the Indian Ocean as it returned from exercises in India. Sri Lanka's navy recovered 87 bodies and rescued 32 sailors.",
+   "why": "The war had reached waters 3,000 kilometres from the Gulf within five days.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "Sri Lanka"
+   ],
+   "place": "Indian Ocean off Galle, Sri Lanka",
+   "lat": 5.9,
+   "lon": 80.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Sri Lanka recovers 87 bodies from Iranian warship sunk off its coast by U.S. submarine",
+     "url": "https://www.pbs.org/newshour/world/sri-lanka-recovers-87-bodies-from-iranian-warship-sunk-off-its-coast-by-u-s-submarine",
+     "date": "2026-03-04",
+     "opened": true,
+     "quote": "The 32 people rescued were admitted to a hospital in Galle, a town on Sri Lanka's southern coast, Sampath said."
+    },
+    {
+     "publisher": "USNI News",
+     "title": "VIDEO: U.S. Attack Boat Torpedoes Iranian Frigate off Sri Lanka",
+     "url": "https://news.usni.org/2026/03/04/video-u-s-attack-boat-torpedoes-iranian-frigate-off-sri-lanka",
+     "date": "2026-03-04",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e07",
+   "date": "2026-03-08",
+   "title": "Mojtaba Khamenei is named supreme leader",
+   "what": "The 88-member Assembly of Experts chose Ali Khamenei's second son, 56, and state media announced it on Sunday 8 March. He has never held elected office.",
+   "why": "The succession took eight days and went to a figure close to the Revolutionary Guard, signalling continuity and not collapse.",
+   "category": "leadership",
+   "actors": [
+    "Mojtaba Khamenei",
+    "Assembly of Experts",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran names new supreme leader, Mojtaba Khamenei, Iranian state media reports",
+     "url": "https://www.cbsnews.com/news/mojtaba-khamenei-iran-new-supreme-leader/",
+     "date": "2026-03-09",
+     "opened": true,
+     "quote": "Mojtaba Khamenei was selected by Iran's Assembly of Experts, comprised of 88 clerics and supervised by the 12-member Guardian Council"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran names Mojtaba Khamenei as new supreme leader after father's killing",
+     "url": "https://www.aljazeera.com/news/2026/3/8/iran-names-khameneis-son-as-new-supreme-leader-after-fathers-killing-2",
+     "date": "2026-03-08",
+     "opened": true,
+     "quote": "did not hesitate for a minute"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e08",
+   "date": "2026-03-13",
+   "title": "U.S. bombs military sites on Kharg Island",
+   "what": "Central Command said it struck more than 90 military targets on the island that handled over 90 percent of Iran's oil exports. Iranian media said oil installations were not damaged and exports continued.",
+   "why": "Washington showed it could reach Iran's economic centre while leaving the oil itself as a threat held back.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Kharg Island",
+   "lat": 29.2333,
+   "lon": 50.3167,
+   "locationPrecision": "exact",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US attacks military sites on Iran's Kharg island, home to vast oil facility",
+     "url": "https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility",
+     "date": "2026-03-14",
+     "opened": true,
+     "quote": "U.S. Forces successfully struck more than 90 Iranian military targets"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e09",
+   "date": "2026-03-17",
+   "title": "Israel kills security chief Ali Larijani",
+   "what": "An overnight Israeli strike killed the secretary of Iran's Supreme National Security Council, his son and several aides. Iran confirmed the deaths the same day.",
+   "why": "Larijani had been the main hand on government after Khamenei's death, and he was a possible negotiator.",
+   "category": "leadership",
+   "actors": [
+    "Israel",
+    "Ali Larijani",
+    "Iran"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran's top security official, Ali Larijani, was killed in an airstrike. Here's why his death is so significant.",
+     "url": "https://www.cbsnews.com/news/ali-larijani-iran-top-security-official-killed-war-strikes-israel/",
+     "date": "2026-03-17",
+     "opened": true,
+     "quote": "Top Iranian security official Ali Larijani was killed in overnight strikes, Israel said Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e10",
+   "date": "2026-03-18",
+   "title": "Iranian missiles cripple part of Qatar's gas hub",
+   "what": "After Israel hit Iran's South Pars gas field, Iranian missiles struck Ras Laffan on 18 and 19 March. QatarEnergy said two of 14 LNG trains and a gas-to-liquids plant were damaged.",
+   "why": "About 17 percent of Qatar's LNG export capacity was lost, with repairs put at three to five years.",
+   "category": "economy",
+   "actors": [
+    "Iran",
+    "Qatar",
+    "Israel"
+   ],
+   "place": "Ras Laffan, Qatar",
+   "lat": 25.9,
+   "lon": 51.53,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "QatarEnergy declares force majeure on some LNG contracts due to Iran war",
+     "url": "https://www.aljazeera.com/news/2026/3/24/qatarenergy-declares-force-majeure-on-some-lng-contracts",
+     "date": "2026-03-24",
+     "opened": true,
+     "quote": "The repairs will sideline 12.8 million tonnes of LNG production per year for three to five years"
+    },
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Qatar says Iran attacked LNG hub; UAE shuts gas facilities",
+     "url": "https://www.al-monitor.com/originals/2026/03/qatar-says-iran-attacked-lng-hub-uae-shuts-gas-facilities",
+     "date": "2026-03-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e11",
+   "date": "2026-04-03",
+   "title": "Iran shoots down a U.S. F-15E",
+   "what": "Iranian forces downed an F-15E over southwestern Iran. The pilot was recovered the same day and the weapons officer before dawn on 5 April, in a mission that cost two transport aircraft.",
+   "why": "It was the first U.S. fighter confirmed lost to Iranian fire, after five weeks in which Washington had claimed control of the air.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Southwestern Iran",
+   "lat": 31.5,
+   "lon": 50.8,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Missing U.S. crew member from downed fighter jet rescued in Iran, Trump says",
+     "url": "https://www.cbsnews.com/news/missing-u-s-crew-member-from-downed-fighter-jet-rescued-in-iran-sources-say/",
+     "date": "2026-04-05",
+     "opened": true,
+     "quote": "the jet was carrying a two-person crew when it was downed by Iranian forces Friday."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e12",
+   "date": "2026-04-07",
+   "title": "Two-week ceasefire halts the main campaign",
+   "what": "On the evening of 7 April in Washington, shortly before his own deadline to bomb power plants and bridges, Trump accepted a two-week truce that Pakistan had mediated. In Tehran it was already 8 April.",
+   "why": "It ended 39 days of continuous bombing without settling the strait, the uranium or Lebanon.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Trump agrees to two-week ceasefire, Iran says safe passage through Hormuz possible",
+     "url": "https://www.al-monitor.com/originals/2026/04/trump-agrees-two-week-ceasefire-iran-says-safe-passage-through-hormuz-possible",
+     "date": "2026-04-08",
+     "opened": true,
+     "quote": "double sided CEASEFIRE!"
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Trump frequently announces he's halting strikes in Iran. But they keep happening",
+     "url": "https://www.pbs.org/newshour/politics/trump-frequently-announces-hes-halting-strikes-in-iran-but-they-keep-happening",
+     "date": "2026-08-02",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e13",
+   "date": "2026-04-08",
+   "title": "Israel strikes Lebanon hours after the truce",
+   "what": "Israel launched about 100 air strikes on Lebanon, saying the ceasefire did not cover it. The first official toll was 254 dead; later counts put it at 357 or more.",
+   "why": "Lebanon was the first crack in the truce and stayed a condition in every later round of talks.",
+   "category": "regional",
+   "actors": [
+    "Israel",
+    "Lebanon",
+    "Hezbollah"
+   ],
+   "place": "Beirut and southern Lebanon",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Civilians or Hezbollah: Who did Israel hit on Lebanon's 'Black Wednesday'?",
+     "url": "https://www.aljazeera.com/news/2026/4/30/civilians-or-hezbollah-who-did-israel-hit-on-lebanons-black-wednesday?traffic_source=rss",
+     "date": "2026-04-30",
+     "opened": true,
+     "quote": "Israel's attacks on that day killed at least 357 people across the country."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israeli attacks across Lebanon kill at least 254 after Iran-US ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/4/8/hundreds-of-casualties-across-lebanon-after-israel-says-it-hit-100-sites",
+     "date": "2026-04-08",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e14",
+   "date": "2026-04-12",
+   "title": "Islamabad talks end without a deal",
+   "what": "Vice President Vance and Parliament Speaker Ghalibaf led 21 hours of direct talks in Pakistan on 11 and 12 April. Vance said Iran would not commit to forgo a nuclear weapon.",
+   "why": "These were the highest-level direct talks between the two states in decades, and their failure led straight to the blockade.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "place": "Islamabad",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Historic U.S. and Iran negotiations in Pakistan end without agreement",
+     "url": "https://www.pbs.org/newshour/world/historic-u-s-and-iran-negotiations-in-pakistan-end-without-agreement",
+     "date": "2026-04-12",
+     "opened": true,
+     "quote": "the Iranians refused to accept American terms to refrain from developing a nuclear weapon"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Iran fail to reach a deal after marathon talks in Pakistan",
+     "url": "https://www.aljazeera.com/news/2026/4/12/us-and-iran-fail-to-reach-peace-deal-after-marathon-talks-in-pakistan",
+     "date": "2026-04-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e15",
+   "date": "2026-04-13",
+   "title": "U.S. naval blockade of Iran's ports begins",
+   "what": "Central Command began stopping all shipping to and from Iranian ports at 10 a.m. Eastern time. Ships bound for other Gulf states were to pass freely.",
+   "why": "Pressure moved from bombs to trade, and two rival blockades now met in one strait.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US, Iran, UAE trade Hormuz attack claims: What we know",
+     "url": "https://www.aljazeera.com/news/2026/5/5/us-iran-uae-trade-hormuz-attack-claims-what-we-know",
+     "date": "2026-05-05",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "NPR",
+     "title": "The U.S. military says it will blockade Iranian ports as Iran peace talks collapse",
+     "url": "https://www.npr.org/2026/04/12/nx-s1-5782538/u-s-iran-peace-talks-islamabad-collapse",
+     "date": "2026-04-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e16",
+   "date": "2026-04-18",
+   "title": "Iran reopens Hormuz, then shuts it next day",
+   "what": "Iran declared the strait open to commercial ships on 17 April and reversed itself on 18 April because the U.S. blockade continued. Guard gunboats fired on a tanker, and a container ship was hit.",
+   "why": "The two blockades were now tied to each other: neither side would lift first.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Iran closes Strait of Hormuz over U.S. blockade and fires on ships",
+     "url": "https://www.pbs.org/newshour/world/irans-military-closes-strait-of-hormuz-again-citing-u-s-blockade",
+     "date": "2026-04-18",
+     "opened": true,
+     "quote": "Iran reversed its reopening of the crucial waterway and fired on ships attempting to pass"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e17",
+   "date": "2026-04-19",
+   "title": "U.S. destroyer disables and seizes the Touska",
+   "what": "USS Spruance fired its deck gun into the engine room of the Iranian container ship Touska after six hours of ignored warnings, and Marines boarded it.",
+   "why": "It was the first use of force to enforce the blockade, and Iran seized two container ships days later.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman off Chabahar",
+   "lat": 25.0,
+   "lon": 60.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US captures Iranian ship Touska amid mediation efforts: All we know",
+     "url": "https://www.aljazeera.com/news/2026/4/20/us-captures-iranian-ship-touska-amid-mediation-efforts-all-we-know",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "Subsequently, US Marines from the 31st Marine Expeditionary Unit clambered onto the Touska, and captured the ship."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e18",
+   "date": "2026-04-21",
+   "title": "Trump extends the ceasefire with no end date",
+   "what": "A day before the truce expired, Trump extended it until talks were 'concluded', at Pakistan's request, and kept the blockade in place.",
+   "why": "It froze the war in an odd shape: no bombing campaign, no peace and an economic siege.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump extends ceasefire with Iran indefinitely, until \"discussions are concluded\"",
+     "url": "https://www.cbsnews.com/news/trump-extending-ceasefire-in-iran-indefinitely-until-discussions-are-concluded/",
+     "date": "2026-04-21",
+     "opened": true,
+     "quote": "I have therefore directed our Military to continue the Blockade and, in all other respects, remain ready and able,"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e19",
+   "date": "2026-05-04",
+   "title": "'Project Freedom' convoy brings a clash in Hormuz",
+   "what": "The U.S. began guiding stranded ships out of the Gulf and said it sank six Iranian boats. The UAE said it engaged 12 ballistic missiles, three cruise missiles and four drones, and a fire broke out at Fujairah.",
+   "why": "The first attempt to reopen the strait by force lasted two days and hit the bypass port that avoids it.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "United Arab Emirates"
+   ],
+   "place": "Strait of Hormuz and Fujairah",
+   "lat": 25.17,
+   "lon": 56.36,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US, Iran, UAE trade Hormuz attack claims: What we know",
+     "url": "https://www.aljazeera.com/news/2026/5/5/us-iran-uae-trade-hormuz-attack-claims-what-we-know",
+     "date": "2026-05-05",
+     "opened": true,
+     "quote": "a US warship had been hit by two Iranian drones after it refused orders to turn back from the strait."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e20",
+   "date": "2026-05-08",
+   "title": "U.S. disables two Iranian tankers under the truce",
+   "what": "U.S. forces disabled two tankers they said were running the blockade, a day after saying they had stopped attacks on three Navy ships. Iran called it a breach of the ceasefire.",
+   "why": "The month-old truce was now being fought over at sea every few days.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.3,
+   "lon": 57.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "U.S. fires on and disables 2 more Iranian tankers as tensions rise in the Strait of Hormuz",
+     "url": "https://www.pbs.org/newshour/world/u-s-fires-on-and-disables-2-more-iranian-tankers-as-tensions-rise-in-the-strait-of-hormuz",
+     "date": "2026-05-08",
+     "opened": true,
+     "quote": "The attacks cast more doubt on a tenuous month-old ceasefire that the United States has insisted is still in effect."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e21",
+   "date": "2026-05-17",
+   "title": "Drone starts a fire at the UAE's nuclear plant",
+   "what": "A drone hit an electrical generator on the edge of the Barakah plant and one reactor ran on emergency diesel power. No injuries or release of radiation were reported, and nobody claimed the attack.",
+   "why": "It was the first strike on a working nuclear power station in the Gulf states.",
+   "category": "nuclear",
+   "actors": [
+    "United Arab Emirates",
+    "IAEA"
+   ],
+   "place": "Barakah, Abu Dhabi",
+   "lat": 23.96,
+   "lon": 52.257,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Drone attack starts fire at UAE nuclear power plant",
+     "url": "https://pbs.org/newshour/world/drone-attack-starts-fire-at-uae-nuclear-power-plant",
+     "date": "2026-05-17",
+     "opened": true,
+     "quote": "There were no reports of injuries or radiological release."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e22",
+   "date": "2026-05-26",
+   "title": "Iran begins to restore the internet",
+   "what": "After about 88 days of near-total shutdown since the war began, connections started to return on 26 May. Filtering remained, and traffic was well below normal.",
+   "why": "Most Iranians had been cut off from the outside world for the whole of the bombing.",
+   "category": "internal",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "OPB / AP",
+     "title": "Iranians are back online after a monthslong shutdown but face heavy restrictions",
+     "url": "https://www.opb.org/article/2026/05/28/iranians-are-back-online-after-a-monthslong-shutdown/",
+     "date": "2026-05-28",
+     "opened": true,
+     "quote": "Iranians began to regain internet access on Wednesday after authorities ended a monthslong shutdown."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e23",
+   "date": "2026-06-07",
+   "title": "Iran and Israel trade fire for one day",
+   "what": "Iran fired missiles at Israel after a strike on Beirut's southern suburbs, and Israel hit targets in Iran early on 8 June. Both stopped on Monday after Trump told them to.",
+   "why": "It was the first direct exchange since April and showed that Lebanon could reopen the main war.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Israel",
+    "United States"
+   ],
+   "place": "Tehran, Isfahan, Tabriz and Israel",
+   "lat": 32.65,
+   "lon": 51.67,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran and Israel halt attacks but sabre-rattling continues",
+     "url": "https://www.aljazeera.com/news/2026/6/8/israel-and-iran-exchange-attacks-as-ceasefire-falters",
+     "date": "2026-06-08",
+     "opened": true,
+     "quote": "in retaliation for Israeli strikes on the southern suburbs of Lebanon's capital Beirut"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e24",
+   "date": "2026-06-10",
+   "title": "U.S. strikes Iran again; Guard shuts Hormuz",
+   "what": "After an Army Apache went down near the strait on 9 June, the U.S. struck Iran on two nights. The Guard declared the strait closed to all ships and fired at U.S. bases in Bahrain, Kuwait and Jordan.",
+   "why": "A week before a peace memorandum was signed, the two sides were back in open combat.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran",
+    "Jordan",
+    "Kuwait",
+    "Bahrain"
+   ],
+   "place": "Southern Iran and the Strait of Hormuz",
+   "lat": 26.8,
+   "lon": 56.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran attacks Bahrain, Kuwait and Jordan again after new waves of US strikes",
+     "url": "https://www.aljazeera.com/news/2026/6/10/us-bombs-iran-after-trump-threat-tehran-closes-hormuz-strait-to-all-ships",
+     "date": "2026-06-10",
+     "opened": true,
+     "quote": "All traffic in the waterway, including oil tankers and commercial vessels, would be shot at, it said."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e25",
+   "date": "2026-06-17",
+   "title": "Trump and Pezeshkian sign the June memorandum",
+   "what": "The two presidents signed a 14-point memorandum remotely, Trump at Versailles. It declared an end to military operations on all fronts, reopened Hormuz free of charge for 60 days and opened talks on a nuclear deal.",
+   "why": "It is still the only text both sides have signed, and Iran's later offers all refer back to it.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Pakistan",
+    "Qatar"
+   ],
+   "place": "Versailles, France",
+   "lat": 48.8049,
+   "lon": 2.1204,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump formally signs U.S.-Iran deal as questions linger about nuclear program, missiles",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-peace-deal-israel/",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "the immediate and permanent end to military operations on all fronts, including in Lebanon."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What's in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+     "date": "2026-08-07",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e26",
+   "date": "2026-06-18",
+   "title": "U.S. lifts the blockade of Iran's ports",
+   "what": "Central Command said all blockade enforcement had stopped, 66 days after it began. Warships stayed in the area.",
+   "why": "Iranian crude started moving again, and the 60-day clock for a final deal began to run.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US military says it has lifted naval blockade of Iranian ports",
+     "url": "https://www.aljazeera.com/news/2026/6/18/us-military-says-it-has-lifted-naval-blockade-of-iranian-ports",
+     "date": "2026-06-18",
+     "opened": true,
+     "quote": "All US military blockade enforcement efforts have ceased,"
+    },
+    {
+     "publisher": "NPR",
+     "title": "U.S. lifts blockade on Iranian ports as 60-day clock for a final deal starts ticking",
+     "url": "https://www.npr.org/2026/06/18/nx-s1-5863517/trump-iran-deal-blockade-strait-hormuz",
+     "date": "2026-06-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e27",
+   "date": "2026-06-27",
+   "title": "Ship attacks bring the first post-deal strikes",
+   "what": "After the container ship Ever Lovely was hit on 25 June and the tanker Kiku on 27 June, the U.S. struck Iran's southern coast on two nights. Iran hit back at bases in Bahrain and Kuwait before both agreed to talk.",
+   "why": "The memorandum had held for nine days.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "Bahrain",
+    "Kuwait"
+   ],
+   "place": "Southern Iranian coast",
+   "lat": 26.9,
+   "lon": 56.3,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17?",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "The US blamed Iran and struck cities along its southern coast on June 26 and June 27."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e28",
+   "date": "2026-07-07",
+   "title": "Three tankers are hit and the truce breaks",
+   "what": "Projectiles hit the Qatari LNG carrier Al Rekayyat, the Saudi supertanker Wedyan and the Cyprus Prosperity on 6 and 7 July. The U.S. answered with strikes on more than 80 Iranian targets.",
+   "why": "Washington told Congress that hostilities 'commenced on July 7', which makes it the clearest date for the end of the truce.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Qatar",
+    "Saudi Arabia"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.4,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Strait of Hormuz: What has happened since the US-Iran MoU on June 17?",
+     "url": "https://www.aljazeera.com/news/2026/7/9/strait-of-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "Three more vessels were attacked in separate incidents:"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "commenced on July 7"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e29",
+   "date": "2026-07-10",
+   "title": "Trump declares the ceasefire 'over'",
+   "what": "After calling the truce finished on 8 July, Trump told Iran in a post on 10 July that it was over, while saying talks would continue.",
+   "why": "Fighting and negotiating now ran side by side, the pattern of the rest of the year.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump orders new round of strikes to \"hold Iranian forces accountable,\" CENTCOM says as two sides exchange threats",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-talks-strait-of-hormuz/",
+     "date": "2026-07-13",
+     "opened": true,
+     "quote": "the United States has stated to them, in no uncertain terms, that the Cease Fire is OVER!"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e30",
+   "date": "2026-07-13",
+   "title": "Houthis fire on Saudi Arabia, ending the truce",
+   "what": "After Yemen's government bombed the runway of Sanaa airport to stop an Iranian plane landing, the Houthis launched missiles and drones at Abha airport. Saudi Arabia said it intercepted them.",
+   "why": "It was the first Houthi attack on the kingdom claimed since March 2022 and the start of a second front.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia",
+    "Yemen government"
+   ],
+   "place": "Abha, Saudi Arabia",
+   "lat": 18.2404,
+   "lon": 42.6566,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Houthis fire missiles at Saudi Arabia, breaking years of calm",
+     "url": "https://www.al-monitor.com/originals/2026/07/houthis-accuse-saudi-arabia-striking-sanaa-airport-vow-retaliation",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": "an informal truce went into effect in March 2022"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Why are the Houthis striking Saudi airports?",
+     "url": "https://www.aljazeera.com/news/2026/10/12/why-are-the-houthis-striking-saudi-airports",
+     "date": "2026-10-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e31",
+   "date": "2026-07-14",
+   "title": "U.S. reimposes the blockade",
+   "what": "The blockade of Iranian ports resumed at 4 p.m. Eastern time on Trump's orders, 26 days after it was lifted. He dropped a plan announced a day earlier to charge 20 percent on cargo through the strait.",
+   "why": "This is the blockade still in force in December.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.2,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "U.S. blockades Iranian ports, launches dozens of strikes as Trump seeks control of Strait of Hormuz",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-ceasefire-attacks-strait-of-hormuz/",
+     "date": "2026-07-15",
+     "opened": true,
+     "quote": "A U.S. military blockade on Iranian ports resumed at 4 p.m. ET, at President Trump's orders."
+    },
+    {
+     "publisher": "NPR",
+     "title": "The U.S. is back to blockading Iran as the Strait of Hormuz standoff escalates",
+     "url": "https://www.npr.org/2026/07/14/nx-s1-5893257/us-iran-updates",
+     "date": "2026-07-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e32",
+   "date": "2026-07-17",
+   "title": "Missile kills three U.S. soldiers in Jordan",
+   "what": "An Iranian missile got through defences at Muwaffaq Salti Air Base and killed three soldiers of U.S. air-defence brigades. One was first listed as missing.",
+   "why": "U.S. war deaths reached 18 with a separate loss in Iraq, and Trump promised to make Iran pay for each one.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Jordan"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.8256,
+   "lon": 36.7821,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Pentagon identifies 4th service member killed in recent days as U.S. carries out more strikes",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-troops-killed-wounded-jordan-base/",
+     "date": "2026-07-22",
+     "opened": true,
+     "quote": "One leaked through, hit the wrong place, and tragically, and it's heartbreaking."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e33",
+   "date": "2026-07-20",
+   "title": "Houthis declare a naval blockade of Saudi Arabia",
+   "what": "The movement said it would stop ships linked to Saudi Arabia or using its Red Sea ports, in answer to what it calls a siege of Yemen.",
+   "why": "With Hormuz disrupted, Saudi oil was moving by the Red Sea, and that route was now under threat too.",
+   "category": "maritime",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Bab el-Mandeb Strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis declare naval blockade of Saudi Arabia: What to know",
+     "url": "https://www.aljazeera.com/news/2026/7/20/yemens-houthis-declare-naval-blockade-of-saudi-arabia-what-to-know",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "Houthi leaders in Yemen have declared a naval blockade against Saudi Arabia, effective immediately."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e34",
+   "date": "2026-07-22",
+   "title": "Houthis hit the Saudi tanker Encelia",
+   "what": "The Houthis said they attacked two Saudi tankers, Encelia and Layla, in the Red Sea with missiles and drones. Saudi Arabia confirmed Encelia was hit and its crew safe.",
+   "why": "It turned the blockade from a threat into a campaign and pushed oil towards 100 dollars.",
+   "category": "maritime",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Red Sea near Bab el-Mandeb",
+   "lat": 13.6,
+   "lon": 42.6,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis claim attack on two Saudi oil tankers",
+     "url": "https://www.aljazeera.com/news/2026/7/22/yemens-houthis-claim-attack-on-two-saudi-oil-tankers",
+     "date": "2026-07-22",
+     "opened": true,
+     "quote": "the Encelia had been hit"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e35",
+   "date": "2026-07-25",
+   "title": "Thirteen nights of U.S. strikes pause",
+   "what": "The U.S. launched no strikes for the first time since 11 July, and Iran held fire as well. The blockade stayed in force.",
+   "why": "An Omani delegation was in Tehran, and mediators had their first real opening since the collapse.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Oman",
+    "Qatar"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Iran hit pause on strikes for second day",
+     "url": "https://www.aljazeera.com/news/2026/7/26/us-and-iran-hit-pause-on-strikes-for-second-day",
+     "date": "2026-07-26",
+     "opened": true,
+     "quote": "The United States and Iran have pressed pause for a second day on what had been an escalating conflict."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e36",
+   "date": "2026-07-29",
+   "title": "U.S. and Saudi Arabia strike militias in Iraq",
+   "what": "Joint strikes hit Popular Mobilization Forces positions in several provinces. The group counted at least 20 fighters dead, and its officials said five Iranian advisers were among those killed.",
+   "why": "It was the first attack on Iran's side of the war that a Gulf state openly claimed.",
+   "category": "regional",
+   "actors": [
+    "United States",
+    "Saudi Arabia",
+    "Popular Mobilization Forces",
+    "Iraq"
+   ],
+   "place": "Diyala province, Iraq",
+   "lat": 33.75,
+   "lon": 44.64,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "US-Saudi strikes in Iraq kill 20, including Iranians",
+     "url": "https://www.al-monitor.com/originals/2026/07/us-saudi-strikes-iraq-kill-20-including-iranians",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "five Iranian advisors were among those killed in a strike in the central province of Diyala"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Iran conflict expands as Senate again rejects effort to limit Trump's war powers",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-trump-saudi-arabia-strait-of-hormuz/",
+     "date": "2026-07-31",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e37",
+   "date": "2026-08-01",
+   "title": "Trump calls off a planned mass strike",
+   "what": "Late on Saturday Trump said he had cancelled an attack, planned with Israel, that sources said would have hit Iran's energy network. He cited Saudi and other appeals; Tehran denied it was negotiating.",
+   "why": "It opened a month without U.S. strikes on Iranian soil.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Israel",
+    "Saudi Arabia",
+    "Iran"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "U.S.-Iran negotiations set to begin Monday, Trump says after calling off strikes",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strait-of-hormuz-kuwait-jordan-air-base/",
+     "date": "2026-08-03",
+     "opened": true,
+     "quote": "subject to being able to rapidly make a DEAL"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e38",
+   "date": "2026-08-06",
+   "title": "Houthi missiles kill dozens of Yemeni troops",
+   "what": "Missiles and drones hit government camps in Marib and Hadramawt. A military source put the dead at 58 or more, and 11 people were wounded in Najran in Saudi Arabia the same day.",
+   "why": "It was described as the worst attack in Yemen since the 2022 truce.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Yemen government",
+    "Saudi Arabia"
+   ],
+   "place": "Marib, Yemen",
+   "lat": 15.4591,
+   "lon": 45.3253,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran, Oman deal on Strait of Hormuz getting close, Tehran says",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strait-of-hormuz-deal/",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "killing and wounding at least 45 personnel"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e39",
+   "date": "2026-08-07",
+   "title": "Saudi Arabia, Turkey and Pakistan sign a defence pact",
+   "what": "The three leaders signed the agreement in Mecca. It treats an armed attack on one as an attack on all.",
+   "why": "Riyadh was hedging against both Iran and doubts about U.S. protection.",
+   "category": "regional",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan"
+   ],
+   "place": "Mecca, Saudi Arabia",
+   "lat": 21.3891,
+   "lon": 39.8579,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What's in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "stipulating that an armed attack against any of the three would be regarded as an attack on all"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e40",
+   "date": "2026-08-17",
+   "title": "The memorandum's 60 days run out",
+   "what": "The negotiating window in the June memorandum expired with no final agreement. Trump said no talks were taking place; Iran said it would accept an end to the war but not another ceasefire.",
+   "why": "From this point no signed arrangement governed the war or the strait.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "No single location",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Trump announces \"crushing economic operation\" on Iran with talks in limbo",
+     "url": "https://www.cbsnews.com/live-updates/us-iran-war-deal-strait-of-hormuz/",
+     "date": "2026-08-20",
+     "opened": true,
+     "quote": "There are no talks or conversations going on, or scheduled, with the Islamic Republic of Iran."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e41",
+   "date": "2026-08-19",
+   "title": "UAE cuts all trade with Iran",
+   "what": "A day after reporting two Iranian ballistic missiles that fell in the sea, the UAE suspended all trade and financial dealings with Iran. Tehran denied firing them and called it a false-flag operation.",
+   "why": "Dubai supplied about a third of Iran's imports, so this closed its main commercial outlet.",
+   "category": "economy",
+   "actors": [
+    "United Arab Emirates",
+    "Iran"
+   ],
+   "place": "Abu Dhabi",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UAE imposes indefinite trade embargo on Iran over alleged missile attacks",
+     "url": "https://www.aljazeera.com/news/2026/8/19/uae-imposes-indefinite-trade-embargo-on-iran-over-alleged-missile-attacks",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "All trade, commercial exchanges and financial transactions with Iran have been halted until further notice,"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e42",
+   "date": "2026-08-24",
+   "title": "Washington launches 'Operation Economic Outcast'",
+   "what": "Treasury Secretary Bessent announced a global sanctions campaign against anyone trading with Iran, aimed at shipping, aviation, gold, technology and digital assets. The rial fell past two million to the dollar.",
+   "why": "It was the bet that economic strangulation could do what bombing had not.",
+   "category": "economy",
+   "actors": [
+    "United States",
+    "Iran",
+    "China"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran says it's ready for new sanctions U.S. describes as \"economic D-Day\"",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-sanctions-strait-of-hormuz/",
+     "date": "2026-08-25",
+     "opened": true,
+     "quote": "The clock just started ticking."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e43",
+   "date": "2026-08-25",
+   "title": "U.S. says it cleared Hormuz's shipping lanes",
+   "what": "Trump said all mines in the strait's international waters were gone. Central Command's own claim covered only the marked shipping lanes, and the multinational maritime centre said mine danger areas were still active.",
+   "why": "The dispute over what 'open' means became a dispute over evidence.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran",
+    "JMIC"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.45,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Military Says It Has Cleared Iran's Mines From Strait of Hormuz Shipping Lanes",
+     "url": "https://gcaptain.com/u-s-military-says-it-has-cleared-irans-mines-from-strait-of-hormuz-shipping-lanes/",
+     "date": "2026-08-27",
+     "opened": true,
+     "quote": "there remains a risk from drifting or uncharted mines in and near the TSS, with mine danger areas still active."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e44",
+   "date": "2026-08-30",
+   "title": "U.S. strikes on Larak Island end the lull",
+   "what": "U.S. forces hit two rocket launchers that Central Command said were about to fire mines into the strait. Iran answered with missiles at bases in Jordan and a drone at the UAE.",
+   "why": "The month-long pause was over, and September became the most violent month since March.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran",
+    "Jordan",
+    "United Arab Emirates"
+   ],
+   "place": "Larak Island",
+   "lat": 26.86,
+   "lon": 56.35,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Jordan and Bahrain face Iranian missiles and drones as hostilities flare",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-us-strikes-strait-of-hormuz-larak-island/",
+     "date": "2026-09-02",
+     "opened": true,
+     "quote": "We're going to hit them hard."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e45",
+   "date": "2026-09-08",
+   "title": "U.S. destroys five Iranian oil tankers",
+   "what": "Central Command said it destroyed five Guard-linked crude carriers after missiles were fired at a U.S. warship on two successive days. Three others had been hit on 5 September.",
+   "why": "Washington had moved from turning tankers back to destroying them.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran (IRGC)"
+   ],
+   "place": "Gulf of Oman and near Kharg Island",
+   "lat": 25.0,
+   "lon": 58.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Destroys 5 IRGC Tankers After Iran Targets Another American Warship",
+     "url": "https://www.dvidshub.net/news/574128/us-destroys-5-irgc-tankers-after-iran-targets-another-american-warship",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "American forces directed the crews to abandon ship before the vessels were struck and rendered inoperable."
+    },
+    {
+     "publisher": "Investing.com / Reuters",
+     "title": "Iran and US hit tankers in biggest wave of attacks on shipping since war began",
+     "url": "https://www.investing.com/news/world-news/iran-attacks-us-base-in-jordan-ships-near-hormuz-after-tankers-sunk-4892699",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Iran said on Wednesday it had attacked 10 ships near the Strait of Hormuz after the U.S. sank five Iranian oil tankers"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e46",
+   "date": "2026-09-08",
+   "title": "Houthi barrage wounds 73 in southern Saudi Arabia",
+   "what": "Missiles and drones hit Abha, Khamis Mushait, Jazan and Najran and set fire to energy sites. The Houthis said it answered more than 120 Saudi strikes in three days.",
+   "why": "Saudi Arabia was now a full party to the war in Yemen again after four years of calm.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Abha and Khamis Mushait, Saudi Arabia",
+   "lat": 18.3,
+   "lon": 42.73,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says 73 wounded as Houthis attack civilian and energy sites",
+     "url": "https://www.aljazeera.com/news/2026/9/8/houthi-attacks-on-saudi-arabia-have-wounded-73-civilians-official-says",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "wounding at least 73 civilians, including women and children."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e47",
+   "date": "2026-09-09",
+   "title": "IAEA board refers Iran to the Security Council",
+   "what": "The 35-nation board voted 23 to 3, with eight abstentions, to report Iran for breaching its safeguards obligations. Russia, China and Niger voted against.",
+   "why": "It was the first such referral in 20 years, though Russian and Chinese vetoes limit what the council can do.",
+   "category": "nuclear",
+   "actors": [
+    "IAEA",
+    "Iran",
+    "United States",
+    "United Kingdom",
+    "France",
+    "Germany"
+   ],
+   "place": "Vienna",
+   "lat": 48.235,
+   "lon": 16.4167,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "IAEA board passes resolution reporting Iran to UN Security Council",
+     "url": "https://www.al-monitor.com/originals/2026/09/iaea-board-passes-resolution-reporting-iran-un-security-council",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "The resolution text, proposed by the U.S., Britain, France and Germany, passed with 23 votes in favour, three against and eight abstentions"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "IAEA board refers Iran to UN Security Council over nuclear 'non-compliance'",
+     "url": "https://www.aljazeera.com/news/2026/9/9/iaea-board-resolves-to-report-iran-to-security-council-over-nuclear-program",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "Wednesday's move is the first time in 20 years that the board, made up of 35 member countries, has passed such a resolution."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e48",
+   "date": "2026-09-10",
+   "title": "Drones from Iraq shut Saudi Arabia's bypass pipeline",
+   "what": "Drones launched from Maysan province hit the East-West pipeline in the Riyadh and Medina areas. Saudi Arabia stopped the line and announced it on 11 September.",
+   "why": "It carried the Saudi oil that no longer went through Hormuz, about 7 million barrels a day at full use.",
+   "category": "economy",
+   "actors": [
+    "Saudi Arabia",
+    "Iraq",
+    "Iraqi militias"
+   ],
+   "place": "Medina area, Saudi Arabia",
+   "lat": 24.4672,
+   "lon": 39.6111,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says East-West pipeline hit by drones launched from Iraq",
+     "url": "https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "Saudi Arabia has shut down its East-West oil pipeline after it was hit by drones launched from Iraq."
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks",
+     "url": "https://www.pbs.org/newshour/world/saudi-oil-pipeline-hit-in-strikes-will-be-mostly-out-of-service-for-several-weeks",
+     "date": "2026-09-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e49",
+   "date": "2026-09-10",
+   "title": "Houthis take Mokha on the Red Sea",
+   "what": "A week into a surprise offensive, Houthi forces captured the port city that government troops had held since 2017. Zuqar island fell as well, and AFP counted more than 500 dead in the week's fighting.",
+   "why": "It was the largest shift of territory in Yemen in years and opened the way to Bab el-Mandeb.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Yemen government",
+    "Saudi Arabia"
+   ],
+   "place": "Mokha, Yemen",
+   "lat": 13.3194,
+   "lon": 43.2478,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "Yemen's Houthis seize key city on Red Sea",
+     "url": "https://www.al-monitor.com/originals/2026/09/yemens-houthis-seize-key-city-red-sea-military-source",
+     "date": "2026-09-10",
+     "opened": true,
+     "quote": "Yemen's Houthis seized control of the strategic Red Sea port city of Mocha on Thursday"
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Houthis capture Red Sea coast as key Saudi oil pipeline shut after Iraqi militia attack",
+     "url": "https://www.newarab.com/news/houthis-capture-red-sea-coast-key-saudi-oil-pipeline-shut",
+     "date": "2026-09-12",
+     "opened": true,
+     "quote": "Following a week-long offensive, the Houthis on Friday captured Yemen's Red Sea coast"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e50",
+   "date": "2026-09-11",
+   "title": "Houthis occupy the islands of Bab el-Mandeb",
+   "what": "The Houthis took Mayyun, also called Perim, in the middle of the strait after government forces withdrew, and said they held the Hanish islands too.",
+   "why": "Iran and its ally now sat on both sea gates of Gulf oil.",
+   "category": "maritime",
+   "actors": [
+    "Houthis",
+    "Yemen government"
+   ],
+   "place": "Mayyun (Perim) island",
+   "lat": 12.6583,
+   "lon": 43.4167,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Diesel price hits record as Houthis gain on Red Sea",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-diesel-price-record-houthis-red-sea/",
+     "date": "2026-09-13",
+     "opened": true,
+     "quote": "The war is likely to be protracted with no clear victor."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Houthis capture Red Sea coast as key Saudi oil pipeline shut after Iraqi militia attack",
+     "url": "https://www.newarab.com/news/houthis-capture-red-sea-coast-key-saudi-oil-pipeline-shut",
+     "date": "2026-09-12",
+     "opened": true,
+     "quote": "withdrew from Perim Island"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e51",
+   "date": "2026-09-17",
+   "title": "Russia and China veto UN sanctions monitors",
+   "what": "A U.S. draft to extend the expert panel on Iran sanctions won 11 votes, with two against and Pakistan and Somalia abstaining. The panel had been revived in 2025 but its members were never appointed.",
+   "why": "Eight days after the nuclear referral, the council showed it could not act on Iran.",
+   "category": "diplomacy",
+   "actors": [
+    "Russia",
+    "China",
+    "United States",
+    "UN Security Council"
+   ],
+   "place": "UN headquarters, New York",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "this council loses its principal source of impartial, evidence-based reporting on sanctions violations."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e52",
+   "date": "2026-09-26",
+   "title": "Trump rejects Iran's seven-day plan",
+   "what": "At the UN General Assembly, Foreign Minister Araghchi offered to start a seven-day countdown to reopening Hormuz and pausing regional fighting. Trump turned it down the next day.",
+   "why": "It was the closest the two sides came to a truce in the second half of the year.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran",
+    "Qatar"
+   ],
+   "place": "New York",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Trump rejects Iranian proposal to open Hormuz and end fighting",
+     "url": "https://www.al-monitor.com/originals/2026/09/trump-rejects-iranian-proposal-open-hormuz-and-end-fighting",
+     "date": "2026-09-26",
+     "opened": true,
+     "quote": "I reject their proposal."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e53",
+   "date": "2026-10-05",
+   "title": "Mecca pact is activated for the first time",
+   "what": "Saudi Arabia, Turkey and Pakistan agreed in Riyadh to deploy forces quickly to the kingdom against Houthi attacks.",
+   "why": "A paper guarantee signed in August became a commitment to send troops.",
+   "category": "regional",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan"
+   ],
+   "place": "Riyadh",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Pakistan agree Saudi Arabia military deployment under Mecca pact",
+     "url": "https://www.aljazeera.com/news/2026/10/5/mecca-alliance-agrees-to-activate-collective-deterrence-measures",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "an attack on any of the three nations will be treated as an attack on all."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e54",
+   "date": "2026-10-05",
+   "title": "Worst week for tankers since the war began",
+   "what": "Maritime security sources told Reuters of at least 12 attacks on oil and gas tankers around Hormuz between 28 September and 5 October. The UN's shipping agency confirmed nine incidents.",
+   "why": "Iran had moved from closing the strait by threat to hitting ships in it almost daily.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "IMO"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.4,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Attacks on tankers in Hormuz hit highest of any week since start of Iran war, sources say",
+     "url": "https://www.al-monitor.com/originals/2026/10/attacks-tankers-hormuz-hit-highest-any-week-start-iran-war-sources-say",
+     "date": "2026-10-07",
+     "opened": true,
+     "quote": "That was the highest number of attacks in a single week since the US war with Iran began on February 28, the sources said."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e55",
+   "date": "2026-10-10",
+   "title": "Houthi strike on Riyadh airport kills 12",
+   "what": "A missile hit King Khalid International Airport, killing at least 12 people and wounding more than 300, Saudi authorities said. The Houthis claimed the attack.",
+   "why": "It was the deadliest attack on Saudi Arabia in more than a decade.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "King Khalid International Airport, Riyadh",
+   "lat": 24.9576,
+   "lon": 46.6988,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says 12 killed, 300 wounded in Houthi attack on Riyadh airport",
+     "url": "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured",
+     "date": "2026-10-10",
+     "opened": true,
+     "quote": "At the latest count, at least 309 people were wounded, it said."
+    },
+    {
+     "publisher": "MarketScreener / Reuters",
+     "title": "Houthi strike on Saudi airport kills 12, worst attack on kingdom in a decade",
+     "url": "https://www.marketscreener.com/news/latest/Houthi-strike-on-Saudi-airport-kills-12-worst-attack-on-kingdom-in-a-decade-12495069/",
+     "date": "2026-10-11",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e56",
+   "date": "2026-10-14",
+   "title": "Container ship GFS Pride sinks near Hormuz",
+   "what": "The Singapore-flagged ship was hit on 13 October, caught fire and sank the next day; all 21 crew were evacuated. Iran said it struck a mine, while Central Command and the multinational monitoring centre said a projectile hit it.",
+   "why": "It became one of the few ships sunk in the strait and the test case for Iran's mine claims.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States",
+    "Singapore"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.3,
+   "lon": 56.6,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Two ships sink near Hormuz after being hit by projectiles amid surge in attacks",
+     "url": "https://www.al-monitor.com/originals/2026/10/two-ships-sink-near-hormuz-after-being-hit-projectiles-amid-surge-attacks",
+     "date": "2026-10-16",
+     "opened": true,
+     "quote": "GFS PRIDE sustained damage and a fire on board, and has since sunk."
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "Containership Sinks as Hormuz Attacks Spiral Out of Control",
+     "url": "https://gcaptain.com/containership-sinks-as-hormuz-attacks-spiral-out-of-control/",
+     "date": "2026-10-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e57",
+   "date": "2026-10-19",
+   "title": "Houthi missiles kill 73 recruits in Shabwa",
+   "what": "Three ballistic missiles hit a government training camp. Provincial authorities put the dead at 73, with more than 200 wounded and 14 missing.",
+   "why": "It was the deadliest single Houthi attack of the year.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Yemen government"
+   ],
+   "place": "Shabwa, Yemen",
+   "lat": 14.54,
+   "lon": 46.83,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Death toll from Houthi attack on Yemen training camp rises to 73",
+     "url": "https://www.al-monitor.com/originals/2026/10/death-toll-houthi-attack-yemen-training-camp-rises-73",
+     "date": "2026-10-21",
+     "opened": true,
+     "quote": "Local authorities said three ballistic missiles hit security forces on Monday during training."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e58",
+   "date": "2026-10-24",
+   "title": "Tanker spill spreads along the UAE coast",
+   "what": "Satellite images showed oil from a stricken tanker, identified by experts as the Gem No. 2, widening off Umm Al Quwain. Umm Al Quwain and Ras Al Khaimah closed their beaches.",
+   "why": "It was the war's worst visible pollution in waters that supply the Gulf's drinking water.",
+   "category": "maritime",
+   "actors": [
+    "United Arab Emirates"
+   ],
+   "place": "Off Umm Al Quwain, UAE",
+   "lat": 25.75,
+   "lon": 55.45,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Oil spill off UAE widens, satellite images show, prompting more beach closures",
+     "url": "https://www.al-monitor.com/originals/2026/10/oil-spill-uae-widens-satellite-images-show-prompting-more-beach-closures",
+     "date": "2026-10-26",
+     "opened": true,
+     "quote": "the oil spill has widened over the last few days."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e59",
+   "date": "2026-10-26",
+   "title": "Saudi, Turkish and Pakistani envoys visit Tehran",
+   "what": "Delegations from the three Mecca-pact states met Iranian officials on the war and the Houthi attacks. The same day Egypt's parliament authorised troops for the kingdom's defence.",
+   "why": "Regional powers had started to talk and to arm at the same time, without Washington in the room.",
+   "category": "diplomacy",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan",
+    "Iran",
+    "Egypt"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "8-month Iran war looms over Israeli election as Egypt wades into Saudi's fight with the Houthis",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-diplomacy-oil-prices-strait-of-hormuz/",
+     "date": "2026-10-27",
+     "opened": true,
+     "quote": "does not include an attack on Yemen."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e60",
+   "date": "2026-10-27",
+   "title": "Israel's election leaves no majority",
+   "what": "Netanyahu's bloc won 53 of 120 seats, the opposition led by former army chief Gadi Eisenkot 48 and Arab-led parties 19.",
+   "why": "The leader who had pressed hardest for the war lost his majority, and Israel had six weeks without a clear mandate.",
+   "category": "leadership",
+   "actors": [
+    "Israel",
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot"
+   ],
+   "place": "Jerusalem",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel election result shows no overall majority as vote count complete",
+     "url": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "Netanyahu's bloc held 53 seats in the 120-member Knesset while the opposition bloc led by Gadi Eisenkot secured 48 seats"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "With all votes counted, Netanyahu's bloc has 53 seats, Eisenkot's 48, Arab parties 19",
+     "url": "https://www.timesofisrael.com/with-all-votes-counted-netanyahus-bloc-at-53-seats-eisenkots-48-arab-parties-19/",
+     "date": "2026-10-29",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e61",
+   "date": "2026-11-03",
+   "title": "Democrats win both houses of Congress",
+   "what": "Republicans lost the House and the Senate in the midterm elections. Vice President Vance said the Iran war was the reason.",
+   "why": "The president keeps command of the war, but a hostile Congress takes over its money and oversight in January.",
+   "category": "leadership",
+   "actors": [
+    "United States"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "2026 midterm election updates as fallout begins over sweeping Democratic victories",
+     "url": "https://www.cbsnews.com/live-updates/election-day-2026-midterms/",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "Vice President JD Vance said the Iran war is \"the reason we lost.\""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e62",
+   "date": "2026-11-03",
+   "title": "U.S. hits Qeshm on the eve of the midterms",
+   "what": "U.S. forces struck an air-defence site on Qeshm island overnight, the first strikes on Iranian soil in weeks. Trump had promised on 8 October not to resume strikes before the vote.",
+   "why": "A smaller, irregular pattern of strikes and answers replaced the nightly campaigns of July and September.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Qeshm Island",
+   "lat": 26.75,
+   "lon": 55.9,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "As soon as it was completed, we hit it last night,"
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "U.S. strikes on Strait of Hormuz hours before midterms raise questions about what's next",
+     "url": "https://www.pbs.org/newshour/world/u-s-strikes-strait-of-hormuz-hours-before-tuesday-midterms",
+     "date": "2026-11-03",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e63",
+   "date": "2026-11-04",
+   "title": "Iran calls the U.S. answer 'not convincing'",
+   "what": "Security chief Mohsen Rezaei dismissed Washington's reply to a plan that would reopen Hormuz over two days if the U.S. met seven demands, among them an end to sanctions and the blockade.",
+   "why": "The plan and its seven conditions remain Iran's stated price in December.",
+   "category": "diplomacy",
+   "actors": [
+    "Iran",
+    "United States",
+    "Qatar"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+     "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "America's response to Iran's rights and demands was not convincing"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e64",
+   "date": "2026-11-07",
+   "title": "U.S. sets up a task force for land routes",
+   "what": "Central Command announced Task Force Iron Gate to stop weapons and other goods reaching Iran overland.",
+   "why": "It extended the sea blockade to Iran's land borders, at least on paper.",
+   "category": "economy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Tampa, Florida",
+   "lat": 27.8493,
+   "lon": -82.503,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US launches task force to disrupt Iran's land-based supply routes",
+     "url": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes",
+     "date": "2026-11-08",
+     "opened": true,
+     "quote": "Based in Tampa, Florida, the task force will coordinate with other US government agencies"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e65",
+   "date": "2026-11-21",
+   "title": "Iranian strike burns an industrial site in Bahrain",
+   "what": "Bahrain said an Iranian strike set fire to a civilian industrial facility and wounded two people. The Guard said it had fired at U.S. radars and that a stray interceptor caused the fire.",
+   "why": "It capped nine days of attacks on Bahrain after a lull of two months.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Bahrain",
+    "United States"
+   ],
+   "place": "Sitra, Bahrain",
+   "lat": 26.15,
+   "lon": 50.62,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "What's behind Iran's escalation of attacks in the Gulf?",
+     "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf",
+     "date": "2026-11-22",
+     "opened": true,
+     "quote": "On Saturday, Manama said an Iranian strike hit a civilian industrial facility, starting a fire."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e66",
+   "date": "2026-11-26",
+   "title": "Drones kill two Italian technicians in Kuwait",
+   "what": "Two Rheinmetall employees died when drones hit an air-defence site. Kuwait and Italy blamed Iran, which denied launching them.",
+   "why": "They were the first people killed in Kuwait in months and drew a European government into the dispute.",
+   "category": "strike",
+   "actors": [
+    "Kuwait",
+    "Italy",
+    "Iran"
+   ],
+   "place": "Kuwait",
+   "lat": 29.35,
+   "lon": 47.7,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Two Italians Working for Rheinmetall Killed in Drone Attack in Kuwait",
+     "url": "https://thedefensepost.com/2026/11/27/italians-killed-drone-attack-kuwait/",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "It later confirmed that the two Italians had died of their injuries."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e67",
+   "date": "2026-11-29",
+   "title": "Pakistan says it will send troops to Saudi Arabia",
+   "what": "Pakistan's military announced the deployment to strengthen Saudi defences against the Houthis. It gave no numbers or dates.",
+   "why": "It is the first known deployment under the Mecca pact and puts a nuclear-armed state on the edge of the war.",
+   "category": "regional",
+   "actors": [
+    "Pakistan",
+    "Saudi Arabia",
+    "Turkey"
+   ],
+   "place": "Islamabad",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e68",
+   "date": "2026-12-02",
+   "title": "Trump says a deal is no longer needed",
+   "what": "Trump said the United States was not really looking for an agreement and would keep the blockade as long as needed. Iranian officials answered that they had plans to break it.",
+   "why": "Both sides now described waiting, and not a settlement, as their strategy.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "We don't think we need an agreement any longer."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e69",
+   "date": "2026-12-06",
+   "title": "U.S. disables a tanker leaving Iran",
+   "what": "Aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman after its crew ignored orders. Central Command said it was the seventh ship disabled and 166 had been turned back since July.",
+   "why": "It shows the blockade still being enforced with live fire five months on.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman",
+   "lat": 25.0,
+   "lon": 58.8,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "date": "2026-12-06",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e70",
+   "date": "2026-12-09",
+   "title": "Houthi missile hits Riyadh's Kingdom Tower",
+   "what": "A projectile struck the landmark skyscraper and injured 13 people, a day after the Houthis told people to leave it. Debris and a drone had hit two other towers on 3 and 6 December.",
+   "why": "The centre of the Saudi capital had become a target.",
+   "category": "strike",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Kingdom Centre, Riyadh",
+   "lat": 24.7114,
+   "lon": 46.6744,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "intercepted and destroyed two ballistic missiles launched towards Riyadh."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e71",
+   "date": "2026-12-10",
+   "title": "Gadi Eisenkot replaces Netanyahu",
+   "what": "The Knesset approved a minority government led by Eisenkot by 58 votes to 50, with 11 abstentions. Netanyahu, who had led Israel for 19 years in total, went into opposition.",
+   "why": "One of the war's two authors had left office before the war ended.",
+   "category": "leadership",
+   "actors": [
+    "Israel",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu"
+   ],
+   "place": "Jerusalem",
+   "lat": 31.7767,
+   "lon": 35.2054,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "58 lawmakers backed the former military chief while 50 voted against his government."
+    },
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "Lawmakers in the Knesset, or Israeli parliament, voted in favor of Eisenkot's government 58 to 50."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e72",
+   "date": "2026-12-11",
+   "title": "Iran bans ships that call at Israeli ports",
+   "what": "Its Gulf Strait Authority said any ship stopping at an Israeli port from 1 January 2027 would be barred from Hormuz for up to 24 months.",
+   "why": "Iran is writing rules for the strait that assume it will control it for years.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Israel"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran's 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "The 24-month horizon is the message."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e73",
+   "date": "2026-12-15",
+   "title": "Iran orders its forces to break the blockade",
+   "what": "Security chief Mohsen Rezaei said the armed forces had orders to neutralise the U.S. blockade on a set timeline and would strike warships that came too close.",
+   "why": "It is Iran's first open commitment to challenge the U.S. Navy rather than merchant ships.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Tehran",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "When the arrangement fell apart in the ensuing weeks, the US reintroduced the blockade on July 14."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e74",
+   "date": "2026-12-16",
+   "title": "Eight tankers hit in 24 hours, a war record",
+   "what": "Maritime security sources told Reuters that Iran hit at least eight tankers between 16 and 17 December, off Basra, Fujairah and Khafji and in the strait. Six were carrying crude.",
+   "why": "It was the heaviest day for shipping since the war began and spread well beyond the strait.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United Arab Emirates",
+    "Iraq",
+    "Saudi Arabia"
+   ],
+   "place": "Off Fujairah, UAE",
+   "lat": 25.25,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran attacks most tankers in single day since start of war",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Maritime security sources told Reuters that at least eight of the tankers were hit by Iran"
+    },
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+     "date": "2026-12-17",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "chronology-e75",
+   "date": "2026-12-16",
+   "title": "Tanker Lilac is attacked off Djibouti",
+   "what": "A projectile hit the small Dominica-flagged tanker 33 nautical miles north-east of Djibouti. A yacht rescued 19 people; Djibouti counted seven missing. Nobody claimed the attack, and reports differed on whether the ship sank.",
+   "why": "It was the first ship lost to an attack at the southern gate since the Houthis took the coast.",
+   "category": "maritime",
+   "actors": [
+    "Djibouti",
+    "Houthis"
+   ],
+   "place": "Gulf of Aden off Djibouti",
+   "lat": 11.95,
+   "lon": 43.55,
+   "locationPrecision": "area",
+   "status": "unverified",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "19 were rescued by a sailing yacht"
+    }
+   ]
+  },
+  {
+   "id": "chronology-e76",
+   "date": "2026-12-21",
+   "title": "Drone kills Iranians and a militia commander in Iraq",
+   "what": "A drone hit a car on the Basra to Baghdad highway in Dhi Qar, killing three Iranians and an Iraqi. Iran blamed the United States, which declined to comment.",
+   "why": "It was the first such strike in Iraq in months, and Tehran promised revenge.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Kataib Hezbollah",
+    "Iraq",
+    "United States"
+   ],
+   "place": "Dhi Qar province, Iraq",
+   "lat": 31.05,
+   "lon": 46.26,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Monday's strike was the first to target Iran-backed militias or Iranian personnel in Iraq in months."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e77",
+   "date": "2026-12-22",
+   "title": "Attack on a displaced camp near Sanaa kills 17",
+   "what": "At least 17 people died and 30 were wounded at the Ahfad Bilal camp in Bani al-Harith. The Houthis blamed Saudi Arabia; the Yemeni government said a Houthi missile fell short.",
+   "why": "Civilians were dying in numbers in a war beside the war, with no agreed account of who fired.",
+   "category": "humanitarian",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia",
+    "Yemen government"
+   ],
+   "place": "Bani al-Harith, north of Sanaa",
+   "lat": 15.45,
+   "lon": 44.22,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / Reuters",
+     "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "at least 17 people were killed and 30 wounded in an attack on a camp housing impoverished families."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e78",
+   "date": "2026-12-22",
+   "title": "Trump tells Eisenkot there is 'no immediate plan'",
+   "what": "At their first meeting, at Mar-a-Lago, Trump said he saw no need for new action against Iran now but would decide if it did not 'virtually surrender'.",
+   "why": "It is the latest statement of U.S. intent: siege first, bombing kept in reserve.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "place": "Palm Beach, Florida",
+   "lat": 26.6771,
+   "lon": -80.037,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "There's no immediate plan. We're not looking for anything immediate."
+    }
+   ]
+  },
+  {
+   "id": "chronology-e79",
+   "date": "2026-12-24",
+   "title": "Tankers are struck at anchor off Oman",
+   "what": "A tanker was hit 22 nautical miles north of Sohar, with casualties, and a tug beside another tanker was hit off Shinas. Two Indian seafarers were missing.",
+   "why": "On day 300, the attacks were reaching ships waiting outside the strait.",
+   "category": "maritime",
+   "actors": [
+    "Oman",
+    "Iran"
+   ],
+   "place": "Off Sohar, Oman",
+   "lat": 24.73,
+   "lon": 56.75,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "It added that multiple casualties were reported but no environmental impact."
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "A subdued Christmas Eve as tensions continue in Hormuz, attacks in Yemen and Gaza",
+     "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Search and rescue teams were looking for two Indian seafarers who were missing."
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "redirected",
+   "label": "Ships turned back by the second U.S. blockade",
+   "unit": "ships, running total",
+   "points": [
+    [
+     "2026-07-20",
+     7
+    ],
+    [
+     "2026-07-21",
+     8
+    ],
+    [
+     "2026-07-22",
+     9
+    ],
+    [
+     "2026-07-23",
+     12
+    ],
+    [
+     "2026-07-29",
+     20
+    ],
+    [
+     "2026-07-30",
+     24
+    ],
+    [
+     "2026-08-04",
+     45
+    ],
+    [
+     "2026-08-05",
+     48
+    ],
+    [
+     "2026-08-06",
+     49
+    ],
+    [
+     "2026-08-19",
+     65
+    ],
+    [
+     "2026-08-24",
+     71
+    ],
+    [
+     "2026-08-27",
+     75
+    ],
+    [
+     "2026-09-07",
+     94
+    ],
+    [
+     "2026-09-10",
+     96
+    ],
+    [
+     "2026-09-12",
+     100
+    ],
+    [
+     "2026-11-07",
+     147
+    ],
+    [
+     "2026-11-16",
+     150
+    ],
+    [
+     "2026-12-03",
+     163
+    ],
+    [
+     "2026-12-06",
+     166
+    ],
+    [
+     "2026-12-14",
+     170
+    ],
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Central Command counts, as reported by CBS News, Al Jazeera, AP and gCaptain",
+    "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july",
+    "date": "2026-12-22"
+   },
+   "note": "Commercial ships Central Command says it told to turn round since 14 July. It is the U.S. military's own count, it does not show ships that got through, and dates without a reported figure are left out."
+  },
+  {
+   "id": "us-deaths",
+   "label": "U.S. service members dead in war operations",
+   "unit": "people, running total",
+   "points": [
+    [
+     "2026-04-18",
+     13
+    ],
+    [
+     "2026-07-22",
+     18
+    ],
+    [
+     "2026-10-07",
+     19
+    ],
+    [
+     "2026-10-29",
+     23
+    ]
+   ],
+   "source": {
+    "publisher": "Pentagon counts, as reported by AP, CBS News and Stars and Stripes",
+    "url": "https://www.stripes.com/theaters/middle_east/2026-10-29/pentagon-iran-war-troops-deaths-23299434.html",
+    "date": "2026-10-29"
+   },
+   "note": "All deaths the Pentagon links to the operations, not only those caused by enemy fire. The October rise from 19 to 23 was a revision of the records, not four deaths in three weeks."
+  },
+  {
+   "id": "us-cost",
+   "label": "Reported cost of the war to the U.S. military",
+   "unit": "billion U.S. dollars, running total",
+   "points": [
+    [
+     "2026-05-12",
+     29
+    ],
+    [
+     "2026-07-21",
+     37.5
+    ],
+    [
+     "2026-10-27",
+     47
+    ]
+   ],
+   "source": {
+    "publisher": "Pentagon and Central Command figures, as reported by CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-diplomacy-oil-prices-strait-of-hormuz/",
+    "date": "2026-10-27"
+   },
+   "note": "Official running estimates given at different times. They leave out wider economic costs."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "Are ships in Hormuz being hit by mines or by missiles and drones?",
+   "positions": [
+    {
+     "who": "Iran's Revolutionary Guard and army",
+     "says": "Tankers caught fire after hitting mines in the strait.",
+     "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+     "who": "U.S. Central Command",
+     "says": "No ship has ever hit a mine in the recognised traffic lanes; Iranian fire is doing the damage.",
+     "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    }
+   ],
+   "whyTheyDiffer": "Each account serves its author: mines let Iran deny an attack, and missiles let Washington say its lanes are safe. Few hulls have been examined in public."
+  }
+ ],
+ "gaps": [
+  "First full version: disputes and several facts are still being added."
+ ]
+}

@@ -1,0 +1,449 @@
+{
+"ah64e": {
+"length": 14.774,
+"width": 11.63,
+"az": 40,
+"el": 16,
+"triangles": 16708,
+"off": {},
+"above": 3.25,
+"below": 1.908,
+"height": 5.158
+},
+"arrow3": {
+"length": 12.425,
+"width": 4.46,
+"az": 140,
+"el": 16,
+"triangles": 15896,
+"off": {}
+},
+"b2": {
+"length": 21.0,
+"width": 52.4,
+"az": 34,
+"el": 24,
+"triangles": 11240,
+"off": {
+"length": 0.0,
+"width": 0.0
+}
+},
+"bavar373": {
+"length": 12.951,
+"width": 3.88,
+"az": 140,
+"el": 16,
+"triangles": 17240,
+"off": {}
+},
+"burke": {
+"length": 155.3,
+"width": 20.1,
+"az": 38,
+"el": 15,
+"triangles": 23030,
+"off": {
+"length": 0.0,
+"width": -0.1
+}
+},
+"capesize": {
+"length": 289,
+"width": 45,
+"az": 32,
+"el": 17,
+"triangles": 14592,
+"off": {
+"length": 0.0,
+"width": 0.0
+}
+},
+"corsair": {
+"length": 7.3,
+"width": 2.0,
+"az": 38,
+"el": 20,
+"triangles": 6110,
+"off": {
+"length": 0.0
+},
+"above": 2.781,
+"below": 0.586,
+"height": 3.367
+},
+"e3": {
+"length": 46.6,
+"width": 44.4,
+"az": 40,
+"el": 16,
+"triangles": 18704,
+"off": {
+"length": -0.0,
+"width": 0.0
+}
+},
+"emad": {
+"length": 16.0,
+"width": 2.01,
+"az": 34,
+"el": 16,
+"triangles": 3864,
+"off": {
+"length": 0.0
+}
+},
+"f15e": {
+"length": 19.4,
+"width": 13.0,
+"az": 40,
+"el": 18,
+"triangles": 25224,
+"off": {
+"length": 0.0,
+"width": 0.0
+}
+},
+"f16c": {
+"length": 15.0,
+"width": 10.0,
+"az": 40,
+"el": 17,
+"triangles": 17742,
+"off": {
+"length": 0.0,
+"width": -0.9
+}
+},
+"f35a": {
+"length": 15.67,
+"width": 10.67,
+"az": 40,
+"el": 20,
+"triangles": 9816,
+"off": {
+"length": 0.0,
+"width": 0.0
+}
+},
+"fa18e": {
+"length": 18.4,
+"width": 13.68,
+"az": 40,
+"el": 19,
+"triangles": 19940,
+"off": {
+"length": 0.0,
+"width": -1.0
+}
+},
+"fattah": {
+"length": 11.5,
+"width": 1.15,
+"az": 34,
+"el": 16,
+"triangles": 3728,
+"off": {
+"length": 0.0
+}
+},
+"gbu57": {
+"length": 6.25,
+"width": 1.7,
+"az": 34,
+"el": 16,
+"triangles": 3960,
+"off": {
+"length": 0.0
+}
+},
+"ghadir": {
+"length": 29.0,
+"width": 2.75,
+"az": 36,
+"el": 14,
+"triangles": 7744,
+"off": {
+"length": -0.0,
+"width": 10.5
+}
+},
+"irondome": {
+"length": 6.57,
+"width": 3.94,
+"az": 38,
+"el": 16,
+"triangles": 9960,
+"off": {}
+},
+"kc135": {
+"length": 41.5,
+"width": 39.9,
+"az": 38,
+"el": 15,
+"triangles": 14328,
+"off": {
+"length": 0.0,
+"width": 0.1
+}
+},
+"kheibar-shekan": {
+"length": 10.5,
+"width": 1.15,
+"az": 34,
+"el": 16,
+"triangles": 4364,
+"off": {
+"length": 0.0
+}
+},
+"khorramshahr": {
+"length": 13.0,
+"width": 1.51,
+"az": 34,
+"el": 16,
+"triangles": 4596,
+"off": {
+"length": 0.0
+}
+},
+"mine-maham3": {
+"length": 0.816,
+"width": 0.82,
+"az": 34,
+"el": 16,
+"triangles": 5484,
+"off": {}
+},
+"mine-maham7": {
+"length": 0.98,
+"width": 0.98,
+"az": 34,
+"el": 16,
+"triangles": 3920,
+"off": {
+"length": 0.0
+}
+},
+"moss": {
+"length": 290.1,
+"width": 48.1,
+"az": 32,
+"el": 17,
+"triangles": 20160,
+"off": {
+"length": 0.0,
+"width": -0.0
+}
+},
+"mq9": {
+"length": 11.0,
+"width": 20.1,
+"az": 42,
+"el": 20,
+"triangles": 11240,
+"off": {
+"length": 0.0,
+"width": 0.0
+}
+},
+"nimitz": {
+"length": 332.8,
+"width": 76.8,
+"az": 36,
+"el": 17,
+"triangles": 25584,
+"off": {
+"length": -0.0,
+"width": 4.8
+}
+},
+"noor": {
+"length": 9.98,
+"width": 3.16,
+"az": 142,
+"el": 16,
+"triangles": 15392,
+"off": {}
+},
+"patriot": {
+"length": 12.2,
+"width": 4.58,
+"az": 142,
+"el": 16,
+"triangles": 19064,
+"off": {
+"length": -0.0
+}
+},
+"paveh": {
+"length": 5.6,
+"width": 2.84,
+"az": 34,
+"el": 16,
+"triangles": 3600,
+"off": {
+"length": -0.0
+}
+},
+"peykaap": {
+"length": 17.3,
+"width": 3.75,
+"az": 38,
+"el": 18,
+"triangles": 7402,
+"off": {
+"length": -0.0,
+"width": 0.0
+}
+},
+"qassem-basir": {
+"length": 11.0,
+"width": 1.25,
+"az": 34,
+"el": 16,
+"triangles": 3852,
+"off": {
+"length": 0.0
+}
+},
+"qmax": {
+"length": 345.3,
+"width": 53.8,
+"az": 32,
+"el": 17,
+"triangles": 13680,
+"off": {
+"length": -0.0,
+"width": -0.0
+}
+},
+"quds": {
+"length": 5.6,
+"width": 2.84,
+"az": 34,
+"el": 16,
+"triangles": 3600,
+"off": {
+"length": -0.0
+}
+},
+"s300": {
+"length": 11.821,
+"width": 3.92,
+"az": 140,
+"el": 16,
+"triangles": 27632,
+"off": {}
+},
+"samad3": {
+"length": 2.8,
+"width": 4.5,
+"az": 40,
+"el": 20,
+"triangles": 3888,
+"off": {
+"length": 2.3,
+"width": 0.0
+}
+},
+"sejjil": {
+"length": 18.0,
+"width": 1.78,
+"az": 34,
+"el": 16,
+"triangles": 4856,
+"off": {
+"length": 0.0
+}
+},
+"shahed136": {
+"length": 3.5,
+"width": 2.5,
+"az": 36,
+"el": 24,
+"triangles": 7516,
+"off": {
+"length": 2.9,
+"width": -0.6
+},
+"above": 0.4,
+"below": 0.3,
+"height": 0.7
+},
+"shahed238": {
+"length": 3.5,
+"width": 3.0,
+"az": 36,
+"el": 24,
+"triangles": 7332,
+"off": {
+"length": 0.0,
+"width": -0.5
+}
+},
+"thaad": {
+"length": 12.0,
+"width": 3.6,
+"az": 140,
+"el": 16,
+"triangles": 21308,
+"off": {
+"length": 0.0
+}
+},
+"tomahawk": {
+"length": 5.55,
+"width": 2.67,
+"az": 34,
+"el": 16,
+"triangles": 3956,
+"off": {
+"length": -0.0,
+"width": 0.0
+}
+},
+"toofan-boat": {
+"length": 5.28,
+"width": 2.44,
+"az": 38,
+"el": 24,
+"triangles": 6428,
+"off": {
+"length": -0.0,
+"width": -2.3
+}
+},
+"typhoon": {
+"length": 15.96,
+"width": 11.09,
+"az": 40,
+"el": 19,
+"triangles": 18152,
+"off": {
+"length": 0.0,
+"width": -0.3
+}
+},
+"vlcc": {
+"length": 333,
+"width": 60,
+"az": 32,
+"el": 17,
+"triangles": 12440,
+"off": {
+"length": 1.2,
+"width": 0.0
+}
+},
+"zulfiqar": {
+"length": 11.0,
+"width": 0.88,
+"az": 34,
+"el": 16,
+"triangles": 3272,
+"off": {
+"length": 0.0
+}
+}
+}

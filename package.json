@@ -1,7 +1,7 @@
 {
   "name": "iran-crisis-report",
   "version": "1.0.0",
-  "description": "Iran Crisis Report \u2014 whole-situation briefing",
+  "description": "Iran Crisis Report — whole-situation briefing",
   "scripts": {
     "build": "node build.js",
     "validate": "node scripts/validate-build.js",
@@ -11,5 +11,9 @@
   "private": true,
   "dependencies": {
     "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
   }
 }

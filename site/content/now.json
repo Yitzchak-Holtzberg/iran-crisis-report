@@ -1,0 +1,216 @@
+{
+ "headline": "The oil is moving. The ships have gone dark.",
+ "standfirst": "Picture 100 ships. That was normal traffic through the Strait of Hormuz. Trackers now see <b>4</b>. Radar from space finds about <b>26</b>, most of them with their signals off.",
+ "tracked": 4,
+ "radar": 26,
+ "seenNote": "Each mark on the map is one ship in 100. Positions are illustrative.",
+ "flags": [
+  [
+   "2026-02-28",
+   "War begins, Feb 28",
+   104
+  ],
+  [
+   "2026-04-07",
+   "Ceasefire, Apr 7",
+   90
+  ],
+  [
+   "2026-06-14",
+   "Deal, Jun 14",
+   78
+  ],
+  [
+   "2026-07-13",
+   "Truce collapses, Jul 13",
+   58
+  ]
+ ],
+ "phases": [
+  {
+   "from": "2026-01-01",
+   "title": "Before the war",
+   "text": "Ships cross the Strait of Hormuz freely, about 85 cargo ships and tankers a day on public trackers."
+  },
+  {
+   "from": "2026-02-28",
+   "title": "The air war",
+   "text": "The United States and Israel strike Iran. Iran answers across the Gulf and shuts the Strait of Hormuz."
+  },
+  {
+   "from": "2026-04-07",
+   "title": "A truce with a blockade",
+   "text": "The main campaign stops, but talks in Islamabad fail and the U.S. Navy blockades Iran’s ports."
+  },
+  {
+   "from": "2026-06-14",
+   "title": "A deal, for four weeks",
+   "text": "Washington and Tehran sign a memorandum. The blockade lifts and ships begin to return."
+  },
+  {
+   "from": "2026-07-07",
+   "title": "The truce breaks",
+   "text": "Attacks on tankers end the deal. The blockade returns and Yemen’s Houthis join the war."
+  },
+  {
+   "from": "2026-08-24",
+   "title": "The war spreads",
+   "text": "Fighting reaches Saudi Arabia, Yemen, Iraq and the Red Sea while Washington squeezes Iran’s economy."
+  },
+  {
+   "from": "2026-11-03",
+   "title": "The long squeeze",
+   "text": "Oil moves again under escort and in the dark. Attacks on tankers climb to a wartime record in December."
+  }
+ ],
+ "home": {
+  "lon": 55.6,
+  "lat": 25.75,
+  "span": 9.0,
+  "pitch": 40,
+  "bearing": -6,
+  "ox": 0.01,
+  "oy": -0.03
+ },
+ "homePhone": {
+  "lon": 56.2,
+  "lat": 26.0,
+  "span": 4.6,
+  "pitch": 34,
+  "bearing": 0,
+  "ox": 0,
+  "oy": 0.135
+ },
+ "labels": [
+  {
+   "en": "Strait of Hormuz",
+   "fa": "تنگه هرمز",
+   "lon": 56.95,
+   "lat": 26.45,
+   "big": true,
+   "max": 13,
+   "dx": 18
+  },
+  {
+   "en": "Bandar Abbas",
+   "fa": "بندرعباس",
+   "lon": 56.27,
+   "lat": 27.18,
+   "max": 11,
+   "dy": -46,
+   "a": "mid"
+  },
+  {
+   "en": "Dubai",
+   "lon": 55.27,
+   "lat": 25.2,
+   "max": 13,
+   "dx": -22,
+   "dy": -14,
+   "a": "end"
+  },
+  {
+   "en": "Muscat",
+   "lon": 58.4,
+   "lat": 23.6,
+   "max": 16,
+   "dx": 10,
+   "dy": 12
+  },
+  {
+   "en": "Tehran",
+   "fa": "تهران",
+   "lon": 51.39,
+   "lat": 35.69,
+   "min": 9,
+   "dx": 14
+  },
+  {
+   "en": "Baghdad",
+   "lon": 44.36,
+   "lat": 33.31,
+   "min": 9,
+   "dx": -14,
+   "a": "end"
+  },
+  {
+   "en": "Kuwait City",
+   "lon": 47.98,
+   "lat": 29.37,
+   "min": 7,
+   "max": 26,
+   "dx": -14,
+   "a": "end"
+  },
+  {
+   "en": "Doha",
+   "lon": 51.53,
+   "lat": 25.29,
+   "min": 6,
+   "max": 24,
+   "dx": 14
+  },
+  {
+   "en": "Riyadh",
+   "lon": 46.68,
+   "lat": 24.71,
+   "min": 9,
+   "dx": 14
+  },
+  {
+   "en": "Sanaa",
+   "lon": 44.2,
+   "lat": 15.35,
+   "min": 6,
+   "dx": -14,
+   "a": "end"
+  },
+  {
+   "en": "Bab el-Mandeb",
+   "lon": 43.33,
+   "lat": 12.6,
+   "min": 5,
+   "dx": -12,
+   "a": "end"
+  },
+  {
+   "en": "Jerusalem",
+   "lon": 35.21,
+   "lat": 31.77,
+   "min": 6,
+   "dx": 14
+  },
+  {
+   "en": "Isfahan",
+   "fa": "اصفهان",
+   "lon": 51.67,
+   "lat": 32.65,
+   "min": 6,
+   "max": 24,
+   "dx": 14
+  },
+  {
+   "en": "Jeddah",
+   "lon": 39.2,
+   "lat": 21.5,
+   "min": 8,
+   "dx": 14
+  },
+  {
+   "en": "Basra",
+   "lon": 47.78,
+   "lat": 30.5,
+   "min": 5,
+   "max": 20,
+   "dx": -12,
+   "a": "end"
+  },
+  {
+   "en": "Fujairah",
+   "lon": 56.35,
+   "lat": 25.13,
+   "max": 8,
+   "dx": 14
+  }
+ ]
+}

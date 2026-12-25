@@ -1,0 +1,4438 @@
+{
+ "slug": "hormuz",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "",
+ "facts": [
+  {
+   "id": "hormuz-f01",
+   "claim": "Ships that broadcast their position made 3.2 crossings a day in 1-20 December, against 78 a day in February.",
+   "value": "3.2",
+   "unit": "AIS transit calls per day (all ship types)",
+   "trueFor": "2026-12-01 to 2026-12-20",
+   "status": "established",
+   "attribution": "IMF PortWatch, daily data averaged for this report",
+   "caveat": "Counts only ships with transponders on. It is not a measure of oil, gas or total traffic. November averaged 2.7.",
+   "pages": [
+    "now",
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "IMF PortWatch",
+     "title": "Daily Chokepoint Transit Calls: Strait of Hormuz (chokepoint6)",
+     "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portid%3D%27chokepoint6%27&outFields=date,n_total,n_tanker,n_container&orderByFields=date&f=json",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f02",
+   "claim": "Kpler had confirmed 854 commercial crossings in November, 28.5 a day, about ten times what the transponder count shows.",
+   "value": "854",
+   "unit": "confirmed commercial crossings, both directions, Iranian trade included",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler, as published by Al Jazeera",
+   "caveat": "A minimum. Dark crossings are added weeks later, and recent weeks are typically revised up by 40 to 50 percent.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Many ships cross with their trackers switched off, so these figures are a minimum, and recent weeks are still being updated."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f03",
+   "claim": "For the single week of 10-16 December, four respected counts give 13, 142, 174 and 209 crossings.",
+   "value": "13 / 142 / 174 / 209",
+   "unit": "crossings in the same seven days",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "established",
+   "attribution": "IMF PortWatch; Kpler via Al Jazeera; UKMTO; U.S. Navy shipping office (NCAGS) via UKMTO",
+   "caveat": "They count different things: ships broadcasting, ships confirmed so far, ships UKMTO can corroborate, and ships the U.S. says it helped through.",
+   "pages": [
+    "now",
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "IMF PortWatch",
+     "title": "Daily Chokepoint Transit Calls: Strait of Hormuz (chokepoint6)",
+     "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portid%3D%27chokepoint6%27&outFields=date,n_total,n_tanker,n_container&orderByFields=date&f=json",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "UK Maritime Trade Operations (UKMTO)",
+     "title": "Voluntary Reporting Area weekly overview, 2026-12-18",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": "Figures are a minimum, not the full volume of traffic."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f04",
+   "claim": "UKMTO still puts Hormuz traffic about 80 percent below its pre-war level, even after counting ships that cross dark.",
+   "value": "80",
+   "unit": "percent below pre-conflict traffic",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "attributed",
+   "attribution": "UK Maritime Trade Operations",
+   "caveat": "UKMTO changed its method on 4 December to count only corroborated transits, so its November totals (about 65 percent below) are not comparable.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Maritime Trade Operations (UKMTO)",
+     "title": "Voluntary Reporting Area weekly overview, 2026-12-18",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": "Strait of Hormuz traffic is approximately 80% below pre-conflict levels"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f05",
+   "claim": "The U.S. Navy's shipping office counted about 33 U.S.-assisted crossings a day on 17-19 December, up from 32 a day on 13-16 December.",
+   "value": "33",
+   "unit": "U.S.-facilitated transits per day",
+   "trueFor": "2026-12-17 to 2026-12-19",
+   "status": "attributed",
+   "attribution": "U.S. NCAGS, reported by JMIC",
+   "caveat": "A U.S. military figure. UKMTO could match 83 percent of the previous week's U.S. total to its own evidence.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Joint Maritime Information Center (JMIC)",
+     "title": "Advisory note, update 124",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "BBC Verify (via Yahoo News)",
+     "title": "Hormuz ship attacks reach weekly record",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "the US has \"facilitated\" an average of about 33 vessels per day through the Strait of Hormuz in December so far"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f06",
+   "claim": "Crossings fell sharply last week: Kpler and MarineTraffic logged 126, down from a revised 215 the week before.",
+   "value": "126",
+   "unit": "crossings in the latest week, both directions",
+   "trueFor": "week reported 2026-12-24",
+   "status": "attributed",
+   "attribution": "Kpler and MarineTraffic, reported by The National",
+   "caveat": "Preliminary. The previous week's figure was itself revised up, and this one probably will be too.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iran steps up attacks on shipping as year draws to close",
+     "url": "https://thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "recorded 126 crossings of the Strait of Hormuz last week, down 41.4 per cent from the previous week's revised total of 215"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f07",
+   "claim": "October, not June's truce, was the busiest month for trade that has nothing to do with Iran: at least 550 crossings by larger cargo ships.",
+   "value": "550",
+   "unit": "crossings by non-Iranian-linked cargo ships above 10,000 deadweight tonnes",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "Lloyd's List Intelligence",
+   "caveat": "Leaves out smaller ships and Iran-linked trade. The same series shows 469 in June, 346 in August and 504 in September.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 19 november 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-19-november-2026",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "October was the busiest month for Hormuz traffic since start of conflict."
+    },
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 30 september 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-30-september-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f08",
+   "claim": "Nearly nine in ten November crossings had no confirmed route, mostly because the ships switched their transponders off.",
+   "value": "88",
+   "unit": "percent of commercial crossings with no confirmed route",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler, as published by Al Jazeera",
+   "caveat": "'No confirmed route' includes jamming and gaps in data as well as deliberate silence. The share since 1 March is 64 percent.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "Of the 7,053 recorded crossings, 64 percent have no confirmed route, many of them by ships sailing with their transponders switched off."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f09",
+   "claim": "Analysts find dark ships by combining satellite radar, photographs, changes in how deep a hull sits, port records and checks at the destination.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "The method confirms a crossing after the fact, so the newest weeks are always undercounted.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "Kpler combines vessel tracking, satellite imagery, draught changes, port data, market sources, and destination checks to reconstruct each movement."
+    },
+    {
+     "publisher": "Bloomberg (via Transport Topics)",
+     "title": "Oil shipments defy Iran attacks near Strait of Hormuz",
+     "url": "https://www.ttnews.com/articles/oil-shipments-defy-iran-attacks",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "At least 20 pairs of tankers were seen transferring cargoes in the Gulf of Oman on Dec. 15"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f10",
+   "claim": "On 21 September satellite radar showed five tankers loading at once at Iraq's Basra terminal while none of them broadcast a position there.",
+   "value": "5",
+   "unit": "tankers loading, none visible on AIS",
+   "trueFor": "2026-09-21",
+   "status": "established",
+   "attribution": "Kpler, from EU Sentinel-1 radar",
+   "caveat": "One image, one day. It shows how much a transponder count can miss, not a typical daily total.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "on 21 September, Sentinel-1 imagery showed 5 tankers loading at once at the Al Basrah Oil Terminal, none broadcasting a position there."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f11",
+   "claim": "The U.S. government's own energy statisticians say ship-tracking signals for the strait have been especially unreliable since February.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-02-28 to 2026-12-08",
+   "status": "established",
+   "attribution": "U.S. Energy Information Administration",
+   "caveat": "EIA now adds its own origin and destination analysis to tracker data, and revises often.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Short-Term Energy Outlook: energy security and chokepoint flows",
+     "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "Since the end of February 2026, AIS signal data for ships transiting the Strait of Hormuz have become especially unreliable."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f12",
+   "claim": "About 11.8 million barrels a day of oil went through Hormuz in November, against roughly 20 million before the war.",
+   "value": "11.8",
+   "unit": "million barrels a day through the strait (crude, products and LPG)",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "International Energy Agency",
+   "caveat": "Includes cargo carried dark and handed to other ships in the Gulf of Oman. Provisional, and IEA monthly figures have been revised by up to 1 million.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Flows through the strait held broadly steady at 11.8 million bpd."
+    },
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, December 2026",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+     "date": "2026-12-11",
+     "opened": false,
+     "quote": "Flows through the Strait of Hormuz were broadly steady at 11.8 mb/d, while shipments via bypass routes dipped by 880 kb/d to 6 mb/d."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f13",
+   "claim": "Adding the pipelines and ports that avoid the strait, Gulf oil exports were 17.8 million barrels a day in November, 28 percent below pre-war.",
+   "value": "17.8",
+   "unit": "million barrels a day, all Gulf export routes",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "International Energy Agency",
+   "caveat": "Includes Iran, whose exports are blockaded. Counts that leave Iran out show a smaller gap.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Exports dropped by almost one million bpd to 17.8 million bpd, 28 per cent below prewar levels"
+    },
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, December 2026",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+     "date": "2026-12-11",
+     "opened": false,
+     "quote": "Gulf oil exports to world markets decreased by nearly 1 mb/d to 17.8 mb/d, putting them 28% below pre-war levels."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f14",
+   "claim": "Oil through the strait fell from about 20 million barrels a day to 2.3 million in March, then climbed to 8.2 million in June and 11.8 million by November.",
+   "value": "2.3 to 11.8",
+   "unit": "million barrels a day through the strait",
+   "trueFor": "2026-03 to 2026-11",
+   "status": "established",
+   "attribution": "International Energy Agency monthly reports",
+   "caveat": "March's flow was mostly Iran's own oil: Iran supplied over 70 percent of it. By November almost none was Iranian.",
+   "pages": [
+    "hormuz",
+    "timeline",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, April 2026",
+     "url": "https://iea.blob.core.windows.net/assets/515f3128-df1a-4d6c-beb4-fd91d2434bef/-14APR2026_OilMarketReport_Free_version1.pdf",
+     "date": "2026-04-14",
+     "opened": true,
+     "quote": "Exports transiting the Strait averaged 2.3 mb/d, just 10% of pre-war levels, with Iran accounting for over 70% of flows."
+    },
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, July 2026",
+     "url": "https://iea.blob.core.windows.net/assets/b63ffd2e-418a-44be-8bfd-936c2e0cc48c/-10JULY2026_OilMarketReport.pdf",
+     "date": "2026-07-10",
+     "opened": true,
+     "quote": "Oil transiting the Strait rose by 5.5 mb/d to 8.2 mb/d"
+    },
+    {
+     "publisher": "The National",
+     "title": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f15",
+   "claim": "The U.S. energy agency measured 21.6 million barrels a day through Hormuz in late 2025, 5.1 million in spring 2026 and 9.1 million in summer.",
+   "value": "9.1",
+   "unit": "million barrels a day, quarterly average",
+   "trueFor": "2026 Q3",
+   "status": "established",
+   "attribution": "U.S. Energy Information Administration",
+   "caveat": "Quarterly averages built mainly on Vortexa, which sees less dark cargo than Kpler. EIA said October stayed close to the summer level.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Short-Term Energy Outlook: energy security and chokepoint flows",
+     "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Oil flows through Middle East chokepoints increased in the third quarter",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "Initial shipping data from Vortexa show that shipments remained close to 3Q26 levels in October."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f16",
+   "claim": "Kpler put Hormuz oil at about 11.7 million barrels a day in the latest month, 68 percent of the pre-war average.",
+   "value": "11.7",
+   "unit": "million barrels a day, excluding Iranian oil",
+   "trueFor": "month to about 2026-12-20",
+   "status": "attributed",
+   "attribution": "Kpler, reported by BBC Verify",
+   "caveat": "Kpler's pre-war base is about 17 million because it leaves Iranian oil out. The IEA's base is about 20 million because it does not.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "BBC Verify (via Yahoo News)",
+     "title": "Hormuz ship attacks reach weekly record",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "the amount of oil flowing through the Strait of Hormuz has remained at around 11.7 million barrels per day"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f17",
+   "claim": "Counting Hormuz and every workaround, Kpler saw 22.9 million barrels a day leave the region in the week to 7 December, against 23.3 million before the war.",
+   "value": "22.9",
+   "unit": "million barrels a day, all routes, excluding Iran",
+   "trueFor": "week to 2026-12-07",
+   "status": "attributed",
+   "attribution": "Kpler, reported by Bloomberg",
+   "caveat": "One strong week, before the mid-December attacks. The IEA's November figure for the region is 28 percent below pre-war.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Bloomberg (via Rigzone)",
+     "title": "Mideast oil flows show resilience amid rising attacks",
+     "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Volumes exported through Hormuz and those workarounds were 22.9 million barrels a day in the week to Dec. 7,"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f18",
+   "claim": "Goldman Sachs estimated reported Hormuz flows at about 10 million barrels a day in the week to 14 December, but total Gulf exports at about 22 million.",
+   "value": "10 through Hormuz; 22 in total",
+   "unit": "million barrels a day",
+   "trueFor": "week to 2026-12-14",
+   "status": "attributed",
+   "attribution": "Goldman Sachs, reported by investingLive",
+   "caveat": "The first number uses reported crossings; the second estimates everything that left, however it left. Quoted alone, either one misleads.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "investingLive (Goldman Sachs data)",
+     "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
+     "url": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f19",
+   "claim": "Crude through the strait swung widely in December on Kpler's count: about 10.3 million barrels a day early in the month, 7.5 million in the week to the 12th, then 9.9 million.",
+   "value": "7.5",
+   "unit": "million barrels a day of crude only",
+   "trueFor": "week to 2026-12-12",
+   "status": "attributed",
+   "attribution": "Kpler",
+   "caveat": "Crude only, so lower than all-oil figures. The pre-war crude figure on the same basis is 13.5 million.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "MEG-China VLCC freight corrects 18% in a single day",
+     "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "Hormuz crude clearance averaged 7.5 Mbd over the week to 12 December"
+    },
+    {
+     "publisher": "Kpler",
+     "title": "VLCC rates search for a floor as Atlantic MR rates surge",
+     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Hormuz crude clearance averaged about 10.3 mbd last week, with preliminary data for this week slightly lower."
+    },
+    {
+     "publisher": "Kpler",
+     "title": "MEG VLCC rates slide back to pre-Petroline attack levels",
+     "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "Hormuz clearance averaged 9.9 Mbd."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f20",
+   "claim": "More than 100 supertankers now shuttle crude through the strait, up from about 30 in June.",
+   "value": "100+",
+   "unit": "very large crude carriers in the shuttle trade",
+   "trueFor": "2026-12-18",
+   "status": "attributed",
+   "attribution": "Kpler",
+   "caveat": "The fleet has outgrown the cargo: loadings slowed just as it peaked, and tanker rates have collapsed.",
+   "pages": [
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "MEG VLCC rates slide back to pre-Petroline attack levels",
+     "url": "https://www.kpler.com/blog/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "The VLCC fleet moving crude through the Strait has grown from about 30 vessels in June to more than 100 just as loadings slowed"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f21",
+   "claim": "In August more than 70 percent of the crude crossing the strait was pumped into a second tanker off Fujairah or Sohar.",
+   "value": "70+",
+   "unit": "percent of crude crossing Hormuz",
+   "trueFor": "2026-08",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "The share has probably shifted since: Kpler said on 14 December that direct loadings for Asia were rising as attacks reached the transfer anchorages.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "In August, more than 70% of the crude crossing the strait changed tankers off Fujairah or Sohar."
+    },
+    {
+     "publisher": "Kpler",
+     "title": "MEG-China VLCC freight corrects 18% in a single day",
+     "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f22",
+   "claim": "Four in ten barrels of Gulf crude now leave without crossing Hormuz, against 17 percent before the war.",
+   "value": "40",
+   "unit": "percent of non-Iranian Gulf crude exports",
+   "trueFor": "2026-09",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "Crude only, and September only. The routes are Saudi Arabia's line to Yanbu, the UAE's to Fujairah and Iraq's northern line.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "40% of the region's crude now leaves without crossing Hormuz, against 17% before the war, through Saudi and United Arab Emirates (UAE) pipelines."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f23",
+   "claim": "Saudi loadings on the Red Sea rose from 0.75 million barrels a day before the war to 4.3 million in June, by pipeline across the kingdom.",
+   "value": "4.3",
+   "unit": "million barrels a day loaded on the Saudi Red Sea coast",
+   "trueFor": "2026-06",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "The line was hit on 10 September and Yanbu stopped loading for days. Kpler put Red Sea flows at 3.5 million in early December.",
+   "pages": [
+    "hormuz",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "How Mideast Gulf crude exports returned to pre-war levels",
+     "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
+     "date": "2026-09-29",
+     "opened": true,
+     "quote": "Saudi Red Sea loadings rose from 0.75 mbd before the war to 4.3 mbd in June"
+    },
+    {
+     "publisher": "Kpler",
+     "title": "VLCC rates search for a floor as Atlantic MR rates surge",
+     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f24",
+   "claim": "Iraq's oil exports collapsed from 3.36 million barrels a day in February to 131,000 in April, because most of Iraq has no way around the strait.",
+   "value": "131,000",
+   "unit": "barrels a day exported by Iraq",
+   "trueFor": "2026-04",
+   "status": "established",
+   "attribution": "The National, citing Iraqi data",
+   "caveat": "A low point, not the current figure. Kuwait and Qatar have no bypass either.",
+   "pages": [
+    "hormuz",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iraq resumes pumping crude oil for export through pipeline to Turkey",
+     "url": "https://www.thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey/",
+     "date": "2026-11-17",
+     "opened": true,
+     "quote": "Exports fell from 3.36 million bpd in February to 131,000 bpd in April."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f25",
+   "claim": "Exports of petrol, diesel, jet fuel and LPG from the Gulf were back to 75 percent of pre-war by 19 December, at 4.7 million barrels a day.",
+   "value": "4.7",
+   "unit": "million barrels a day of clean products, including LPG, from the Gulf and Oman",
+   "trueFor": "2026-12-01 to 2026-12-19",
+   "status": "established",
+   "attribution": "Vortexa",
+   "caveat": "Refined fuels lag crude because refineries were hit. Transfers at sea carry 1.3 million of it, down from a record 1.6 million in November.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Vortexa",
+     "title": "Mideast Gulf clean product export recovery and path forward",
+     "url": "https://www.vortexa.com/insights/mideast-gulf-clean-product-export",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "have since gradually recovered to 4.7mbd by 19 th December, around 75% of the pre-war level."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f26",
+   "claim": "Two LNG cargoes a day have left Qatar's Ras Laffan so far in December, against three a day before the war.",
+   "value": "2",
+   "unit": "LNG cargoes loaded per day at Ras Laffan",
+   "trueFor": "2026-12-01 to 2026-12-15",
+   "status": "attributed",
+   "attribution": "Kpler, reported by Bloomberg",
+   "caveat": "Loadings, not confirmed crossings. Two of Ras Laffan's 14 production lines are out until 2029, so it cannot reach three a day.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Satellite data suggest Qatar LNG restart as tanker is hit in Hormuz",
+     "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "about two LNG cargoes a day have left Ras Laffan so far in December, compared with three before the US-Iran war began in February"
+    },
+    {
+     "publisher": "Bloomberg (via gCaptain)",
+     "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+     "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f27",
+   "claim": "LNG carriers crossed the strait 85 times in November, more than in any month of the war and up from none in March.",
+   "value": "85",
+   "unit": "LNG carrier crossings, both directions",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler, as published by Al Jazeera",
+   "caveat": "48 of the 85 were leaving loaded, 39 of them filled in Qatar. The rest were empties returning.",
+   "pages": [
+    "now",
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "LNG carriers crossed 85 times in November, the most in any month and up from none in March."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f28",
+   "claim": "Qatar shipped about 3.3 million tonnes of LNG in November, half of its pre-war 6.5 million a month.",
+   "value": "3.3",
+   "unit": "million tonnes of LNG",
+   "trueFor": "2026-11",
+   "status": "attributed",
+   "attribution": "Kpler",
+   "caveat": "A projection made on 27 November; Kpler repeated 3.3 million on 9 December.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Qatar LNG exports hit highest level since war began despite disruption in Strait of Hormuz",
+     "url": "https://www.thenationalnews.com/business/energy/2026/11/27/qatar-lng-exports-hit-highest-level-since-war-began-despite-disruption-in-strait-of-hormuz/",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "Monthly LNG volumes remain below pre-war levels, projected at 3.3 million tonnes in November compared to 6.5 million tonnes previously."
+    },
+    {
+     "publisher": "Montel",
+     "title": "Qatari LNG shipping still recovering despite attacks",
+     "url": "https://www.montel-markets.com/news/qatari-lng-shipping-still-recovering-despite-attacks-analysts/3525938",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "which reached 3.3m tonnes (4.5bcm) in November, approaching half of pre-war levels, according to Kpler estimates."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f29",
+   "claim": "The UAE's LNG shipments from Das Island are back to normal: eight loaded cargoes crossed in October, by S&P Global's count.",
+   "value": "8",
+   "unit": "loaded LNG cargoes from Das Island through Hormuz",
+   "trueFor": "2026-10",
+   "status": "attributed",
+   "attribution": "S&P Global Energy, reported by Al-Monitor and Beinsure",
+   "caveat": "Kpler counted seven loadings at Das Island in both September and October. Abu Dhabi's plant is far smaller than Qatar's.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor",
+     "title": "Hormuz LNG shipments hit wartime high, but Qatar lags",
+     "url": "https://www.al-monitor.com/originals/2026/11/hormuz-lng-shipments-hit-wartime-high-qatar-lags",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": "Qatar's Ras Laffan hub loaded 23 of the cargoes and Das Island in the United Arab Emirates loaded eight."
+    },
+    {
+     "publisher": "Beinsure",
+     "title": "Strait of Hormuz LNG traffic reaches highest level since Iran war began",
+     "url": "https://beinsure.com/news/strait-of-hormuz-lng-traffic-reaches-highest-level-since-iran-war-began/",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f30",
+   "claim": "Satellites saw heat at 11 of Ras Laffan's 12 undamaged LNG lines on 14 December, the most since the plant was attacked.",
+   "value": "11 of 12",
+   "unit": "LNG production lines showing heat",
+   "trueFor": "2026-12-14",
+   "status": "established",
+   "attribution": "Bloomberg satellite analysis; Kpler reported the same count a week earlier",
+   "caveat": "Heat shows a line is running, not how hard. The two damaged lines held about 17 percent of capacity.",
+   "pages": [
+    "now",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Satellite data suggest Qatar LNG restart as tanker is hit in Hormuz",
+     "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "At least 11 of the 12 usable production units at Ras Laffan showed signs of activity in satellite images on Monday"
+    },
+    {
+     "publisher": "Montel",
+     "title": "Qatari LNG shipping still recovering despite attacks",
+     "url": "https://www.montel-markets.com/news/qatari-lng-shipping-still-recovering-despite-attacks-analysts/3525938",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f31",
+   "claim": "Middle East LPG exports were back to about 60 percent of normal by late December, helped by transfers at sea.",
+   "value": "60",
+   "unit": "percent of normal LPG exports",
+   "trueFor": "2026-12",
+   "status": "attributed",
+   "attribution": "Kpler, reported by Construction World",
+   "caveat": "All Middle East exports, not only Hormuz. The IEA put LPG through the strait at 670,000 barrels a day in September against 1.5 million before the war.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Construction World (Kpler data)",
+     "title": "Middle East Supply Revival Lifts India's LPG Imports",
+     "url": "https://www.constructionworld.in/energy-infrastructure/oil-and-gas/middle-east-supply-revival-lifts-indias-lpg-imports/102316",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Kpler said Middle Eastern LPG exports had recovered to about 60 per cent of normal, with ship-to-ship transfers supporting the rebound."
+    },
+    {
+     "publisher": "International Energy Agency",
+     "title": "Oil Market Report, October 2026",
+     "url": "https://www.iea.org/reports/oil-market-report-october-2026",
+     "date": "2026-10-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f32",
+   "claim": "About a third of the world's seaborne fertiliser trade went through Hormuz before the war, and the UN warns that prolonged loss could push 45 million more people into hunger.",
+   "value": "45 million",
+   "unit": "more people facing hunger, UN warning",
+   "trueFor": "warning first made 2026-04, repeated 2026-12",
+   "status": "attributed",
+   "attribution": "UN Hormuz task force (UNOPS)",
+   "caveat": "A projection, not a count. No November or December tonnage for fertiliser through the strait was found.",
+   "pages": [
+    "hormuz",
+    "human-cost",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "National Security Journal",
+     "title": "Iran Just Got Handed a Possible Way Out: The UN Says Talks in Tehran on Safe Passage for Ships Through Hormuz Made 'Clear Progress'",
+     "url": "https://nationalsecurityjournal.org/iran-just-got-handed-a-possible-way-out-the-un-says-talks-in-tehran-on-safe-passage-for-ships-through-hormuz-made-clear-progress/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Roughly a third of the fertilizer shipped worldwide moved through the strait before the war began in February."
+    },
+    {
+     "publisher": "UNifeed (United Nations)",
+     "title": "UN / UNOPS Strait of Hormuz",
+     "url": "https://media.un.org/unifeed/en/asset/d355/d3559060",
+     "date": "2026-04-22",
+     "opened": true,
+     "quote": "45 million more people into hunger and starvation"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f33",
+   "claim": "Container shipping has barely returned: Kpler has 21 container-ship crossings for all of November.",
+   "value": "21",
+   "unit": "container-ship crossings, both directions",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "Kpler, as published by Al Jazeera",
+   "caveat": "Abu Dhabi feeder ships account for most of them. Boxes now move by truck through Fujairah and Khor Fakkan instead.",
+   "pages": [
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Kpler data)",
+     "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+     "url": "https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 30 september 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-30-september-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "State-backed feeder vessels are maintaining some of the last regular container services through the Strait of Hormuz"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f34",
+   "claim": "The U.S. Navy has blockaded Iran's ports twice: from 13 April to 18 June, and again since 14 July.",
+   "value": "2",
+   "unit": "blockade periods",
+   "trueFor": "2026-04-13 to 2026-12-24",
+   "status": "established",
+   "attribution": "U.S. Central Command; Congressional Research Service",
+   "caveat": "It covers ships going to or from Iran. Other ships may pass, and humanitarian cargo is exempt.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "Congressional Research Service",
+     "title": "The Strait of Hormuz: Security Developments and Impacts on Oil, Gas, and Other Commodities (R45281)",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.8.pdf",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "President Trump ordered a U.S. blockade of Iranian ports and ships"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk",
+     "url": "https://thedefensepost.com/2026/12/23/strait-hormuz-guide/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "The blockade resumed on July 14, 2026, after a memorandum of understanding signed on June 17 collapsed amid new Iranian attacks on shipping."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f35",
+   "claim": "U.S. forces say they have turned back 175 ships and disabled eight since the blockade resumed in July.",
+   "value": "175 turned back, 8 disabled",
+   "unit": "commercial vessels",
+   "trueFor": "2026-07-14 to 2026-12-22",
+   "status": "attributed",
+   "attribution": "U.S. Central Command",
+   "caveat": "Does not include at least eight Iranian tankers the U.S. says it destroyed on 5 and 8 September. The first blockade added over 140 turned back and nine disabled.",
+   "pages": [
+    "now",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "since July it has turned back 175 commercial ships that tried to run the blockade and disabled eight that did not comply"
+    },
+    {
+     "publisher": "U.S. Central Command",
+     "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
+     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/",
+     "date": "2026-12-22",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f36",
+   "claim": "Iran has loaded no crude oil for export since 24 August, by Kpler's count, down from about 2 million barrels a day early in the year.",
+   "value": "0",
+   "unit": "barrels a day of crude exported by sea",
+   "trueFor": "2026-08-24 to 2026-12-02",
+   "status": "attributed",
+   "attribution": "Kpler; Vortexa and TankerTrackers agree",
+   "caveat": "Crude only. More than 180 cargoes of fuel, bottled gas and petrochemicals got past the blockade, worth about $1 billion.",
+   "pages": [
+    "now",
+    "hormuz",
+    "inside-iran",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "FACTBOX - What has 100 days of US economic pressure meant for Iran?",
+     "url": "https://aa.com.tr/en/americas/factbox-what-has-100-days-of-us-economic-pressure-meant-for-iran/4146815",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "Commodity intelligence firm Kpler has recorded no Iranian crude or condensate export loadings since Aug. 24"
+    },
+    {
+     "publisher": "Vortexa",
+     "title": "Iran's export floor disappears as crude falls to 210kbd",
+     "url": "https://www.vortexa.com/insights/irans-export-floor-disappears",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "Vortexa data shows the blockade has effectively halted Iranian crude exports since mid-July."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f37",
+   "claim": "The UN's shipping agency has confirmed 183 incidents and 30 seafarer deaths across the region since the war began.",
+   "value": "183 incidents, 30 seafarers killed",
+   "unit": "confirmed incidents and deaths",
+   "trueFor": "2026-02-28 to 2026-12-24",
+   "status": "established",
+   "attribution": "International Maritime Organization",
+   "caveat": "Covers the Gulf, the strait and the Gulf of Oman. IMO does not say who was responsible. One shipyard worker also died.",
+   "pages": [
+    "now",
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Number of confirmed incidents as at 24 December 2026: 183"
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "Number of confirmed seafarer fatalities: 30"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f38",
+   "claim": "October was the worst month, with 35 confirmed incidents; December had 29 by Christmas Eve.",
+   "value": "35",
+   "unit": "confirmed incidents in the month",
+   "trueFor": "2026-10",
+   "status": "established",
+   "attribution": "International Maritime Organization, counted by month for this report",
+   "caveat": "Monthly totals: March 20, April 9, May 12, June 8, July 14, August 13, September 15, October 35, November 28.",
+   "pages": [
+    "hormuz",
+    "timeline",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Transport Intelligence (Ti)",
+     "title": "Strait of Hormuz Update: December 2026",
+     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Its register shows 15 incidents in September, 35 in October, the worst month of the war"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f39",
+   "claim": "At least 17 of the UN agency's 183 incidents were caused by U.S. forces enforcing the blockade, not by Iran.",
+   "value": "17",
+   "unit": "incidents on the IMO list matched to U.S. statements",
+   "trueFor": "2026-04-19 to 2026-12-06",
+   "status": "established",
+   "attribution": "This report's match of the IMO list to U.S. Central Command statements",
+   "caveat": "They include the Settebello, where three Indian crew died. Two more, GM2 and Chloe, could not be attributed. The other incidents are not all proven to be Iran's.",
+   "pages": [
+    "hormuz",
+    "human-cost",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "The Maritime Executive",
+     "title": "U.S. Forces Disable Third Tanker This Week Off Oman with Indian Crew",
+     "url": "https://maritime-executive.com/article/u-s-forces-disable-third-tanker-this-week-off-oman-with-indian-crew",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "CENTCOM reported a total of nine non-combatant vessels disabled while saying 135 ships had complied and been redirected."
+    },
+    {
+     "publisher": "Stars and Stripes",
+     "title": "US forces disable third vessel transiting the Gulf of Oman",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-08-11/centcom-disables-cargo-vessel-iran-22521182.html",
+     "date": "2026-08-11",
+     "opened": true,
+     "quote": "U.S. forces disabled the Mozambique-flagged M/T Lavine on July 24, following the disabling of the Curaçao-flagged M/T Belma a week earlier."
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "US forces strike cargo ship attempting to breach Iran blockade in Gulf of Oman",
+     "url": "https://www.aa.com.tr/en/americas/us-forces-strike-cargo-ship-attempting-to-breach-iran-blockade-in-gulf-of-oman/4084859",
+     "date": "2026-10-11",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "U.S. Central Command",
+     "title": "U.S. Forces Disable Cargo Vessel Attempting to Violate Naval Blockade",
+     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4644273/us-forces-disable-cargo-vessel-attempting-to-violate-naval-blockade/",
+     "date": "2026-11-07",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "U.S. Central Command",
+     "title": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
+     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+     "date": "2026-11-26",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "date": "2026-12-06",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US strikes five Iranian oil tankers, as Iran attacks 10 ships, Jordan base",
+     "url": "https://www.aljazeera.com/news/2026/9/9/us-destroys-five-iranian-tankers-iran-retaliates-with-attacks-on-jordan-base",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f40",
+   "claim": "Thirteen ships were attacked between 14 and 20 December, the most BBC Verify has counted in any week of the war.",
+   "value": "13",
+   "unit": "vessels attacked in seven days",
+   "trueFor": "2026-12-14 to 2026-12-20",
+   "status": "attributed",
+   "attribution": "BBC Verify, from UKMTO and other reports",
+   "caveat": "On IMO's dates, several seven-day windows in October also reach 13, so this is a tie rather than a clear record.",
+   "pages": [
+    "now",
+    "hormuz",
+    "timeline"
+   ],
+   "sources": [
+    {
+     "publisher": "BBC Verify (via Yahoo News)",
+     "title": "Hormuz ship attacks reach weekly record",
+     "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "At least 13 vessels, mostly oil tankers, were attacked between 14 and 20 December."
+    },
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f41",
+   "claim": "Three merchant ships have been sunk since the war began: Safeen Prestige in March, Cape Dao in September and GFS Pride in October.",
+   "value": "3",
+   "unit": "merchant ships recorded as sunk",
+   "trueFor": "2026-03-04 to 2026-10-14",
+   "status": "established",
+   "attribution": "International Maritime Organization",
+   "caveat": "Leaves out Iranian tankers the U.S. says it sank, and burnt-out ships later written off.",
+   "pages": [
+    "hormuz",
+    "human-cost"
+   ],
+   "sources": [
+    {
+     "publisher": "International Maritime Organization",
+     "title": "Middle East - Highlighted (Confirmed) incidents",
+     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Mapping 150 ship attacks in the Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "In September, the Cape Dao was reported damaged and later sank near Khasab, Oman."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f42",
+   "claim": "The attack count is too low, by UKMTO's own account: it says most ships that are hit do not report it.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-22",
+   "status": "attributed",
+   "attribution": "UK Maritime Trade Operations, reported by Lloyd's List Intelligence",
+   "caveat": "Owners have commercial and safety reasons to stay quiet. No one has published an estimate of the missing number.",
+   "pages": [
+    "hormuz",
+    "sources"
+   ],
+   "sources": [
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 22 october 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-22-october-2026",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "says most vessels attacked are declining to report incidents, making it difficult to establish the true scale of activity"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f43",
+   "claim": "Iran's targets have moved to ships at anchor: 13 anchorage strikes this month, six of them off Fujairah.",
+   "value": "13",
+   "unit": "strikes on ships at anchor",
+   "trueFor": "2026-12-01 to 2026-12-24",
+   "status": "attributed",
+   "attribution": "Maritime analyst Martin Kelly, reported by The National",
+   "caveat": "Iran has not claimed most of them. Kelly dates the first strike on an Omani anchorage to 21 December, but the IMO lists one at Sohar on 11 October.",
+   "pages": [
+    "now",
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iran steps up attacks on shipping as year draws to close",
+     "url": "https://thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "recorded 13 Iranian strikes against vessels at anchorages so far this month, including six at Fujairah, three at Khor Fakkan and one at Dibba"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f44",
+   "claim": "The U.S. says every main shipping lane is clear of mines and that no ship has ever hit one there; Iran's Guard claims mines keep exploding under tankers.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-13 to 2026-12-24",
+   "status": "disputed",
+   "attribution": "U.S. Central Command against the Revolutionary Guard",
+   "caveat": "No official body has confirmed any of the December mine claims. The U.S. does not dispute that the ships were hit, only by what.",
+   "pages": [
+    "now",
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Middle East Eye",
+     "title": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz."
+    },
+    {
+     "publisher": "Euronews",
+     "title": "At least six tankers hit near Hormuz as IRGC announces tighter control",
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "It has not denied that vessels were struck, only the mine explanation."
+    },
+    {
+     "publisher": "Euronews",
+     "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f45",
+   "claim": "The U.S. declared the shipping lanes cleared on 28 August without saying how many mines it had found.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-08-28",
+   "status": "attributed",
+   "attribution": "Admiral Brad Cooper, U.S. Central Command",
+   "caveat": "U.S. forces have since destroyed two Guard sea drones they say were laying new mines, on 29 November and 3 December.",
+   "pages": [
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Stars and Stripes",
+     "title": "US forces 'got the job done' in clearing mines from Strait of Hormuz, CENTCOM boss says",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-08-28/cooper-hormuz-iran-mines-navy-centcom-22682672.html",
+     "date": "2026-08-28",
+     "opened": true,
+     "quote": "Cooper did not say when mine-clearing operations started or how many mines had been cleared."
+    },
+    {
+     "publisher": "U.S. Central Command (DVIDS)",
+     "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
+     "url": "https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f46",
+   "claim": "The U.S. says about 4,500 commercial ships have crossed under its protection, carrying more than 2 billion barrels of Gulf crude.",
+   "value": "4,500",
+   "unit": "commercial vessels",
+   "trueFor": "cumulative to about 2026-12-13",
+   "status": "attributed",
+   "attribution": "U.S. Central Command",
+   "caveat": "Protection means surveillance, aircraft and warships nearby, not a warship beside each tanker.",
+   "pages": [
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran targets ship-to-ship transfers: Can it drive down Hormuz shipping?",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "CENTCOM said about 4,500 commercial vessels had crossed the strait under US military protection in recent months."
+    },
+    {
+     "publisher": "Times Kuwait",
+     "title": "CENTCOM Confirms All Primary Shipping Lanes in Strait of Hormuz Clear of Sea Mines",
+     "url": "https://timeskuwait.com/centcom-confirms-all-primary-shipping-lanes-in-strait-of-hormuz-clear-of-sea-mines/",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f47",
+   "claim": "A single trip through Hormuz now costs 6 to 10 percent of a ship's value in war-risk insurance, against about 0.25 percent before the war.",
+   "value": "6-10",
+   "unit": "percent of hull value per transit",
+   "trueFor": "2026-12",
+   "status": "attributed",
+   "attribution": "Argus and Marsh, reported by Transport Intelligence",
+   "caveat": "Another broker put the December rate near 7 percent, up from 5. It fell to about 2 percent after the June deal.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Transport Intelligence (Ti)",
+     "title": "Strait of Hormuz Update: December 2026",
+     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "Argus puts the additional war risk premium for a single Hormuz transit at 6-10% of a vessel's hull and machinery value."
+    },
+    {
+     "publisher": "PortNews (citing Bloomberg)",
+     "title": "Strait of Hormuz war risk premiums jump from 5% to 7% of vessel value",
+     "url": "https://en.portnews.ru/news/401171/",
+     "date": "2026-12-21",
+     "opened": true,
+     "quote": "War risk insurance premiums for ships transiting the Strait of Hormuz have climbed to around 7% of vessel value from 5% in recent weeks"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f48",
+   "claim": "Iran's blacklist of ships that ignored its rules has grown from 44 in August to 273 in early December.",
+   "value": "273",
+   "unit": "vessels on Iran's 'non-compliance' list",
+   "trueFor": "2026-12-03",
+   "status": "established",
+   "attribution": "Persian Gulf Strait Authority list, tracked by Lloyd's List Intelligence",
+   "caveat": "Trade press put it at 294 by mid-December. Being listed does not stop a ship: many listed vessels still cross.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 03 december 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "The latest iteration of the Persian Gulf Strait Authority's so-called non-compliance list now includes 273 vessels."
+    },
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 30 september 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-30-september-2026",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f49",
+   "claim": "Iran says no ship may cross without its permit, but it has never published a price; reports of tolls up to $2 million a trip remain unconfirmed.",
+   "value": "up to 2 million",
+   "unit": "U.S. dollars per passage, reported",
+   "trueFor": "2026-05 to 2026-12",
+   "status": "unverified",
+   "attribution": "Maritime Executive and Windward, citing shipping reports",
+   "caveat": "Paying would break U.S. sanctions, so owners who paid have reason to hide it.",
+   "pages": [
+    "hormuz",
+    "inside-iran"
+   ],
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "Iran's \"Persian Gulf Strait Authority\" Takes Steps Towards Operations",
+     "url": "https://maritime-executive.com/article/iran-s-persian-gulf-strait-authority-takes-steps-towards-operations",
+     "date": "2026-05-18",
+     "opened": true,
+     "quote": "The toll regime under the PGSA could reportedly cost international shipowners a fee of up to $2 million per passage in Bitcoin or yuan."
+    },
+    {
+     "publisher": "Windward",
+     "title": "Iran's Hormuz Transit Toll Mechanism and What It Means at Sea",
+     "url": "https://windward.ai/blog/irans-hormuz-transit-toll-mechanism-and-what-it-means/",
+     "date": "2026-05-18",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f50",
+   "claim": "Three in ten ships using Iran's approved route this autumn had no visible link to Iranian trade.",
+   "value": "30",
+   "unit": "percent of ships using Iran's traffic system",
+   "trueFor": "2026-09 to 2026-11",
+   "status": "established",
+   "attribution": "Lloyd's List Intelligence",
+   "caveat": "It shows some neutral owners judge Iran's permission safer than U.S. protection. It does not show that they paid.",
+   "pages": [
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Lloyd's List Intelligence",
+     "title": "Strait of Hormuz Brief: 03 december 2026",
+     "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "From September to November, of the ships using the Iranian traffic system, 30% had no identifiable Iranian trade connection."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f51",
+   "claim": "Before the June deal only 58 of 895 crossings, 6 percent, used the shipping lanes the world agreed in 1968.",
+   "value": "58 of 895",
+   "unit": "crossings that used the official lanes",
+   "trueFor": "2026-03-01 to 2026-05-19",
+   "status": "established",
+   "attribution": "Kpler",
+   "caveat": "Most went through Iran's corridor or left no trace. Since July the main alternative has been the U.S.-protected route along Oman.",
+   "pages": [
+    "hormuz",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Kpler",
+     "title": "94% of Hormuz transits are now outside the IMO lane",
+     "url": "https://www.kpler.com/blog/hormuz-transits-are-now-outside-the-imo-lane-what-that-means-for-risk-assessment",
+     "date": "2026-06-26",
+     "opened": true,
+     "quote": "Only 58 of them — 6.4% of total traffic — used the IMO-designated Traffic Separation Scheme route."
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f52",
+   "claim": "A UN plan to register, clear and monitor ships, starting with fertiliser, made 'clear progress' in Tehran on 22 December but has no political approval.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-22",
+   "status": "attributed",
+   "attribution": "Jorge Moreira da Silva, head of the UN Hormuz task force",
+   "caveat": "It needs both Tehran and Washington. The UN says it could move five ships a day within seven to ten days of a yes.",
+   "pages": [
+    "now",
+    "hormuz",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "UN official reports progress on Hormuz mechanism after talks with Iran",
+     "url": "https://www.iranintl.com/en/202612220186",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "There is clear progress on the discussions on the UN proposed Mechanism for the Strait of Hormuz,"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "UN reports progress with Iran on Strait of Hormuz shipping mechanism",
+     "url": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "However, political agreement remains necessary before the mechanism can become operational, Haq said."
+    },
+    {
+     "publisher": "National Security Journal",
+     "title": "Iran Just Got Handed a Possible Way Out: The UN Says Talks in Tehran on Safe Passage for Ships Through Hormuz Made 'Clear Progress'",
+     "url": "https://nationalsecurityjournal.org/iran-just-got-handed-a-possible-way-out-the-un-says-talks-in-tehran-on-safe-passage-for-ships-through-hormuz-made-clear-progress/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f53",
+   "claim": "Twenty-nine governments back a British and French mission to clear mines and reassure shipping, but it will start only when the strait is safe enough.",
+   "value": "29",
+   "unit": "governments, including Britain and France",
+   "trueFor": "2026-05-12",
+   "status": "established",
+   "attribution": "UK Government joint statement",
+   "caveat": "Nothing found shows it has begun work in the strait.",
+   "pages": [
+    "hormuz",
+    "forces",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Government",
+     "title": "Joint statement on the Multinational Military Mission for the Strait of Hormuz: 12 May 2026",
+     "url": "https://www.gov.uk/government/news/joint-statement-on-the-multinational-military-mission-for-the-strait-of-hormuz-12-may-2026",
+     "date": "2026-05-14",
+     "opened": true,
+     "quote": "Operations will only commence in a permissive environment and in full accordance with international law and national constitutions."
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk",
+     "url": "https://thedefensepost.com/2026/12/23/strait-hormuz-guide/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "hormuz-f54",
+   "claim": "Satellite navigation around the strait is badly jammed: 8,739 false ship positions were logged in one week.",
+   "value": "8,739",
+   "unit": "anomalous AIS positions in seven days",
+   "trueFor": "2026-12-10 to 2026-12-16",
+   "status": "attributed",
+   "attribution": "UK Maritime Trade Operations",
+   "caveat": "Jamming is another reason transponder counts undercount, and it raises the risk of collisions and groundings.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Maritime Trade Operations (UKMTO)",
+     "title": "Voluntary Reporting Area weekly overview, 2026-12-18",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf?rev=37922d12f5d045a2b021477eddc5141e",
+     "date": "2026-12-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  }
+ ],
+ "events": [],
+ "series": [],
+ "disputes": [],
+ "gaps": [],
+ "attackLog": {
+  "note": "",
+  "rows": [
+   {
+    "date": "2026-12-24",
+    "ship": "Al Tarf",
+    "imo": "1066922",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 3,
+    "missing": 2,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-23",
+    "ship": "Flora",
+    "imo": "9291286",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-22",
+    "ship": "Trident 9",
+    "imo": "9241607",
+    "place": "Near Basrah Oil Terminal, Iraq",
+    "lat": 29.68,
+    "lon": 48.82,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-22",
+    "ship": "Al Shamal",
+    "imo": "9360893",
+    "place": "Arabian Gulf",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-22",
+    "ship": "Charlotte Maersk",
+    "imo": "9245744",
+    "place": "10NM east of Khor Fakkan, UAE",
+    "lat": 25.35,
+    "lon": 56.55,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 10 NM east of Khor Fakkan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-22",
+    "ship": "GasLog Greece",
+    "imo": "9687019",
+    "place": "7NM southeast of Khor Fakkan, UAE",
+    "lat": 25.27,
+    "lon": 56.46,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 7 NM southeast of Khor Fakkan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-21",
+    "ship": "Bani Yas",
+    "imo": "9487249",
+    "place": "8NM North of Sohar, Oman",
+    "lat": 24.65,
+    "lon": 56.63,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM north of Sohar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-20",
+    "ship": "Dara",
+    "imo": "9250244",
+    "place": "17 NM northeast from Al Khasab, Oman",
+    "lat": 26.38,
+    "lon": 56.47,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM northeast of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-20",
+    "ship": "Sheng Hai Long",
+    "imo": "9320752",
+    "place": "8 NM north from Al Khasab, Oman",
+    "lat": 26.31,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-20",
+    "ship": "SHT2",
+    "imo": "9275969",
+    "place": "22.5NM south of Al Faw, Iraq",
+    "lat": 29.59,
+    "lon": 48.47,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 22.5 NM south of Al Faw",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-17",
+    "ship": "Diamond Shine",
+    "imo": "9384239",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-16",
+    "ship": "Navig8 Prestige JKB",
+    "imo": "9831309",
+    "place": "Strait of Hormuz",
+    "lat": 26.63,
+    "lon": 56.47,
+    "locationPrecision": "exact",
+    "locationBasis": "UKMTO position 26 38'N 056 28'E, matched because it is the only ship the IMO lists in the strait that day",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-16",
+    "ship": "Ocean Loyalty",
+    "imo": "9375238",
+    "place": "Fujairah anchorage",
+    "lat": 25.2,
+    "lon": 56.42,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-16",
+    "ship": "Mulberry",
+    "imo": "9321213",
+    "place": "96NM east of Ras Al Khafji,Saudi Arabia",
+    "lat": 28.44,
+    "lon": 50.31,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 96 NM east of Ras Al Khafji",
+    "outcome": "damaged",
+    "killed": 3,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-14",
+    "ship": "Lucia A",
+    "imo": "9228655",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-14",
+    "ship": "SS Merak",
+    "imo": "9438016",
+    "place": "17NM northeast of Khasab, Oman",
+    "lat": 26.25,
+    "lon": 56.55,
+    "locationPrecision": "exact",
+    "locationBasis": "UKMTO position 26 15'N 056 33'E",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-14",
+    "ship": "Acers",
+    "imo": "9301902",
+    "place": "11NM northeast of Limah, Oman",
+    "lat": 26.07,
+    "lon": 56.56,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM northeast of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-14",
+    "ship": "Al Kharsaah",
+    "imo": "9360881",
+    "place": "11NM west of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.05,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM west of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-13",
+    "ship": "Al Siddeeq",
+    "imo": "9853486",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-11",
+    "ship": "Captain Leon",
+    "imo": "9831206",
+    "place": "15NM northeast of Khasab, Oman",
+    "lat": 26.38,
+    "lon": 56.4,
+    "locationPrecision": "exact",
+    "locationBasis": "UKMTO position 26 23'N 056 24'E",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-07",
+    "ship": "Tonga Prosperity",
+    "imo": "9503237",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-07",
+    "ship": "Umm Slal",
+    "imo": "9372731",
+    "place": "9NM northeast of Khasab, Oman",
+    "lat": 26.31,
+    "lon": 56.34,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 9 NM northeast of Khasab (bearing set to 33 degrees, matching the exact position UKMTO gave for 11 December)",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-06",
+    "ship": "Alexandra",
+    "imo": "9273260",
+    "place": "13NM east of Khor Fakkan, UAE",
+    "lat": 25.35,
+    "lon": 56.61,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 13 NM east of Khor Fakkan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-06",
+    "ship": "Fogas",
+    "imo": "9012886",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-12-05",
+    "ship": "Nave Andromeda",
+    "imo": "9580405",
+    "place": "10NM east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.54,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 10 NM east of Fujairah",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-05",
+    "ship": "Desh Viraat",
+    "imo": "9371593",
+    "place": "18NM east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.69,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 18 NM east of Fujairah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-04",
+    "ship": "Vista III",
+    "imo": "9056806",
+    "place": "9NM from the coast of Fujairah, UAE",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 9,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-04",
+    "ship": "Gas Eliot",
+    "imo": "9386304",
+    "place": "15NM east of Dibba, UAE",
+    "lat": 25.6,
+    "lon": 56.55,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 15 NM east of Dibba",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-12-02",
+    "ship": "Glasgow",
+    "imo": "9687021",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-28",
+    "ship": "Britoil 80",
+    "imo": "9538672",
+    "place": "10NM northeast of Dibba, UAE",
+    "lat": 25.72,
+    "lon": 56.4,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 10 NM northeast of Dibba",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-27",
+    "ship": "Leader",
+    "imo": "9403542",
+    "place": "6NM north of Khasab, UAE",
+    "lat": 26.28,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 6 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-26",
+    "ship": "Pacific Archer",
+    "imo": "9222510",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-11-25",
+    "ship": "Kun Peng",
+    "imo": "9272503",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-23",
+    "ship": "Romania Prosperity",
+    "imo": "9315161",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-23",
+    "ship": "Bahrain Prosperity",
+    "imo": "9596947",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-23",
+    "ship": "Cameroon Prosperity",
+    "imo": "9315159",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-22",
+    "ship": "CTI Helen",
+    "imo": "9224661",
+    "place": "23NM northeast of Khor Fakkan",
+    "lat": 25.62,
+    "lon": 56.67,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 23 NM northeast of Khor Fakkan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-22",
+    "ship": "GM2",
+    "imo": "9194660",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not established"
+   },
+   {
+    "date": "2026-11-21",
+    "ship": "Torkel",
+    "imo": "9340635",
+    "place": "11NM north of Khasab, Oman",
+    "lat": 26.36,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-21",
+    "ship": "Arina",
+    "imo": "9248813",
+    "place": "17NM east of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.57,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM east of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-20",
+    "ship": "Captain Leon",
+    "imo": "9831206",
+    "place": "8NM north of Khasab, Oman",
+    "lat": 26.31,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-18",
+    "ship": "Bahra",
+    "imo": "9595008",
+    "place": "6NM north of Khasab, Oman",
+    "lat": 26.28,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 6 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-17",
+    "ship": "Navig8 Messi",
+    "imo": "9482859",
+    "place": "13NM north of Khasab, Oman",
+    "lat": 26.4,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 13 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-17",
+    "ship": "On Phoenix",
+    "imo": "9893228",
+    "place": "3NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-16",
+    "ship": "Tara Gas",
+    "imo": "9290270",
+    "place": "7NM north of Khasab, Oman",
+    "lat": 26.3,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 7 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-15",
+    "ship": "Al Dhannah",
+    "imo": "9783734",
+    "place": "Arabian Gulf",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-13",
+    "ship": "Dar Salwa",
+    "imo": "9534779",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-11",
+    "ship": "Dominica Prosperity",
+    "imo": "9395496",
+    "place": "14NM northwest of Ra’s al Khaymah, UAE",
+    "lat": 25.95,
+    "lon": 55.76,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 14 NM northwest of Ras al-Khaimah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-10",
+    "ship": "Fujairah Energy",
+    "imo": "9723071",
+    "place": "Arabian Gulf",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-07",
+    "ship": "Tarif",
+    "imo": "9828390",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-07",
+    "ship": "Navig8 Macallister",
+    "imo": "9482873",
+    "place": "8NM northwest of Khasab, Oman",
+    "lat": 26.27,
+    "lon": 56.14,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM northwest of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-07",
+    "ship": "Huda",
+    "imo": "9197088",
+    "place": "17NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-11-05",
+    "ship": "Vieila",
+    "imo": "9234654",
+    "place": "16NM east of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.55,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 16 NM east of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-04",
+    "ship": "Velos Sapphire",
+    "imo": "9321201",
+    "place": "50NM north of Madinat ash Shamal, Qatar",
+    "lat": 26.96,
+    "lon": 51.2,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 50 NM north of Madinat ash Shamal",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-03",
+    "ship": "Grit",
+    "imo": "9243150",
+    "place": "14NM northeast of Lima, Oman",
+    "lat": 26.1,
+    "lon": 56.6,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 14 NM northeast of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-01",
+    "ship": "Largo Atom",
+    "imo": "1034747",
+    "place": "72NM East of Ras Al Khafji, Saudi Arabia",
+    "lat": 28.44,
+    "lon": 49.85,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 72 NM east of Ras Al Khafji",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-11-01",
+    "ship": "Selat Storm",
+    "imo": "9266657",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-30",
+    "ship": "Al Mayeda",
+    "imo": "9397298",
+    "place": "40NM South of Lavan Island, Iran",
+    "lat": 26.13,
+    "lon": 53.35,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 40 NM south of Lavan Island",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-29",
+    "ship": "Riti",
+    "imo": "9249075",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-29",
+    "ship": "Louise 1",
+    "imo": "9290323",
+    "place": "25NM Northeast of Khasab, Oman",
+    "lat": 26.47,
+    "lon": 56.58,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 25 NM northeast of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-28",
+    "ship": "Arzanah",
+    "imo": "9928023",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-23",
+    "ship": "Ghana Prosperity",
+    "imo": "9732541",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-23",
+    "ship": "Leonora Kosan",
+    "imo": "9390953",
+    "place": "6NM northeast of Limah, Oman",
+    "lat": 26.01,
+    "lon": 56.5,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 6 NM northeast of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-20",
+    "ship": "Soyia",
+    "imo": "9263916",
+    "place": "30NM southeast of Al Faw, Iraq",
+    "lat": 29.62,
+    "lon": 48.88,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 30 NM southeast of Al Faw",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-20",
+    "ship": "Al Dasma",
+    "imo": "9653446",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-19",
+    "ship": "Chloe (listed as Miverva V)",
+    "imo": "9315367",
+    "place": "121NM from coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not established"
+   },
+   {
+    "date": "2026-10-18",
+    "ship": "Jif Barracuda",
+    "imo": "9345506",
+    "place": "Northeast of Khor Fakkan, UAE",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-16",
+    "ship": "Loyalty",
+    "imo": "9182306",
+    "place": "78 NM northeast of Al Jubail, Saudi Arabia",
+    "lat": 27.97,
+    "lon": 50.7,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 78 NM northeast of Al Jubail",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-16",
+    "ship": "ST3",
+    "imo": "9220964",
+    "place": "68 NM from Al Jubail",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-13",
+    "ship": "GFS Pride",
+    "imo": "9349045",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "sunk",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-13",
+    "ship": "GFS Giselle",
+    "imo": "9704661",
+    "place": "6NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-13",
+    "ship": "Al Saadiyat",
+    "imo": "9760598",
+    "place": "1 NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "Al Maqam",
+    "imo": "9732577",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "DP World Kaveri",
+    "imo": "9363429",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "Kition M",
+    "imo": "9321160",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "Ever Vict",
+    "imo": "9266774",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 2,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "Angola Prosperity",
+    "imo": "9896414",
+    "place": "8NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-11",
+    "ship": "Petro Dolphin",
+    "imo": "1072294",
+    "place": "Sohar Anchorage, Gulf of Oman",
+    "lat": 24.55,
+    "lon": 56.7,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "missing crew",
+    "killed": 0,
+    "injured": 0,
+    "missing": 2,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-10",
+    "ship": "Ocean Molica (listed as Akira Sun)",
+    "imo": "9139270",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-10-10",
+    "ship": "Valthera",
+    "imo": "9296389",
+    "place": "Strait of Hormuz - Oman TTW",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-09",
+    "ship": "Gem No. 2",
+    "imo": "9735373",
+    "place": "13NM west of Al Jazeera, UAE",
+    "lat": 25.7,
+    "lon": 55.54,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 13 NM west of Al Jazeera",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-07",
+    "ship": "Acers",
+    "imo": "9301902",
+    "place": "51NM north of Madinat ash Shamal, Qatar",
+    "lat": 26.98,
+    "lon": 51.2,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 51 NM north of Madinat ash Shamal",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-06",
+    "ship": "ST1",
+    "imo": "9256999",
+    "place": "2NM off the coast of Oman, near Jazirat",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-05",
+    "ship": "Maran Gas Mystras",
+    "imo": "9658238",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-05",
+    "ship": "On Peace",
+    "imo": "9893204",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 12,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-04",
+    "ship": "Gas Vela",
+    "imo": "9969845",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-04",
+    "ship": "Cameroon Prosperity",
+    "imo": "93151598",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-04",
+    "ship": "Lipsi",
+    "imo": "1025033",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-03",
+    "ship": "Ghana Prosperity",
+    "imo": "9732541",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-02",
+    "ship": "Uhud",
+    "imo": "9254939",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-02",
+    "ship": "Promise",
+    "imo": "1038896",
+    "place": "4NM east of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-10-01",
+    "ship": "Kazimah III",
+    "imo": "9329693",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-29",
+    "ship": "Al Ruwais",
+    "imo": "9828405",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-29",
+    "ship": "Sinbad",
+    "imo": "9413688",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-29",
+    "ship": "Mersin Prosperity",
+    "imo": "9327554",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-28",
+    "ship": "Al Funtas",
+    "imo": "9653408",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-23",
+    "ship": "Cape Dao",
+    "imo": "9219020",
+    "place": "15NM northeast of Khasab, Oman",
+    "lat": 26.39,
+    "lon": 56.4,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 15 NM northeast of Khasab (bearing set to 33 degrees, matching the exact position UKMTO gave for 11 December)",
+    "outcome": "sunk",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-21",
+    "ship": "Al Maryah",
+    "imo": "9393682",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-21",
+    "ship": "LR Stephanie",
+    "imo": "9282625",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 2,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-18",
+    "ship": "STI Steadfast",
+    "imo": "9719719",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-17",
+    "ship": "Trend",
+    "imo": "9477177",
+    "place": "16NM northeast of Khasab, Oman",
+    "lat": 26.4,
+    "lon": 56.41,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 16 NM northeast of Khasab (bearing set to 33 degrees, matching the exact position UKMTO gave for 11 December)",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-12",
+    "ship": "El Gaia",
+    "imo": "9325336",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 2,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-10",
+    "ship": "Romance",
+    "imo": "9468815",
+    "place": "4NM west of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.18,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 4 NM west of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-09",
+    "ship": "Hercules Star",
+    "imo": "9916135",
+    "place": "24NM northwest of Port Rashid, UAE",
+    "lat": 25.55,
+    "lon": 54.97,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 24 NM northwest of Port Rashid",
+    "outcome": "damaged",
+    "killed": 2,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-09",
+    "ship": "New Andros",
+    "imo": "9294252",
+    "place": "28NM south-east of Al-Faw, Iraq",
+    "lat": 29.64,
+    "lon": 48.85,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 28 NM southeast of Al Faw",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-09-08",
+    "ship": "Horizon 1",
+    "imo": "9130456",
+    "place": "38NM northeast of Dibba, UAE",
+    "lat": 26.05,
+    "lon": 56.77,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 38 NM northeast of Dibba",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-09-07",
+    "ship": "Al Dasma",
+    "imo": "9653446",
+    "place": "Southeast of Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-31",
+    "ship": "Sidr",
+    "imo": "9854715",
+    "place": "17NM east of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.57,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM east of Khasab",
+    "outcome": "damaged",
+    "killed": 2,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-31",
+    "ship": "Senegal Prosperity",
+    "imo": "9532757",
+    "place": "17NM east of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.57,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM east of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-29",
+    "ship": "Burgan",
+    "imo": "9656022",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-28",
+    "ship": "Al Yarmouk",
+    "imo": "9653422",
+    "place": "6NM southeast of the Umm Al-Fayarin area, Oman",
+    "lat": 26.11,
+    "lon": 56.62,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 6 NM southeast of Umm Al-Fayarin",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-25",
+    "ship": "Al Salam II",
+    "imo": "9328168",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-24",
+    "ship": "Metro Venetian",
+    "imo": "1013391",
+    "place": "9NM northeast of Ash Shishah, Oman",
+    "lat": 26.37,
+    "lon": 56.53,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 9 NM northeast of Ash Shishah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-17",
+    "ship": "Minoan Dignity",
+    "imo": "9294484",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-15",
+    "ship": "Riyan Star",
+    "imo": "9156761",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-14",
+    "ship": "Al Watan",
+    "imo": "9615030",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-13",
+    "ship": "Navig8 Messi",
+    "imo": "9482859",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-11",
+    "ship": "Vela Nova",
+    "imo": "9136228",
+    "place": "70NM south of Gwadar, Pakistan",
+    "lat": 23.95,
+    "lon": 62.32,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 70 NM south of Gwadar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-08-09",
+    "ship": "Al Jabriyah II",
+    "imo": "9329708",
+    "place": "Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-08-03",
+    "ship": "Minoan Pioneer",
+    "imo": "9471630",
+    "place": "20NM northeast of Al Khasab, Oman",
+    "lat": 26.42,
+    "lon": 56.51,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 20 NM northeast of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 1,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-31",
+    "ship": "GasLog Shanghai",
+    "imo": "9600528",
+    "place": "11NM northeast of Lima, Oman",
+    "lat": 26.07,
+    "lon": 56.56,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM northeast of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-24",
+    "ship": "Lavine",
+    "imo": "8818219",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-07-20",
+    "ship": "Kaifan",
+    "imo": "9656046",
+    "place": "8NM northeast of Limah, Oman",
+    "lat": 26.03,
+    "lon": 56.52,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM northeast of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 2,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-19",
+    "ship": "Acheloos",
+    "imo": "1087524",
+    "place": "17NM east of Dibba, UAE",
+    "lat": 25.6,
+    "lon": 56.58,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM east of Dibba",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-19",
+    "ship": "Kavomaleas",
+    "imo": "1042823",
+    "place": "8NM northwest of Kumzar, Oman",
+    "lat": 26.43,
+    "lon": 56.3,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM northwest of Kumzar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-16",
+    "ship": "Idi",
+    "imo": "9307982",
+    "place": "19NM east of Khasab, Oman",
+    "lat": 26.18,
+    "lon": 56.6,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 19 NM east of Khasab",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-15",
+    "ship": "Belma",
+    "imo": "9289491",
+    "place": "IVO Bushehr Province, Persian Gulf",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-07-14",
+    "ship": "Al Bahyah",
+    "imo": "9937799",
+    "place": "13 NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 3,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-14",
+    "ship": "Mombasa B",
+    "imo": "9739501",
+    "place": "13 NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 11,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-13",
+    "ship": "Stolt Magnesium",
+    "imo": "9739317",
+    "place": "40 NM from the coast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-11",
+    "ship": "GFS Galaxy",
+    "imo": "9401271",
+    "place": "9NM east of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-07",
+    "ship": "Cyprus Prosperity",
+    "imo": "9595216",
+    "place": "6NM east of Musandam Peninsula, Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-06",
+    "ship": "Wedyan",
+    "imo": "9524970",
+    "place": "16NM east of Khor Fakkan, UAE",
+    "lat": 25.35,
+    "lon": 56.67,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 16 NM east of Khor Fakkan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-07-06",
+    "ship": "Al Rekayyat",
+    "imo": "9397339",
+    "place": "8NM east of Limah, Oman",
+    "lat": 25.94,
+    "lon": 56.57,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 8 NM east of Limah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-06-27",
+    "ship": "Kiku",
+    "imo": "9329796",
+    "place": "8NM off Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-06-25",
+    "ship": "Ever Lovely",
+    "imo": "9629110",
+    "place": "7.5NM southeast of Dahit, Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-06-12",
+    "ship": "Bochem Marengo",
+    "imo": "9749025",
+    "place": "6NM east of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-06-10",
+    "ship": "Jalveer",
+    "imo": "9486283",
+    "place": "21 NM northeast of Sohar, Oman",
+    "lat": 24.77,
+    "lon": 56.9,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 21 NM northeast of Sohar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-06-09",
+    "ship": "Settebello",
+    "imo": "9162916",
+    "place": "25 NM east of Shinas, Oman",
+    "lat": 24.74,
+    "lon": 56.93,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 25 NM east of Shinas",
+    "outcome": "damaged",
+    "killed": 3,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-06-08",
+    "ship": "Marivex",
+    "imo": "9464156",
+    "place": "21NM northeast of Masirah Island, Oman",
+    "lat": 20.72,
+    "lon": 59.08,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 21 NM northeast of Masirah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-06-02",
+    "ship": "Lexie",
+    "imo": "9203277",
+    "place": "Near Strait of Hormuz",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-06-01",
+    "ship": "MSC Sariska V",
+    "imo": "8715857",
+    "place": "40NM southeast of Umm Qasr, Iraq",
+    "lat": 29.56,
+    "lon": 48.49,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 40 NM southeast of Umm Qasr",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-29",
+    "ship": "Lian Star",
+    "imo": "9072692",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-05-26",
+    "ship": "Olympic Life",
+    "imo": "9844277",
+    "place": "60NM east of Muscat, Oman",
+    "lat": 23.62,
+    "lon": 59.68,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 60 NM east of Muscat",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-10",
+    "ship": "Safesea Neha",
+    "imo": "9563392",
+    "place": "23NM northeast of Doha, Qatar",
+    "lat": 25.57,
+    "lon": 51.83,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 23 NM northeast of Doha",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-08",
+    "ship": "Sevda",
+    "imo": "9172040",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-05-08",
+    "ship": "Sea Star III",
+    "imo": "9569205",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-05-06",
+    "ship": "Hasna",
+    "imo": "9212917",
+    "place": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-05-05",
+    "ship": "CMA CGM San Antonio",
+    "imo": "9294173",
+    "place": "30 NM northeast of Dibba Al-Fujairah, UAE",
+    "lat": 25.95,
+    "lon": 56.66,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 30 NM northeast of Dibba",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 8,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-04",
+    "ship": "HMM Namu",
+    "imo": "1039292",
+    "place": "36NM North of Dubai, UAE",
+    "lat": 25.87,
+    "lon": 55.29,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 36 NM north of Dubai",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-04",
+    "ship": "JV Innovation",
+    "imo": "9276688",
+    "place": "15NM northwest of Ras Al-Khaimah, UAE",
+    "lat": 25.97,
+    "lon": 55.74,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 15 NM northwest of Ras al-Khaimah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-03",
+    "ship": "TMO Barakah",
+    "imo": "9902615",
+    "place": "78NM north of Fujairah, UAE",
+    "lat": 26.47,
+    "lon": 56.36,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 78 NM north of Fujairah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-03",
+    "ship": "Minoan Falcon",
+    "imo": "9605841",
+    "place": "11NM west of Sirik, Islamic Republic of Iran",
+    "lat": 26.52,
+    "lon": 56.9,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM west of Sirik",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-05-02",
+    "ship": "Volans and the barge Badr",
+    "imo": "9298856",
+    "place": "32NM northeast of Dibba Al-Fujairah, UAE",
+    "lat": 25.98,
+    "lon": 56.69,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 32 NM northeast of Dibba",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-22",
+    "ship": "Euphoria",
+    "imo": "9235828",
+    "place": "8NM west of Islamic Republic of Iran",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-22",
+    "ship": "MSC Francesca",
+    "imo": "9401116",
+    "place": "15NM northeast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "detained",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "Iran, which detained the ship"
+   },
+   {
+    "date": "2026-04-22",
+    "ship": "Epaminondas",
+    "imo": "9153862",
+    "place": "15NM northeast of Oman",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "detained",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "Iran, which detained the ship"
+   },
+   {
+    "date": "2026-04-19",
+    "ship": "Touska",
+    "imo": "9328900",
+    "place": "45 NM southeast of Chabahar, Islamic Republic of Iran",
+    "lat": 24.76,
+    "lon": 61.21,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 45 NM southeast of Chabahar",
+    "outcome": "seized",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "U.S. forces, by U.S. Central Command's own statement"
+   },
+   {
+    "date": "2026-04-18",
+    "ship": "CMA CGM Everglade",
+    "imo": "9894985",
+    "place": "22NM North of Kumzar, Oman",
+    "lat": 26.71,
+    "lon": 56.41,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 22 NM north of Kumzar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-18",
+    "ship": "Sanmar Herald",
+    "imo": "9330563",
+    "place": "19NM North of Kumzar, Oman",
+    "lat": 26.66,
+    "lon": 56.41,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 19 NM north of Kumzar",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-07",
+    "ship": "Gold Autumn",
+    "imo": "9220483",
+    "place": "112NM southeast of Ras Al",
+    "lat": null,
+    "lon": null,
+    "locationPrecision": "none",
+    "locationBasis": "",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-07",
+    "ship": "Qingdao Star",
+    "imo": "9318163",
+    "place": "25NM south of Kish Island, Islamic Republic of Iran",
+    "lat": 26.11,
+    "lon": 53.97,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 25 NM south of Kish Island",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-04-01",
+    "ship": "Aqua 1",
+    "imo": "9573660",
+    "place": "17NM north of Ras Laffan, Qatar",
+    "lat": 26.19,
+    "lon": 51.55,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM north of Ras Laffan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-30",
+    "ship": "Al Salmi",
+    "imo": "9534793",
+    "place": "31NM NW of Dubai, UAE",
+    "lat": 25.64,
+    "lon": 54.89,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 31 NM northwest of Dubai",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-28",
+    "ship": "Sunny 77",
+    "imo": "8357368",
+    "place": "Near Duqm, Oman",
+    "lat": 19.66,
+    "lon": 57.72,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-19",
+    "ship": "Halul 50",
+    "imo": "9602796",
+    "place": "4NM east of Ras Laffan, Qatar",
+    "lat": 25.91,
+    "lon": 51.62,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 4 NM east of Ras Laffan",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-16",
+    "ship": "Gas Al Ahmadiah",
+    "imo": "9849629",
+    "place": "23NM east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.78,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 23 NM east of Fujairah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-12",
+    "ship": "Source Blessing",
+    "imo": "9243198",
+    "place": "35NM north of Jebel Ali, UAE",
+    "lat": 25.59,
+    "lon": 55.06,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 35 NM north of Jebel Ali",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-11",
+    "ship": "Zefyros",
+    "imo": "9515917",
+    "place": "Near Khor Al Zubair Port, Iraq",
+    "lat": 30.18,
+    "lon": 47.88,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-11",
+    "ship": "Safesea Vishnu",
+    "imo": "9327009",
+    "place": "Near Khor Al Zubair Port, Iraq",
+    "lat": 30.18,
+    "lon": 47.88,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-11",
+    "ship": "Star Gwyneth",
+    "imo": "9301031",
+    "place": "50NM northwest of Dubai",
+    "lat": 25.86,
+    "lon": 54.64,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 50 NM northwest of Dubai",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-11",
+    "ship": "Mayuree Naree",
+    "imo": "9323649",
+    "place": "11NM north of Oman",
+    "lat": 26.57,
+    "lon": 56.42,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 11 NM north of the Musandam coast",
+    "outcome": "damaged",
+    "killed": 3,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-11",
+    "ship": "ONE Majesty",
+    "imo": "9424912",
+    "place": "25NM northwest of Ra’s al Khaymah, UAE",
+    "lat": 26.08,
+    "lon": 55.61,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 25 NM northwest of Ras al-Khaimah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-07",
+    "ship": "Arabia III",
+    "imo": "8771332",
+    "place": "Al Jubayl, Saudi Arabia",
+    "lat": 27.05,
+    "lon": 49.67,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 1,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-06",
+    "ship": "Mussafah 2",
+    "imo": "9522051",
+    "place": "6NM north of Oman",
+    "lat": 26.49,
+    "lon": 56.42,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 6 NM north of the Musandam coast",
+    "outcome": "damaged",
+    "killed": 4,
+    "injured": 3,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-05",
+    "ship": "Sonangol Namibe",
+    "imo": "9325049",
+    "place": "30NM southeast of Mubarak Al Kabeer, Kuwait",
+    "lat": 29.55,
+    "lon": 48.69,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 30 NM southeast of Mubarak Al Kabeer",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-04",
+    "ship": "Safeen Prestige",
+    "imo": "9593517",
+    "place": "2NM north of Oman",
+    "lat": 26.42,
+    "lon": 56.42,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 2 NM north of the Musandam coast",
+    "outcome": "sunk",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-03",
+    "ship": "Gold Oak",
+    "imo": "9806342",
+    "place": "7NM east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.49,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 7 NM east of Fujairah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-03",
+    "ship": "Libra Trader",
+    "imo": "9562673",
+    "place": "10NM east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.54,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 10 NM east of Fujairah",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-01",
+    "ship": "Stena Imperative",
+    "imo": "9666077",
+    "place": "At Berth, Port of Bahrain",
+    "lat": 26.2,
+    "lon": 50.62,
+    "locationPrecision": "town",
+    "locationBasis": "named port or anchorage",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 2,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-01",
+    "ship": "Hercules Star",
+    "imo": "9916135",
+    "place": "17 NM northwest of Mina Saqr, UAE",
+    "lat": 26.17,
+    "lon": 55.83,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 17 NM northwest of Mina Saqr",
+    "outcome": "damaged",
+    "killed": 0,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-01",
+    "ship": "MKD Vyom",
+    "imo": "9284386",
+    "place": "52 NM northwest of Muscat, Oman",
+    "lat": 24.23,
+    "lon": 57.92,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 52 NM northwest of Muscat",
+    "outcome": "damaged",
+    "killed": 1,
+    "injured": 0,
+    "missing": 0,
+    "by": "not stated by IMO"
+   },
+   {
+    "date": "2026-03-01",
+    "ship": "Skylight",
+    "imo": "9330020",
+    "place": "5 NM North of Khasab, Oman",
+    "lat": 26.26,
+    "lon": 56.25,
+    "locationPrecision": "area",
+    "locationBasis": "computed: 5 NM north of Khasab",
+    "outcome": "damaged",
+    "killed": 2,
+    "injured": 4,
+    "missing": 0,
+    "by": "not stated by IMO"
+   }
+  ]
+ }
+}

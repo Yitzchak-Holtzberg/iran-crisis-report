@@ -1,0 +1,6477 @@
+{
+ "what": "Large ships lying at the berths on clear Sentinel-2 pictures, 10 m per pixel, November 2025 to 24 December 2026",
+ "method": "Every clear frame of each terminal was cut out, shuffled and stripped of its date. Two blind reading passes counted ships by eye. The dates were matched back only afterwards.",
+ "limits": [
+  "Both passes were made by the same AI model, so their agreement shows the counts are repeatable, not that they are right.",
+  "A frame is one moment on one day. Clear days are sampled, not every day.",
+  "Glare in summer can hide a dark hull, so summer counts can be slightly low.",
+  "A ship at a berth is not proof that it is loading, and nothing here identifies a ship."
+ ],
+ "credit": "Contains modified Copernicus Sentinel data 2025-2026",
+ "ports": {
+  "kharg": {
+   "name": "Kharg Island, Iran",
+   "cargo": "crude",
+   "counted": "T-jetty on the east side and the offshore Sea Island on the west side",
+   "framesRead": 81,
+   "framesWhereBothPassesAgree": 81,
+   "monthlyMean": {
+    "2025-11": [
+     1.83,
+     6
+    ],
+    "2025-12": [
+     1.67,
+     3
+    ],
+    "2026-01": [
+     2.17,
+     6
+    ],
+    "2026-02": [
+     3.0,
+     5
+    ],
+    "2026-03": [
+     2.67,
+     6
+    ],
+    "2026-04": [
+     1.67,
+     3
+    ],
+    "2026-05": [
+     1.0,
+     8
+    ],
+    "2026-06": [
+     1.0,
+     7
+    ],
+    "2026-07": [
+     1.0,
+     8
+    ],
+    "2026-08": [
+     0.29,
+     7
+    ],
+    "2026-09": [
+     0.0,
+     8
+    ],
+    "2026-10": [
+     0.0,
+     7
+    ],
+    "2026-11": [
+     0.0,
+     5
+    ],
+    "2026-12": [
+     0.0,
+     2
+    ]
+   },
+   "frames": [
+    {
+     "date": "2025-11-02",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-11-12",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-11-17",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-11-19",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-11-22",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-11-27",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-12-07",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-12-22",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2025-12-29",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-01",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-06",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-16",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-21",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-01-31",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-02-05",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-02-10",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-02-15",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-02-20",
+     "passA": [
+      2,
+      2
+     ],
+     "passB": [
+      2,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-02-25",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-07",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-17",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-22",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-27",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-03-29",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-04-06",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-04-16",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-01",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-06",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-11",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-16",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-21",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-26",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-28",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-05-31",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-05",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-15",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-17",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-20",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-25",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-06-30",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-05",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-07",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-10",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-15",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-17",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-20",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-25",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-09",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-14",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-19",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-24",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-08-29",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-03",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-08",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-13",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-15",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-18",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-23",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-25",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-09-28",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-03",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-08",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-18",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-23",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-10-28",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "east",
+      "west"
+     ]
+    }
+   ]
+  },
+  "raslaffan": {
+   "name": "Ras Laffan, Qatar",
+   "cargo": "LNG, cooking gas and fuels",
+   "counted": "every jetty inside the breakwaters",
+   "framesRead": 75,
+   "framesWhereBothPassesAgree": 69,
+   "monthlyMean": {
+    "2025-11": [
+     6.17,
+     6
+    ],
+    "2025-12": [
+     4.67,
+     3
+    ],
+    "2026-01": [
+     6.88,
+     4
+    ],
+    "2026-02": [
+     4.75,
+     4
+    ],
+    "2026-03": [
+     0.67,
+     3
+    ],
+    "2026-04": [
+     0.5,
+     2
+    ],
+    "2026-05": [
+     1.25,
+     8
+    ],
+    "2026-06": [
+     1.43,
+     7
+    ],
+    "2026-07": [
+     1.31,
+     8
+    ],
+    "2026-08": [
+     1.94,
+     8
+    ],
+    "2026-09": [
+     2.25,
+     8
+    ],
+    "2026-10": [
+     3.08,
+     6
+    ],
+    "2026-11": [
+     5.0,
+     5
+    ],
+    "2026-12": [
+     3.33,
+     3
+    ]
+   },
+   "frames": [
+    {
+     "date": "2025-11-04",
+     "passA": [
+      4,
+      1
+     ],
+     "passB": [
+      4,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-11-09",
+     "passA": [
+      4,
+      1
+     ],
+     "passB": [
+      4,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-11-14",
+     "passA": [
+      4,
+      4
+     ],
+     "passB": [
+      4,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-11-19",
+     "passA": [
+      4,
+      4
+     ],
+     "passB": [
+      4,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-11-24",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-11-29",
+     "passA": [
+      3,
+      3
+     ],
+     "passB": [
+      3,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-12-06",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-12-26",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2025-12-29",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-01-03",
+     "passA": [
+      4,
+      4
+     ],
+     "passB": [
+      4,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-01-08",
+     "passA": [
+      3,
+      3
+     ],
+     "passB": [
+      3,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-01-13",
+     "passA": [
+      4,
+      2
+     ],
+     "passB": [
+      4,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-01-18",
+     "passA": [
+      4,
+      4
+     ],
+     "passB": [
+      4,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "passA": [
+      2,
+      3
+     ],
+     "passB": [
+      2,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-02-17",
+     "passA": [
+      4,
+      3
+     ],
+     "passB": [
+      4,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-02-22",
+     "passA": [
+      2,
+      2
+     ],
+     "passB": [
+      2,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-02-27",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-03-14",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-03-26",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-03-29",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-04-13",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-03",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-05",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-08",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-13",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-18",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-23",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-25",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-05-28",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-02",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-07",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-12",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-14",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-17",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-22",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-06-27",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-02",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-04",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-07",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-12",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-17",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-22",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-24",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-07-27",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-01",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-11",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-13",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-16",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-21",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-08-31",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-02",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-05",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-10",
+     "passA": [
+      0,
+      1
+     ],
+     "passB": [
+      0,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-15",
+     "passA": [
+      0,
+      2
+     ],
+     "passB": [
+      0,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-20",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-22",
+     "passA": [
+      0,
+      3
+     ],
+     "passB": [
+      0,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-25",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-09-30",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "passA": [
+      1,
+      3
+     ],
+     "passB": [
+      1,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-12",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-15",
+     "passA": [
+      1,
+      2
+     ],
+     "passB": [
+      1,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-20",
+     "passA": [
+      2,
+      2
+     ],
+     "passB": [
+      2,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-10-30",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-11-01",
+     "passA": [
+      2,
+      4
+     ],
+     "passB": [
+      2,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-11-04",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "passA": [
+      2,
+      4
+     ],
+     "passB": [
+      2,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "passA": [
+      1,
+      4
+     ],
+     "passB": [
+      1,
+      4
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "passA": [
+      2,
+      4
+     ],
+     "passB": [
+      2,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "passA": [
+      3,
+      2
+     ],
+     "passB": [
+      3,
+      2
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "passA": [
+      2,
+      3
+     ],
+     "passB": [
+      2,
+      3
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "north",
+      "south"
+     ]
+    }
+   ]
+  },
+  "yanbu": {
+   "name": "Yanbu, Saudi Arabia (Red Sea)",
+   "cargo": "crude and fuels",
+   "counted": "three offshore jetties; \"waiting\" ships in open water are counted apart",
+   "framesRead": 83,
+   "framesWhereBothPassesAgree": 83,
+   "monthlyMean": {
+    "2025-11": [
+     2.67,
+     3
+    ],
+    "2025-12": [
+     1.67,
+     3
+    ],
+    "2026-01": [
+     2.83,
+     6
+    ],
+    "2026-02": [
+     2.8,
+     5
+    ],
+    "2026-03": [
+     3.83,
+     6
+    ],
+    "2026-04": [
+     4.29,
+     7
+    ],
+    "2026-05": [
+     5.0,
+     6
+    ],
+    "2026-06": [
+     5.5,
+     8
+    ],
+    "2026-07": [
+     4.17,
+     6
+    ],
+    "2026-08": [
+     3.75,
+     8
+    ],
+    "2026-09": [
+     4.14,
+     7
+    ],
+    "2026-10": [
+     4.0,
+     7
+    ],
+    "2026-11": [
+     4.0,
+     6
+    ],
+    "2026-12": [
+     5.4,
+     5
+    ]
+   },
+   "frames": [
+    {
+     "date": "2025-11-04",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2025-11-24",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2025-11-29",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2025-12-14",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2025-12-19",
+     "passA": [
+      0,
+      0
+     ],
+     "passB": [
+      0,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2025-12-29",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-03",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-08",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-10",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-13",
+     "passA": [
+      1,
+      0
+     ],
+     "passB": [
+      1,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-18",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-01-28",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-02-07",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-02-17",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-02-22",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-02-27",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-04",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-09",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-11",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-21",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-24",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-03-29",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-03",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-08",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-10",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-13",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-28",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-04-30",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-03",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-08",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-13",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-18",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-20",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-05-28",
+     "passA": [
+      6,
+      1
+     ],
+     "passB": [
+      6,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-02",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-07",
+     "passA": [
+      7,
+      0
+     ],
+     "passB": [
+      7,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-09",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-12",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-17",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-22",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-27",
+     "passA": [
+      5,
+      1
+     ],
+     "passB": [
+      5,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-06-29",
+     "passA": [
+      6,
+      1
+     ],
+     "passB": [
+      6,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-02",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-07",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-12",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-22",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-27",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-07-29",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-01",
+     "passA": [
+      2,
+      1
+     ],
+     "passB": [
+      2,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-11",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-16",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-18",
+     "passA": [
+      3,
+      1
+     ],
+     "passB": [
+      3,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-21",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-08-31",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-05",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-07",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-10",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-20",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-25",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-27",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-09-30",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-10",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-15",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-17",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-20",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "passA": [
+      1,
+      1
+     ],
+     "passB": [
+      1,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-10-30",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-04",
+     "passA": [
+      3,
+      0
+     ],
+     "passB": [
+      3,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-06",
+     "passA": [
+      2,
+      0
+     ],
+     "passB": [
+      2,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-09",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "passA": [
+      4,
+      1
+     ],
+     "passB": [
+      4,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "passA": [
+      5,
+      0
+     ],
+     "passB": [
+      5,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "passA": [
+      5,
+      1
+     ],
+     "passB": [
+      5,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "passA": [
+      4,
+      1
+     ],
+     "passB": [
+      4,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "passA": [
+      5,
+      1
+     ],
+     "passB": [
+      5,
+      1
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "passA": [
+      4,
+      0
+     ],
+     "passB": [
+      4,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "passA": [
+      6,
+      0
+     ],
+     "passB": [
+      6,
+      0
+     ],
+     "fields": [
+      "alongside",
+      "waiting"
+     ]
+    }
+   ]
+  },
+  "rastanura": {
+   "name": "Ras Tanura, Saudi Arabia (Gulf)",
+   "cargo": "crude",
+   "counted": "one offshore terminal with four platforms; the onshore piers are not included",
+   "framesRead": 132,
+   "framesWhereBothPassesAgree": 132,
+   "monthlyMean": {
+    "2025-11": [
+     2.3,
+     10
+    ],
+    "2025-12": [
+     2.12,
+     8
+    ],
+    "2026-01": [
+     2.09,
+     11
+    ],
+    "2026-02": [
+     2.38,
+     8
+    ],
+    "2026-03": [
+     0.0,
+     5
+    ],
+    "2026-04": [
+     0.0,
+     2
+    ],
+    "2026-05": [
+     0.08,
+     12
+    ],
+    "2026-06": [
+     0.08,
+     12
+    ],
+    "2026-07": [
+     0.5,
+     10
+    ],
+    "2026-08": [
+     0.75,
+     12
+    ],
+    "2026-09": [
+     0.71,
+     14
+    ],
+    "2026-10": [
+     1.0,
+     11
+    ],
+    "2026-11": [
+     1.45,
+     11
+    ],
+    "2026-12": [
+     1.33,
+     6
+    ]
+   },
+   "frames": [
+    {
+     "date": "2025-11-02",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-04",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-07",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-14",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-17",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-19",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-22",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-24",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-27",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-29",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-06",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-14",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-17",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-19",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-22",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-26",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-27",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-29",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-01",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-03",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-06",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-08",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-11",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-13",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-16",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-18",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-21",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-31",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-02",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-05",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-15",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-17",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-20",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-22",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-25",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-27",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-07",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-14",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-22",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-27",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-29",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-04-13",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-01",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-03",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-05",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-06",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-13",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-18",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-21",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-23",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-25",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-26",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-28",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-31",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-02",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-05",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-07",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-12",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-14",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-15",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-17",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-20",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-22",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-25",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-27",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-02",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-04",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-07",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-10",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-12",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-15",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-17",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-20",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-22",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-24",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-01",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-11",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-13",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-14",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-16",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-19",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-24",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-29",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-31",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-02",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-03",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-05",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-08",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-10",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-13",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-15",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-18",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-20",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-22",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-23",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-25",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-28",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-30",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-03",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-08",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-13",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-15",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-18",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-20",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-23",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-28",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-30",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-01",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-02",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-04",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-07",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    }
+   ]
+  },
+  "basra": {
+   "name": "Basra offshore terminal, Iraq",
+   "cargo": "crude",
+   "counted": "the main offshore terminal only",
+   "framesRead": 80,
+   "framesWhereBothPassesAgree": 80,
+   "monthlyMean": {
+    "2025-11": [
+     2.83,
+     6
+    ],
+    "2025-12": [
+     3.67,
+     3
+    ],
+    "2026-01": [
+     3.29,
+     7
+    ],
+    "2026-02": [
+     3.0,
+     4
+    ],
+    "2026-03": [
+     1.0,
+     5
+    ],
+    "2026-04": [
+     0.0,
+     2
+    ],
+    "2026-05": [
+     0.0,
+     8
+    ],
+    "2026-06": [
+     0.14,
+     7
+    ],
+    "2026-07": [
+     1.5,
+     8
+    ],
+    "2026-08": [
+     2.29,
+     7
+    ],
+    "2026-09": [
+     2.86,
+     7
+    ],
+    "2026-10": [
+     3.14,
+     7
+    ],
+    "2026-11": [
+     3.5,
+     6
+    ],
+    "2026-12": [
+     3.0,
+     3
+    ]
+   },
+   "frames": [
+    {
+     "date": "2025-11-02",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-12",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-17",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-19",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-22",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-11-27",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-07",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-22",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2025-12-29",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-01",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-06",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-11",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-16",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-21",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-26",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-01-31",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-05",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-15",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-20",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-02-25",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-02",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-07",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-17",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-27",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-03-29",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-04-06",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-04-18",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-01",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-06",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-11",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-16",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-21",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-26",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-28",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-05-31",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-05",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-15",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-17",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-20",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-25",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-06-30",
+     "passA": [
+      0
+     ],
+     "passB": [
+      0
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-05",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-07",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-10",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-15",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-17",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-20",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-25",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-09",
+     "passA": [
+      1
+     ],
+     "passB": [
+      1
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-14",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-19",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-24",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-08-29",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-03",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-08",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-13",
+     "passA": [
+      2
+     ],
+     "passB": [
+      2
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-15",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-18",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-23",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-09-28",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-03",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-08",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-13",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-18",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-23",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-07",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "passA": [
+      4
+     ],
+     "passB": [
+      4
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "passA": [
+      3
+     ],
+     "passB": [
+      3
+     ],
+     "fields": [
+      "alongside"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "iran-forces",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "First working version. Being extended.",
+ "facts": [
+  {
+   "id": "iran-forces-f01",
+   "claim": "US intelligence agencies put the ballistic missiles Iran still holds at between 1,500 and 2,500, and say they have low confidence in that range.",
+   "value": "1,500-2,500",
+   "unit": "ballistic missiles (all ranges, US estimate)",
+   "trueFor": "mid-November 2026",
+   "status": "attributed",
+   "attribution": "US officials, reported by The Wall Street Journal and relayed by ynet",
+   "caveat": "The width of the range is the finding: officials did not know the figure to within a thousand missiles.",
+   "pages": [
+    "now",
+    "iran-military",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "ynet",
+     "title": "US intelligence: Iran retains up to 2,500 ballistic missiles",
+     "url": "https://www.ynetnews.com/article/hyz7en8czg",
+     "date": "2026-11-15",
+     "opened": true,
+     "quote": "The U.S. intelligence agencies estimate that Iran has between 1,500 and 2,500 ballistic missiles in its arsenal"
+    }
+   ]
+  },
+  {
+   "id": "iran-forces-f02",
+   "claim": "An Israeli security source put the stock able to reach Israel at more than 1,700 in early November.",
+   "value": "1,700+",
+   "unit": "ballistic missiles able to reach Israel",
+   "trueFor": "2026-11-03",
+   "status": "attributed",
+   "attribution": "Israeli security source, via the Alma Center",
+   "caveat": "Counts only missiles with the range to reach Israel, so it is not comparable with the US figure for all ballistic missiles.",
+   "pages": [
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "Alma Research and Education Center",
+     "title": "Iran's Missile Arsenal: Erosion, Rebuilding, Renewed Erosion, and a Further Attempt to Rebuild",
+     "url": "https://israel-alma.org/irans-missile-arsenal-erosion-rebuilding-renewed-erosion-and-a-further-attempt-to-rebuild/",
+     "date": "2026-11-12",
+     "opened": true,
+     "quote": "more than 1,700 ballistic missiles capable of reaching Israel"
+    }
+   ]
+  },
+  {
+   "id": "iran-forces-f03",
+   "claim": "US forces said they destroyed a second Iranian sea drone trying to lay mines in the Strait of Hormuz on 3 December, four days after the first.",
+   "value": "2",
+   "unit": "mine-laying sea drones destroyed",
+   "trueFor": "2026-11-29 to 2026-12-03",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "CENTCOM released video; it did not say how many such drones Iran has.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+     "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "American forces have destroyed a second Iranian mine-laying maritime drone"
+    }
+   ]
+  }
+ ],
+ "events": [],
+ "series": [],
+ "disputes": [],
+ "gaps": []
+}

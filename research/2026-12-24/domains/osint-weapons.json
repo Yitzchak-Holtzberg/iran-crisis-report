@@ -1,0 +1,3050 @@
+{
+ "slug": "osint-weapons",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Ten months in, the public record of what this war has destroyed is kept mostly by people outside government. The US inspector general printed a table of lost and damaged aircraft for the period to 30 June. The next report, published in early December, has no such table and says some information moved to a classified appendix. Congress's researchers had counted 81 US aircraft lost or damaged by 5 October. US officials have since told reporters that 51 MQ-9 drones are gone, while Iran claims to have shot down 60.\n\nSatellite pictures carry the most weight. The Associated Press tied more than 115 strikes to visible damage at 26 bases and other sites up to August, and found that radars were hit first. The same method shows Iran repairing itself: 50 of 69 bombed tunnel entrances were open again by the end of May, and building work was visible at two missile sites and 12 other bases in November. Pictures cannot show what still works inside. They are also harder to get, because Planet has withheld images of the region since the spring.\n\nDebris tells a second story. It ties US weapons to civilian deaths in Minab, Lamerd and, probably, the Kuhestak wedding house. It shows that Emirati-made drones were used against Iran, which the UAE has never acknowledged. It puts parts for an Iranian-designed missile, shipped from China, in containers bound for the Houthis. US officials say it has also turned up Nvidia computer modules inside Iranian drones, though they have shown no pictures.\n\nAt sea the evidence is thinnest. Since late August the US has reported rockets loaded with mines and two drone boats laying them. Iran says five ships hit mines on 13 December; the US says that is false. No independent analyst has identified the boats, and no recovered mine has been shown. The limpet-mine attack of 29 October and the loss of a Saudi F-15 on 16 September rest on firmer ground.\n\nThree questions stay open. Nobody outside the two militaries knows how many Iranian launchers survive, and claims run far ahead of pictures. No fragment supports Iran's claim that it fired its Qassem Basir missile at a warship. And several recent attacks, including the one that killed two Italians in Kuwait, have a known maker but no proven launcher.",
+ "facts": [
+  {
+   "id": "osint-weapons-f01",
+   "claim": "The last official public table of US aircraft losses stops at 30 June 2026 and lists four F-15Es, an A-10, an Apache and as many as 30 MQ-9 Reapers destroyed, plus other aircraft damaged.",
+   "value": "30",
+   "unit": "MQ-9 Reapers destroyed (upper figure in the official table)",
+   "trueFor": "2026-02-28 to 2026-06-30",
+   "status": "attributed",
+   "attribution": "US Central Command figures published by the Lead Inspector General",
+   "caveat": "The inspectors say they have not verified agency data. The table mixes 'damaged' and 'destroyed' for the seven KC-135 tankers.",
+   "pages": [
+    "forces",
+    "iran-military"
+   ],
+   "method": "Government table built from a Congressional Research Service count of 13 May and corrected by a Central Command comment of 24 August.",
+   "confidence": "high: primary document, though every figure is the US military's own",
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    },
+    {
+     "publisher": "Congressional Research Service (via EveryCRSReport)",
+     "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+     "url": "https://www.everycrsreport.com/reports/IN12692.html",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "Listed below are 81 fixed-wing or rotary-wing aircraft, including uncrewed aircraft systems"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f02",
+   "claim": "The next inspector general report, covering July to September 2026, prints no aircraft loss table and says some information was moved to a classified appendix.",
+   "value": "0",
+   "unit": "aircraft loss tables in the public report",
+   "trueFor": "2026-07-01 to 2026-09-30",
+   "status": "established",
+   "attribution": "",
+   "caveat": "No table does not mean no losses. Since 30 June the only running public ledgers are kept by Congress's researchers, reporters and volunteers.",
+   "pages": [
+    "forces",
+    "sources"
+   ],
+   "method": "We read the 30-page PDF in full and searched it for every aircraft type listed in the earlier table.",
+   "confidence": "high: read directly by this desk",
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, July 1, 2026-September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "classified appendix of this report."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f03",
+   "claim": "Congress's research service had counted 81 US aircraft lost or damaged by 5 October 2026, including 45 MQ-9s, 12 F-15Es and 7 KC-135s.",
+   "value": "81",
+   "unit": "US aircraft lost or damaged",
+   "trueFor": "2026-02-28 to 2026-10-05",
+   "status": "attributed",
+   "attribution": "Congressional Research Service, from Central Command statements and press reports",
+   "caveat": "The total adds lost and damaged aircraft together. Eight of the 12 F-15Es were lightly damaged on the ground in Jordan, not destroyed. The service says the number may be revised.",
+   "pages": [
+    "forces",
+    "now"
+   ],
+   "method": "List compiled from official statements and named press reports, one line per aircraft type; no imagery work of its own.",
+   "confidence": "moderate: transparent sourcing, but it depends on what officials disclosed",
+   "sources": [
+    {
+     "publisher": "Congressional Research Service (via EveryCRSReport)",
+     "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+     "url": "https://www.everycrsreport.com/reports/IN12692.html",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "Listed below are 81 fixed-wing or rotary-wing aircraft, including uncrewed aircraft systems"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f04",
+   "claim": "US officials told The New York Times that 51 MQ-9 Reapers and 18 MQ-1 Gray Eagles, 69 large drones in all, had been lost by early December 2026.",
+   "value": "69",
+   "unit": "large US drones lost, all causes",
+   "trueFor": "2026-02-28 to 2026-12-02",
+   "status": "attributed",
+   "attribution": "Unnamed US officials, via The New York Times",
+   "caveat": "We read this in summaries, not in the original. It covers all causes: shot down, crashed and hit on the ground. The Pentagon called the report mostly inaccurate, and Reuters put MQ-9 losses at 'as many as 40' on 14 December.",
+   "pages": [
+    "forces",
+    "now",
+    "iran-military"
+   ],
+   "method": "Officials' internal count, not an open-source count.",
+   "confidence": "moderate: anonymous but specific; it fits earlier tallies of 45 and 47 but not the later Reuters figure",
+   "sources": [
+    {
+     "publisher": "Militarnyi, citing The New York Times",
+     "title": "Iran Destroys Patriot Radar in Bahrain: U.S. Officials Acknowledge Loss - NYT",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "Of the 69, 18 were MQ-1 Gray Eagles and 51 were MQ-9 Reapers."
+    },
+    {
+     "publisher": "DroneXL",
+     "title": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
+     "url": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "counted 135 MQ-9s in Air Force inventory as of May 2026, against 351 reported in fiscal 2022"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f05",
+   "claim": "Iran's Revolutionary Guard claimed on 24 December 2026 to have shot down its 60th MQ-9, nine more than the total US officials have acknowledged from all causes.",
+   "value": "60",
+   "unit": "MQ-9 Reapers Iran says it has shot down",
+   "trueFor": "2026-12-24",
+   "status": "attributed",
+   "attribution": "Islamic Revolutionary Guard Corps",
+   "caveat": "A belligerent's claim. Many claims come with video of a falling aircraft, but there is no public list of wreck serial numbers that would let anyone check for double counting.",
+   "pages": [
+    "iran-military",
+    "forces"
+   ],
+   "method": "Iranian state media statement; compared by this desk with US counts of 45, 47 and 51.",
+   "confidence": "low: no independent body has matched the claims one by one",
+   "sources": [
+    {
+     "publisher": "Tasnim News Agency",
+     "title": "IRGC Downs 60th US MQ-9 Drone in Southern Iran",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran",
+     "date": "2026-12-24",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "Militarnyi, citing The New York Times",
+     "title": "Iran Destroys Patriot Radar in Bahrain: U.S. Officials Acknowledge Loss - NYT",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "The New York Times' sources have now confirmed that one radar was destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f06",
+   "claim": "Photographs and satellite images show an E-3 Sentry radar aircraft, serial 81-0005, wrecked at Prince Sultan Air Base, although the official table still calls it 'damaged'.",
+   "value": "1",
+   "unit": "E-3 Sentry radar aircraft",
+   "trueFor": "strike in March 2026; still listed as damaged in September",
+   "status": "disputed",
+   "attribution": "The War Zone and the Congressional Budget Office treat it as lost; the inspector general table says damaged",
+   "caveat": "Whether an aircraft is 'lost' is an accounting choice as well as a physical fact.",
+   "pages": [
+    "forces"
+   ],
+   "method": "Ground photographs of the burnt airframe matched to satellite images of the ramp; the tail number identifies the aircraft.",
+   "confidence": "high on the damage, moderate on the final status",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Every American Aircraft Lost Or Damaged During The Iran War Visualized",
+     "url": "https://www.twz.com/air/every-american-aircraft-lost-or-damaged-during-the-iran-war-visualized",
+     "date": "2026-09-22",
+     "opened": true,
+     "quote": "The CBO report is more candid, categorizing the Sentry as lost in battle and assigning a $500 million replacement value."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    },
+    {
+     "publisher": "Associated Press (via The Boston Globe)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.bostonglobe.com/2026/10/31/nation/iran-targeted-us-mideast-bases/",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "Major providers with U.S. contracts have blocked or delayed public release of satellite imagery"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f07",
+   "claim": "Volunteer video analysts identified four US H-60 helicopters hit by Iranian weapons in the twelve days after 10 September 2026, losses the US military had not listed publicly.",
+   "value": "4",
+   "unit": "H-60 helicopters hit",
+   "trueFor": "2026-09-10 to 2026-09-22",
+   "status": "attributed",
+   "attribution": "MATA, a volunteer research group, and the flight tracker known as DefenceGeek, via The War Zone",
+   "caveat": "Identified as 'likely' UH-60M or L models from the video. Hit does not mean destroyed, and crews and places are not given.",
+   "pages": [
+    "forces"
+   ],
+   "method": "Frame-by-frame review of open-source strike videos, matching airframe shape to the H-60 family.",
+   "confidence": "moderate: expert visual match, no official confirmation",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Every American Aircraft Lost Or Damaged During The Iran War Visualized",
+     "url": "https://www.twz.com/air/every-american-aircraft-lost-or-damaged-during-the-iran-war-visualized",
+     "date": "2026-09-22",
+     "opened": true,
+     "quote": "His team at @MATA_osint reviewed open-source videos and identified them as H-60 models, likely UH-60M/L variants."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f08",
+   "claim": "Associated Press tied more than 115 drone or missile strikes by Iran and allied militias to damaged or destroyed structures at 26 US-used bases and other sites up to the end of August 2026.",
+   "value": "115",
+   "unit": "strikes linked to visible damage (minimum)",
+   "trueFor": "2026-02-28 to 2026-08-31",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It counts only strikes that Iran or its allies claimed and that AP could link to damage. It is not a count of all strikes or all damage, and it stops in August.",
+   "pages": [
+    "forces",
+    "iran-military",
+    "now"
+   ],
+   "method": "Satellite images from several suppliers compared before and after, checked with four regional officials and independent assessments.",
+   "confidence": "high: independent imagery plus officials; Central Command declined to comment on the findings",
+   "sources": [
+    {
+     "publisher": "Associated Press (via The Boston Globe)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.bostonglobe.com/2026/10/31/nation/iran-targeted-us-mideast-bases/",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "The AP independently verified damage to American targets using satellite imagery from multiple providers"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f09",
+   "claim": "A separate Wall Street Journal review found 274 damaged structures at 24 installations with a US presence in the war's first six months.",
+   "value": "274",
+   "unit": "damaged structures",
+   "trueFor": "2026-02-28 to about 2026-08-31",
+   "status": "attributed",
+   "attribution": "The Wall Street Journal, as summarised by HuffPost and TRT World",
+   "caveat": "Structures, not strikes, so it cannot be compared directly with AP's 115. We read summaries, not the original.",
+   "pages": [
+    "forces"
+   ],
+   "method": "Satellite images, Iranian military statements and interviews with US officials; CSIS reviewed the building list and priced it at more than $4 billion.",
+   "confidence": "moderate to high: independent imagery, read second hand",
+   "sources": [
+    {
+     "publisher": "HuffPost (via Yahoo News), summarising The Wall Street Journal",
+     "title": "Iranian Strikes Caused At Least $5 Billion In Damage To U.S. Military Bases: WSJ",
+     "url": "https://sg.news.yahoo.com/iranian-strikes-caused-least-5-151637379.html",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "274 damaged structures at 24 installations"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f10",
+   "claim": "Iran struck radars first: within days of 28 February, images showed hits on a missile-defence radar in Jordan and an early-warning radar in Qatar, and later reporting treats the Jordan radar as destroyed.",
+   "value": "2",
+   "unit": "major US-made radars with visible damage",
+   "trueFor": "2026-02-28 to 2026-03-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Commercial images show scorch marks and damaged panels, not whether the electronics inside still work. The Qatar radar may be damaged rather than destroyed.",
+   "pages": [
+    "iran-military",
+    "forces"
+   ],
+   "method": "Before-and-after Planet images of each radar site, read by The War Zone and Middlebury, then confirmed in part by officials.",
+   "confidence": "high that they were hit; moderate on destruction",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Attacks On Critical Missile Defense Radars Are A Wake-Up Call",
+     "url": "https://www.twz.com/news-features/iranian-attacks-on-critical-missile-defense-radars-are-a-wake-up-call",
+     "date": "2026-03-07",
+     "opened": true,
+     "quote": "At least one of the radar's three arrays was hit."
+    },
+    {
+     "publisher": "Associated Press (via The Boston Globe)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.bostonglobe.com/2026/10/31/nation/iran-targeted-us-mideast-bases/",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "A radar was hit in Jordan and said to be destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f11",
+   "claim": "Two US officials confirmed that a Patriot radar in Bahrain was destroyed on 21 November 2026, weeks after which the Pentagon still disputed the report without addressing the radar.",
+   "value": "1",
+   "unit": "Patriot radar",
+   "trueFor": "2026-11-21",
+   "status": "attributed",
+   "attribution": "Two unnamed US officials, via The New York Times",
+   "caveat": "Iran claimed two radars, at Riffa and Awali. The officials confirmed one and did not say where. No public satellite image of the wreck has been found.",
+   "pages": [
+    "forces",
+    "iran-military"
+   ],
+   "method": "Official admission to reporters, prompted by an Iranian claim; not an open-source visual confirmation.",
+   "confidence": "moderate: two officials, no image",
+   "sources": [
+    {
+     "publisher": "Militarnyi, citing The New York Times",
+     "title": "Iran Destroys Patriot Radar in Bahrain: U.S. Officials Acknowledge Loss - NYT",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "The New York Times' sources have now confirmed that one radar was destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f12",
+   "claim": "An early claim that Iran had destroyed a US AN/TPS-59 radar in Bahrain was wrong: images showed the targets were satellite communications terminals.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-02-28 to 2026-03-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The strike and the damage were real; only the label was wrong.",
+   "pages": [
+    "sources",
+    "forces"
+   ],
+   "method": "New York Times comparison of imagery with the shape and position of known equipment, reported by The War Zone.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Attacks On Critical Missile Defense Radars Are A Wake-Up Call",
+     "url": "https://www.twz.com/news-features/iranian-attacks-on-critical-missile-defense-radars-are-a-wake-up-call",
+     "date": "2026-03-07",
+     "opened": true,
+     "quote": "At least one of the radar's three arrays was hit."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f13",
+   "claim": "Middlebury analysts judged with moderate-to-high confidence that a blast which injured 32 people in Bahrain on 9 March 2026 came from a Patriot missile fired by a US battery.",
+   "value": "32",
+   "unit": "people injured",
+   "trueFor": "2026-03-09",
+   "status": "disputed",
+   "attribution": "Sam Lair, Michael Duitsman and Jeffrey Lewis for Reuters; Bahrain and US Central Command reject it",
+   "caveat": "No missile fragments were seen. Bahrain called the claim factually incorrect and Central Command called it a lie.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "method": "A geolocated apartment-block video of the missile's flight, satellite images of launchers at Riffa, and the pattern of damage on four streets.",
+   "confidence": "moderate: strong geometry, no fragments",
+   "sources": [
+    {
+     "publisher": "Reuters (via Military Times)",
+     "title": "Patriot missile involved in Bahrain blast likely US-operated, analysis finds",
+     "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/",
+     "date": "2026-03-23",
+     "opened": true,
+     "quote": "Reuters and the Middlebury researchers were unable to obtain or review any visual evidence of missile or drone fragments."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f14",
+   "claim": "By one count, about 50 of the 66 Iranian ballistic missiles that hit civilian targets in Israel in the first weeks carried cluster warheads and at least 16 carried a single warhead.",
+   "value": "50",
+   "unit": "missiles with cluster warheads (approximate)",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "Ralph Savelsberg, Netherlands Defence Academy, in Breaking Defense",
+   "caveat": "Counts only missiles that hit civilian targets. Uzi Rubin's count, 64 of 77 impacts, uses all impacts and gives a higher share.",
+   "pages": [
+    "iran-military",
+    "human-cost"
+   ],
+   "method": "Compiled from published reports of impacts, with a link to the Times of Israel; the article does not say how each warhead was classed.",
+   "confidence": "moderate: method not set out, but a second specialist's count points the same way",
+   "sources": [
+    {
+     "publisher": "Breaking Defense",
+     "title": "Six key takeaways about Iran's missiles two months into the war",
+     "url": "https://breakingdefense.com/2026/05/six-key-takeaways-about-irans-missiles-two-months-into-the-war/",
+     "date": "2026-05-13",
+     "opened": true,
+     "quote": "At least sixteen of these had unitary warheads, while roughly 50 had cluster warheads."
+    },
+    {
+     "publisher": "Warsight",
+     "title": "Analysing Iranian missile and UAV use",
+     "url": "https://warsight.com/2026/05/18/analysing-iranian-missile-and-uav-use/",
+     "date": "2026-05-18",
+     "opened": true,
+     "quote": "Of the 77 that impacted, 64 carried cluster warheads, Rubin said."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f15",
+   "claim": "Of 24 people killed in Israel by the missiles in that count, 14 died from single warheads and 10 from cluster warheads, although cluster missiles were three times as common.",
+   "value": "24",
+   "unit": "deaths in Israel attributed to ballistic missiles in the sample",
+   "trueFor": "2026-02-28 to 2026-04-08",
+   "status": "attributed",
+   "attribution": "Ralph Savelsberg in Breaking Defense",
+   "caveat": "Deaths depend heavily on whether people reached shelter. The sample ends with the April ceasefire.",
+   "pages": [
+    "human-cost",
+    "iran-military"
+   ],
+   "method": "Published reports of deaths divided by the reported warhead type; the article does not set out how each was classed.",
+   "confidence": "moderate: small numbers and no stated method",
+   "sources": [
+    {
+     "publisher": "Breaking Defense",
+     "title": "Six key takeaways about Iran's missiles two months into the war",
+     "url": "https://breakingdefense.com/2026/05/six-key-takeaways-about-irans-missiles-two-months-into-the-war/",
+     "date": "2026-05-13",
+     "opened": true,
+     "quote": "with cluster munitions killing 10 and conventional missiles killing 14 people."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f16",
+   "claim": "The strike on a wedding house in Kuhestak on 1 September 2026 was probably a US glide bomb: specialists consulted by three news organisations pointed to a JSOW or a 500 lb air-dropped munition.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-09-01",
+   "status": "disputed",
+   "attribution": "Trevor Ball, Gareth Collett and Sebastian Schutte for Reuters; The New York Times and The Washington Post separately name the JSOW",
+   "caveat": "None of the outlets could prove that the fragments shown on Iranian media came from the house itself. The US says it is investigating and also raises an errant Iranian interceptor.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "method": "Verified video and photographs of the roof hole and blast, measured distance to a communications tower hit in the same raid, and tail-fin and bolt-hole matches to known JSOW wreckage.",
+   "confidence": "moderate to high on a US weapon; moderate on the exact type",
+   "sources": [
+    {
+     "publisher": "Reuters (via Arab News)",
+     "title": "Deadly strike on Iranian wedding was likely a direct hit by a US munition, analysis shows",
+     "url": "https://www.arabnews.com/middle-east/deadly-strike-on-iranian-wedding-was-likely-a-direct-hit-by-a-us-munition-analysis-shows-3000458",
+     "date": "2026-09-04",
+     "opened": true,
+     "quote": "Reuters could not verify that the fragments came from the attack on the house in Kuhestak."
+    },
+    {
+     "publisher": "The Washington Post (via The Spokesman-Review)",
+     "title": "Deadly Iran wedding strike likely due to U.S. bomb missing a nearby target",
+     "url": "https://www.spokesman.com/stories/2026/sep/06/deadly-iran-wedding-strike-likely-due-to-us-bomb-m/",
+     "date": "2026-09-06",
+     "opened": true,
+     "quote": "U.S. glide bombs known as Joint Standoff Weapons, or JSOW."
+    },
+    {
+     "publisher": "SBS News, summarising The New York Times",
+     "title": "Bomb That Struck Iran Wedding, Causing 72 Casualties, Analyzed as US Weapon",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008736578",
+     "date": "2026-09-03",
+     "opened": true,
+     "quote": "the tail fin recovered from the site matched the shape of JSOW wreckage"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f17",
+   "claim": "US Gator scatterable anti-tank mines were found in and around the village of Kafari near Shiraz in March 2026.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Bellingcat could not count the mines or dispensers. The US Defense Department did not answer whether it dropped them. Reported deaths come from Iranian media.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "method": "Photographs and video from Iranian media, geolocated to the village; three specialists recognised the BLU-91/B mine by its shape and square adaptor.",
+   "confidence": "high on the type, high on the place",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "Evidence Points to US Scattering Mines over Iranian Village",
+     "url": "https://www.bellingcat.com/news/2026/03/26/us-iran-mines-israel-village-missile-munitions-weapons-war-conflict/",
+     "date": "2026-03-26",
+     "opened": true,
+     "quote": "Three experts told Bellingcat the munitions appeared to be air-delivered US-made Gator anti-tank mines."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f18",
+   "claim": "Drones made in the United Arab Emirates were used against Iran: two independent imagery analyses matched wreckage found there from late March 2026 to Emirati designs and an Emirati warhead.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03 to 2026-07",
+   "status": "attributed",
+   "attribution": "Armament Research Services and Fenix Insight",
+   "caveat": "The UAE has not publicly acknowledged attacking Iran. The exact drone names are unknown, and some wreckage was first reported as Israeli.",
+   "pages": [
+    "reactions",
+    "forces",
+    "iran-military"
+   ],
+   "method": "Photographs of wreckage published by Iranian media compared with an exhibition model of the Halcon 'Modamer' warhead and known UAE airframes.",
+   "confidence": "moderate to high: two separate teams, same conclusion",
+   "sources": [
+    {
+     "publisher": "Armament Research Services",
+     "title": "Emirati One-way Attack (OWA) Unmanned Aerial Vehicles (UAVs) in Iran & Sudan",
+     "url": "https://armamentresearch.com/emirati-one-way-attack-owa-unmanned-aerial-vehicles-uavs-in-iran-sudan/",
+     "date": "",
+     "opened": false,
+     "quote": "the identification of the remnants of probable TMID-0015 UAVs represents the earliest public evidence of Emirati participation in the war thus far"
+    },
+    {
+     "publisher": "Fenix Insight",
+     "title": "Imagery analysis of suspected UAE-origin drones in Iran and Sudan",
+     "url": "https://www.fenixinsight.com/blog/situation-reports/imagery-analysis-of-suspected-uae-origin-drones-in-iran-and-sudan",
+     "date": "2026-08-27",
+     "opened": true,
+     "quote": "the available imagery strongly supports the view that the UAE did in fact launch its indigenous OWA drones against Iran"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f19",
+   "claim": "An Israeli jet-powered munition that no government has named has been documented in Lebanon, Gaza and Iran.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03 to 2026-04",
+   "status": "attributed",
+   "attribution": "Armament Research Services",
+   "caveat": "Identified as Israeli by circumstance and construction, not by an official statement. Its closest public relative is the American AGM-190 Black Arrow.",
+   "pages": [
+    "forces"
+   ],
+   "method": "Remnants photographed in three places and compared with each other; a small turbojet engine is the main clue.",
+   "confidence": "moderate: we read the search extract, not the full report",
+   "sources": [
+    {
+     "publisher": "Armament Research Services",
+     "title": "Unidentified Israeli Munition Documented in Lebanon, Gaza & Iran",
+     "url": "https://armamentresearch.com/unidentified-israeli-munition-documented-in-lebanon-gaza-iran/",
+     "date": "2026-04-27",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f20",
+   "claim": "A photograph from Tehran shows the guidance section of a JDAM bomb kit, linking US-made guidance to the March strikes that Amnesty International says killed at least 41 civilians in three neighbourhoods.",
+   "value": "41",
+   "unit": "civilians killed in three strikes (minimum)",
+   "trueFor": "2026-03-01 to 2026-03-13",
+   "status": "attributed",
+   "attribution": "Amnesty International",
+   "caveat": "JDAM kits are used by both US and Israeli forces, so the fragment cannot show which of them struck. Neither has confirmed the three attacks.",
+   "pages": [
+    "human-cost"
+   ],
+   "method": "60 videos verified, satellite images compared, two residents interviewed, and one state-media photograph of the fragment examined by weapons specialists.",
+   "confidence": "high on the part, low on which air force dropped it",
+   "sources": [
+    {
+     "publisher": "Amnesty International",
+     "title": "USA/Israel/Iran: Investigation into US-Israeli strikes on Tehran neighbourhoods reveals devastating civilian harm",
+     "url": "https://www.amnesty.org/en/latest/news/2026/09/usa-israel-iran-investigation-into-us-israeli-strikes-on-tehran-neighbourhoods-reveals-devastating-civilian-harm/",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "consistent with a component of a Joint Direct Attack Munition (JDAM)."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f21",
+   "claim": "Nvidia Jetson Orin and Jetson Thor computer modules were found inside Iranian-made drones recovered after attacks on US forces, according to US defence officials.",
+   "value": "2",
+   "unit": "Nvidia module types reported",
+   "trueFor": "examined in August 2026; reported 2026-12-22",
+   "status": "attributed",
+   "attribution": "Unnamed US defence officials, via The New York Times",
+   "caveat": "No photographs, part numbers or drone count were published. The report does not say Nvidia sold the parts to Iran; officials describe smuggling through China and Southeast Asia.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "US intelligence examined partly intact drones that failed to explode. No outside laboratory has published a teardown.",
+   "confidence": "moderate: specific but anonymous, and read second hand",
+   "sources": [
+    {
+     "publisher": "The Independent (via Yahoo News UK), citing The New York Times",
+     "title": "Nvidia chips found in Iranian drone that attacked US soldiers",
+     "url": "https://uk.news.yahoo.com/nvidia-chips-found-iranian-drone-001303536.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "U.S. intelligence examined the wreckage in August and found the Nvidia Jetson chips inside."
+    },
+    {
+     "publisher": "DroneXL, summarising The New York Times",
+     "title": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+     "url": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "We oppose the use of our products by any adverse military, and support efforts to combat diversion and misuse."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f22",
+   "claim": "A Russian-made Kometa satellite-navigation unit was reported in the wreck of the Shahed drone that hit the British base at Akrotiri, Cyprus, in early March 2026.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03-01 to 2026-03-08",
+   "status": "unverified",
+   "attribution": "The Times, via the Cyprus Mail",
+   "caveat": "Reports disagree on whether it was a Kometa-B or a Kometa-M. The parts went to a British laboratory and we found no published result.",
+   "pages": [
+    "iran-military",
+    "background"
+   ],
+   "method": "Wreckage recovered at the base; the press named the part before laboratory results.",
+   "confidence": "low to moderate: one newspaper's sources, no official confirmation found",
+   "sources": [
+    {
+     "publisher": "Cyprus Mail, citing The Times",
+     "title": "Drone which hit Cyprus 'contained Russian technology'",
+     "url": "https://cyprus-mail.com/2026/03/08/drone-which-hit-cyprus-contained-russian-technology",
+     "date": "2026-03-08",
+     "opened": true,
+     "quote": "a Russian-made Kometa-B navigation system"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f23",
+   "claim": "Italy says the drone that killed two Italian air-defence technicians in Kuwait on 26 November 2026 was made in Iran, but not that Iran launched it.",
+   "value": "2",
+   "unit": "Italian technicians killed",
+   "trueFor": "2026-11-26",
+   "status": "attributed",
+   "attribution": "Italian foreign minister Antonio Tajani",
+   "caveat": "The drone model has not been named and no images of the debris have been published with an analysis. Iran denies responsibility and offered to join an inquiry.",
+   "pages": [
+    "human-cost",
+    "iran-military"
+   ],
+   "method": "Official statement that investigators had established the origin; the evidence was not published.",
+   "confidence": "moderate on origin, unknown on who launched it",
+   "sources": [
+    {
+     "publisher": "Arab Times",
+     "title": "Iran-made drone killed two Italian technicians in Kuwait",
+     "url": "https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "this did not necessarily mean it had been launched from Iranian territory or by Iranian forces"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f24",
+   "claim": "Iraq seized 181 attack drones in three Baghdad warehouses in mid-December 2026, including 70 Meraj-532s, 15 jet-powered Hadid-110s and 4 Shahed-136s.",
+   "value": "181",
+   "unit": "drones seized",
+   "trueFor": "2026-12-17",
+   "status": "attributed",
+   "attribution": "Iraq's Counter-Terrorism Service",
+   "caveat": "57 of the 181 are listed only as 'various types', and the service named no owner. One listed type, 'Shahed-1010', matches no publicly documented model.",
+   "pages": [
+    "iran-military",
+    "reactions"
+   ],
+   "method": "Official inventory with 17 photographs, compared by reporters with known Iranian types.",
+   "confidence": "high that Iranian-pattern drones were seized; moderate on the exact counts",
+   "sources": [
+    {
+     "publisher": "DroneXL",
+     "title": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
+     "url": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "181 drones of various types."
+    },
+    {
+     "publisher": "The National",
+     "title": "Iraq's Counter-Terrorism Service seizes 181 drones from Baghdad warehouses",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/iraqs-counter-terrorism-service-seizes-181-drones-from-baghdad-warehouses/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "precise intelligence information"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f25",
+   "claim": "Iran says it fired the Qassem Basir ballistic missile in combat for the first time in September 2026, at a US warship, but no debris, image or hit has been confirmed.",
+   "value": "0",
+   "unit": "publicly confirmed fragments or hits",
+   "trueFor": "2026-09-05 to 2026-12-24",
+   "status": "unverified",
+   "attribution": "Islamic Revolutionary Guard Corps",
+   "caveat": "US Central Command confirmed ballistic missiles were fired at its ships and missed. It did not name the type.",
+   "pages": [
+    "iran-military",
+    "hormuz"
+   ],
+   "method": "Iranian claim only. We searched for wreckage, impact video and analyst identifications and found none.",
+   "confidence": "low on the claim; moderate on our negative finding",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Where Are The Aircraft Carriers?: September 9, 2026",
+     "url": "https://www.twz.com/sea/where-are-the-american-aircraft-carriers-september-9-2026",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "If true, it would represent the first known combat employment of the ASBM since it was unveiled in May 2025."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f26",
+   "claim": "US Central Command video shows two Iranian sea drones destroyed on 29 November and 3 December 2026 while, the command says, trying to lay mines in the Strait of Hormuz.",
+   "value": "2",
+   "unit": "mine-laying sea drones destroyed",
+   "trueFor": "2026-11-29 to 2026-12-03",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "The clips are seconds long. No independent analyst has published the drone's type, the mine's type, or proof that a mine was aboard.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "method": "Aerial strike video released by the US military; nothing recovered or shown afterwards.",
+   "confidence": "moderate that boats were destroyed; low on what they carried",
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone This Week",
+     "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "has received confirmed information on 156 vessels being damaged since the start of the war and 91 seafarers injured or killed."
+    },
+    {
+     "publisher": "US Central Command (DVIDS)",
+     "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone",
+     "url": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "attempting to lay mines in the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f27",
+   "claim": "The US inspector general reported that no vessel struck an Iranian naval mine in the Strait of Hormuz between July and September 2026, against Iran's later claim that five ships hit mines on 13 December.",
+   "value": "0",
+   "unit": "vessels reported to have struck mines",
+   "trueFor": "2026-07-01 to 2026-09-30",
+   "status": "disputed",
+   "attribution": "US Central Command, via the inspector general; Iran's Revolutionary Guard says otherwise for December",
+   "caveat": "The two statements cover different periods. Central Command called the December claim false. No ship owner or maritime agency had confirmed a mine strike.",
+   "pages": [
+    "hormuz"
+   ],
+   "method": "Military reporting to an auditor; for December, two belligerent statements with no image of hull damage.",
+   "confidence": "moderate for July to September; low for December",
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, July 1, 2026-September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "vessels struck Iranian naval mines in the Strait of Hormuz during the quarter."
+    },
+    {
+     "publisher": "ANI",
+     "title": "CENTCOM, IRGC trade competing claims over five vessels hitting naval mines in Strait of Hormuz",
+     "url": "https://www.aninews.in/news/world/us/centcom-irgc-trade-competing-claims-over-five-vessels-hitting-naval-mines-in-strait-of-hormuz20261214034758/",
+     "date": "2026-12-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f28",
+   "claim": "US forces said they destroyed two launchers on Larak Island on 30 August 2026 as crews prepared to fire rockets carrying sea mines, a method nobody had seen Iran use in war before.",
+   "value": "2",
+   "unit": "launchers struck",
+   "trueFor": "2026-08-30",
+   "status": "attributed",
+   "attribution": "US Central Command",
+   "caveat": "The video circulating of the Fajr-5 mine rocket is an Iranian demonstration from January 2025, not the Larak launch. Specialists disagree on whether it works and on what kind of mine it carries.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "method": "Official statement, plus an older Iranian demonstration video that analysts use to infer the rocket and mine type.",
+   "confidence": "moderate on the strike; low on the weapon's performance",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Launchers Struck By U.S. Held Exotic And Highly Concerning Rocket-Delivered Sea Mines",
+     "url": "https://www.twz.com/sea/iranian-launchers-struck-by-u-s-held-exotic-and-highly-concerning-rocket-delivered-sea-mines",
+     "date": "2026-08-31",
+     "opened": true,
+     "quote": "I can confirm that earlier today U.S. forces struck two Iranian launchers on Larak Island."
+    },
+    {
+     "publisher": "France 24",
+     "title": "Has Iran modified its rocket systems to fire mines into the Strait of Hormuz?",
+     "url": "https://www.france24.com/en/middle-east/20260903-has-iran-modified-its-rocket-systems-to-fire-mines-into-the-strait-of-hormuz",
+     "date": "2026-09-03",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Covert Shores (H I Sutton)",
+     "title": "Guide To Iran's Naval Mines",
+     "url": "https://www.hisutton.com/Iranian-Naval-Mines.html",
+     "date": "2026-03-16",
+     "opened": true,
+     "quote": "There have been reports from Iran of the IRGC using the Fajr-5 333mm MLRS"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f29",
+   "claim": "Two limpet mines set fire to the engine room of the tanker Louise 1 on 29 October 2026, the first reported successful use of such mines in the region since June 2019.",
+   "value": "2",
+   "unit": "limpet mines placed",
+   "trueFor": "2026-10-29",
+   "status": "attributed",
+   "attribution": "Three maritime security sources, via Reuters; also Al-Monitor and the Financial Times",
+   "caveat": "Reuters said it was not immediately clear who was behind it, and the US has not blamed Iran. Two sources said an earlier attempt in September failed because the devices did not go off.",
+   "pages": [
+    "hormuz"
+   ],
+   "method": "The crew told UKMTO that a small boat fixed two devices to the hull above the waterline; security firms judged them limpet mines. We found no published photograph of the mines.",
+   "confidence": "moderate: several security sources, no image",
+   "sources": [
+    {
+     "publisher": "Reuters (via gCaptain)",
+     "title": "Tanker in Strait of Hormuz Hit by Limpet Mines, Security Sources Say",
+     "url": "https://gcaptain.com/tanker-in-strait-of-hormuz-hit-by-limpet-mines-security-sources-say/",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": "was targeted with limpet mines, according to assessments from three maritime security sources."
+    },
+    {
+     "publisher": "Al-Monitor",
+     "title": "Limpet mine attack in Hormuz suggests Iran may be shifting tactics",
+     "url": "https://www.al-monitor.com/originals/2026/10/limpet-mine-attack-hormuz-suggests-iran-may-be-shifting-tactics",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": "first reportedly successful use of the weapon by Iran in the region's waters since June 2019."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Iran Used Limpet Mine Placed On Ship's Hull In Latest Strait Of Hormuz Attack: Report",
+     "url": "https://www.twz.com/news-features/iran-used-limpet-mine-placed-on-ships-hull-in-latest-strait-of-hormuz-attack-report",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f30",
+   "claim": "UKMTO, the British-run shipping warning service, had verified 156 vessels damaged and 91 seafarers injured or killed since the war began, as of early December 2026.",
+   "value": "156",
+   "unit": "vessels damaged",
+   "trueFor": "2026-02-28 to 2026-12-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "UKMTO says it knows of incidents it cannot verify, so this is a floor. It covers all weapons, and often records only an 'unknown projectile'.",
+   "pages": [
+    "hormuz",
+    "human-cost"
+   ],
+   "method": "Reports from ships' masters and company security officers, checked with navies.",
+   "confidence": "high as a minimum count",
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone This Week",
+     "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "has received confirmed information on 156 vessels being damaged since the start of the war and 91 seafarers injured or killed."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f31",
+   "claim": "Three Corsair sea drones hit Bandar Abbas naval base on 12 July 2026, and analysts recognised the target in the US video as a Ghadir-class midget submarine on a cradle.",
+   "value": "3",
+   "unit": "US sea drones used",
+   "trueFor": "2026-07-12",
+   "status": "attributed",
+   "attribution": "US Central Command for the strike; The War Zone and Navy Lookout for the submarine type",
+   "caveat": "No image after the strike has been published, so whether the submarine was destroyed is unknown.",
+   "pages": [
+    "iran-military",
+    "forces"
+   ],
+   "method": "Hull shape and size compared with known Ghadir boats in the Central Command video.",
+   "confidence": "high on the target type; low on the result",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Kamikaze Drone Boats Used By U.S. In Combat For The First Time (Updated)",
+     "url": "https://www.twz.com/sea/kamikaze-drone-boats-used-by-u-s-in-combat-for-the-first-time",
+     "date": "2026-07-13",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "Navy Lookout",
+     "title": "First sea drone attack by US forces strikes Iranian submarine base",
+     "url": "https://www.navylookout.com/first-sea-drone-attack-by-us-forces-strikes-iranian-submarine-base/",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f32",
+   "claim": "Iran captured an American underwater drone on 8 September 2026: photographs show an Anduril Dive-LD, and the maker confirmed it had lost one.",
+   "value": "1",
+   "unit": "Dive-LD underwater drone",
+   "trueFor": "2026-09-08",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A US official said the vehicle malfunctioned. It did not say Iran holds it, and Iran's claim to have hunted it down is not shown.",
+   "pages": [
+    "forces",
+    "hormuz"
+   ],
+   "method": "Worn lettering on the hull in photographs from Iranian media read as 'Dive-LD', then confirmed by the manufacturer's statement.",
+   "confidence": "high: image and maker agree",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Everything We Know About The U.S. Navy's Submersible Drone Iran Just Captured",
+     "url": "https://www.twz.com/sea/everything-we-know-about-the-u-s-navys-submersible-drone-iran-just-captured",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f33",
+   "claim": "Explosive sea drones struck at least two tankers in March 2026: the Sonangol Namibe off Kuwait and the Safesea Vishnu, which was lost.",
+   "value": "2",
+   "unit": "tankers struck (minimum)",
+   "trueFor": "2026-03",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Covers only the first weeks. We found no later public tally of Iranian sea-drone hits by the same analyst.",
+   "pages": [
+    "hormuz",
+    "iran-military"
+   ],
+   "method": "Attack video and hull-damage photographs studied by naval analyst H I Sutton, including a command boat filming at close range.",
+   "confidence": "moderate to high",
+   "sources": [
+    {
+     "publisher": "Covert Shores (H I Sutton)",
+     "title": "Mounting Ship Losses To Explosive USVs",
+     "url": "https://www.hisutton.com/Explosive-USVs.html",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "Iranian uncrewed surface vessels (USVs) appear to have struck several times as Iran retaliates against the US-Israeli attack."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f34",
+   "claim": "Iranian pictures and statements give two different hull numbers, 323 and 307, for US Corsair sea drones captured in December 2026, which points to at least two losses; the US has confirmed none.",
+   "value": "2",
+   "unit": "different hull numbers shown or stated by Iran",
+   "trueFor": "2026-12-05 to 2026-12-15",
+   "status": "attributed",
+   "attribution": "Islamic Revolutionary Guard Corps",
+   "caveat": "Iran called the second of these its third capture. Hull number 323 is visible in Iranian footage; we have only Iran's word for 307. A number alone does not prove how the boat was lost.",
+   "pages": [
+    "forces",
+    "hormuz"
+   ],
+   "method": "Reading hull numbers and the boat's shape in images released by Fars and other Iranian media, then comparing them.",
+   "confidence": "moderate for one craft, low to moderate for two",
+   "sources": [
+    {
+     "publisher": "SOFX",
+     "title": "Iran Releases Photo of Beached U.S. Corsair, Claims IRGC Hijacked F-16 Rescue Drone",
+     "url": "https://www.sofx.com/iran-releases-photo-of-beached-u-s-corsair-claims-irgc-hijacked-f-16-rescue-drone/",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "with the hull number 323 visible from several angles in footage the IRGC circulated."
+    },
+    {
+     "publisher": "Press TV (Iranian state media)",
+     "title": "IRGC Navy captures third US sea drone in Strait of Hormuz",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/15/783272/irgc-navy-captures-third-us-unmanned-surface-vessel-in-strait-of-hormuz",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "bearing hull number 307, was targeted in the early hours of the day."
+    },
+    {
+     "publisher": "Baird Maritime",
+     "title": "Iran's IRGC Navy claims seizure of US sea drone during F-16 pilot rescue in Hormuz",
+     "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/saronic-corsair-hormuz-seizure-claim",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f35",
+   "claim": "The Houthis are trying to build long-range ballistic missiles at home: investigators found seven machined parts for a Khaibarshekan-type missile in four containers shipped from China and stopped at Aden.",
+   "value": "7",
+   "unit": "purpose-made missile parts",
+   "trueFor": "shipped June and October 2025; documented July 2026",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The paperwork names a Chinese metal firm, but investigators have not traced the parts to it. How far production has got is unknown.",
+   "pages": [
+    "yemen",
+    "iran-military"
+   ],
+   "method": "Field investigators' reconstruction of where each part fits in the missile, with shipping papers and photographs.",
+   "confidence": "high on what the parts are for; moderate on the supplier",
+   "sources": [
+    {
+     "publisher": "Conflict Armament Research",
+     "title": "Houthi Ballistic Missile Manufacturing: Middle East Field Dispatch",
+     "url": "https://www.conflictarm.com/wp-content/uploads/2026/10/CAR-Field-Dispatch_Houthi-Ballistic-Missile-Manufacturing-October-2026.pdf",
+     "date": "2026-10-14",
+     "opened": true,
+     "quote": "evidence points to local airframe and motor assembly"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f36",
+   "claim": "Pieces of an Iranian-designed Khaibarshekan-2 missile have been physically examined in the Middle East in 2026, including part of the warhead section with its heat shield.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The report does not say where or when the missile fell, or who fired it.",
+   "pages": [
+    "yemen",
+    "iran-military"
+   ],
+   "method": "Hands-on inspection by Conflict Armament Research field staff.",
+   "confidence": "high: physical examination by a specialist team",
+   "sources": [
+    {
+     "publisher": "Conflict Armament Research",
+     "title": "Houthi Ballistic Missile Manufacturing: Middle East Field Dispatch",
+     "url": "https://www.conflictarm.com/wp-content/uploads/2026/10/CAR-Field-Dispatch_Houthi-Ballistic-Missile-Manufacturing-October-2026.pdf",
+     "date": "2026-10-14",
+     "opened": true,
+     "quote": "Khaibarshekan-2 reentry vehicle and rear"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f37",
+   "claim": "Video of wreckage west of Marib shows a Saudi F-15 with a 55th Squadron tail number, the strongest evidence that the Houthis shot one down on 16 September 2026.",
+   "value": "1",
+   "unit": "Saudi F-15",
+   "trueFor": "2026-09-16",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Saudi Arabia has not acknowledged the loss. Sources read the tail number as 5539 or 5529 and disagree on whether it is an F-15SA or an upgraded F-15S. The crew's fate is unknown.",
+   "pages": [
+    "yemen",
+    "forces"
+   ],
+   "method": "BBC Verify placed the site from the sun's position, cliffs and hills matched to satellite images; CNN placed it separately. Janes recognised the tail layout, radar antenna and sensors.",
+   "confidence": "high on the loss: two newsrooms and a specialist agree; low on which missile did it",
+   "sources": [
+    {
+     "publisher": "BBC News (via Finwire)",
+     "title": "Yemen: Wreckage of downed Saudi fighter jet seen in verified video",
+     "url": "https://finwire.io/news/world-news/verified-video-shows-wreckage-of-saudi-fighter-jet-shot-down-over-yemen",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "BBC Verify used the position of the sun and satellite imagery to locate the distinctive landscape"
+    },
+    {
+     "publisher": "CNN (via Yahoo News)",
+     "title": "Houthis release video claiming to show downed Saudi F-15 fighter as both sides continue to trade strikes",
+     "url": "https://www.yahoo.com/news/world/articles/houthis-release-video-claiming-show-053836202.html",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "have not issued any official statements independently confirming or refuting the shoot down."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Houthis Claim Saudi F-15 Kill Over Yemen",
+     "url": "https://www.twz.com/air/houthis-claim-saudi-f-15-kill-over-yemen",
+     "date": "2026-09-16",
+     "opened": true,
+     "quote": "Saudi Arabia has not, at the time of writing, publicly acknowledged the loss of an F-15."
+    },
+    {
+     "publisher": "DefenseMirror",
+     "title": "Iranian Loitering Munition Brought Down Saudi F-15SA Fighter Jet Over Yemen",
+     "url": "https://defensemirror.com/news/42031",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "Iranian Missile-358 loitering SAM"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f38",
+   "claim": "The most detailed volunteer list of Iranian equipment losses shown in photographs or video stood at 357 items by about July 2026: 323 destroyed and 34 damaged.",
+   "value": "357",
+   "unit": "items visually documented",
+   "trueFor": "2026-02-28 to about 2026-07",
+   "status": "attributed",
+   "attribution": "Elmustek, an independent list-keeper",
+   "caveat": "A floor, not a total: wrecks inside tunnels or out of camera range are missing. We could read only the search extract, which gives no exact update date.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "One photograph or video per item, sorted by type, in the style of the Oryx lists.",
+   "confidence": "moderate: transparent rule, but one volunteer and no outside audit",
+   "sources": [
+    {
+     "publisher": "Elmustek (Substack), a volunteer list",
+     "title": "Operation Epic Fury - Documenting Equipment Losses during the 2026 Israel/USA - Iran War",
+     "url": "https://elmustek.substack.com/p/operation-epic-fury-documenting-equipment",
+     "date": "",
+     "opened": false,
+     "quote": "357, of which destroyed: 323, damaged:34"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f39",
+   "claim": "That same list documents 45 Iranian aircraft, 42 of them destroyed, and 16 Iranian radars, 14 of them destroyed.",
+   "value": "45",
+   "unit": "Iranian aircraft visually documented as lost or damaged",
+   "trueFor": "2026-02-28 to about 2026-07",
+   "status": "attributed",
+   "attribution": "Elmustek, an independent list-keeper",
+   "caveat": "Mostly old aircraft hit on the ground: F-4s, F-5s, F-7s, F-14s, MiG-29s and Su-22s. Some may have been out of service before the war.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "Strike video and satellite images, one entry per airframe.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Elmustek (Substack), a volunteer list",
+     "title": "Operation Epic Fury - Documenting Equipment Losses during the 2026 Israel/USA - Iran War",
+     "url": "https://elmustek.substack.com/p/operation-epic-fury-documenting-equipment",
+     "date": "",
+     "opened": false,
+     "quote": "45, of which destroyed: 42, damaged: 3"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f40",
+   "claim": "Independent evidence for destroyed Iranian missile launchers is far thinner than the claims: Israel said it had put about 330 of some 470 out of action by late March, while only about 40 were visually confirmed.",
+   "value": "40",
+   "unit": "launchers visually confirmed destroyed (approximate)",
+   "trueFor": "2026-02-28 to 2026-03-31",
+   "status": "disputed",
+   "attribution": "Israel's military for 330; a volunteer list, as cited by an analyst's newsletter, for about 40",
+   "caveat": "A launcher destroyed in a tunnel leaves no picture, so the visual count must be too low. Decoys and trucks mistaken for launchers may push the claim too high.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "Comparison of a military claim with a photo-by-photo list.",
+   "confidence": "moderate on the gap, low on the true number",
+   "sources": [
+    {
+     "publisher": "Elmustek (Substack), a volunteer list",
+     "title": "Operation Epic Fury - Documenting Equipment Losses during the 2026 Israel/USA - Iran War",
+     "url": "https://elmustek.substack.com/p/operation-epic-fury-documenting-equipment",
+     "date": "",
+     "opened": false,
+     "quote": "357, of which destroyed: 323, damaged:34"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f41",
+   "claim": "Satellite images taken for CNN showed Iran had reopened 50 of 69 bombed tunnel entrances at 18 underground missile sites by the end of May 2026.",
+   "value": "50",
+   "unit": "of 69 struck tunnel entrances reopened",
+   "trueFor": "2026-05-31",
+   "status": "established",
+   "attribution": "",
+   "caveat": "An open entrance shows access, not how many missiles or launchers are inside or still work.",
+   "pages": [
+    "iran-military",
+    "analysis"
+   ],
+   "method": "Entrance-by-entrance comparison of satellite images from before, during and after the bombing.",
+   "confidence": "high on the entrances; low on what lies behind them",
+   "sources": [
+    {
+     "publisher": "Seoul Economic Daily, summarising CNN",
+     "title": "Iran Restores 50 of 69 Underground Missile Tunnel Entrances",
+     "url": "https://en.sedaily.com/world/2026/06/01/iran-restores-50-of-69-underground-missile-tunnel-entrances",
+     "date": "2026-06-01",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f42",
+   "claim": "By early November 2026 satellite images showed digging and building at two major Iranian missile sites, new roofs at a base near Kermanshah and work at 12 other military bases.",
+   "value": "12",
+   "unit": "other bases with construction visible",
+   "trueFor": "2026-11-06",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Images show earthworks and roofs. They do not show whether production has restarted. Analysts say much of the work is moving underground, out of sight.",
+   "pages": [
+    "iran-military",
+    "nuclear"
+   ],
+   "method": "MAIAR, a British intelligence company, compared satellite images over time.",
+   "confidence": "high that building is under way; low on output",
+   "sources": [
+    {
+     "publisher": "Arab News, summarising a BBC investigation",
+     "title": "Satellite images show major building work underway at Iranian military sites",
+     "url": "https://www.arabnews.com/middle-east/satellite-images-show-major-building-work-underway-at-iranian-military-sites-3010141",
+     "date": "2026-11-06",
+     "opened": true,
+     "quote": "Construction appears to be underway across at least two major missile sites and 12 other military bases in Iran"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f43",
+   "claim": "One of Iran's three Kilo-class submarines was sunk at its berth in Bandar Abbas between 2 and 4 March 2026, the clearest image-confirmed loss in the Iranian submarine force.",
+   "value": "1",
+   "unit": "Kilo-class submarine",
+   "trueFor": "2026-03-02 to 2026-03-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Images confirm this one boat. Claims that every Iranian submarine is gone are not matched by published pictures.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "Two Planet satellite images of the same pier, taken two days apart.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Submarine Sunk By ATACMS Short Range Ballistic Missile",
+     "url": "https://www.twz.com/land/iranian-submarine-sunk-by-atacms-short-range-ballistic-missile",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "They used Army ATACMS to sink multiple ships, including a submarine,"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f44",
+   "claim": "Since 5 April 2026 Planet Labs has withheld images of Iran and most of the region at the US government's request, back-dated to 9 March, which hides much of the war's later damage from outside checks.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03-09 onwards",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The state of the policy in December 2026 is not clear. Airbus and Chinese suppliers still sell images, and free European images are coarser.",
+   "pages": [
+    "sources",
+    "analysis"
+   ],
+   "method": "The company's own email to customers, reported by several outlets.",
+   "confidence": "high on the April notice; unknown on December",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US satellite firm Planet Labs announces blackout on war on Iran images",
+     "url": "https://www.aljazeera.com/news/2026/4/5/us-satellite-firm-planet-labs-announces-blackout-on-war-on-iran-images",
+     "date": "2026-04-05",
+     "opened": true,
+     "quote": "indefinitely withhold visuals of Iran and the region of conflict in the Middle East"
+    },
+    {
+     "publisher": "Associated Press (via The Boston Globe)",
+     "title": "Iran targeted US air defenses then hit aircraft and buildings on Mideast bases, AP analysis finds",
+     "url": "https://www.bostonglobe.com/2026/10/31/nation/iran-targeted-us-mideast-bases/",
+     "date": "2026-10-31",
+     "opened": true,
+     "quote": "Major providers with U.S. contracts have blocked or delayed public release of satellite imagery"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f45",
+   "claim": "A viral video of a missile hitting a Saudia airliner at Riyadh airport in October 2026 was fake, although the attack itself was real.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-10-08 to 2026-10-09",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Fact-checkers found signs of artificial generation. No genuine video of the strike has been found in public.",
+   "pages": [
+    "sources",
+    "yemen"
+   ],
+   "method": "Slow-motion review for glitches and a match to an older reference photograph.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "Lead Stories",
+     "title": "Fact Check: FAKE Video Shows Missile Striking Saudia Airliner At Airport In Riyadh -- Real Photos Show Only Aftermath",
+     "url": "https://hoax-alert.leadstories.com/2026/10/fact-check-fake-video-shows-a-missile-striking-a-saudia-airliner-at-riyadh-airport.html",
+     "date": "2026-10-09",
+     "opened": true,
+     "quote": "None of the images circulating at the time of writing show the moment the missile struck the airplane."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f46",
+   "claim": "A US Apache helicopter lost over the Strait of Hormuz on 9 June 2026 was brought down by a drone with an infrared seeker, parts of which lodged in the aircraft, US officials said.",
+   "value": "1",
+   "unit": "AH-64 Apache",
+   "trueFor": "2026-06-09",
+   "status": "attributed",
+   "attribution": "US officials, via The Wall Street Journal",
+   "caveat": "No photographs of the parts were published and the drone model was not named. Read in a summary by Militarnyi.",
+   "pages": [
+    "iran-military",
+    "forces"
+   ],
+   "method": "Recovered debris described by officials: the seeker came off the drone and entered the cockpit.",
+   "confidence": "moderate: detailed but anonymous",
+   "sources": [
+    {
+     "publisher": "Militarnyi, citing The Wall Street Journal",
+     "title": "Iranian Drone Shot Down Apache Helicopter While Repelling Attack on June 9 in Strait of Hormuz",
+     "url": "https://militarnyi.com/en/news/iran-shot-down-apache-attack-june-9-strait/",
+     "date": "2026-06-13",
+     "opened": true,
+     "quote": "Debris from the drone struck the aircraft, and the infrared seeker separated from the body and entered the cockpit."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f47",
+   "claim": "A UN fact-finding mission found reasonable grounds to believe the US used its new Precision Strike Missile on a sports centre in Lamerd on 28 February 2026, a strike the US denies.",
+   "value": "22",
+   "unit": "people killed, according to Iran",
+   "trueFor": "2026-02-28",
+   "status": "disputed",
+   "attribution": "UN fact-finding mission on Iran; the US denies responsibility",
+   "caveat": "The death toll is Iran's. Central Command has said the missile in the video resembles an Iranian type.",
+   "pages": [
+    "human-cost",
+    "forces"
+   ],
+   "method": "Verified video of air bursts and photographs of dense pockmarks that match the missile's tungsten pellets.",
+   "confidence": "moderate to high: several expert groups reached the same reading",
+   "sources": [
+    {
+     "publisher": "The Journal",
+     "title": "UN mission says 'grounds to believe' US committed war crime in strike on Iran school",
+     "url": "https://www.thejournal.ie/un-experts-grounds-believe-us-war-crimes-strikes-iran-school-7166223-Sep2026/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "the only party to the conflict that possesses PrSM missiles."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f48",
+   "claim": "The F-15E shot down over Iran on 3 April 2026 was probably hit by a Chinese-made shoulder-fired missile, US officials assessed.",
+   "value": "1",
+   "unit": "F-15E",
+   "trueFor": "2026-04-03",
+   "status": "attributed",
+   "attribution": "US officials, via NBC News, as summarised by DroneXL",
+   "caveat": "'Chinese-made' says who built the missile, not who supplied it or when. No missile fragments have been shown in public.",
+   "pages": [
+    "iran-military",
+    "diplomatic"
+   ],
+   "method": "US assessment described to reporters; the basis has not been published.",
+   "confidence": "low to moderate: anonymous and without evidence shown",
+   "sources": [
+    {
+     "publisher": "DroneXL, summarising NBC News and CNN",
+     "title": "CNN Says a Downed US Pilot Saw an Iranian Drone Swarm. The Intelligence Community Isn't Sure He Did.",
+     "url": "https://dronexl.co/2026/06/29/cnn-iran-jellyfish-drone-swarm-f15-pilot/",
+     "date": "2026-06-29",
+     "opened": true,
+     "quote": "US officials assess the F-15E was probably struck by a Chinese-made shoulder-fired missile"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f49",
+   "claim": "Several strikes the UAE described as successful interceptions in early March 2026 look like direct hits in verified video, among them Fujairah port on 3 March and the Warda complex on 1 March.",
+   "value": "4",
+   "unit": "strikes where evidence conflicts with the official account (minimum)",
+   "trueFor": "2026-02-28 to 2026-03-07",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Covers the first days only. It does not measure how many drones got through overall.",
+   "pages": [
+    "reactions",
+    "forces",
+    "sources"
+   ],
+   "method": "Official statements compared with geolocated video, Planet images and NASA fire data.",
+   "confidence": "high for the named cases",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "The War You're Not Allowed to See: How the UAE Rewrites the Story of Iranian Strikes",
+     "url": "https://www.bellingcat.com/news/2026/04/02/war-uae-iran-infuencer-dubai-conflict-drone-successful-strike-intercept-fire/",
+     "date": "2026-04-02",
+     "opened": true,
+     "quote": "The drone appears to approach its target intact, with no visible sign of interception."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f50",
+   "claim": "Bellingcat identified at least 80 police, Basij and other security sites in Iran damaged or destroyed by 24 April 2026.",
+   "value": "80",
+   "unit": "security sites damaged or destroyed (minimum)",
+   "trueFor": "2026-02-28 to 2026-04-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Damage is visible; who struck each site is not. Israel has published strike videos on Basij posts, and the US military did not answer questions.",
+   "pages": [
+    "inside-iran",
+    "forces"
+   ],
+   "method": "Free Sentinel-2 images compared before and after, plus geolocated photographs and videos, against mapped police stations.",
+   "confidence": "high on damage; moderate on who did it",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "\"Make Iran Ungovernable\" - Tracking Efforts To Destroy Iran's Police Infrastructure",
+     "url": "https://www.bellingcat.com/news/2026/04/24/make-iran-ungovernable-tracking-efforts-to-destroy-irans-police-infrastructure/",
+     "date": "2026-04-24",
+     "opened": true,
+     "quote": "we relied on Sentinel-2 imagery data to help verify the incidents"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f51",
+   "claim": "The day before the war a satellite image showed Iran's main warships at their usual berths in Bandar Abbas, and the analyst who read it wrote that they would be easy targets.",
+   "value": "9",
+   "unit": "named or counted large surface vessels visible (minimum)",
+   "trueFor": "2026-02-27",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Many Ghadir-class midget submarines were also in view 'about the same number as normal', but not counted.",
+   "pages": [
+    "background",
+    "iran-military"
+   ],
+   "method": "One satellite image compared with known berths and reference photographs of each ship.",
+   "confidence": "high on the ships named",
+   "sources": [
+    {
+     "publisher": "Covert Shores (H I Sutton)",
+     "title": "Iranian Navy In Port",
+     "url": "https://www.hisutton.com/Iranian-Navy-In-Port.html",
+     "date": "2026-02-27",
+     "opened": true,
+     "quote": "Vessels are in predictable locations, particularly around the major naval base at Bandar Abbas."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f52",
+   "claim": "In the war's first days Bellingcat corrected several false labels: an Israeli Arrow 2 interceptor shown as an Iranian missile, a HAWK part shown as a US ATACMS and an aircraft fuel tank shown as an Israeli missile.",
+   "value": "3",
+   "unit": "misidentified objects corrected",
+   "trueFor": "2026-02-28 to 2026-03-03",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Examples, not a count of all false labels in circulation.",
+   "pages": [
+    "sources"
+   ],
+   "method": "Shape, markings and stock numbers on the remnants compared with reference images.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "\"Bombs will fall Everywhere\": The American, Israeli and Iranian Weapons Being Deployed in Middle East",
+     "url": "https://www.bellingcat.com/news/2026/03/03/bombs-will-fall-everywhere-the-american-israeli-and-iranian-weapons-being-deployed-in-middle-east/",
+     "date": "2026-03-03",
+     "opened": true,
+     "quote": "Many of these images have been posted with false claims about the object and who fired it."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f53",
+   "claim": "A Geneva firm reported that Russian reconnaissance satellites passed over the target before every one of 40 Houthi and Iraqi militia attacks it checked between 1 July and 19 October 2026.",
+   "value": "40",
+   "unit": "attacks examined",
+   "trueFor": "2026-07-01 to 2026-10-19",
+   "status": "attributed",
+   "attribution": "AURORAH Geosignal Intelligence, via the Associated Press",
+   "caveat": "It tracked 72 such satellites. A fleet that size passes near most places often, so a full match proves little without a comparison sample, and the summary we read mentions none. AP says it does not prove Moscow passed on targets.",
+   "pages": [
+    "yemen",
+    "diplomatic",
+    "sources"
+   ],
+   "method": "Orbits of 72 known satellites matched to the time and place of each attack.",
+   "confidence": "low as proof of help; moderate that the passes happened",
+   "sources": [
+    {
+     "publisher": "Outlook India, summarising an Associated Press investigation",
+     "title": "Eyes In Orbit, Missiles On Target: Russian Satellite Trail Behind Houthi Attacks",
+     "url": "https://www.outlookindia.com/international/eyes-in-orbit-missiles-on-target-russian-satellite-trail-behind-houthi-attacks",
+     "date": "2026-11-01",
+     "opened": true,
+     "quote": "do not establish that Moscow directly supplied targeting information to the attackers."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-f54",
+   "claim": "Debris shown by the UAE in early March 2026 included piston-engined Shahed-136 and Shahed-107 drones and the jet-powered Shahed-238.",
+   "value": "3",
+   "unit": "Shahed models displayed",
+   "trueFor": "2026-03-03",
+   "status": "attributed",
+   "attribution": "UAE Ministry of Defence display, as assessed by CSIS",
+   "caveat": "We read only a search extract. Some markings may point to Russian-built Geran-2 copies, which CSIS did not treat as proven.",
+   "pages": [
+    "iran-military"
+   ],
+   "method": "Physical display of wreckage by the ministry; type read from engines, wings and serial markings.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Center for Strategic and International Studies",
+     "title": "Unpacking Iran's Drone Campaign in the Gulf: Early Lessons for Future Drone Warfare",
+     "url": "https://www.csis.org/analysis/unpacking-irans-drone-campaign-gulf-early-lessons-future-drone-warfare",
+     "date": "2026-03",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "osint-weapons-e01",
+   "date": "2026-02-28",
+   "title": "UN experts tie Lamerd sports hall to new missile",
+   "what": "A missile burst above a sports centre in Lamerd on the war's first day. Iran says 22 people died. A UN mission later found reasonable grounds to believe it was a US Precision Strike Missile; the US denies it.",
+   "why": "It would be the first known use of that missile in war, and the case rests on its unusual pellet pattern.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran",
+    "United Nations"
+   ],
+   "place": "Lamerd, Fars Province, Iran",
+   "lat": 27.33,
+   "lon": 53.18,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "method": "Verified video of air bursts plus photographs of pockmarks matched to the missile's tungsten pellets.",
+   "confidence": "moderate to high on the weapon; the US disputes it",
+   "sources": [
+    {
+     "publisher": "The Journal",
+     "title": "UN mission says 'grounds to believe' US committed war crime in strike on Iran school",
+     "url": "https://www.thejournal.ie/un-experts-grounds-believe-us-war-crimes-strikes-iran-school-7166223-Sep2026/",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "the only party to the conflict that possesses PrSM missiles."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e02",
+   "date": "2026-03-04",
+   "title": "Satellite image shows Iranian Kilo submarine sunk in port",
+   "what": "One of Iran's three Kilo-class submarines appears intact in an image of 2 March and sunk at its pier in Bandar Abbas in an image of 4 March.",
+   "why": "It is the clearest independently visible loss among Iran's submarines.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Bandar Abbas naval base, Iran",
+   "lat": 27.14,
+   "lon": 56.21,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "method": "Two Planet images of the same pier, two days apart.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Submarine Sunk By ATACMS Short Range Ballistic Missile",
+     "url": "https://www.twz.com/land/iranian-submarine-sunk-by-atacms-short-range-ballistic-missile",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "They used Army ATACMS to sink multiple ships, including a submarine,"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e03",
+   "date": "2026-03-05",
+   "title": "Explosive sea drone hits tanker off Kuwait",
+   "what": "The tanker Sonangol Namibe was struck off Kuwait. The analyst H I Sutton judged it an Iranian explosive sea drone, one of several such attacks that month.",
+   "why": "It showed Iran using a weapon it had earlier supplied to the Houthis.",
+   "category": "maritime",
+   "actors": [
+    "Iran"
+   ],
+   "place": "Off Kuwait, northern Gulf",
+   "lat": 29.2,
+   "lon": 48.6,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "method": "Hull-damage photographs and attack videos compared with known sea-drone strikes.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Covert Shores (H I Sutton)",
+     "title": "Mounting Ship Losses To Explosive USVs",
+     "url": "https://www.hisutton.com/Explosive-USVs.html",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "The attack on the tanker Sonangol Namibe off Kuwait on March 5."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e04",
+   "date": "2026-03-09",
+   "title": "Patriot missile likely caused Bahrain neighbourhood blast",
+   "what": "An explosion injured 32 people in Bahrain. Middlebury analysts later judged that a Patriot interceptor, probably from a US battery, caused it. Bahrain and US Central Command said an Iranian drone was to blame.",
+   "why": "It is the best studied case of a defensive missile harming the people it was meant to protect.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Bahrain",
+    "Iran"
+   ],
+   "place": "Sitra, Bahrain",
+   "lat": 26.15,
+   "lon": 50.62,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "method": "Geolocated apartment-block video, satellite images of launchers and mapped street damage.",
+   "confidence": "moderate: no fragments seen",
+   "sources": [
+    {
+     "publisher": "Reuters (via Military Times)",
+     "title": "Patriot missile involved in Bahrain blast likely US-operated, analysis finds",
+     "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/",
+     "date": "2026-03-23",
+     "opened": true,
+     "quote": "An American-operated Patriot air defense battery likely fired the interceptor."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e05",
+   "date": "2026-03-26",
+   "title": "Bellingcat identifies US mines in village near Shiraz",
+   "what": "Images from Kafari village showed scattered BLU-91/B anti-tank mines, a type only the US is known to have in this war. Iranian media reported deaths.",
+   "why": "Scatterable mines can kill civilians long after a strike.",
+   "category": "humanitarian",
+   "actors": [
+    "United States"
+   ],
+   "place": "Kafari, near Shiraz, Iran",
+   "lat": 29.5,
+   "lon": 52.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "method": "Iranian media pictures geolocated to the village and reviewed by three munitions specialists.",
+   "confidence": "high on type and place",
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "Evidence Points to US Scattering Mines over Iranian Village",
+     "url": "https://www.bellingcat.com/news/2026/03/26/us-iran-mines-israel-village-missile-munitions-weapons-war-conflict/",
+     "date": "2026-03-26",
+     "opened": true,
+     "quote": "The US is the only participant in the Iran war known to possess Gator Scatterable Mines."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e06",
+   "date": "2026-06-09",
+   "title": "Drone with heat seeker brings down US Apache",
+   "what": "An AH-64 Apache was lost over the Strait of Hormuz at about 1 a.m. US officials said an Iranian drone exploded in front of it and the drone's infrared seeker ended up in the cockpit. Both pilots survived.",
+   "why": "It is the best described case of an Iranian drone downing a crewed aircraft.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Officials' account of drone parts recovered from the airframe; no pictures released.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Militarnyi, citing The Wall Street Journal",
+     "title": "Iranian Drone Shot Down Apache Helicopter While Repelling Attack on June 9 in Strait of Hormuz",
+     "url": "https://militarnyi.com/en/news/iran-shot-down-apache-attack-june-9-strait/",
+     "date": "2026-06-13",
+     "opened": true,
+     "quote": "Debris from the drone struck the aircraft, and the infrared seeker separated from the body and entered the cockpit."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e07",
+   "date": "2026-07-12",
+   "title": "US sea drones used in combat for first time",
+   "what": "Three Corsair sea drones hit a submarine repair site at Bandar Abbas naval base. Analysts recognised the craft in the US video as a Ghadir-class midget submarine sitting out of the water.",
+   "why": "It opened a contest of sea drones on both sides that has run through December.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Bandar Abbas naval base, Iran",
+   "lat": 27.14,
+   "lon": 56.21,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Target identified from the shape of the boat in the released video.",
+   "confidence": "high on the target; no after-strike image",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Kamikaze Drone Boats Used By U.S. In Combat For The First Time (Updated)",
+     "url": "https://www.twz.com/sea/kamikaze-drone-boats-used-by-u-s-in-combat-for-the-first-time",
+     "date": "2026-07-13",
+     "opened": true,
+     "quote": "one-way attack surface drones."
+    },
+    {
+     "publisher": "Navy Lookout",
+     "title": "First sea drone attack by US forces strikes Iranian submarine base",
+     "url": "https://www.navylookout.com/first-sea-drone-attack-by-us-forces-strikes-iranian-submarine-base/",
+     "date": "2026-07-14",
+     "opened": true,
+     "quote": "sitting out of the water on a gantry."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e08",
+   "date": "2026-07-17",
+   "title": "Iranian missiles kill three US soldiers in Jordan",
+   "what": "Missiles hit Muwaffaq Salti Air Base. Low-resolution images taken two days later showed damaged hangars, shelters and troop housing.",
+   "why": "It showed Iranian missiles still getting through strong defences five months into the war.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Jordan"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.83,
+   "lon": 36.79,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "method": "Official casualty record; commercial satellite images of 19 July read by volunteer analysts.",
+   "confidence": "high on the deaths; moderate on the damage detail",
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    },
+    {
+     "publisher": "The Defense News, republishing open-source image analysts",
+     "title": "Satellite Imagery Reveals Extensive Damage at Jordan's Muwaffaq al Salti Air Base After Iranian Missile Strike",
+     "url": "https://www.thedefensenews.com/New-Satellite-Imagery-Reveals-Extensive-Damage-at-Jordans-Muwaffaq-al-Salti-Air-Base-After-Iranian-Missile-Strike/",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "The assessment is based on commercially available satellite imagery and remains part of ongoing open-source analysis."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e09",
+   "date": "2026-08-30",
+   "title": "US hits launchers said to hold rocket-fired mines",
+   "what": "US forces struck two launchers on Larak Island. They said Revolutionary Guard crews were about to fire rockets carrying sea mines into the strait.",
+   "why": "Rocket-laid mines would let Iran mine the strait without sending boats.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Larak Island, Iran",
+   "lat": 26.86,
+   "lon": 56.36,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "US statement; the weapon was inferred from an Iranian demonstration video of January 2025.",
+   "confidence": "moderate on the strike, low on the weapon",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Iranian Launchers Struck By U.S. Held Exotic And Highly Concerning Rocket-Delivered Sea Mines",
+     "url": "https://www.twz.com/sea/iranian-launchers-struck-by-u-s-held-exotic-and-highly-concerning-rocket-delivered-sea-mines",
+     "date": "2026-08-31",
+     "opened": true,
+     "quote": "I can confirm that earlier today U.S. forces struck two Iranian launchers on Larak Island."
+    },
+    {
+     "publisher": "France 24",
+     "title": "Has Iran modified its rocket systems to fire mines into the Strait of Hormuz?",
+     "url": "https://www.france24.com/en/middle-east/20260903-has-iran-modified-its-rocket-systems-to-fire-mines-into-the-strait-of-hormuz",
+     "date": "2026-09-03",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e10",
+   "date": "2026-09-01",
+   "title": "US munition likely hit wedding house in Kuhestak",
+   "what": "An explosion at a family wedding killed at least four people. Weapons specialists told Reuters, The New York Times and The Washington Post that a US glide bomb was the likely cause. The US is investigating.",
+   "why": "It is the most closely examined civilian harm case since July.",
+   "category": "humanitarian",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Kuhestak, Hormozgan, Iran",
+   "lat": 26.8,
+   "lon": 57.02,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 3,
+   "method": "Verified video of the roof hole, measured distance to a struck tower, and tail-fin and bolt-hole matches with known JSOW wreckage.",
+   "confidence": "moderate to high on a US weapon",
+   "sources": [
+    {
+     "publisher": "Reuters (via Arab News)",
+     "title": "Deadly strike on Iranian wedding was likely a direct hit by a US munition, analysis shows",
+     "url": "https://www.arabnews.com/middle-east/deadly-strike-on-iranian-wedding-was-likely-a-direct-hit-by-a-us-munition-analysis-shows-3000458",
+     "date": "2026-09-04",
+     "opened": true,
+     "quote": "Reuters could not verify that the fragments came from the attack on the house in Kuhestak."
+    },
+    {
+     "publisher": "The Washington Post (via The Spokesman-Review)",
+     "title": "Deadly Iran wedding strike likely due to U.S. bomb missing a nearby target",
+     "url": "https://www.spokesman.com/stories/2026/sep/06/deadly-iran-wedding-strike-likely-due-to-us-bomb-m/",
+     "date": "2026-09-06",
+     "opened": true,
+     "quote": "U.S. glide bombs known as Joint Standoff Weapons, or JSOW."
+    },
+    {
+     "publisher": "SBS News, summarising The New York Times",
+     "title": "Bomb That Struck Iran Wedding, Causing 72 Casualties, Analyzed as US Weapon",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008736578",
+     "date": "2026-09-03",
+     "opened": true,
+     "quote": "the tail fin recovered from the site matched the shape of JSOW wreckage"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e11",
+   "date": "2026-09-05",
+   "title": "Iran claims first firing of Qassem Basir missile",
+   "what": "Iranian channels said the Revolutionary Guard fired the Qassem Basir at a US warship. US Central Command said its ships evaded ballistic missiles and did not name the type.",
+   "why": "A guided missile able to hit moving ships would change the risk to warships, but no evidence of one has surfaced.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Arabian Sea and Gulf of Oman",
+   "lat": 24.5,
+   "lon": 59.5,
+   "locationPrecision": "area",
+   "status": "unverified",
+   "weight": 2,
+   "method": "Claim only; no debris, video of impact or independent identification found.",
+   "confidence": "low",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Where Are The Aircraft Carriers?: September 9, 2026",
+     "url": "https://www.twz.com/sea/where-are-the-american-aircraft-carriers-september-9-2026",
+     "date": "2026-09-09",
+     "opened": true,
+     "quote": "If true, it would represent the first known combat employment of the ASBM since it was unveiled in May 2025."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e12",
+   "date": "2026-09-08",
+   "title": "Iran shows captured American underwater drone",
+   "what": "Iranian media published pictures of a craft lifted from the water near the Strait of Hormuz. Lettering showed an Anduril Dive-LD, and the maker confirmed the loss.",
+   "why": "It confirmed that US underwater drones were working in the strait, possibly on mine search.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Near the Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 1,
+   "method": "Hull lettering in photographs, then the maker's statement.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Everything We Know About The U.S. Navy's Submersible Drone Iran Just Captured",
+     "url": "https://www.twz.com/sea/everything-we-know-about-the-u-s-navys-submersible-drone-iran-just-captured",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "loss of the vehicle is an expected possibility"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e13",
+   "date": "2026-09-08",
+   "title": "US disables five Iranian tankers after missile attack",
+   "what": "US Central Command said it struck the tankers Kaviz, Charminar, Horizon 1 and Riesco in the Gulf of Oman and Derya near Kharg Island after crews were told to leave.",
+   "why": "It turned Iran's own oil fleet into a target.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Gulf of Oman and Kharg Island",
+   "lat": 25.0,
+   "lon": 58.0,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "US statement; we found no published independent image of each wreck.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Iran International, reporting a US Central Command statement",
+     "title": "CENTCOM says US destroyed five Iranian tankers on Tuesday",
+     "url": "https://www.iranintl.com/en/202609089593",
+     "date": "2026-09-08",
+     "opened": true,
+     "quote": "Crews were told to abandon the vessels before they were struck and rendered inoperable."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e14",
+   "date": "2026-09-09",
+   "title": "Missiles damage US jets on ground in Jordan",
+   "what": "A second large strike on Muwaffaq Salti damaged about eight F-15Es lightly and an A-10 more seriously, according to US reporting.",
+   "why": "It is the largest reported loss of US aircraft on the ground since July.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Jordan"
+   ],
+   "place": "Muwaffaq Salti Air Base, Jordan",
+   "lat": 31.83,
+   "lon": 36.79,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Press reports citing officials, listed by Congress's researchers and The War Zone.",
+   "confidence": "moderate to high",
+   "sources": [
+    {
+     "publisher": "Congressional Research Service (via EveryCRSReport)",
+     "title": "U.S. Aircraft Combat Losses in Operation Epic Fury: Considerations for Congress (IN12692)",
+     "url": "https://www.everycrsreport.com/reports/IN12692.html",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "sustained light damage in an Iranian strike on Muwaffaq Salti Air Base, Jordan."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Every American Aircraft Lost Or Damaged During The Iran War Visualized",
+     "url": "https://www.twz.com/air/every-american-aircraft-lost-or-damaged-during-the-iran-war-visualized",
+     "date": "2026-09-22",
+     "opened": true,
+     "quote": "The second Warthog sustained damage on the ground in Jordan during the IRGC's latest round of strikes referenced above."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e15",
+   "date": "2026-09-16",
+   "title": "Houthis shoot down Saudi F-15 west of Marib",
+   "what": "Houthi media showed the wreck of a Saudi F-15 with a 55th Squadron tail number. BBC Verify and CNN each matched the place to hills west of Marib. Saudi Arabia has said nothing.",
+   "why": "It was the first verified loss of a Saudi fighter in the new war with the Houthis.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Hills west of Marib, Yemen",
+   "lat": 15.45,
+   "lon": 44.95,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "method": "Sun position and landscape matching; Janes recognised the airframe.",
+   "confidence": "high on the loss; low on the missile type",
+   "sources": [
+    {
+     "publisher": "BBC News (via Finwire)",
+     "title": "Yemen: Wreckage of downed Saudi fighter jet seen in verified video",
+     "url": "https://finwire.io/news/world-news/verified-video-shows-wreckage-of-saudi-fighter-jet-shot-down-over-yemen",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "BBC Verify used the position of the sun and satellite imagery to locate the distinctive landscape"
+    },
+    {
+     "publisher": "CNN (via Yahoo News)",
+     "title": "Houthis release video claiming to show downed Saudi F-15 fighter as both sides continue to trade strikes",
+     "url": "https://www.yahoo.com/news/world/articles/houthis-release-video-claiming-show-053836202.html",
+     "date": "2026-09-18",
+     "opened": true,
+     "quote": "have not issued any official statements independently confirming or refuting the shoot down."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e16",
+   "date": "2026-10-08",
+   "title": "Real Riyadh airport attack is followed by fake video",
+   "what": "A Saudia airliner was destroyed at King Khalid airport in an attack the Houthis claimed. A video said to show the missile hitting the plane was fabricated, fact-checkers found.",
+   "why": "It shows why a true event can still travel with false pictures.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "King Khalid International Airport, Riyadh",
+   "lat": 24.96,
+   "lon": 46.7,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "method": "The fake was traced to an older stock photograph and showed visual glitches in slow motion.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "Lead Stories",
+     "title": "Fact Check: FAKE Video Shows Missile Striking Saudia Airliner At Airport In Riyadh -- Real Photos Show Only Aftermath",
+     "url": "https://hoax-alert.leadstories.com/2026/10/fact-check-fake-video-shows-a-missile-striking-a-saudia-airliner-at-riyadh-airport.html",
+     "date": "2026-10-09",
+     "opened": true,
+     "quote": "None of the images circulating at the time of writing show the moment the missile struck the airplane."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e17",
+   "date": "2026-10-14",
+   "title": "Investigators find Houthis building missiles at home",
+   "what": "Conflict Armament Research published its study of four containers from China stopped at Aden. Seven machined parts fit a Khaibarshekan-type missile.",
+   "why": "It means Yemen's missile supply may no longer depend on whole missiles smuggled from Iran.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "China",
+    "Iran"
+   ],
+   "place": "Aden Free Zone, Yemen",
+   "lat": 12.8,
+   "lon": 44.98,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "method": "Parts and shipping papers examined and fitted to a 3D model of the missile.",
+   "confidence": "high on the parts",
+   "sources": [
+    {
+     "publisher": "Conflict Armament Research",
+     "title": "Houthi Ballistic Missile Manufacturing: Middle East Field Dispatch",
+     "url": "https://www.conflictarm.com/wp-content/uploads/2026/10/CAR-Field-Dispatch_Houthi-Ballistic-Missile-Manufacturing-October-2026.pdf",
+     "date": "2026-10-14",
+     "opened": true,
+     "quote": "THE HOUTHIS ARE NOW ACQUIRING MORE SPECIALISED PARTS FOR THE CONSTRUCTION OF ADVANCED MISSILES"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e18",
+   "date": "2026-10-29",
+   "title": "Limpet mines set tanker alight near Hormuz",
+   "what": "A small boat fixed two devices to the hull of the tanker Louise 1. They exploded and started an engine-room fire. No one was hurt.",
+   "why": "Hand-placed mines are hard to stop and had not worked in the region since 2019.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attackers"
+   ],
+   "place": "About 25 nautical miles north-east of Khasab, Oman",
+   "lat": 26.5,
+   "lon": 56.6,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Crew report to UKMTO; three security sources judged the devices limpet mines.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Reuters (via gCaptain)",
+     "title": "Tanker in Strait of Hormuz Hit by Limpet Mines, Security Sources Say",
+     "url": "https://gcaptain.com/tanker-in-strait-of-hormuz-hit-by-limpet-mines-security-sources-say/",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": "was targeted with limpet mines, according to assessments from three maritime security sources."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "Iran Used Limpet Mine Placed On Ship's Hull In Latest Strait Of Hormuz Attack: Report",
+     "url": "https://www.twz.com/news-features/iran-used-limpet-mine-placed-on-ships-hull-in-latest-strait-of-hormuz-attack-report",
+     "date": "2026-10-30",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e19",
+   "date": "2026-11-21",
+   "title": "Iranian drone destroys Patriot radar in Bahrain",
+   "what": "Two US officials later told The New York Times that one Patriot radar was destroyed. Iran had claimed two. The Pentagon called most of the report inaccurate.",
+   "why": "A Patriot battery cannot guide its missiles without its radar.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Bahrain"
+   ],
+   "place": "Bahrain",
+   "lat": 26.07,
+   "lon": 50.55,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Official admission to a newspaper; no public image of the damage found.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "Militarnyi, citing The New York Times",
+     "title": "Iran Destroys Patriot Radar in Bahrain: U.S. Officials Acknowledge Loss - NYT",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "The New York Times' sources have now confirmed that one radar was destroyed."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e20",
+   "date": "2026-11-26",
+   "title": "Iranian-made drone kills two Italians in Kuwait",
+   "what": "A drone killed two Rheinmetall Italia technicians working on air-defence equipment. Italy says it was made in Iran but does not say who launched it. Iran denies responsibility.",
+   "why": "It shows how debris can name a maker without naming an attacker.",
+   "category": "strike",
+   "actors": [
+    "Unknown attackers",
+    "Italy",
+    "Kuwait",
+    "Iran"
+   ],
+   "place": "Kuwait",
+   "lat": 29.3,
+   "lon": 47.9,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Italian ministerial statement on the investigation; model and images not published.",
+   "confidence": "moderate on origin",
+   "sources": [
+    {
+     "publisher": "Arab Times",
+     "title": "Iran-made drone killed two Italian technicians in Kuwait",
+     "url": "https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "this did not necessarily mean it had been launched from Iranian territory or by Iranian forces"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e21",
+   "date": "2026-11-29",
+   "title": "US destroys Iranian sea drone laying mines",
+   "what": "US Central Command said an aircraft destroyed an uncrewed boat before it could lay mines in the Strait of Hormuz.",
+   "why": "It was the first public claim that Iran is using robot boats to lay mines.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "US strike video; no independent identification of boat or mine.",
+   "confidence": "moderate on the strike; low on the payload",
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+     "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "follows the November 29 destruction of another unmanned surface vessel"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e22",
+   "date": "2026-12-03",
+   "title": "Second mine-laying sea drone destroyed in strait",
+   "what": "US Central Command released a short clip of an aircraft destroying a second uncrewed boat that it said was laying mines.",
+   "why": "Two in a week suggested a pattern, not a single attempt.",
+   "category": "maritime",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Sixteen-second military video posted on 4 December.",
+   "confidence": "moderate on the strike; low on the payload",
+   "sources": [
+    {
+     "publisher": "US Central Command (DVIDS)",
+     "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone",
+     "url": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "attempting to lay mines in the Strait of Hormuz."
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+     "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "does not establish that Iran has successfully deployed additional mines."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e23",
+   "date": "2026-12-04",
+   "title": "US F-16 shot down by American aircraft, review finds",
+   "what": "An F-16 pilot ejected near the strait and was picked up by a drone boat. Early US reports blamed an Iranian missile. Central Command then said the jet was hit through 'incorrect targeting by another US aircraft'.",
+   "why": "Three official and media accounts in two days shows how early loss reports can be wrong.",
+   "category": "strike",
+   "actors": [
+    "United States"
+   ],
+   "place": "Off Oman, near the Strait of Hormuz",
+   "lat": 26.3,
+   "lon": 56.7,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "method": "US preliminary assessment; Iran's joint command had said the same from its radar data.",
+   "confidence": "high: both sides give the same cause",
+   "sources": [
+    {
+     "publisher": "Baird Maritime",
+     "title": "Iran's IRGC Navy claims seizure of US sea drone during F-16 pilot rescue in Hormuz",
+     "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/saronic-corsair-hormuz-seizure-claim",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "due to incorrect targeting by another US aircraft."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "shot down by another US F-16."
+    },
+    {
+     "publisher": "The War Zone",
+     "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+     "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+     "date": "2026-12-05",
+     "opened": true,
+     "quote": "is believed to be the result of friendly fire from another American fighter aircraft,"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e24",
+   "date": "2026-12-07",
+   "title": "US watchdog report appears without aircraft loss table",
+   "what": "The inspector general's July-to-September report was published. The table of lost and damaged aircraft in the previous edition was gone, and some information had moved to a classified appendix.",
+   "why": "From here, independent researchers hold the only running public count.",
+   "category": "strike",
+   "actors": [
+    "United States"
+   ],
+   "place": "Washington, DC",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "method": "Direct comparison of the two reports.",
+   "confidence": "high",
+   "sources": [
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, July 1, 2026-September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "classified appendix of this report."
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Lead Inspector General Report to the United States Congress, April 1, 2026-June 30, 2026",
+     "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-09/OEF_Q3_Jun2026_Final_508%20SECURE.pdf",
+     "date": "2026-09-14",
+     "opened": true,
+     "quote": "dozens of U.S. aircraft were destroyed or damaged during OEF."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e25",
+   "date": "2026-12-09",
+   "title": "Houthi strike hits Kingdom Tower in Riyadh",
+   "what": "Thirteen people were hurt near the base of the tower. Pictures show damage to the front of the building. Officials had not said whether a missile, a drone or falling debris caused it.",
+   "why": "It was the third strike on a building in central Riyadh within a week.",
+   "category": "regional",
+   "actors": [
+    "Houthis",
+    "Saudi Arabia"
+   ],
+   "place": "Kingdom Tower, Riyadh",
+   "lat": 24.711,
+   "lon": 46.674,
+   "locationPrecision": "exact",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Agency photographs and a reporter at the scene; weapon type undetermined.",
+   "confidence": "high on the damage; low on the weapon",
+   "sources": [
+    {
+     "publisher": "Reuters (via ABC News Australia)",
+     "title": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+     "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The type of projectile was still being determined."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e26",
+   "date": "2026-12-13",
+   "title": "Iran says five ships hit mines; US says false",
+   "what": "The Revolutionary Guard said five vessels had struck mines in the strait. US Central Command called it false. No ship owner or maritime agency confirmed a mine strike.",
+   "why": "Fear of mines can close a sea lane as well as mines do.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "method": "Two rival statements; no hull images released.",
+   "confidence": "low on the Iranian claim",
+   "sources": [
+    {
+     "publisher": "ANI",
+     "title": "CENTCOM, IRGC trade competing claims over five vessels hitting naval mines in Strait of Hormuz",
+     "url": "https://www.aninews.in/news/world/us/centcom-irgc-trade-competing-claims-over-five-vessels-hitting-naval-mines-in-strait-of-hormuz20261214034758/",
+     "date": "2026-12-14",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e27",
+   "date": "2026-12-15",
+   "title": "Iran says it has taken third US sea drone",
+   "what": "The Revolutionary Guard Navy released a picture of a Corsair and gave its hull number as 307. A boat shown on 7 December carried number 323.",
+   "why": "Different numbers mean at least two boats if both are genuine.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "method": "Comparison of hull numbers in Iranian images and statements.",
+   "confidence": "moderate for one, lower for two",
+   "sources": [
+    {
+     "publisher": "Press TV (Iranian state media)",
+     "title": "IRGC Navy captures third US sea drone in Strait of Hormuz",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/15/783272/irgc-navy-captures-third-us-unmanned-surface-vessel-in-strait-of-hormuz",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "bearing hull number 307, was targeted in the early hours of the day."
+    },
+    {
+     "publisher": "SOFX",
+     "title": "Iran Releases Photo of Beached U.S. Corsair, Claims IRGC Hijacked F-16 Rescue Drone",
+     "url": "https://www.sofx.com/iran-releases-photo-of-beached-u-s-corsair-claims-irgc-hijacked-f-16-rescue-drone/",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "with the hull number 323 visible from several angles in footage the IRGC circulated."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e28",
+   "date": "2026-12-16",
+   "title": "Tanker Mulberry hit far north in Gulf",
+   "what": "The Hong Kong-flagged tanker was struck about 96 nautical miles east of Ras al-Khafji. UKMTO recorded an 'unknown projectile'; a US official said it was probably a drone.",
+   "why": "It was the first known strike so far north since early November.",
+   "category": "maritime",
+   "actors": [
+    "Unknown attackers"
+   ],
+   "place": "Northern Gulf, east of Ras al-Khafji",
+   "lat": 28.4,
+   "lon": 50.2,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 1,
+   "method": "Ship's report to UKMTO and one unnamed official; no debris shown.",
+   "confidence": "moderate on the hit; low on the weapon",
+   "sources": [
+    {
+     "publisher": "The War Zone",
+     "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
+     "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "was likely carried out by a drone"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e29",
+   "date": "2026-12-17",
+   "title": "Iraq seizes 181 drones in Baghdad warehouses",
+   "what": "Iraq's Counter-Terrorism Service listed 70 Meraj-532s, 15 jet-powered Hadid-110s and 4 Shahed-136s among the haul. It named no owner.",
+   "why": "It is the largest open inventory of Iranian-pattern drones outside Iran in this war.",
+   "category": "regional",
+   "actors": [
+    "Iraq"
+   ],
+   "place": "Baghdad, Iraq",
+   "lat": 33.31,
+   "lon": 44.37,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Itemised list with 17 photographs, compared with known types.",
+   "confidence": "high on the seizure; moderate on counts",
+   "sources": [
+    {
+     "publisher": "DroneXL",
+     "title": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
+     "url": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
+     "date": "2026-12-18",
+     "opened": true,
+     "quote": "181 drones of various types."
+    },
+    {
+     "publisher": "The National",
+     "title": "Iraq's Counter-Terrorism Service seizes 181 drones from Baghdad warehouses",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/iraqs-counter-terrorism-service-seizes-181-drones-from-baghdad-warehouses/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "precise intelligence information"
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e30",
+   "date": "2026-12-22",
+   "title": "Nvidia computer modules reported inside Iranian drones",
+   "what": "The New York Times reported that US intelligence had found Jetson Orin and Jetson Thor modules in Iranian-made drones that failed to explode. Nvidia said it opposes such use.",
+   "why": "Such chips can let a drone recognise targets without a human in the loop.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Washington, DC",
+   "lat": 38.9,
+   "lon": -77.04,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "method": "Officials' description of recovered drones examined in August; no part numbers or photographs published.",
+   "confidence": "moderate",
+   "sources": [
+    {
+     "publisher": "The Independent (via Yahoo News UK), citing The New York Times",
+     "title": "Nvidia chips found in Iranian drone that attacked US soldiers",
+     "url": "https://uk.news.yahoo.com/nvidia-chips-found-iranian-drone-001303536.html",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "U.S. intelligence examined the wreckage in August and found the Nvidia Jetson chips inside."
+    },
+    {
+     "publisher": "DroneXL, summarising The New York Times",
+     "title": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+     "url": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "We oppose the use of our products by any adverse military, and support efforts to combat diversion and misuse."
+    }
+   ]
+  },
+  {
+   "id": "osint-weapons-e31",
+   "date": "2026-12-24",
+   "title": "Iran claims its 60th MQ-9 drone",
+   "what": "The Revolutionary Guard said it shot down another MQ-9 over southern Iran and called it the 60th. US officials had counted 51 lost from all causes three weeks earlier.",
+   "why": "The gap is now nine aircraft and no outside body can close it.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States"
+   ],
+   "place": "Southern Iran",
+   "lat": 27.2,
+   "lon": 56.0,
+   "locationPrecision": "area",
+   "status": "unverified",
+   "weight": 1,
+   "method": "Iranian state media claim compared with US officials' count.",
+   "confidence": "low",
+   "sources": [
+    {
+     "publisher": "Tasnim News Agency",
+     "title": "IRGC Downs 60th US MQ-9 Drone in Southern Iran",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran",
+     "date": "2026-12-24",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "Militarnyi, citing The New York Times",
+     "title": "Iran Destroys Patriot Radar in Bahrain: U.S. Officials Acknowledge Loss - NYT",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "The New York Times' sources have now confirmed that one radar was destroyed."
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "osint-weapons-s01",
+   "label": "US MQ-9 Reaper drones reported lost, by date of report",
+   "unit": "aircraft, cumulative since 28 February 2026",
+   "points": [
+    [
+     "2026-04",
+     24
+    ],
+    [
+     "2026-06",
+     30
+    ],
+    [
+     "2026-08",
+     45
+    ],
+    [
+     "2026-09",
+     47
+    ],
+    [
+     "2026-12",
+     51
+    ]
+   ],
+   "source": {
+    "publisher": "DroneXL (April), Lead Inspector General (June), Washington Post via CRS (August), The War Zone (September), New York Times via Militarnyi (December)",
+    "url": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
+    "date": "2026-12-15"
+   },
+   "note": "Losses from all causes. Each point comes from a different counter with different rules, so the steps show reporting as well as losses. Reuters wrote 'as many as 40' on 14 December, below this line."
+  },
+  {
+   "id": "osint-weapons-s02",
+   "label": "MQ-9 Reapers Iran says it has shot down, running total",
+   "unit": "aircraft claimed",
+   "points": [
+    [
+     "2026-11",
+     56
+    ],
+    [
+     "2026-12",
+     60
+    ]
+   ],
+   "source": {
+    "publisher": "Tasnim News Agency (December); Iranian claim of 4 November as reported in a search extract",
+    "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran",
+    "date": "2026-12-24"
+   },
+   "note": "A belligerent's own count. Never plot it as confirmed losses."
+  },
+  {
+   "id": "osint-weapons-s03",
+   "label": "US aircraft lost or damaged, Congressional Research Service count",
+   "unit": "aircraft, cumulative since 28 February 2026",
+   "points": [
+    [
+     "2026-05",
+     42
+    ],
+    [
+     "2026-10",
+     81
+    ]
+   ],
+   "source": {
+    "publisher": "Congressional Research Service",
+    "url": "https://www.everycrsreport.com/reports/IN12692.html",
+    "date": "2026-10-05"
+   },
+   "note": "Adds lost and damaged, crewed and uncrewed. The jump includes eight F-15Es lightly damaged in Jordan in September."
+  },
+  {
+   "id": "osint-weapons-s04",
+   "label": "Iranian ballistic missiles that struck civilian targets in Israel, by warhead",
+   "unit": "missiles, 28 February to April 2026",
+   "points": [
+    [
+     "cluster",
+     50
+    ],
+    [
+     "single warhead",
+     16
+    ]
+   ],
+   "source": {
+    "publisher": "Breaking Defense (Ralph Savelsberg)",
+    "url": "https://breakingdefense.com/2026/05/six-key-takeaways-about-irans-missiles-two-months-into-the-war/",
+    "date": "2026-05-13"
+   },
+   "note": "Approximate: 'roughly 50' and 'at least sixteen'. Not a time series; the two points are categories."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "How many MQ-9 Reapers has the US lost?",
+   "positions": [
+    {
+     "who": "US officials, via The New York Times",
+     "says": "51 from all causes by early December",
+     "url": "https://militarnyi.com/en/news/iran-destroys-patriot-radar-in-bahrain-u-s-officials-acknowledge-loss-nyt/"
+    },
+    {
+     "who": "Reuters, 14 December",
+     "says": "As many as 40 since the end of February",
+     "url": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/"
+    },
+    {
+     "who": "Iran's Revolutionary Guard, 24 December",
+     "says": "60 shot down",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran"
+    }
+   ],
+   "whyTheyDiffer": "US figures cover crashes and losses on the ground as well as shoot-downs, and depend on which officials spoke. Iran counts only its own claimed kills. No public list of tail numbers exists to settle it."
+  },
+  {
+   "question": "Have ships struck Iranian mines in the Strait of Hormuz?",
+   "positions": [
+    {
+     "who": "US Central Command, via the inspector general",
+     "says": "No vessel struck a mine between July and September",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf"
+    },
+    {
+     "who": "Iran's Revolutionary Guard",
+     "says": "Five vessels struck mines on 13 December",
+     "url": "https://www.aninews.in/news/world/us/centcom-irgc-trade-competing-claims-over-five-vessels-hitting-naval-mines-in-strait-of-hormuz20261214034758/"
+    },
+    {
+     "who": "UKMTO",
+     "says": "Many hits are logged only as an 'unknown projectile'",
+     "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf"
+    }
+   ],
+   "whyTheyDiffer": "The statements cover different months, and each side gains from its version: Iran from fear of mines, the US from calm. Hull photographs would settle single cases, but none has been released."
+  },
+  {
+   "question": "What hit the wedding house in Kuhestak on 1 September?",
+   "positions": [
+    {
+     "who": "Three of four experts consulted by Reuters",
+     "says": "Probably a US weapon; one says a 500 lb air-dropped munition",
+     "url": "https://www.arabnews.com/middle-east/deadly-strike-on-iranian-wedding-was-likely-a-direct-hit-by-a-us-munition-analysis-shows-3000458"
+    },
+    {
+     "who": "The Washington Post",
+     "says": "A JSOW glide bomb that probably missed a nearby tower",
+     "url": "https://www.spokesman.com/stories/2026/sep/06/deadly-iran-wedding-strike-likely-due-to-us-bomb-m/"
+    },
+    {
+     "who": "A US official",
+     "says": "Under review; an errant Iranian interceptor is one possibility",
+     "url": "https://tucson.com/news/nation-world/article_8225c0e3-4c31-5bd7-97a9-7df07145cfc8.html"
+    }
+   ],
+   "whyTheyDiffer": "The fragments shown on Iranian television cannot be tied to the house. The roof damage points to a direct hit from above, which is why experts lean to a US munition."
+  },
+  {
+   "question": "What caused the blast that hurt 32 people in Bahrain on 9 March?",
+   "positions": [
+    {
+     "who": "Middlebury analysts, for Reuters",
+     "says": "A Patriot missile, probably from a US battery",
+     "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/"
+    },
+    {
+     "who": "Bahrain and US Central Command",
+     "says": "An Iranian drone, either intercepted overhead or striking the area",
+     "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/"
+    }
+   ],
+   "whyTheyDiffer": "The analysts worked from one video, satellite images and damage patterns. The governments have not published radar data or fragments."
+  },
+  {
+   "question": "How many Iranian missile launchers have been destroyed?",
+   "positions": [
+    {
+     "who": "Israel's military, 23 March",
+     "says": "About 330 of an estimated 470",
+     "url": "https://www.thedefensenews.com/news-details/Israel-Claims-330-Iranian-Ballistic-Missile-Launchers-Destroyed-Only-140-Still-Active/"
+    },
+    {
+     "who": "A newsletter citing the volunteer list Elmustek",
+     "says": "Only about 40 confirmed by pictures at that time",
+     "url": "https://global21.substack.com/p/the-iran-miscalculation-military"
+    }
+   ],
+   "whyTheyDiffer": "Israel counts launchers buried or made unusable; the list counts only wrecks seen in a picture. The first can be too high and the second must be too low."
+  },
+  {
+   "question": "Did a new US missile hit the sports centre in Lamerd?",
+   "positions": [
+    {
+     "who": "UN fact-finding mission",
+     "says": "Reasonable grounds to believe a US Precision Strike Missile did",
+     "url": "https://www.thejournal.ie/un-experts-grounds-believe-us-war-crimes-strikes-iran-school-7166223-Sep2026/"
+    },
+    {
+     "who": "US Central Command",
+     "says": "It fired nothing into or near the city that day",
+     "url": "https://www.thejournal.ie/un-experts-grounds-believe-us-war-crimes-strikes-iran-school-7166223-Sep2026/"
+    }
+   ],
+   "whyTheyDiffer": "The experts rely on the air burst and pellet marks. The US says the missile in the video looks like an Iranian cruise missile."
+  },
+  {
+   "question": "Which weapon brought down the Saudi F-15 on 16 September?",
+   "positions": [
+    {
+     "who": "The Houthis",
+     "says": "A locally made surface-to-air missile, not named",
+     "url": "https://www.twz.com/air/houthis-claim-saudi-f-15-kill-over-yemen"
+    },
+    {
+     "who": "DefenseMirror, citing several experts",
+     "says": "An Iranian Type 358 loitering missile",
+     "url": "https://defensemirror.com/news/42031"
+    },
+    {
+     "who": "BBC Verify",
+     "says": "The strike clip lacks the detail needed to verify it",
+     "url": "https://finwire.io/news/world-news/verified-video-shows-wreckage-of-saudi-fighter-jet-shot-down-over-yemen"
+    }
+   ],
+   "whyTheyDiffer": "The thermal clip is too coarse to read the missile's shape, and no missile fragments have been shown."
+  }
+ ],
+ "gaps": [
+  "No official public list of US aircraft losses exists after 30 June 2026, and the Pentagon disputes press counts without giving its own.",
+  "No independent count of Iran's surviving missile launchers, missiles, air-defence batteries or small boats was found for the period after July. Every figure is a claim or an intelligence leak.",
+  "The two drone boats destroyed on 29 November and 3 December have not been identified by type, and no mine recovered since July has been shown or described in public.",
+  "No debris or video confirms combat use of the Qassem Basir. We also found no public debris identification of a Fattah or a cluster warhead in the attacks since July.",
+  "The weapon that hit Kingdom Tower in Riyadh on 9 December and the drone that killed two Italians in Kuwait on 26 November have not been named.",
+  "Hull-by-hull confirmation of Iran's naval losses is missing. US totals above 150 vessels rest on Central Command statements; published images confirm only some of the larger ships.",
+  "The status of Planet's and other US firms' image limits in December 2026 could not be confirmed.",
+  "Several key sources refused automated reading (Naval News, CSIS, the Open Source Munitions Portal, Armament Research Services, UKMTO, IISS). Where we used them, the entry is marked opened: false and rests on a search extract.",
+  "The shared web-search allowance ran out during this work, so late-December follow-ups were limited to pages we could open directly."
+ ],
+ "methods": [
+  {
+   "technique": "Before-and-after satellite pictures",
+   "who": "AP, The Wall Street Journal, a BBC investigation with MAIAR, CNN, Middlebury",
+   "whatItCanShow": "Craters, burnt roofs, missing aircraft, reopened tunnels, new buildings, and roughly when each changed",
+   "whatItCannotShow": "Whether equipment still works, what is underground, who fired, or damage too small for the image",
+   "url": "https://www.bostonglobe.com/2026/10/31/nation/iran-targeted-us-mideast-bases/"
+  },
+  {
+   "technique": "Free radar satellite change detection",
+   "who": "Bellingcat, with a method by Ollie Ballinger",
+   "whatItCanShow": "Likely building damage over whole cities, through cloud, once or twice a week",
+   "whatItCannotShow": "Small or facade damage, exact dates, or cause. Every flagged spot needs a second source",
+   "url": "https://www.bellingcat.com/resources/2026/04/07/tool-damage-assessment-destruction-sentinel-satellite-imagery-iran-us-gulf/"
+  },
+  {
+   "technique": "Placing a video by landscape and sun",
+   "who": "BBC Verify, CNN, Bellingcat",
+   "whatItCanShow": "Where and roughly when a clip was filmed, as with the Saudi F-15 wreck",
+   "whatItCannotShow": "What happened before or after the clip, or which weapon caused the damage",
+   "url": "https://finwire.io/news/world-news/verified-video-shows-wreckage-of-saudi-fighter-jet-shot-down-over-yemen"
+  },
+  {
+   "technique": "Identifying fragments",
+   "who": "Armament Research Services, Janes, Bellingcat, Amnesty International, Open Source Munitions Portal",
+   "whatItCanShow": "The type of weapon, sometimes the maker and contract, from shape, bolts, fins and stock numbers",
+   "whatItCannotShow": "Who fired it if several forces own it, or that a loose fragment came from the place shown",
+   "url": "https://www.bellingcat.com/news/2026/03/03/bombs-will-fall-everywhere-the-american-israeli-and-iranian-weapons-being-deployed-in-middle-east/"
+  },
+  {
+   "technique": "Handling and tracing the parts themselves",
+   "who": "Conflict Armament Research",
+   "whatItCanShow": "What each part does, serial numbers, shipping route, and possible supplier",
+   "whatItCannotShow": "How many weapons were finished, or that the named supplier knew the use",
+   "url": "https://www.conflictarm.com/wp-content/uploads/2026/10/CAR-Field-Dispatch_Houthi-Ballistic-Missile-Manufacturing-October-2026.pdf"
+  },
+  {
+   "technique": "Photo-by-photo loss lists",
+   "who": "Elmustek, GlobalMilitary.net, The War Zone with the volunteer group MATA",
+   "whatItCanShow": "A minimum number of losses, each with a picture",
+   "whatItCannotShow": "The true total. Losses nobody filmed are missing, and duplicates can slip in",
+   "url": "https://www.twz.com/air/every-american-aircraft-lost-or-damaged-during-the-iran-war-visualized"
+  },
+  {
+   "technique": "Rebuilding an interceptor's path",
+   "who": "Middlebury Institute analysts for Reuters",
+   "whatItCanShow": "Which battery a missile probably came from, using a video, launcher images and damage direction",
+   "whatItCannotShow": "Why it failed, or certainty without fragments",
+   "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/"
+  },
+  {
+   "technique": "Recognising boats and submarines by shape",
+   "who": "H I Sutton (Covert Shores), The War Zone, Navy Lookout",
+   "whatItCanShow": "The class of a boat, or the maker of a captured drone, from hull lines and lettering",
+   "whatItCannotShow": "Its cargo, its crew or whether it was sunk",
+   "url": "https://www.hisutton.com/IRGC-USV.html"
+  },
+  {
+   "technique": "Reading military strike video",
+   "who": "US Central Command, Iran's Revolutionary Guard and the reporters who check them",
+   "whatItCanShow": "That something was hit, and often what kind of object it was",
+   "whatItCannotShow": "Place, date, payload or result unless the releaser adds them. Clips are chosen by the side that fired",
+   "url": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone"
+  },
+  {
+   "technique": "Catching fakes",
+   "who": "Lead Stories, Bellingcat",
+   "whatItCanShow": "Reused photographs, wrong labels and signs of computer generation",
+   "whatItCannotShow": "That the event itself is false. The Riyadh airport attack was real; the video was not",
+   "url": "https://hoax-alert.leadstories.com/2026/10/fact-check-fake-video-shows-a-missile-striking-a-saudia-airliner-at-riyadh-airport.html"
+  }
+ ],
+ "openData": [
+  {
+   "name": "Iran Conflict Damage Proxy Map (Bellingcat)",
+   "url": "https://bellingcat-ee.projects.earthengine.app/view/middle-east-change",
+   "coverage": "Iran and the Gulf, from free Sentinel-1 radar, refreshed about once or twice a week",
+   "whatWeCouldMeasureOurselves": "Share of buildings flagged as damaged around a named past strike, before and after a chosen date"
+  },
+  {
+   "name": "Copernicus Browser (Sentinel-1 radar and Sentinel-2 colour images)",
+   "url": "https://browser.dataspace.copernicus.eu/",
+   "coverage": "Worldwide, about 10 metres per pixel, new pass every few days, free",
+   "whatWeCouldMeasureOurselves": "Burn scars, large craters, new roofs and earthworks at past strike sites; smoke from a burning ship"
+  },
+  {
+   "name": "NASA FIRMS fire detections",
+   "url": "https://firms.modaps.eosdis.nasa.gov/",
+   "coverage": "Worldwide, several satellite passes a day, archive back to 2000",
+   "whatWeCouldMeasureOurselves": "Whether a claimed strike on a fuel store or tanker left heat on the day claimed"
+  },
+  {
+   "name": "Open Source Munitions Portal, Iran war collection",
+   "url": "https://osmp.ngo/collection/the-iran-war-2026/",
+   "coverage": "Expert-reviewed photographs of munition remnants from the war",
+   "whatWeCouldMeasureOurselves": "Which weapon types are confirmed by picture, by month and by side"
+  },
+  {
+   "name": "Airwars incident archive",
+   "url": "https://airwars.org/incidents/debkt260709a-july-9-2026",
+   "coverage": "One record per reported civilian harm event, with sources and archived copies",
+   "whatWeCouldMeasureOurselves": "How many harm events have a contested cause, such as falling interceptor debris"
+  },
+  {
+   "name": "DVIDS, the US military's public video library",
+   "url": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+   "coverage": "Public-domain strike clips and captions with dates taken and posted",
+   "whatWeCouldMeasureOurselves": "Number of strike clips by target type and month, and the gap between event and release"
+  },
+  {
+   "name": "Lead Inspector General quarterly reports",
+   "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+   "coverage": "US operations by quarter, public PDFs",
+   "whatWeCouldMeasureOurselves": "What each edition stopped publishing, table by table"
+  },
+  {
+   "name": "Congressional Research Service aircraft loss page",
+   "url": "https://www.everycrsreport.com/reports/IN12692.html",
+   "coverage": "US aircraft lost or damaged since 28 February 2026, updated irregularly",
+   "whatWeCouldMeasureOurselves": "Changes between versions, and which losses rest on officials or on the press"
+  },
+  {
+   "name": "Elmustek list of documented equipment losses",
+   "url": "https://elmustek.substack.com/p/operation-epic-fury-documenting-equipment",
+   "coverage": "Item-by-item list with pictures, Iran and US, to about July 2026",
+   "whatWeCouldMeasureOurselves": "Minimum confirmed losses by type, if each picture is checked again"
+  }
+ ]
+}

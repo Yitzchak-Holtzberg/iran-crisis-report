@@ -1,0 +1,989 @@
+{
+ "what": "Ships 90 m or longer seen by radar in a stretch of water east of Musandam that every ship entering or leaving the Gulf must cross",
+ "method": "Sentinel-1 radar, two orbit tracks that see the whole stretch (144 passes, October 2025 to December 2026). Bright targets that stayed in one place across passes were dropped. Each track is compared with its own pre-war mean of 46 passes, then averaged. Ranges are 5th to 95th percentiles from resampling the passes.",
+ "limits": [
+  "Counts warships as well as merchant ships.",
+  "Misses ships under 90 m and any within about 600 m of the shore.",
+  "In March to May many targets sat on the Iranian side and may have been waiting rather than crossing, so those months overstate traffic.",
+  "A pass is one moment. Turning a share into ships a day assumes ships cross at the same speed as before the war."
+ ],
+ "credit": "Contains modified Copernicus Sentinel data 2025-2026",
+ "monthly": [
+  {
+   "month": "2025-10",
+   "passes": 10,
+   "share": 0.941,
+   "lo": 0.787,
+   "hi": 1.1
+  },
+  {
+   "month": "2025-11",
+   "passes": 10,
+   "share": 0.98,
+   "lo": 0.831,
+   "hi": 1.134
+  },
+  {
+   "month": "2025-12",
+   "passes": 11,
+   "share": 0.889,
+   "lo": 0.755,
+   "hi": 1.03
+  },
+  {
+   "month": "2026-01",
+   "passes": 9,
+   "share": 1.139,
+   "lo": 0.975,
+   "hi": 1.323
+  },
+  {
+   "month": "2026-02",
+   "passes": 6,
+   "share": 1.127,
+   "lo": 0.977,
+   "hi": 1.28
+  },
+  {
+   "month": "2026-03",
+   "passes": 11,
+   "share": 0.322,
+   "lo": 0.245,
+   "hi": 0.398
+  },
+  {
+   "month": "2026-04",
+   "passes": 10,
+   "share": 0.335,
+   "lo": 0.257,
+   "hi": 0.423
+  },
+  {
+   "month": "2026-05",
+   "passes": 13,
+   "share": 0.232,
+   "lo": 0.149,
+   "hi": 0.325
+  },
+  {
+   "month": "2026-06",
+   "passes": 12,
+   "share": 0.307,
+   "lo": 0.236,
+   "hi": 0.382
+  },
+  {
+   "month": "2026-07",
+   "passes": 10,
+   "share": 0.351,
+   "lo": 0.225,
+   "hi": 0.496
+  },
+  {
+   "month": "2026-08",
+   "passes": 9,
+   "share": 0.238,
+   "lo": 0.146,
+   "hi": 0.338
+  },
+  {
+   "month": "2026-09",
+   "passes": 8,
+   "share": 0.325,
+   "lo": 0.229,
+   "hi": 0.423
+  },
+  {
+   "month": "2026-10",
+   "passes": 8,
+   "share": 0.286,
+   "lo": 0.213,
+   "hi": 0.371
+  },
+  {
+   "month": "2026-11",
+   "passes": 10,
+   "share": 0.217,
+   "lo": 0.153,
+   "hi": 0.296
+  },
+  {
+   "month": "2026-12",
+   "passes": 7,
+   "share": 0.276,
+   "lo": 0.187,
+   "hi": 0.385
+  }
+ ],
+ "octoberToDecember": {
+  "share": 0.26,
+  "lo": 0.21,
+  "hi": 0.31
+ },
+ "passes": [
+  {
+   "track": 57,
+   "date": "2025-10-05",
+   "ships": 17,
+   "shipsOver200m": 16
+  },
+  {
+   "track": 57,
+   "date": "2025-10-11",
+   "ships": 7,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 57,
+   "date": "2025-10-17",
+   "ships": 16,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 57,
+   "date": "2025-10-23",
+   "ships": 12,
+   "shipsOver200m": 12
+  },
+  {
+   "track": 57,
+   "date": "2025-10-29",
+   "ships": 14,
+   "shipsOver200m": 12
+  },
+  {
+   "track": 57,
+   "date": "2025-11-04",
+   "ships": 13,
+   "shipsOver200m": 9
+  },
+  {
+   "track": 57,
+   "date": "2025-11-10",
+   "ships": 12,
+   "shipsOver200m": 11
+  },
+  {
+   "track": 57,
+   "date": "2025-11-16",
+   "ships": 19,
+   "shipsOver200m": 19
+  },
+  {
+   "track": 57,
+   "date": "2025-11-22",
+   "ships": 6,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 57,
+   "date": "2025-11-28",
+   "ships": 12,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 57,
+   "date": "2025-12-04",
+   "ships": 8,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 57,
+   "date": "2025-12-10",
+   "ships": 13,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 57,
+   "date": "2025-12-16",
+   "ships": 15,
+   "shipsOver200m": 11
+  },
+  {
+   "track": 57,
+   "date": "2025-12-22",
+   "ships": 12,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 57,
+   "date": "2025-12-28",
+   "ships": 11,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 57,
+   "date": "2026-01-09",
+   "ships": 13,
+   "shipsOver200m": 12
+  },
+  {
+   "track": 57,
+   "date": "2026-01-15",
+   "ships": 11,
+   "shipsOver200m": 11
+  },
+  {
+   "track": 57,
+   "date": "2026-01-21",
+   "ships": 19,
+   "shipsOver200m": 15
+  },
+  {
+   "track": 57,
+   "date": "2026-01-27",
+   "ships": 14,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 57,
+   "date": "2026-02-02",
+   "ships": 11,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 57,
+   "date": "2026-02-20",
+   "ships": 10,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 57,
+   "date": "2026-03-04",
+   "ships": 6,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 57,
+   "date": "2026-03-10",
+   "ships": 5,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-03-16",
+   "ships": 2,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-03-22",
+   "ships": 6,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-03-28",
+   "ships": 6,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-04-03",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-04-09",
+   "ships": 5,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-04-15",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-04-21",
+   "ships": 2,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-04-27",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-05-03",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-05-09",
+   "ships": 0,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-05-15",
+   "ships": 1,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-05-21",
+   "ships": 2,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-05-22",
+   "ships": 10,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-05-27",
+   "ships": 5,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-06-02",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-06-03",
+   "ships": 2,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-06-08",
+   "ships": 4,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-06-15",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-06-20",
+   "ships": 8,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-06-27",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-07-03",
+   "ships": 11,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 57,
+   "date": "2026-07-09",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-07-15",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-07-21",
+   "ships": 2,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-07-27",
+   "ships": 3,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 57,
+   "date": "2026-08-02",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-08-08",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-08-14",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-08-20",
+   "ships": 8,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 57,
+   "date": "2026-08-26",
+   "ships": 6,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-09-01",
+   "ships": 6,
+   "shipsOver200m": 4
+  },
+  {
+   "track": 57,
+   "date": "2026-09-07",
+   "ships": 6,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-09-13",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-09-19",
+   "ships": 6,
+   "shipsOver200m": 4
+  },
+  {
+   "track": 57,
+   "date": "2026-09-25",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-10-07",
+   "ships": 5,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-10-13",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-10-19",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-10-25",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-10-31",
+   "ships": 6,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 57,
+   "date": "2026-11-06",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-11-12",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 57,
+   "date": "2026-11-18",
+   "ships": 5,
+   "shipsOver200m": 4
+  },
+  {
+   "track": 57,
+   "date": "2026-11-24",
+   "ships": 2,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-11-30",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-12-06",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 57,
+   "date": "2026-12-12",
+   "ships": 5,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 57,
+   "date": "2026-12-18",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2025-10-02",
+   "ships": 10,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 93,
+   "date": "2025-10-08",
+   "ships": 18,
+   "shipsOver200m": 16
+  },
+  {
+   "track": 93,
+   "date": "2025-10-14",
+   "ships": 7,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2025-10-20",
+   "ships": 15,
+   "shipsOver200m": 12
+  },
+  {
+   "track": 93,
+   "date": "2025-10-26",
+   "ships": 9,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 93,
+   "date": "2025-11-01",
+   "ships": 12,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 93,
+   "date": "2025-11-07",
+   "ships": 13,
+   "shipsOver200m": 12
+  },
+  {
+   "track": 93,
+   "date": "2025-11-13",
+   "ships": 12,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 93,
+   "date": "2025-11-19",
+   "ships": 17,
+   "shipsOver200m": 15
+  },
+  {
+   "track": 93,
+   "date": "2025-11-25",
+   "ships": 15,
+   "shipsOver200m": 11
+  },
+  {
+   "track": 93,
+   "date": "2025-12-01",
+   "ships": 14,
+   "shipsOver200m": 9
+  },
+  {
+   "track": 93,
+   "date": "2025-12-07",
+   "ships": 14,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 93,
+   "date": "2025-12-13",
+   "ships": 9,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 93,
+   "date": "2025-12-19",
+   "ships": 5,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2025-12-25",
+   "ships": 17,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 93,
+   "date": "2025-12-31",
+   "ships": 13,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 93,
+   "date": "2026-01-06",
+   "ships": 22,
+   "shipsOver200m": 18
+  },
+  {
+   "track": 93,
+   "date": "2026-01-12",
+   "ships": 11,
+   "shipsOver200m": 9
+  },
+  {
+   "track": 93,
+   "date": "2026-01-18",
+   "ships": 11,
+   "shipsOver200m": 10
+  },
+  {
+   "track": 93,
+   "date": "2026-01-24",
+   "ships": 20,
+   "shipsOver200m": 9
+  },
+  {
+   "track": 93,
+   "date": "2026-01-30",
+   "ships": 17,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 93,
+   "date": "2026-02-05",
+   "ships": 20,
+   "shipsOver200m": 17
+  },
+  {
+   "track": 93,
+   "date": "2026-02-11",
+   "ships": 20,
+   "shipsOver200m": 17
+  },
+  {
+   "track": 93,
+   "date": "2026-02-17",
+   "ships": 19,
+   "shipsOver200m": 15
+  },
+  {
+   "track": 93,
+   "date": "2026-02-23",
+   "ships": 13,
+   "shipsOver200m": 13
+  },
+  {
+   "track": 93,
+   "date": "2026-03-01",
+   "ships": 6,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 93,
+   "date": "2026-03-07",
+   "ships": 6,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 93,
+   "date": "2026-03-13",
+   "ships": 5,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2026-03-19",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-03-25",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 93,
+   "date": "2026-03-31",
+   "ships": 0,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-04-06",
+   "ships": 7,
+   "shipsOver200m": 6
+  },
+  {
+   "track": 93,
+   "date": "2026-04-12",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-04-18",
+   "ships": 10,
+   "shipsOver200m": 8
+  },
+  {
+   "track": 93,
+   "date": "2026-04-24",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-04-30",
+   "ships": 2,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-05-06",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-05-12",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 93,
+   "date": "2026-05-13",
+   "ships": 3,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-05-18",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-05-24",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-05-25",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-05-30",
+   "ships": 1,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-06-05",
+   "ships": 4,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-06-06",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-06-11",
+   "ships": 3,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-06-18",
+   "ships": 4,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-06-23",
+   "ships": 8,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2026-06-30",
+   "ships": 4,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-07-06",
+   "ships": 11,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 93,
+   "date": "2026-07-12",
+   "ships": 7,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2026-07-18",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-07-24",
+   "ships": 1,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-07-30",
+   "ships": 4,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 93,
+   "date": "2026-08-05",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-08-17",
+   "ships": 2,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-08-23",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-08-29",
+   "ships": 3,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-09-10",
+   "ships": 5,
+   "shipsOver200m": 4
+  },
+  {
+   "track": 93,
+   "date": "2026-09-16",
+   "ships": 0,
+   "shipsOver200m": 0
+  },
+  {
+   "track": 93,
+   "date": "2026-09-22",
+   "ships": 6,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2026-10-04",
+   "ships": 6,
+   "shipsOver200m": 4
+  },
+  {
+   "track": 93,
+   "date": "2026-10-10",
+   "ships": 4,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-10-16",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-11-03",
+   "ships": 2,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-11-09",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-11-15",
+   "ships": 2,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-11-21",
+   "ships": 1,
+   "shipsOver200m": 1
+  },
+  {
+   "track": 93,
+   "date": "2026-11-27",
+   "ships": 7,
+   "shipsOver200m": 7
+  },
+  {
+   "track": 93,
+   "date": "2026-12-03",
+   "ships": 3,
+   "shipsOver200m": 3
+  },
+  {
+   "track": 93,
+   "date": "2026-12-09",
+   "ships": 8,
+   "shipsOver200m": 5
+  },
+  {
+   "track": 93,
+   "date": "2026-12-15",
+   "ships": 3,
+   "shipsOver200m": 2
+  },
+  {
+   "track": 93,
+   "date": "2026-12-21",
+   "ships": 1,
+   "shipsOver200m": 1
+  }
+ ]
+}
