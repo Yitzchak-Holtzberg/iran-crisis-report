@@ -1,0 +1,64 @@
+{
+ "headline": "How we know",
+ "lede": "Everything here comes from public sources: officials, news agencies, think tanks, shipping and energy trackers, and pictures taken from space. We have no one on the ground and no secret briefings. Research, counting and drafting are done largely with AI, so follow the links and judge for yourself.",
+ "rules": {
+  "title": "What we trust, and how much",
+  "list": [
+   [
+    "A claim is not a fact",
+    "When an army says what it hit, we say the army said so. That goes for the United States, Israel, Iran, Saudi Arabia and the Houthis alike."
+   ],
+   [
+    "When counts disagree, you see both",
+    "Four respected counts of ships in one week ran from 13 to 209. We explain what each one counts instead of picking a favorite."
+   ],
+   [
+    "Every number has a date",
+    "War figures go stale in days. If the newest one is old, we say how old."
+   ],
+   [
+    "Words mean what they say",
+    "Struck, damaged and destroyed are three different things. We use the one the evidence supports."
+   ],
+   [
+    "A forecast is not a finding",
+    "Predictions carry the name of whoever made them. We do not invent odds."
+   ]
+  ]
+ },
+ "own": {
+  "title": "What we counted ourselves",
+  "text": "Three measurements are our own. Each has limits you should know.",
+  "list": [
+   [
+    "Ships in the strait, by radar",
+    "We counted ships of 90 meters or more on 144 passes of Europe’s Sentinel-1 radar satellites, from October 2025 to December 2026, and compared each month with traffic before the war.",
+    "It counts warships too, misses small ships, and overstates March to May, when many ships sat waiting off Iran."
+   ],
+   [
+    "Ships at the docks, by camera",
+    "We cut out every clear Sentinel-2 picture of five oil and gas ports, shuffled them, hid the dates, and had each read twice.",
+    "The same AI model did both readings. That shows the count can be repeated, not that it is right. A ship at a dock may not be loading."
+   ],
+   [
+    "Jammed navigation near Hormuz",
+    "We took the share of aircraft reporting bad satellite positions near the strait from GPSJam, month by month.",
+    "Few aircraft fly there now, so the sample is small. It shows interference, not who caused it."
+   ]
+  ]
+ },
+ "credits": {
+  "title": "Pictures and maps",
+  "list": [
+   "Night lights: NASA Black Marble, 2016. They show where people live, not tonight’s power cuts.",
+   "Radar and satellite counts: contains modified Copernicus Sentinel data, 2025 and 2026.",
+   "Land cover: © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021).",
+   "The 3D machines are our own models, built from published dimensions. Where no size is published we say so.",
+   "Ship lanes, strike arcs and rings on the maps are drawn by us to explain. They are not live positions."
+  ]
+ },
+ "links": {
+  "title": "Every link, by page",
+  "text": "The full list of what each page cites."
+ }
+}

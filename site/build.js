@@ -67,5 +67,27 @@ const PAGES = [{ slug: 'now', out: file('now', 'index'), tpl: 'now.njk', title: 
   { slug: 'think-tanks', out: file('think-tanks'), tpl: 'think.njk', title: 'What the think tanks say about the Iran war', description: 'Where 40 institutions stand on eight questions, and whose predictions held up.', ctx: thinkCtx() },
   { slug: 'strait', out: file('strait'), tpl: 'strait.njk', title: 'The Strait of Hormuz: how the oil gets out', description: 'Most of the oil still gets through the Strait of Hormuz, on tankers that switch off their signals. How it works, what it costs and where it could break.', ctx: straitCtx() },
   { slug: 'war', out: file('war'), tpl: 'war.njk', title: 'Three hundred days: how the Iran war got here', description: 'How a bombing campaign became a siege at sea and a second war in Yemen, chapter by chapter, with a dated log of every turning point.', ctx: { p: json('site/content/war.json'), months: json('site/content/events.json').slice().sort((a, b) => a.date.localeCompare(b.date)).reduce((m, e) => { const k = e.date.slice(0, 7), l = m.at(-1); (l && l.k === k ? l : (m.push({ k, name: longMonth(k).split(' ')[0], list: [] }), m.at(-1))).list.push({ ...e, kind: { regional: 'region', humanitarian: 'strike', internal: 'leadership', nuclear: 'diplomacy' }[e.category] || e.category }); return m; }, []) } }];
-let n = 0; for (const p of PAGES) { fs.writeFileSync(path.join(ROOT, p.out), env.render(p.tpl, { page: p, nav, today, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx })); n++; }
-console.log(`Built ${n} page${n === 1 ? '' : 's'} for ${iso} (day ${warDay}).`);
+PAGES.push({ slug: 'sources', out: file('sources'), tpl: 'sources.njk', title: 'How we know: sources and methods', description: 'What we trust and how much, what we counted ourselves, and every link in the report.', ctx: { p: json('site/content/sources.json') } });
+
+// ---- Write the pages, give every heading an address, collect links for the sources page and text for search.
+const plain = h => h.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, '’').replace(/\s+/g, ' ').replace(/ ([.,;:?!])/g, '$1').trim();
+const slug = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+const label = Object.fromEntries(nav.map(n => [n.slug, n.label])), search = [], links = [];
+for (const p of PAGES) {
+  let html = env.render(p.tpl, { page: p, nav, today, links, siteUrl: 'https://yitzchak-holtzberg.github.io/iran-crisis-report/', ...p.ctx });
+  const used = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
+  html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (all, n, t) => { let id = slug(plain(t)), k = 2; if (!id) return all; while (used.has(id)) id = `${slug(plain(t))}-${k++}`; used.add(id); return `<h${n} id="${id}">${t}</h${n}>`; });
+  fs.writeFileSync(path.join(ROOT, p.out), html);
+  const main = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<script[\s\S]*?<\/script>/g, '');
+  search.push(['page', label[p.slug] || 'Sources', p.description, p.out]);
+  if (p.slug !== 'sources') {
+    if (p.slug !== 'think-tanks') for (const m of main.split('data-log')[0].matchAll(/<h([23])[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>([\s\S]*?)(?=<h[23]|$)/g)) search.push(['part', plain(m[3]), [...m[4].matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(x => plain(x[1])).join(' ').slice(0, 900), `${p.out}#${m[2]}`, label[p.slug]]);
+    const seen = new Set(), list = [...main.matchAll(/<a [^>]*href="(https?:[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(m => ({ url: m[1], name: plain(m[2]) })).filter(l => l.name && !seen.has(l.url) && seen.add(l.url));
+    if (p.slug === 'forces') machines.forEach(m => m.sources.forEach(x => { if (x.url && !seen.has(x.url) && seen.add(x.url)) list.push({ url: x.url, name: x.title || x.publisher }); }));
+    if (list.length) links.push({ label: label[p.slug], href: p.out, list });
+  }
+}
+for (const e of events) search.push(['event', e.title, e.what, `${file('war')}#${e.id}`, env.getFilter('day')(e.date), e.date]);
+for (const m of machines) search.push(['machine', m.name, `${m.what} ${m.did}`, `${file('forces')}#${m.slug}`, m.side]);
+fs.writeFileSync(path.join(ROOT, 'assets/data/search.json'), JSON.stringify(search));
+console.log(`Built ${PAGES.length} pages for ${iso} (day ${warDay}), ${search.length} search entries.`);

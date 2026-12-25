@@ -16,8 +16,8 @@
 <body class="p-{{ page.slug }}">
 <a class="skip" href="#main">Skip to the report</a>
 <header class="top" id="top">
-  <a class="name" href="index.html">Iran Crisis Report</a>
-  <nav aria-label="Main">{% for n in nav %}<a href="{{ n.href }}"{% if n.slug == page.slug %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}</nav>
+  <a class="name" href="{{ "now-preview.html" if "-preview" in page.out else "index.html" }}">Iran Crisis Report</a>
+  <nav aria-label="Main">{% for n in nav %}<a href="{{ n.href | replace(".html", "-preview.html") | replace("index-", "now-") if "-preview" in page.out else n.href }}"{% if n.slug == page.slug %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}</nav>
   <div class="tools">
     <button class="find" data-find aria-label="Search"><svg viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="7" r="5.2"/><path d="M11 11l4.4 4.4" stroke-linecap="round"/></svg><span>Search people, places, events</span><kbd>/</kbd></button>
     <button class="icon" data-theme-toggle aria-label="Switch between night and paper"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.2"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg></button>
@@ -25,7 +25,7 @@
   </div>
 </header>
 <main id="main">{% block main %}{% endblock %}</main>
-{% block foot %}{% endblock %}
+{% block foot %}<footer class="end"><div class="wrap"><p class="who">Iran Crisis Report</p><p>Reported to {{ today.iso | day({ year: 'numeric' }) }}, day {{ today.warDay }} of the war.</p><ul><li><a href="{{ 'sources-preview.html' if '-preview' in page.out else 'sources.html' }}">How we know: sources and methods</a></li><li><a href="{{ 'sources-preview.html' if '-preview' in page.out else 'sources.html' }}#pictures-and-maps">Picture and map credits</a></li></ul></div></footer>{% endblock %}
 <script type="module" src="{{ 'assets/js/common.js' | v }}"></script>
 {% block scripts %}{% endblock %}
 </body>

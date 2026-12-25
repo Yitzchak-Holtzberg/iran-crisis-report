@@ -1,0 +1,9 @@
+{% extends "base.njk" %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+<section class="wrap block breaks"><h2>{{ p.rules.title }}</h2><dl>{% for r in p.rules.list %}<div><dt>{{ r[0] }}</dt><dd>{{ r[1] }}</dd></div>{% endfor %}</dl></section>
+<section class="wrap block breaks"><h2>{{ p.own.title }}</h2><p class="ans">{{ p.own.text }}</p><dl>{% for r in p.own.list %}<div><dt>{{ r[0] }}</dt><dd>{{ r[1] }}<br><span class="lim">{{ r[2] }}</span></dd></div>{% endfor %}</dl></section>
+<section class="wrap block"><h2>{{ p.credits.title }}</h2><ul class="plain">{% for c in p.credits.list %}<li>{{ c }}</li>{% endfor %}</ul></section>
+<section class="wrap block cites"><h2>{{ p.links.title }}</h2><p class="ans">{{ p.links.text }}</p>{% for g in links %}<details><summary>{{ g.label }} <small>{{ g.list | length }} {{ 'link' if g.list | length == 1 else 'links' }}</small></summary><ul>{% for l in g.list %}<li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a> <span>{{ l.url | replace('https://', '') | replace('http://', '') | replace('www.', '') }}</span></li>{% endfor %}</ul></details>{% endfor %}</section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script>{% endblock %}
