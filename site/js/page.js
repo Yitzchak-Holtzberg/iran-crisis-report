@@ -25,3 +25,17 @@ if (pay) {
   const draw = () => { const rest = wage - rows.reduce((s, r) => s + r.n * r.price, 0), any = rows.some(r => r.n); fill.style.width = `${Math.max(0, rest / wage * 100)}%`; left.innerHTML = !any ? `<b>${wage} million rials</b> for the month` : rest < Math.min(...rows.map(r => r.price)) ? '<b>Nothing left.</b> Rent, medicine and the bus are not paid yet.' : `<b>${rest.toFixed(rest < 10 ? 1 : 0)} million rials left</b>, about $${(rest / rate).toFixed(0)}`; rows.forEach(r => { r.out.textContent = r.n; r.less.disabled = !r.n; r.more.disabled = r.price > rest + 1e-9; }); };
   rows.forEach(r => { const q = r.el.querySelector('.qty'), b = (t, l, d) => { const x = document.createElement('button'); x.type = 'button'; x.textContent = t; x.setAttribute('aria-label', `${l} ${r.name}`); x.addEventListener('click', () => { r.n += d; draw(); }); return x; }; r.out = document.createElement('output'); r.less = b('−', 'One less', -1); r.more = b('+', 'Buy', 1); q.replaceChildren(r.less, r.out, r.more); }); draw();
 }
+
+// Diplomacy: pick a position in each row and see which government walks away.
+const deal = document.querySelector('[data-deal]');
+if (deal) {
+  const table = deal.querySelector('.table'), seat = k => deal.querySelector(`[data-seat=${k}]`), rows = [...deal.querySelectorAll('fieldset')], say = deal.querySelector('[data-say]');
+  const count = n => n ? `says no to ${n} of ${rows.length}` : 'has not said no';
+  const judge = () => {
+    const picked = rows.map(r => r.querySelector('input:checked')), no = k => picked.filter(i => i && i.dataset.no === k), ir = no('ir'), us = no('us'), done = picked.every(Boolean);
+    rows.forEach((r, i) => { const p = picked[i], w = r.querySelector('.why') || r.appendChild(Object.assign(document.createElement('p'), { className: 'why' })); w.dataset.no = p ? p.dataset.no : ''; w.textContent = p && p.dataset.no ? `${p.dataset.no === 'ir' ? 'Tehran' : 'Washington'} walks. ${p.dataset.why}` : ''; });
+    seat('ir').textContent = count(ir.length); seat('us').textContent = count(us.length); seat('ir').parentNode.classList.toggle('out', !!ir.length); seat('us').parentNode.classList.toggle('out', !!us.length);
+    say.textContent = !done ? 'Pick one in every row.' : ir.length === rows.length ? deal.dataset.us : us.length === rows.length ? deal.dataset.ir : !ir.length && !us.length ? deal.dataset.mid : ir.length && us.length ? 'Both walk away.' : `${ir.length ? 'Tehran' : 'Washington'} walks away.`;
+  };
+  table.hidden = false; rows.forEach((r, i) => { r.querySelectorAll('input')[i % 2 ? 0 : 2].checked = true; }); deal.addEventListener('change', judge); judge();
+}

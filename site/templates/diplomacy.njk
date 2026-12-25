@@ -1,0 +1,20 @@
+{% extends "base.njk" %}
+{% from "parts.njk" import src %}
+{% block main %}
+<div class="wrap opener"><h1>{{ p.headline }}</h1><p class="lede">{{ p.lede }}</p></div>
+<section class="wrap block first"><div class="quotes">{% for q in p.said %}<blockquote><p>{% if loop.first %}“{{ q[1] }}”{% else %}{{ q[1] }}{% endif %}</p><footer>{{ q[0] }} {{ src(q[2][0], q[2][1]) }}</footer></blockquote>{% endfor %}</div><p class="ans">{{ p.saidNote }}</p></section>
+<section class="wrap block" id="make-the-deal"><h2>{{ p.deal.title }}</h2><p class="ans">{{ p.deal.text }}</p>
+  <div class="deal" data-deal data-mid="{{ p.deal.mid }}" data-ir="{{ p.deal.ir }}" data-us="{{ p.deal.us }}">
+{% for r in p.deal.rows %}{% set n = loop.index %}    <fieldset><legend>{{ r.q }}</legend>{% for o in r.o %}<div class="opt {{ ['ir', 'mid', 'us'][loop.index0] }}"><input type="radio" name="d{{ n }}" id="d{{ n }}{{ loop.index }}" value="{{ loop.index0 }}" data-no="{{ o[2] }}" data-why="{{ o[3] }}"><label for="d{{ n }}{{ loop.index }}"><b>{{ o[0] }}</b>{{ o[1] }}</label><small>{% if o[2] == '' %}{{ o[3] }}. {% endif %}{{ src(o[4][0], o[4][1]) }}</small></div>{% endfor %}</fieldset>
+{% endfor %}    <div class="table" aria-live="polite" hidden><div class="seat"><b>Tehran</b><span data-seat="ir"></span></div><div class="seat"><b>Washington</b><span data-seat="us"></span></div><p data-say></p></div>
+  </div></section>
+<section class="wrap block"><h2>{{ p.died.title }}</h2><p class="ans">{{ p.died.text }}</p><ol class="four-steps">{% for s in p.died.steps %}<li><time>{{ s[0] }}</time><h3>{{ s[1] }}</h3><p>{{ s[2] }}</p></li>{% endfor %}</ol><p class="ans">{{ p.died.read }}{% for x in p.died.src %} {{ src(x[0], x[1]) }}{% endfor %}</p></section>
+<section class="wrap block"><h2>{{ p.wait.title }}</h2><p class="ans">{{ p.wait.text }}</p><div class="versus clocks">{% for c in [p.wait.ir, p.wait.us] %}<div><h3>{{ c[0] }}</h3><ul>{% for t in c[1] %}<li>{{ t }}</li>{% endfor %}</ul><p class="fine">{% for x in c[2] %}{{ src(x[0], x[1]) }} {% endfor %}</p></div>{% endfor %}</div>
+  <figure class="oil"><figcaption>{{ p.wait.oil.title }}</figcaption>{{ oil | safe }}<p class="fine">{{ p.wait.oil.note }} {{ src(p.wait.oil.src[0], p.wait.oil.src[1]) }}</p></figure><p class="ans">{{ p.wait.read }} {{ src(p.wait.src[0], p.wait.src[1]) }}</p></section>
+<section class="wrap block two"><div><h2>{{ p.faster.title }}</h2><p class="ans">{{ p.faster.text }} {{ src(p.faster.src[0], p.faster.src[1]) }}</p></div><ul class="days">{% for r in p.faster.rows %}<li><span>{{ r[0] }}</span><i>{% for i in range(0, r[1]) %}<u></u>{% endfor %}</i><b>{{ r[1] }} days</b></li>{% endfor %}</ul></section>
+<section class="wrap block breaks"><h2>{{ p.go.title }}</h2><dl>{% for w in p.go.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }} {{ src(w[2][0], w[2][1]) }}</dd></div>{% endfor %}</dl></section>
+<section class="wrap block"><h2>{{ p.salt.title }}</h2><div class="people four">{% for m in p.salt.list %}<article><h3>{{ m[0] }}</h3><p>{{ m[1] }} {{ src(m[2][0], m[2][1]) }}</p></article>{% endfor %}</div></section>
+<section class="wrap block"><h2>{{ p.nuke.title }}</h2><div class="three">{% for c in p.nuke.cols %}<div><h3>{{ c[0] }}</h3><p>{{ c[1] }} {{ src(c[2][0], c[2][1]) }}</p></div>{% endfor %}</div></section>
+<section class="wrap block breaks"><h2>{{ p.signs.title }}</h2><p class="ans">{{ p.signs.text }}</p><dl>{% for w in p.signs.list %}<div><dt>{{ w[0] }}</dt><dd>{{ w[1] }}</dd></div>{% endfor %}</dl></section>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ 'assets/js/page.js' | v }}"></script>{% endblock %}
