@@ -212,5 +212,135 @@
    "max": 8,
    "dx": 14
   }
- ]
+ ],
+ "body": {
+  "stands": {
+   "title": "Where things stand",
+   "text": "Ten months in, the bombing has mostly stopped and the war has not. It is now a siege at sea, a second war in Yemen, and a contest over who can stand it longer.",
+   "list": [
+    [
+     "At sea",
+     "The U.S. Navy blockades Iran’s ports and says it has turned back 175 ships since July. Iran attacks tankers. More than half of the Gulf’s usual oil gets out anyway, much of it at night with signals off.",
+     "strait",
+     "How the oil gets out"
+    ],
+    [
+     "From the air",
+     "The big American bombing campaigns ended in the summer. Single strikes go on. Trump says he has “no immediate plan” for more, and that he will decide if Iran does not “virtually surrender.”",
+     "war",
+     "How it got here"
+    ],
+    [
+     "In Yemen",
+     "The Houthis are winning. They hold the Red Sea coast, have surrounded Taiz and have hit Riyadh. Saudi bombing has killed hundreds of civilians and has not stopped them.",
+     "region",
+     "The second war"
+    ],
+    [
+     "Inside Iran",
+     "Prices are up 91 percent in a year and homes are cold. Most people disapprove of their rulers. They are not in revolt, and the state killed thousands in January to keep it that way.",
+     "inside",
+     "Life there now"
+    ],
+    [
+     "At the table",
+     "No signed agreement is in force. Trump says he no longer needs one. Iran says it would reopen the strait over two days, but only if Washington ends the blockade and sanctions and meets its other demands.",
+     "diplomacy",
+     "Who wants what"
+    ]
+   ],
+   "read": "Our reading: both sides think they can outlast the other, and neither is yet hurting enough to give in. That can go on for months. It can also change in a night, if the wrong ship is hit."
+  },
+  "latest": {
+   "title": "Latest",
+   "note": "Updated daily."
+  },
+  "watch": {
+   "title": "Dates to watch",
+   "list": [
+    [
+     "2026-12-26",
+     "Iran’s schools are due to reopen after closing to save gas."
+    ],
+    [
+     "2027-01-01",
+     "Iran says it will bar any ship that stops at an Israeli port from Hormuz, for up to two years."
+    ],
+    [
+     "2027-01-03",
+     "The new Congress sits. Democrats won both houses, and can use the budget as pressure."
+    ],
+    [
+     "2027-01-08",
+     "One year since Iran’s security forces killed thousands of protesters in two days."
+    ],
+    [
+     "2027-02-01",
+     "From February, specialists call famine in besieged Taiz a credible risk.",
+     "February"
+    ]
+   ]
+  },
+  "doors": {
+   "title": "Go deeper",
+   "list": [
+    [
+     "war",
+     "Three hundred days",
+     "How a bombing campaign became a siege, in eight chapters on a map.",
+     "door-war.webp"
+    ],
+    [
+     "strait",
+     "How the oil gets out",
+     "Follow a tanker through the strait at night.",
+     "door-strait.webp"
+    ],
+    [
+     "region",
+     "Yemen is the worst of it",
+     "A coast lost in a week, a city surrounded, and why bombing failed.",
+     "door-region.webp"
+    ],
+    [
+     "inside",
+     "Angry, but not in revolt",
+     "One winter in seven places. Try living on a month’s pay.",
+     "door-inside-iran.webp"
+    ],
+    [
+     "forces",
+     "The machines, in 3D",
+     "Turn 43 ships, aircraft and missiles by hand.",
+     "machines/b2.webp",
+     "machine"
+    ],
+    [
+     "think-tanks",
+     "Who called it right",
+     "40 institutions, 380 predictions, each one marked.",
+     null,
+     "dots"
+    ],
+    [
+     "diplomacy",
+     "Who wants what",
+     "",
+     null
+    ],
+    [
+     "assessment",
+     "The assessment",
+     "",
+     null
+    ],
+    [
+     "next",
+     "What comes next",
+     "",
+     null
+    ]
+   ]
+  }
+ }
 }
