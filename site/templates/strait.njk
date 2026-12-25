@@ -39,8 +39,17 @@
   <h2>{{ p.attacks.title }}</h2>
   <p class="ans">{{ p.attacks.text }}</p>
   <div class="split"><figure>{{ attacks | safe }}<figcaption>{{ p.attacks.cap }} {{ src(p.attacks.src[0], p.attacks.src[1]) }}</figcaption></figure>
-  <div>{% for f in p.attacks.facts %}<p class="fact"><b>{{ f[0] }}</b> {{ f[1] }} {{ src(f[2], f[3]) }}</p>{% endfor %}</div></div>
+  <div>{% for f in p.attacks.facts.slice(0, 2) %}<p class="fact"><b>{{ f[0] }}</b> {{ f[1] }} {{ src(f[2], f[3]) }}</p>{% endfor %}</div></div>
+  <div class="split under">{% for f in p.attacks.facts.slice(2) %}<p class="fact"><b>{{ f[0] }}</b> {{ f[1] }} {{ src(f[2], f[3]) }}</p>{% endfor %}</div>
 </div></section>
+
+<section class="wrap block wallet">
+  <h2>{{ p.pay.title }}</h2>
+  <p class="ans">{{ p.pay.text }}</p>
+  <div class="prices">{% for c in pay %}<figure><figcaption><b>{{ c.name }}</b> {{ c.what }} {{ src("EIA", c.url) }}</figcaption>{{ c.chart | safe }}</figure>{% endfor %}</div>
+  <p class="note">{{ p.pay.note }}</p>
+  <div class="three">{% for c in p.pay.cols %}<div><h3>{{ c[0] }}</h3><p>{{ c[1] }}{% for x in c[2] %} {{ src(x[0], x[1]) }}{% endfor %}</p></div>{% endfor %}</div>
+</section>
 
 <section class="wrap breaks">
   <h2>{{ p.breaks.title }}</h2>

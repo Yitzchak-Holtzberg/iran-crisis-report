@@ -1,0 +1,4238 @@
+{
+ "slug": "world-and-washington",
+ "asOf": "2026-12-24",
+ "stateOfPlay": "Most Americans think this war was a mistake, and in November they took Congress away from the president’s party. The war goes on. The House has voted four times to end U.S. involvement, most recently on 10 December, by 213 to 208. The Senate agreed once, in June. The administration says such votes have no force, and has carried on. The power that could stop it is money. On 11 December Republicans blocked a vote on cutting it off, and the Senate then cleared a budget that pays the Pentagon until 19 March. Congress has never voted a dollar for the war itself, which had cost more than $48 billion by mid-November.\n\nJanuary changes who runs Congress, not who runs the war. Democrats will have 260 House seats and 56 senators, enough to refuse money and question generals but not to override a veto. Their leaders say they want the war over. They have not promised to use the one tool that could end it.\n\nThe goals have shrunk. In February Trump said he would destroy Iran’s missiles and navy, end its proxies, prevent a bomb and give Iranians the chance to take over their government. By late November he spoke only of the bomb. Washington’s most pressing demand now is an open Strait of Hormuz, which the world had before the war began. On 22 December Trump said he had no immediate plan to strike, and also that Iran must “virtually surrender”. That is not a plan for either war or peace.\n\nAbroad, what governments have done matters more than what they have said. China has not escorted a ship for Iran. It found other oil: its imports were back to pre-war levels in November, while the last Iranian cargoes are believed to have arrived in mid-October. Russia has gained an estimated $47 billion from higher prices, and is reported to have shipped Iran explosives and drone parts. Together they have blocked two UN resolutions. Iran has protectors at the UN, but no other country’s army beside it.\n\nOthers are covering themselves. Pakistan brokered the truce in April and has troops in Saudi Arabia. Turkey joined the same defence pact and has reportedly renewed its gas contract with Iran. South Korea plans to patrol south of Oman, outside the strait. Europe’s 29-nation naval mission will start only when the waters are calm, so it has not started.\n\nTwo alarms have not come true. The world economy has not collapsed: it is expected to grow by just over 3% this year, and America’s grew at a 4.3% annual rate in the third quarter. Nor has the food crisis forecast in spring shown up in world prices. The UN’s figure of 45 million more hungry people was a projection, and we found no count.\n\nBut the comfort is thin. Gulf oil exports were still 28% below normal in November, and a barrel of Brent costs about $93, against $71 before the war. Gasoline is down to $3.32 a gallon, but diesel costs a quarter more than before the war. The Federal Reserve is raising interest rates. America’s emergency oil reserve is the lowest since weekly records began in 1982, so the next shock will meet a thinner cushion. And the poorest pay first: Indians bought 13% less cooking gas in November than a year earlier, and the World Food Programme plans to help 12 million fewer people next year.",
+ "facts": [
+  {
+   "id": "world-and-washington-f01",
+   "claim": "Congress has never authorised the war and has never stopped it. The House has voted four times to end U.S. involvement, most recently by 213 to 208 on 10 December.",
+   "value": "4 House votes; latest 213-208",
+   "unit": "votes",
+   "trueFor": "2026-06-03 to 2026-12-10",
+   "status": "established",
+   "attribution": "",
+   "caveat": "These are resolutions that do not go to the president. The administration says the 1973 law behind them is unconstitutional.",
+   "pages": [
+    "now",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The Senate rejected the last House-passed war powers resolution in November."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Senate approves Iran war powers resolution: What that means for Trump",
+     "url": "https://www.aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump",
+     "date": "2026-06-24",
+     "opened": true,
+     "quote": "directs the President to remove United States Armed Forces from hostilities against the Islamic Republic of Iran"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f02",
+   "claim": "Both chambers have agreed only once. On 23 June the Senate passed the House text by 50 to 48. No Congress had before used this kind of resolution, which a president cannot veto, to tell him to leave a war. The fighting resumed two weeks later.",
+   "value": "50-48 (House 215-208)",
+   "unit": "votes",
+   "trueFor": "2026-06-03 and 2026-06-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Congress did pass measures against Trump’s policy on Yemen in 2019 and Iran in 2020; he vetoed both. CBS News printed the June Senate count as 50 to 47; Al Jazeera, AP and later reports give 50 to 48.",
+   "pages": [
+    "reactions",
+    "timeline",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Senate approves Iran war powers resolution: What that means for Trump",
+     "url": "https://www.aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump",
+     "date": "2026-06-24",
+     "opened": true,
+     "quote": "There are no limits."
+    },
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Explainer-Congress backed an Iran war powers resolution. Now what?",
+     "url": "https://www.yahoo.com/news/articles/explainer-congress-backed-iran-war-212055504.html",
+     "date": "2026-06-25",
+     "opened": true,
+     "quote": "It is the first time such a resolution has passed both chambers of Congress."
+    },
+    {
+     "publisher": "PBS NewsHour / PolitiFact",
+     "title": "What’s next for the War Powers Resolution on Iran? PolitiFact explains",
+     "url": "https://www.pbs.org/newshour/politics/whats-next-for-the-war-powers-resolution-on-iran-politifact-explains",
+     "date": "2026-06-06",
+     "opened": true,
+     "quote": "No war powers resolution has ever overcome a veto."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f03",
+   "claim": "The Senate has refused twice since: 49 to 50 on 24 September and 48 to 51 on 19 November, two weeks after voters had turned Republicans out of both chambers.",
+   "value": "49-50; 48-51",
+   "unit": "votes",
+   "trueFor": "2026-09-24 and 2026-11-19",
+   "status": "established",
+   "attribution": "",
+   "caveat": "In November the Republicans Collins, Murkowski and Paul voted to end the war and the Democrat Fetterman voted to go on.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Iran resolution blocked in first war powers vote since midterms",
+     "url": "https://www.rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "Nine months in, defunding the war is the only way to force Trump to end it."
+    },
+    {
+     "publisher": "NPR",
+     "title": "Iran war powers resolution fails in the Senate",
+     "url": "https://www.npr.org/2026/09/24/nx-s1-5980318/senate-iran-war-powers-vote",
+     "date": "2026-09-24",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f04",
+   "claim": "The one tool that could force an end, cutting off the money, has not even had a vote. Republicans blocked Senator Duckworth’s amendment on 11 December and the Senate then passed a stopgap budget 82 to 14 with no limit on the war.",
+   "value": "82-14",
+   "unit": "votes",
+   "trueFor": "2026-12-11 to 2026-12-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The amendment would have barred money for offensive operations only. Ten Democrats voted against moving the budget forward; most did not.",
+   "pages": [
+    "now",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown."
+    },
+    {
+     "publisher": "Responsible Statecraft",
+     "title": "Defying voters, Congress fails to block Iran war funding",
+     "url": "https://responsiblestatecraft.org/senate-iran-war-funding/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "We cannot afford to wait another month, another week, even another day to take action."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f05",
+   "claim": "Ordinary government money, including the Pentagon’s, now runs to 19 March 2027, so a shutdown gives nobody leverage over the war before then.",
+   "value": "2027-03-19",
+   "unit": "date",
+   "trueFor": "from 2026-12-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A new Congress can still attach limits to other bills, but would need Republican votes or the president’s signature.",
+   "pages": [
+    "reactions",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "It also includes temporary funding for most other federal agencies through March 19."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f06",
+   "claim": "Congress has never voted money for the war. The Pentagon has paid for it out of accounts meant for training, maintenance and equipment.",
+   "value": "0",
+   "unit": "dollars appropriated",
+   "trueFor": "2026-02-28 to 2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The White House asked for $87.6 billion in June. Congress has not acted on it.",
+   "pages": [
+    "analysis",
+    "forces",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The Center Square via Yahoo News",
+     "title": "Congress never funded the Iran war. The Pentagon is paying anyway",
+     "url": "https://www.yahoo.com/news/politics/articles/congress-never-funded-iran-war-224600283.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "did not respond to CBO's requests for information"
+    },
+    {
+     "publisher": "Lead Inspector General for Operation Epic Fury",
+     "title": "Operation Epic Fury: Quarterly Report to Congress, July 1 - September 30, 2026",
+     "url": "https://oig.usaid.gov/sites/default/files/2026-12/OEF_Q4_Sep2026_Final_508.pdf",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "As Congress did not appropriate funds for OEF in FY 2026, the DoW used base budget funds"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f07",
+   "claim": "The White House’s one request for war money was not all for the war. The $87.6 billion asked for in June included $10 billion for crop farmers and $1 billion for Penn Station in New York.",
+   "value": "87.6",
+   "unit": "billion dollars requested",
+   "trueFor": "2026-06-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "CSIS reckoned that about a third of the total was driven by the war. The Congressional Budget Office tied $42.3 billion of the Pentagon’s $67.1 billion share to it. Congress has approved none.",
+   "pages": [
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "White House seeks $87.6B from Congress for Iran war costs, U.S. farmers and Ebola response",
+     "url": "https://www.pbs.org/newshour/politics/white-house-seeks-87-6b-from-congress-for-iran-war-costs-u-s-farmers-and-ebola-response",
+     "date": "2026-06-24",
+     "opened": true,
+     "quote": "$87.6 billion mostly to replenish the Pentagon after the U.S. war against Iran."
+    },
+    {
+     "publisher": "The Center Square via Yahoo News",
+     "title": "Congress never funded the Iran war. The Pentagon is paying anyway",
+     "url": "https://www.yahoo.com/news/politics/articles/congress-never-funded-iran-war-224600283.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "did not respond to CBO's requests for information"
+    },
+    {
+     "publisher": "CSIS",
+     "title": "War Costs Make Up a Third of the $87.6 Billion Supplemental Request",
+     "url": "https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request",
+     "date": "2026-07",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f08",
+   "claim": "The direct military cost had passed $48 billion by mid-November, more than $180 million a day, before counting damage to U.S. bases.",
+   "value": "48.3",
+   "unit": "billion dollars",
+   "trueFor": "2026-02-28 to 2026-11-13",
+   "status": "attributed",
+   "attribution": "Figure reported to Congress and quoted by Roll Call",
+   "caveat": "The daily average is our division over 259 days; spending was far heavier in March. It leaves out base repairs, interest, veterans’ care and what the war cost everyone else.",
+   "pages": [
+    "analysis",
+    "forces",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Iran resolution blocked in first war powers vote since midterms",
+     "url": "https://www.rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "$48.3 billion as of Nov. 13"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Iran war has cost on average $246 million per day in its first five months, CBO finds",
+     "url": "https://www.cnbc.com/2026/09/15/cbo-iran-war-cost-pentagon-weapons.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "$2 billion to $3 billion for each additional month of fighting"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f09",
+   "claim": "The annual defense policy bill has failed for the first time in 65 years, partly because Democrats will not pass it without limits on the Iran war.",
+   "value": "205-216",
+   "unit": "House vote",
+   "trueFor": "2026-12-16",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The last vote needed two thirds, and the bill fell short of even half. Money was the other reason: many Democrats object to a record $1.15 trillion. The bill sets policy; it does not pay for operations.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "NDAA is knocked down again in the House",
+     "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Failing to pass the NDAA will not end the war,"
+    },
+    {
+     "publisher": "Washington Times",
+     "title": "Defense policy bill stalled after 65-year streak",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/defense-policy-bill-stalled-65-year-streak/",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f10",
+   "claim": "Voters gave Democrats both chambers on 3 November: 260 seats to 175 in the House and 56 to 44 in the Senate.",
+   "value": "260-175; 56-44",
+   "unit": "seats",
+   "trueFor": "elected 2026-11-03; seated January 2027",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The last two House seats were settled on 12 December. Independents who sit with a party are counted with it.",
+   "pages": [
+    "now",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Republicans win Louisiana runoffs in final House races of 2026",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "the outcome leaves Republicans with 175 seats in the new Congress to 260 for Democrats."
+    },
+    {
+     "publisher": "Yahoo News",
+     "title": "Final 2026 midterm election results",
+     "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "the party will hold its largest Senate majority since 2011"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f11",
+   "claim": "Those majorities are not enough to end the war by law. Overriding a veto takes 67 senators and 290 House members, and Democrats will have 56 and 260.",
+   "value": "67 and 290 needed; 56 and 260 held",
+   "unit": "votes",
+   "trueFor": "from January 2027",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Refusing to pass money needs no override. That is why the argument has moved from war powers to the budget. Republicans can still filibuster in the Senate.",
+   "pages": [
+    "analysis",
+    "scenarios",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / PolitiFact",
+     "title": "What’s next for the War Powers Resolution on Iran? PolitiFact explains",
+     "url": "https://www.pbs.org/newshour/politics/whats-next-for-the-war-powers-resolution-on-iran-politifact-explains",
+     "date": "2026-06-06",
+     "opened": true,
+     "quote": "No war powers resolution has ever overcome a veto."
+    },
+    {
+     "publisher": "Roll Call",
+     "title": "Republicans win Louisiana runoffs in final House races of 2026",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "the outcome leaves Republicans with 175 seats in the new Congress to 260 for Democrats."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f12",
+   "claim": "Democratic leaders have promised to end the war but not to defund it. Hakeem Jeffries, in line to be Speaker, prefers another war powers vote; Chuck Schumer says the funding amendment will come back in January.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-03 to 2026-12-12",
+   "status": "attributed",
+   "attribution": "Jeffries as reported by The Atlantic and The Intercept; Schumer as reported by CNBC",
+   "caveat": "",
+   "pages": [
+    "reactions",
+    "analysis",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown."
+    },
+    {
+     "publisher": "The Intercept",
+     "title": "Schumer and Jeffries Claim They Oppose the Iran War, But Refuse to Defund It",
+     "url": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "didn’t reveal his personal preferences after Tuesday’s caucus conversation"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f13",
+   "claim": "The war helped beat Republicans, but it was not the only thing. About a third of voters called it a crucial factor in their vote, fewer than named the cost of living or corruption.",
+   "value": "about one third",
+   "unit": "of voters",
+   "trueFor": "2026-11-03",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Vice President Vance blames the war outright. Trump called Iran “a piece of it”.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Outlook India, reporting the AP Voter Poll",
+     "title": "US Midterms 2026: 6 In 10 Voters Oppose Iran War",
+     "url": "https://www.outlookindia.com/international/donald-trump-us-midterms-2026-voters-oppose-iran-war-exit-poll",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "roughly one-third of voters said the war with Iran was a crucial factor in their decision to vote for Congress"
+    },
+    {
+     "publisher": "NBC News",
+     "title": "Vance says the ‘real reason’ for GOP rout was anger over Iran war",
+     "url": "https://www.nbcnews.com/politics/2026-election/vance-says-ranger-iran-war-caused-gop-midterm-losses-rcna607446",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "The reason we lost is the war. The president himself said so last night,"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f14",
+   "claim": "Fewer than one American in four, 23%, says going to war was the right decision; 57% say it was wrong.",
+   "value": "23 right / 57 wrong",
+   "unit": "percent of U.S. adult citizens",
+   "trueFor": "2026-12-18 to 2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Online panel of 1,583, margin about 3.2 points. In April the same question gave 30% right and 51% wrong.",
+   "pages": [
+    "now",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "YouGov",
+     "title": "Americans are now more likely to side with the Palestinians than with the Israelis (Economist/YouGov, December 18-21)",
+     "url": "https://yougov.com/en-us/articles/56227-americans-now-more-likely-to-side-with-palestinians-than-with-israelis-december-18-21-2026-economist-yougov-poll",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "somewhat more negative about the war than when Economist / YouGov Polls first asked this question in April 2026"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f15",
+   "claim": "Seven in ten Americans, 69%, want a deal to end the war as soon as possible. That includes about half of Republicans.",
+   "value": "69",
+   "unit": "percent",
+   "trueFor": "2026-12-18 to 2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The question does not say what the deal would cost. Asked in September about a deal that did not make Iran give up its enriched uranium, 35% were for it and 31% against.",
+   "pages": [
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "YouGov",
+     "title": "Americans are now more likely to side with the Palestinians than with the Israelis (Economist/YouGov, December 18-21)",
+     "url": "https://yougov.com/en-us/articles/56227-americans-now-more-likely-to-side-with-palestinians-than-with-israelis-december-18-21-2026-economist-yougov-poll",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "somewhat more negative about the war than when Economist / YouGov Polls first asked this question in April 2026"
+    },
+    {
+     "publisher": "The National Pulse, quoting the poll’s tables",
+     "title": "Clear Majority of Americans Want Trump to End Iran War ASAP",
+     "url": "https://thenationalpulse.com/2026/12/23/data-clear-majority-of-americans-want-trump-to-end-iran-war-asap/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Do you think we should make a deal to end the war in Iran as quickly as possible?"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f16",
+   "claim": "The shift since spring has come mostly from Republicans. Those who call the war right outnumbered those who call it wrong by 56 points in April and by 27 in December.",
+   "value": "+56 to +27",
+   "unit": "net percentage points among Republicans",
+   "trueFor": "2026-04 to 2026-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "A majority of Republicans, 52%, still say the war was right. Most Democrats and independents have called it wrong since April.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "YouGov",
+     "title": "Americans are now more likely to side with the Palestinians than with the Israelis (Economist/YouGov, December 18-21)",
+     "url": "https://yougov.com/en-us/articles/56227-americans-now-more-likely-to-side-with-palestinians-than-with-israelis-december-18-21-2026-economist-yougov-poll",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "somewhat more negative about the war than when Economist / YouGov Polls first asked this question in April 2026"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f17",
+   "claim": "Trump’s approval on Iran fell from 35% in March to 28% in July and stayed there in September. His overall rating was 32% in mid-December.",
+   "value": "28 (Iran); 32 (overall)",
+   "unit": "percent of U.S. adults",
+   "trueFor": "2026-03 to 2026-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Two different polls. We found no AP-NORC reading on Iran later than September.",
+   "pages": [
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "AP-NORC Center",
+     "title": "The September 2026 AP-NORC Center Poll, topline",
+     "url": "https://apnorc.org/wp-content/uploads/2026/10/September-2026-Topline-.pdf",
+     "date": "2026-10-02",
+     "opened": true,
+     "quote": "09/24-28/2026 (N=2,140) 28 71"
+    },
+    {
+     "publisher": "Ipsos",
+     "title": "Latest U.S. opinion polls (Reuters/Ipsos Core Political)",
+     "url": "https://www.ipsos.com/en-us/latest-us-opinion-polls",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "President Donald Trump's overall approval rating is stable at 32%, with 65% disapproving."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f18",
+   "claim": "The war had no honeymoon. Two weeks in, 38% of Americans approved of the strikes and 58% disapproved.",
+   "value": "38 / 58",
+   "unit": "percent of U.S. adults",
+   "trueFor": "2026-03-13 to 2026-03-15",
+   "status": "established",
+   "attribution": "",
+   "caveat": "One Ipsos poll. Other pollsters asked different questions.",
+   "pages": [
+    "reactions",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "Ipsos",
+     "title": "The Iran Conflict",
+     "url": "https://www.ipsos.com/en/global-opinion-polls/the-iran-conflict",
+     "date": "2026-07-13",
+     "opened": true,
+     "quote": "58% disapprove of U.S. strikes against Iran; 38% approve"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f19",
+   "claim": "On the first day Trump set five aims: destroy Iran’s missiles and missile industry, “annihilate” its navy, end its use of proxies, keep it from a nuclear weapon, and give Iranians the chance to “take over your government”.",
+   "value": "5",
+   "unit": "stated aims",
+   "trueFor": "2026-02-28",
+   "status": "established",
+   "attribution": "",
+   "caveat": "This records what he said, not what the armed forces were ordered to do.",
+   "pages": [
+    "analysis",
+    "background"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Read Trump's full statement on Iran attacks",
+     "url": "https://www.pbs.org/newshour/world/read-trumps-full-statement-on-iran-attack",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "We're going to destroy their missiles and raze their missile industry to the ground."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f20",
+   "claim": "By late November the list had shrunk to one. Trump said he only wanted Iran not to have a nuclear weapon and that he “was never for or against regime change”.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-11-25",
+   "status": "established",
+   "attribution": "",
+   "caveat": "On 28 February he told Iranians: “When we are finished, take over your government.”",
+   "pages": [
+    "analysis",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International, quoting the New York Post",
+     "title": "Trump says Iran war funded through January, regime change not his goal",
+     "url": "https://www.iranintl.com/en/202611251226",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "I just don't want them to have a nuclear weapon. I was never for or against regime change, that was never a criteria for me,"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f21",
+   "claim": "Reopening Hormuz, now the main demand on Iran, was not on the February list because the strait was open. The United States is fighting to get back something the war took away.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-02-28 against 2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The last sentence is our reading of the record.",
+   "pages": [
+    "analysis",
+    "hormuz",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Read Trump's full statement on Iran attacks",
+     "url": "https://www.pbs.org/newshour/world/read-trumps-full-statement-on-iran-attack",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "We're going to destroy their missiles and raze their missile industry to the ground."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f22",
+   "claim": "On 22 December Trump said he had “no immediate plan” for new strikes, but that he would decide what to do if Iran did not “virtually surrender”.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-12-22",
+   "status": "established",
+   "attribution": "",
+   "caveat": "He did not say what a virtual surrender would be. Axios reports that he has spoken of deciding in January.",
+   "pages": [
+    "now",
+    "diplomatic",
+    "scenarios"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump says no immediate plan for new military action against Iran",
+     "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "There's no immediate plan [on Iran]. Not looking for anything immediate."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "warning the US would make a decision if Tehran does not \"virtually surrender\""
+    },
+    {
+     "publisher": "Axios",
+     "title": "After “great meeting” with Eisenkot, Trump tells Axios Iran strikes “not urgent”",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "date": "2026-12-23",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f23",
+   "claim": "No other government has fought for Iran, escorted its ships or given it a security guarantee. What is publicly known of Chinese and Russian help is votes at the UN, equipment and information.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-02-28 to 2026-12-24",
+   "status": "established",
+   "attribution": "",
+   "caveat": "This covers what has become public. Some help would leave no public trace.",
+   "pages": [
+    "reactions",
+    "analysis",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Atlantic Council",
+     "title": "Russia, China, and the Iran War",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "Beijing still practices involvement without commitment."
+    },
+    {
+     "publisher": "UN News",
+     "title": "Security Council: Russia and China veto Hormuz resolution",
+     "url": "https://news.un.org/en/story/2026/04/1167261",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "failed to capture the root causes and the full picture of the conflict."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "11 members voted to extend the Security Council's mandate for monitoring sanctions"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f24",
+   "claim": "Iran has lost its main customer. The last cargoes of Iranian crude are believed to have been unloaded in China in mid-October; in 2025 Iran supplied 13.6% of China’s crude imports.",
+   "value": "13.6% to about zero",
+   "unit": "share of China’s crude imports",
+   "trueFor": "2025 against 2026-12",
+   "status": "attributed",
+   "attribution": "Al Jazeera, citing Kpler, the IMF and U.S. Treasury Secretary Scott Bessent",
+   "caveat": "Ship trackers can miss cargoes relabelled as another country’s oil. China publishes no figure for imports from Iran.",
+   "pages": [
+    "now",
+    "inside-iran",
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "The last cargoes are believed to have been discharged in China in mid-October."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f25",
+   "claim": "China has replaced Iran’s oil rather than fight for it. It bought 12.24 million barrels a day in November, back to its pre-war level, half of it from Iran’s neighbours and rivals across the Middle East.",
+   "value": "12.24",
+   "unit": "million barrels a day",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "One month. Over January to November its imports were still down 14%.",
+   "pages": [
+    "hormuz",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "iux24, carrying Bloomberg",
+     "title": "China November crude imports rise",
+     "url": "https://www.iux24.com/news/china-november-crude-oil-imports-rebound-to-prewar-levels-with-12-24-million-barrels-per-day-20261208/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "China imported 12.24 million barrels per day of crude in November"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f26",
+   "claim": "China absorbed the shock by buying less. Its crude imports fell more than 40% from a year earlier by June, to a ten-year low, while it drew an estimated 100 to 120 million barrels from storage.",
+   "value": "more than 40",
+   "unit": "percent fall from a year earlier",
+   "trueFor": "2026-06",
+   "status": "attributed",
+   "attribution": "Erica Downs and Michal Meidan, Columbia University podcast",
+   "caveat": "Beijing does not publish its stocks; the draw is an estimate.",
+   "pages": [
+    "hormuz",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Columbia University Center on Global Energy Policy",
+     "title": "Why China isn’t the ‘New OPEC’ (Erica Downs and Michal Meidan)",
+     "url": "https://www.energypolicy.columbia.edu/erica-downs-and-michal-meidan-on-why-china-isnt-the-new-opec/",
+     "date": "2026-12-15",
+     "opened": true,
+     "quote": "China's crude imports fell more than 40% year-on-year by June to a 10-year low."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f27",
+   "claim": "Beijing has shielded its firms but not Iran’s trade. In May it ordered Chinese companies not to obey U.S. sanctions on five refineries that bought Iranian oil. The oil has stopped arriving anyway.",
+   "value": "5",
+   "unit": "refineries",
+   "trueFor": "2026-05-03 to 2026-12",
+   "status": "established",
+   "attribution": "",
+   "caveat": "What stopped the oil was the U.S. naval blockade and tighter sanctions together. We cannot say how much each did.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "China blocks US sanctions against five ‘teapot’ refineries",
+     "url": "https://www.aljazeera.com/economy/2026/5/3/china-blocks-us-sanctions-against-five-teapot-refineries",
+     "date": "2026-05-03",
+     "opened": true,
+     "quote": "shall not be recognized, enforced, or complied with."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "The last cargoes are believed to have been discharged in China in mid-October."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f28",
+   "claim": "Chinese technicians fitted machinery in an Iranian aerospace factory that is under U.S. sanctions, Reuters found from company papers and three people. The work was planned for January, before the war.",
+   "value": "5",
+   "unit": "technicians",
+   "trueFor": "2025-12 to 2026-01",
+   "status": "attributed",
+   "attribution": "Reuters",
+   "caveat": "It is not proof of wartime help or of a government decision. Reuters could not tell what the factory makes or whether it survived. China said it was unaware of the case.",
+   "pages": [
+    "iran-military",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Algemeiner, carrying Reuters",
+     "title": "Chinese Experts Installed Machinery at Iranian Factory Run by Aerospace Firm Subject to US Sanctions",
+     "url": "https://www.algemeiner.com/2026/12/08/chinese-experts-installed-machinery-iranian-factory-run-aerospace-firm-subject-us-sanctions/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "unaware of the situation you describe."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f29",
+   "claim": "Russia has made money from this war. Higher prices added an estimated $47.3 billion to its seaborne oil, gas and coal sales between March and November.",
+   "value": "47.3",
+   "unit": "billion dollars",
+   "trueFor": "2026-03 to 2026-11",
+   "status": "attributed",
+   "attribution": "Centre for Research on Energy and Clean Air",
+   "caveat": "An estimate, measured against what prices would have been without the war. The volume Russia exported in November was the lowest since January 2022.",
+   "pages": [
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Centre for Research on Energy and Clean Air",
+     "title": "November 2026: Monthly analysis of Russian fossil fuel exports and sanctions",
+     "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "higher oil and gas prices increased Russia's seaborne export revenues by USD 47.3 bn"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f30",
+   "claim": "The windfall has not fixed Russia’s budget. Its oil and gas tax take was 7.21 trillion roubles in the first 11 months, 10.2% less than a year earlier, even after a jump of nearly 45% in November.",
+   "value": "-10.2",
+   "unit": "percent, January to November against a year earlier",
+   "trueFor": "2026-01 to 2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Tax revenue and export earnings are different things, and Russia is shipping less.",
+   "pages": [
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Asharq Al-Awsat, carrying Reuters",
+     "title": "Russia’s oil and gas revenue jumps 45% in November as Iran war lifts prices",
+     "url": "https://english.aawsat.com/business/5348570-russias-oil-and-gas-revenue-jumps-45-november-iran-war-lifts-prices",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "revenue fell 10.2% from the same period of 2025 to 7.21 trillion roubles"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f31",
+   "claim": "Washington helped Moscow sell oil to hold prices down. In March the Treasury let sanctioned Russian cargoes already at sea be sold, and extended the permission in May to 17 June.",
+   "value": "2026-03-12 to 2026-06-17",
+   "unit": "dates",
+   "trueFor": "2026-03-12 to 2026-06-17",
+   "status": "attributed",
+   "attribution": "The Moscow Times; U.S. Treasury notice of 12 March, read in search extracts",
+   "caveat": "We could not establish whether the permission was renewed after 17 June.",
+   "pages": [
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "The Moscow Times",
+     "title": "U.S. Extends Russian Oil Waiver for a Second Time",
+     "url": "https://www.themoscowtimes.com/2026/05/19/us-extends-russian-oil-waiver-for-a-second-time-a92785",
+     "date": "2026-05-19",
+     "opened": true,
+     "quote": "The move marks the second time Washington has permitted the relief measure to expire before quickly reinstating it."
+    },
+    {
+     "publisher": "U.S. Treasury, Office of Foreign Assets Control",
+     "title": "Issuance of Russia-related General License",
+     "url": "https://ofac.treasury.gov/recent-actions/20260312_33",
+     "date": "2026-03-12",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f32",
+   "claim": "Russia is reported to have shipped drone parts, ammunition and TNT to Iran across the Caspian Sea, on more than two dozen vessels. The U.S. blockade cannot reach that route.",
+   "value": "more than 24",
+   "unit": "ships",
+   "trueFor": "reported 2026-08-17 to 2026-08-18",
+   "status": "attributed",
+   "attribution": "NBC News, citing a European government document that a Western official verified",
+   "caveat": "One report resting on one document. A Russian official called it “fake news”.",
+   "pages": [
+    "iran-military",
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo News",
+     "title": "Russia supplying Iran with drone components, ammunition amid war with US, NBC reports",
+     "url": "https://www.yahoo.com/news/world/articles/russia-supplying-iran-drone-components-015752540.html",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "ammunition, drone components, and TNT via the Caspian Sea"
+    },
+    {
+     "publisher": "Mediaite",
+     "title": "Russia Bolstering Iran Stockpiles with Shipments of Drone Components and Ammunition: Report",
+     "url": "https://www.mediaite.com/media/news/russia-bolstering-iran-stockpiles-with-shipments-of-drone-components-and-ammunition-report/",
+     "date": "2026-08-18",
+     "opened": true,
+     "quote": "We don't dignify fake news with an answer."
+    },
+    {
+     "publisher": "NBC News",
+     "title": "Russia is shipping explosives to Iran to bolster its missile and drone arsenal in U.S. war",
+     "url": "https://www.nbcnews.com/politics/national-security/russia-shipping-explosives-iran-bolster-missile-drone-arsenal-us-war-rcna592892",
+     "date": "2026-08-18",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f33",
+   "claim": "Leaked papers show what Moscow has offered Iran, not what it has delivered: a plan for €1.2 billion toward the Bushehr nuclear plant and fuel swaps of up to 180,000 barrels a day. Nothing in them shows that either has happened.",
+   "value": "1.2",
+   "unit": "billion euros, proposed",
+   "trueFor": "documents dated 2026-02 to 2026-04",
+   "status": "attributed",
+   "attribution": "Fox News, which obtained about 40 pages of documents",
+   "caveat": "The Russian and Iranian governments had not answered questions when the report appeared.",
+   "pages": [
+    "nuclear",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Fox News via WWBL",
+     "title": "Exclusive: Russian documents reveal Moscow’s push to deepen Iran ties after war began",
+     "url": "https://www.wwbl.com/2026/12/10/exclusive-russian-documents-reveal-moscows-push-to-deepen-iran-ties-after-war-began/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The documents do not establish that the financing was ultimately approved or transferred."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f34",
+   "claim": "India pays for the war at the stove. Indians bought 13% less cooking gas in November than a year earlier. More than half of what they burn used to come through Hormuz.",
+   "value": "2.46 against 2.84",
+   "unit": "million tonnes",
+   "trueFor": "2026-11 against 2025-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Sales of petrol rose over the same period. The figure counts gas sold, not households that went without.",
+   "pages": [
+    "reactions",
+    "human-cost",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "NationPress",
+     "title": "Petrol consumption rises 9.7% in November; LPG sales slump 13%",
+     "url": "https://www.nationpress.com/national/petrol-use-up-97percent-in-nov-lpg-slumps-13percent",
+     "date": "2026-12-01",
+     "opened": true,
+     "quote": "LPG consumption dropped to 2.46 mt from 2.84 mt in November 2025."
+    },
+    {
+     "publisher": "Observer Research Foundation",
+     "title": "One Narrow Strait, Millions of Cylinders: India’s LPG Crisis",
+     "url": "https://www.orfonline.org/expert-speak/one-narrow-strait-millions-of-cylinders-india-s-lpg-crisis",
+     "date": "2026-03-13",
+     "opened": true,
+     "quote": "about 90 percent of those imports normally move through Hormuz"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f35",
+   "claim": "India has bought oil from whoever could deliver it. In November 46% of its crude came from the Middle East and 32% from Russia.",
+   "value": "46; 32",
+   "unit": "percent of crude imports",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Tanker tracking. In October the Middle East share was nearly 42%.",
+   "pages": [
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Zawya, carrying Reuters",
+     "title": "India’s Russian oil imports drops to 7-month low in November on higher Mideast intake",
+     "url": "https://www.zawya.com/en/world/russia/indias-russian-oil-imports-drops-to-7-month-low-in-november-on-higher-mideast-intake-2980779",
+     "date": "2026-12",
+     "opened": true,
+     "quote": "The Middle East's share of India's oil imports rose to about 46% in November from nearly 42% in October."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f36",
+   "claim": "India guards its own ships and nobody else’s. Its navy has escorted Indian gas tankers in the Gulf of Oman since March.",
+   "value": "",
+   "unit": "",
+   "trueFor": "since 2026-03",
+   "status": "attributed",
+   "attribution": "Naval News",
+   "caveat": "We could not open the page and do not know whether the escorts still run every day.",
+   "pages": [
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Naval News",
+     "title": "Indian Warships Escort Indian LPG Tankers in Gulf of Oman",
+     "url": "https://www.navalnews.com/naval-news/2026/03/indian-warships-escort-indian-lpg-tankers-in-gulf-of-oman/",
+     "date": "2026-03",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f37",
+   "claim": "Japan’s crude oil bill was 84% higher in November than a year before, at a record price in yen. It has turned to American oil, buying 2.6 times as much.",
+   "value": "+84",
+   "unit": "percent, value of crude imports",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Volumes from the Middle East fell only 11%. Japan pays more for nearly as much oil from the same place.",
+   "pages": [
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "Jiji Press",
+     "title": "Japan’s Trade Deficit Swells on Higher Oil Imports in Nov.",
+     "url": "https://jen.jiji.com/business/economy/2026121600687/",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "imports from the Middle East dropped 11.1 pct, while those from the United States increased 2.6-fold"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f38",
+   "claim": "Japan has sent no ships. Its defence minister said in June that nothing had been decided, and we found no decision since.",
+   "value": "0",
+   "unit": "warships",
+   "trueFor": "to 2026-12-24",
+   "status": "attributed",
+   "attribution": "Defense Minister Shinjiro Koizumi, June 2026",
+   "caveat": "The second half rests on the absence of any report.",
+   "pages": [
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Japan Undecided on Sending Military to Hormuz",
+     "url": "https://thedefensepost.com/2026/06/16/japan-undecided-military-hormuz/",
+     "date": "2026-06-16",
+     "opened": true,
+     "quote": "At this point, no decision has been made regarding the dispatch of the Self-Defense Forces."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f39",
+   "claim": "South Korea is moving forces nearer to the strait but not into it. The plan sends its anti-piracy ship to waters south of Oman, with a patrol plane, a mine team and at most 395 people.",
+   "value": "395",
+   "unit": "people, ceiling",
+   "trueFor": "planned; cabinet 2026-11-10, defence committee 2026-11-26",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The full parliament had not voted in any report we found up to about 21 December. Clearing mines in Hormuz itself would need a separate decision and an end to the fighting.",
+   "pages": [
+    "reactions",
+    "forces",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "The Korea Times",
+     "title": "Seoul to send anti-piracy unit closer to Hormuz, add mine-clearing team",
+     "url": "https://www.koreatimes.co.kr/southkorea/defense/20261105/cover-story-seoul-to-send-anti-piracy-unit-closer-to-hormuz-add-mine-clearing-team",
+     "date": "2026-11-05",
+     "opened": true,
+     "quote": "We will not participate in or intervene in the war under any circumstances."
+    },
+    {
+     "publisher": "The Korea Herald",
+     "title": "Cabinet approves wider naval operations closer to Hormuz; Assembly vote next",
+     "url": "https://www.koreaherald.com/article/10932107",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": "will never become involved in or intervene in the war."
+    },
+    {
+     "publisher": "SBS News",
+     "title": "National Assembly Defense Committee Unanimously Approves Extension of Cheonghae Unit’s Deployment",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008865779",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "non-intervention in wars between specific nations"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f40",
+   "claim": "Pakistan is mediator and armed ally at once. It brokered the April truce, sent about 8,000 troops to Saudi Arabia in May, and in August joined a defence pact with Riyadh and Ankara.",
+   "value": "about 8,000",
+   "unit": "troops",
+   "trueFor": "2026-04 to 2026-11",
+   "status": "attributed",
+   "attribution": "Reuters, quoted by Foreign Policy",
+   "caveat": "Pakistan announced more troops on 29 November without giving a number. It says they will stay on Saudi soil and only defend.",
+   "pages": [
+    "reactions",
+    "yemen",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "Foreign Policy",
+     "title": "Pakistan to Deploy Troops to Saudi Arabia",
+     "url": "https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "will be based only on Saudi soil and will be used for defensive purposes."
+    },
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's statement didn't disclose the number of soldiers, specific assignments, duration of the deployment or when troops would arrive."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f41",
+   "claim": "Turkey is on both sides of the ledger. It has joined the pact that defends Saudi Arabia against Iran’s Houthi allies, and it has reportedly renewed its gas contract with Iran to 2032.",
+   "value": "2032",
+   "unit": "contract end",
+   "trueFor": "reported 2026-11-27",
+   "status": "attributed",
+   "attribution": "Bloomberg on the gas contract, citing people familiar with it",
+   "caveat": "Neither government has announced the renewal, and the volume is unknown. The old contract, which ran out in July, was for 10 billion cubic metres a year.",
+   "pages": [
+    "reactions",
+    "yemen",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International, carrying Bloomberg",
+     "title": "Turkey extends Iran gas deal to 2032 despite US economic blockade - Bloomberg",
+     "url": "https://www.iranintl.com/en/202611270988",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "The extension has yet to be officially announced."
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Turkey to deploy troops and air defence systems to Saudi Arabia",
+     "url": "https://www.middleeasteye.net/news/turkey-to-deploy-troops-and-air-defence-systems-saudi-arabia",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "We don't plan to send a large group of soldiers and have no plans to directly intervene in Yemen,"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f42",
+   "claim": "Europe’s naval mission for Hormuz exists on paper. Twenty-nine governments backed it on 12 May. More than seven months later it has not started, because it will work only once the strait is calm.",
+   "value": "29",
+   "unit": "governments",
+   "trueFor": "2026-05-12 to 2026-12-23",
+   "status": "established",
+   "attribution": "",
+   "caveat": "France says its minehunters are ready. Europe’s separate Red Sea escort mission, Aspides, does operate.",
+   "pages": [
+    "reactions",
+    "hormuz",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk",
+     "url": "https://thedefensepost.com/2026/12/23/strait-hormuz-guide/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "will start work only in a permissive environment"
+    },
+    {
+     "publisher": "The National",
+     "title": "French warships ‘ready to go now’ for Gulf deployment, says admiral",
+     "url": "https://www.thenationalnews.com/news/europe/2026/10/06/french-warships-ready-to-go-now-for-gulf-deployment-says-admiral/",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "We have two minehunters ready to not only be deployed but ready to operate in the Middle East."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f43",
+   "claim": "European allies split over helping the American campaign. Spain shut its airspace to U.S. war flights in March. Britain opened its bases, but only for what it calls defensive strikes.",
+   "value": "",
+   "unit": "",
+   "trueFor": "2026-03 to 2026-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Both decisions date from spring. We could not confirm whether the Spanish ban is still in force.",
+   "pages": [
+    "reactions",
+    "forces"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Spain closes its airspace to all US aircraft involved in Iran war",
+     "url": "https://euronews.com/2026/03/30/spain-closes-its-airspace-to-all-us-aircraft-involved-in-iran-war",
+     "date": "2026-03-30",
+     "opened": true,
+     "quote": "Spain should not do anything that could escalate"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Spain refuses to let US use bases for Iran attacks",
+     "url": "https://www.aljazeera.com/news/2026/3/2/spain-refuses-to-let-us-use-bases-for-iran-attacks",
+     "date": "2026-03-02",
+     "opened": true,
+     "quote": "will not authorise the use of the bases for anything beyond the agreement."
+    },
+    {
+     "publisher": "Middle East Monitor",
+     "title": "UK denies US use of bases for strikes on Iranian bridges, power plants",
+     "url": "https://www.middleeastmonitor.com/20260407-uk-denies-us-use-of-bases-for-strikes-on-iranian-bridges-power-plants/",
+     "date": "2026-04-07",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f44",
+   "claim": "Europe has paid for the war in fuel. The Commission put the extra cost of imported oil, gas and coal at 106 billion euros by October, and governments had announced 40.8 billion in relief by 11 November.",
+   "value": "106; 40.8",
+   "unit": "billion euros",
+   "trueFor": "2026-02 to 2026-11",
+   "status": "attributed",
+   "attribution": "Ursula von der Leyen; Bruegel",
+   "caveat": "The relief is announced, not spent, and most of it goes to everyone rather than to those in need.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "How is the US-Israeli war on Iran causing havoc in Europe?",
+     "url": "https://www.aljazeera.com/news/2026/10/25/how-is-the-us-israeli-war-on-iran-causing-havoc-in-europe",
+     "date": "2026-10-25",
+     "opened": true,
+     "quote": "Households and industry are paying the price for a war far beyond our borders."
+    },
+    {
+     "publisher": "Bruegel",
+     "title": "2026 European energy crisis fiscal response tracker",
+     "url": "https://www.bruegel.org/dataset/2026-european-energy-crisis-fiscal-response-tracker",
+     "date": "2026-11-11",
+     "opened": true,
+     "quote": "Because tax cuts are governments’ main instrument, the share of untargeted measures is high."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f45",
+   "claim": "Prices in the euro area rose 3.7% in the year to November, against 2.1% a year earlier. Energy alone accounted for 1.63 points of that.",
+   "value": "3.7",
+   "unit": "percent a year",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Down from 4.0% in October.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Annual inflation down to 3.7% in the euro area",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Annual inflation down to 3.7% in the euro area"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f46",
+   "claim": "The world is still short of Gulf oil. Exports from the region were 17.8 million barrels a day in November, 28% below the pre-war level, and they fell that month.",
+   "value": "17.8",
+   "unit": "million barrels a day",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "This counts oil through Hormuz and through the pipelines and ports that avoid it. The few ships a day seen on public trackers are not a measure of the oil.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Gulf attacks wipe out October’s oil supply recovery, IEA says",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "Exports dropped by almost one million bpd to 17.8 million bpd, 28 per cent below prewar levels"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f47",
+   "claim": "Oil has come down but is still about 30% dearer than before the war. Brent was $93 a barrel on 22 December, against $71 on the last trading day before the first strikes. The monthly average peaked at $124 in October.",
+   "value": "93.05",
+   "unit": "dollars a barrel, spot",
+   "trueFor": "2026-12-22",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Spot price for physical cargoes; futures prices in most news reports ran lower at the peaks. It swings widely: $84 on 11 December.",
+   "pages": [
+    "now",
+    "hormuz",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Europe Brent Spot Price FOB, daily",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "2026 Dec-21 to Dec-25 92.01 93.05"
+    },
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Europe Brent Spot Price FOB, monthly and daily",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f48",
+   "claim": "OPEC lost one of its biggest producers in the middle of the war. The United Arab Emirates left on 1 May.",
+   "value": "2026-05-01",
+   "unit": "date",
+   "trueFor": "2026-05-01",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The UAE called it a national decision and said it was not aimed at any fellow member.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "United Arab Emirates to leave OPEC May 1, energy chief says still committed to oil price stability",
+     "url": "https://www.cnbc.com/2026/04/28/uae-opec-oil-iran.html",
+     "date": "2026-04-28",
+     "opened": true,
+     "quote": "The United Arab Emirates will exit OPEC on May 1."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f49",
+   "claim": "America’s emergency oil reserve is at its lowest since weekly records began in 1982. It held 259 million barrels on 18 December, 156 million fewer than on the eve of the war.",
+   "value": "259.4",
+   "unit": "million barrels",
+   "trueFor": "2026-12-18",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Part of the largest release ever agreed by the big importers, 400 million barrels, on 11 March. Whatever happens next, there is less to release.",
+   "pages": [
+    "analysis",
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. Ending Stocks of Crude Oil in SPR",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "12/04 267,072 12/11 263,108 12/18 259,447"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f50",
+   "claim": "Drivers have had some relief. Regular gasoline averaged $3.32 a gallon on 21 December, down from $4.50 at its May peak. It is still 13% above the week before the war.",
+   "value": "3.324",
+   "unit": "dollars a gallon",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "National average. It cost $2.94 on 23 February and $2.84 a year ago.",
+   "pages": [
+    "now",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. Regular All Formulations Retail Gasoline Prices",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "12/07 3.464 12/14 3.393 12/21 3.324"
+    },
+    {
+     "publisher": "Fox Business",
+     "title": "Gas prices fall to $3.34, lowest since March as Christmas travel begins",
+     "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "The national average price for a gallon of regular gasoline fell to $3.34 on Sunday"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f51",
+   "claim": "Diesel, which moves freight and food, has fallen much less. It averaged $4.79 a gallon on 21 December, 26% above the pre-war price, after a peak of $6.53 in September.",
+   "value": "4.786",
+   "unit": "dollars a gallon",
+   "trueFor": "2026-12-21",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It cost $3.81 on 23 February.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. No 2 Diesel Ultra Low Sulfur Retail Prices",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "12/07 5.286 12/14 5.015 12/21 4.786"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f52",
+   "claim": "U.S. prices rose 3.7% in the year to November. The energy part rose 13.9% and gasoline 22.2%.",
+   "value": "3.7",
+   "unit": "percent a year",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Prices fell 0.1% in November itself as gasoline came down. Tariffs and other causes are also in the total.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "title": "Consumer Price Index Summary, November 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The energy index increased 13.9 percent over the 12 months ending in November"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f53",
+   "claim": "The Federal Reserve raised interest rates on 9 December, to a range of 4% to 4.25%. Inflation had surged after the war set off an oil shortage.",
+   "value": "4 to 4.25",
+   "unit": "percent",
+   "trueFor": "2026-12-09",
+   "status": "established",
+   "attribution": "",
+   "caveat": "It was the second increase of 2026.",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "Inflation has surged since the outbreak of the Iran war in late February set off a global oil supply shortage."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f54",
+   "claim": "The war has not sunk the American economy. It grew at an annual rate of 4.3% in the third quarter, led by investment.",
+   "value": "4.3",
+   "unit": "percent, annual rate",
+   "trueFor": "2026-07 to 2026-09",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Growth and hardship can go together: 71% of Americans disapproved of Trump’s handling of the cost of living in early December (Reuters/Ipsos).",
+   "pages": [
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Fox Business",
+     "title": "US economy grew 4.3% in Q3, Commerce Department report shows",
+     "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "the main contributors to the increase in real GDP in the third quarter were increases in investment"
+    },
+    {
+     "publisher": "Ipsos",
+     "title": "Latest U.S. opinion polls (Reuters/Ipsos Core Political)",
+     "url": "https://www.ipsos.com/en-us/latest-us-opinion-polls",
+     "date": "2026-12-07",
+     "opened": true,
+     "quote": "On the cost of living, 22% approve and 71% disapprove of Trump's handling of the issue."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f55",
+   "claim": "The world economy has bent, not broken. The OECD now expects growth of 3.2% in 2026, up from the 2.9% it forecast in September; the IMF said 3.1% in October.",
+   "value": "3.1 to 3.2",
+   "unit": "percent growth",
+   "trueFor": "forecasts for 2026, made 2026-10-13 and 2026-12-04",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Forecasts. The IMF’s rests on the assumption that Hormuz begins to reopen in March 2027.",
+   "pages": [
+    "analysis",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews via Yahoo Finance",
+     "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+     "url": "https://finance.yahoo.com/economy/articles/oecd-raises-2026-global-gdp-115354024.html",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "Global growth this year is now expected to reach 3.2%"
+    },
+    {
+     "publisher": "International Monetary Fund",
+     "title": "World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices",
+     "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+     "date": "2026-10-13",
+     "opened": true,
+     "quote": "Global growth is projected at 3.1 percent in 2026 and 3.4 percent in 2027"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f56",
+   "claim": "The damage is concentrated in the Gulf. The IMF expects the economies of Kuwait, Iraq and Qatar each to shrink by about 16% in 2026, twice as much as Iran’s 7.6%.",
+   "value": "-15.6 to -16.7; Iran -7.6",
+   "unit": "percent change in output",
+   "trueFor": "forecast for 2026, made 2026-10-13",
+   "status": "attributed",
+   "attribution": "International Monetary Fund",
+   "caveat": "A forecast. Iran’s official statistics are thin, and the November fighting came later.",
+   "pages": [
+    "analysis",
+    "inside-iran",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "International Monetary Fund",
+     "title": "World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices",
+     "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+     "date": "2026-10-13",
+     "opened": true,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f57",
+   "claim": "The fertiliser alarm half came true. Urea nearly doubled, from $472 a tonne in February to $857 in April, then fell back to $414 by November, once China resumed exports.",
+   "value": "414.4",
+   "unit": "dollars a tonne",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Phosphate has not come back: the main type cost about $780 a tonne in November against $635 early in the year. Price is not supply; the Gulf’s own cargoes are still mostly stuck.",
+   "pages": [
+    "reactions",
+    "human-cost",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "World Bank",
+     "title": "Commodity Price Data (The Pink Sheet), December 2026",
+     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": ""
+    },
+    {
+     "publisher": "World Bank",
+     "title": "Commodity Markets Outlook, October 2026",
+     "url": "https://openknowledge.worldbank.org/bitstreams/b89c473c-d071-4aa4-9f4d-174281aaf0be/download",
+     "date": "2026-10-28",
+     "opened": true,
+     "quote": "fully reversing the 2026Q2 surge that followed the closure of the Strait of Hormuz"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f58",
+   "claim": "Fertiliser is still trapped in the Gulf. Only eight ships carrying urea got out in September. A UN plan discussed in Tehran on 22 December would start with five fertiliser ships a day.",
+   "value": "8",
+   "unit": "urea ships",
+   "trueFor": "2026-09",
+   "status": "attributed",
+   "attribution": "EnterpriseAM; Jorge Moreira da Silva of the UN on the plan",
+   "caveat": "The September count is the latest we found. The UN plan needs approval from both Iran and the United States.",
+   "pages": [
+    "hormuz",
+    "human-cost",
+    "diplomatic"
+   ],
+   "sources": [
+    {
+     "publisher": "EnterpriseAM",
+     "title": "Stranded fertilizer and costly diesel could cut global harvests in 2027",
+     "url": "https://enterpriseam.com/infrastructure/2026/10/22/stranded-fertilizer-and-costly-diesel-could-cut-global-harvests-in-2027/",
+     "date": "2026-10-22",
+     "opened": true,
+     "quote": "Only eight urea vessels left Gulf waters in September."
+    },
+    {
+     "publisher": "Euronews",
+     "title": "US warns hostilities with Iran may ‘escalate rapidly’ as Iranian attacks and Hormuz clashes intensify",
+     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "We are ready. We just need the decision to be taken."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f59",
+   "claim": "The food price spike many predicted has not come. The UN’s world index stood at 132.0 in November, 5.4% higher than a year before and 17.6% below its 2022 peak.",
+   "value": "132.0",
+   "unit": "index points",
+   "trueFor": "2026-11",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Vegetable oils are the exception, up 20.2% in a year. World prices say little about what a family pays where the currency has fallen.",
+   "pages": [
+    "human-cost",
+    "reactions",
+    "analysis"
+   ],
+   "sources": [
+    {
+     "publisher": "Food and Agriculture Organization",
+     "title": "FAO Food Price Index",
+     "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en",
+     "date": "2026-12-04",
+     "opened": true,
+     "quote": "declines further in November, driven by lower sugar and cereal price indices"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f60",
+   "claim": "The UN’s warning that the war could push 45 million more people into hunger was a forecast, not a count. We found no count of people made hungry by this war.",
+   "value": "up to 45",
+   "unit": "million people, projected",
+   "trueFor": "forecast made 2026-03, repeated 2026-04",
+   "status": "attributed",
+   "attribution": "World Food Programme",
+   "caveat": "The forecast assumed the war would last past mid-year. It would have made 363 million in all. The agency’s November figure is 266 million in food-crisis countries, so the two do not appear to measure the same thing.",
+   "pages": [
+    "human-cost",
+    "reactions",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "publisher": "World Food Programme",
+     "title": "How Mideast crisis is deepening hunger far beyond the front lines",
+     "url": "https://www.wfp.org/stories/how-mideast-crisis-deepening-hunger-far-beyond-front-lines",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "could push up to 45 million more people into hunger"
+    },
+    {
+     "publisher": "World Food Programme",
+     "title": "4 things to know about WFP’s 2027 Global Outlook",
+     "url": "https://www.wfp.org/stories/4-things-know-about-wfps-2027-global-outlook",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "A total of 266 million people are facing acute hunger across food-crisis countries."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f61",
+   "claim": "What is certain is that aid shrank. The World Food Programme stopped helping 1.5 million people by spring because of higher costs, and plans to reach 91 million in 2027, down from 103 million.",
+   "value": "91 against 103",
+   "unit": "million people",
+   "trueFor": "2027 plan against 2026 plan",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The agency says the smaller plan reflects a lack of money, not less need. It names Hormuz, the Red Sea and El Niño among the pressures.",
+   "pages": [
+    "human-cost",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "World Food Programme",
+     "title": "4 things to know about WFP’s 2027 Global Outlook",
+     "url": "https://www.wfp.org/stories/4-things-know-about-wfps-2027-global-outlook",
+     "date": "2026-11-20",
+     "opened": true,
+     "quote": "A total of 266 million people are facing acute hunger across food-crisis countries."
+    },
+    {
+     "publisher": "World Food Programme",
+     "title": "How Mideast crisis is deepening hunger far beyond the front lines",
+     "url": "https://www.wfp.org/stories/how-mideast-crisis-deepening-hunger-far-beyond-front-lines",
+     "date": "2026-04-20",
+     "opened": true,
+     "quote": "could push up to 45 million more people into hunger"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-f62",
+   "claim": "The Security Council is deadlocked. Russia and China vetoed a resolution on Hormuz on 7 April and another on policing sanctions on 17 September, and the United States can veto anything aimed at itself.",
+   "value": "2",
+   "unit": "vetoed drafts",
+   "trueFor": "2026-04-07 and 2026-09-17",
+   "status": "established",
+   "attribution": "",
+   "caveat": "The Council did pass one resolution, 2817, in March, with China and Russia abstaining.",
+   "pages": [
+    "diplomatic",
+    "reactions"
+   ],
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Security Council: Russia and China veto Hormuz resolution",
+     "url": "https://news.un.org/en/story/2026/04/1167261",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "failed to capture the root causes and the full picture of the conflict."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "11 members voted to extend the Security Council's mandate for monitoring sanctions"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "world-and-washington-e01",
+   "date": "2026-02-28",
+   "title": "Trump sets five aims for the war",
+   "what": "In a recorded address as the bombing began, Trump said the United States would destroy Iran’s missiles and navy, end its proxies, stop a nuclear weapon, and told Iranians to take over their government.",
+   "why": "It is the yardstick for everything claimed since.",
+   "category": "leadership",
+   "actors": [
+    "United States",
+    "Iran"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Read Trump's full statement on Iran attacks",
+     "url": "https://www.pbs.org/newshour/world/read-trumps-full-statement-on-iran-attack",
+     "date": "2026-02-28",
+     "opened": true,
+     "quote": "We're going to destroy their missiles and raze their missile industry to the ground."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e02",
+   "date": "2026-03-11",
+   "title": "Record emergency oil release is agreed",
+   "what": "The 32 members of the International Energy Agency agreed to release 400 million barrels from government stocks, the largest release ever.",
+   "why": "It bought time. The American share has left that reserve at its lowest since 1982.",
+   "category": "economy",
+   "actors": [
+    "International Energy Agency",
+    "United States",
+    "Japan"
+   ],
+   "place": "Paris",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "International Energy Agency",
+     "title": "IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict",
+     "url": "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict",
+     "date": "2026-03-11",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. Ending Stocks of Crude Oil in SPR",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "12/04 267,072 12/11 263,108 12/18 259,447"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e03",
+   "date": "2026-03-12",
+   "title": "Washington eases Russian oil sanctions",
+   "what": "The Treasury allowed sanctioned Russian oil already at sea to be sold. The permission was extended in May to 17 June.",
+   "why": "To hold down prices, Washington helped Moscow earn from the war.",
+   "category": "economy",
+   "actors": [
+    "United States",
+    "Russia"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "U.S. Treasury, Office of Foreign Assets Control",
+     "title": "Issuance of Russia-related General License",
+     "url": "https://ofac.treasury.gov/recent-actions/20260312_33",
+     "date": "2026-03-12",
+     "opened": false,
+     "quote": ""
+    },
+    {
+     "publisher": "The Moscow Times",
+     "title": "U.S. Extends Russian Oil Waiver for a Second Time",
+     "url": "https://www.themoscowtimes.com/2026/05/19/us-extends-russian-oil-waiver-for-a-second-time-a92785",
+     "date": "2026-05-19",
+     "opened": true,
+     "quote": "The move marks the second time Washington has permitted the relief measure to expire before quickly reinstating it."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e04",
+   "date": "2026-03-15",
+   "title": "China halts most fertiliser exports",
+   "what": "During March Beijing banned exports of some fertiliser blends and phosphates, on top of existing limits on urea, and told refiners to stop exporting fuel. The day is approximate; no notice was published.",
+   "why": "China protected its own supply first, and prices rose for poorer buyers.",
+   "category": "economy",
+   "actors": [
+    "China"
+   ],
+   "place": "Beijing",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Taipei Times, carrying Reuters",
+     "title": "China curbs exports of fertilizer",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/03/21/2003854187",
+     "date": "2026-03-21",
+     "opened": true,
+     "quote": "This month, Beijing banned exports of nitrogen-potassium fertilizer blends and certain phosphate varieties, sources said."
+    },
+    {
+     "publisher": "Malay Mail",
+     "title": "China orders top refiners to halt diesel, petrol exports amid Middle East tensions",
+     "url": "https://www.malaymail.com/news/money/2026/03/05/china-orders-top-refiners-to-halt-diesel-petrol-exports-amid-middle-east-tensions/211391",
+     "date": "2026-03-05",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e05",
+   "date": "2026-03-30",
+   "title": "Spain closes its airspace to war flights",
+   "what": "Spain barred U.S. aircraft taking part in the war from its airspace, having already refused the use of the bases at Rota and Morón.",
+   "why": "It was the sharpest break by any NATO ally.",
+   "category": "diplomacy",
+   "actors": [
+    "Spain",
+    "United States"
+   ],
+   "place": "Madrid",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Spain closes its airspace to all US aircraft involved in Iran war",
+     "url": "https://euronews.com/2026/03/30/spain-closes-its-airspace-to-all-us-aircraft-involved-in-iran-war",
+     "date": "2026-03-30",
+     "opened": true,
+     "quote": "Spain should not do anything that could escalate"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Spain refuses to let US use bases for Iran attacks",
+     "url": "https://www.aljazeera.com/news/2026/3/2/spain-refuses-to-let-us-use-bases-for-iran-attacks",
+     "date": "2026-03-02",
+     "opened": true,
+     "quote": "will not authorise the use of the bases for anything beyond the agreement."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e06",
+   "date": "2026-04-07",
+   "title": "Russia and China veto a Hormuz resolution",
+   "what": "Moscow and Beijing blocked a Security Council text on reopening the strait.",
+   "why": "It showed what their support for Iran consists of: votes, not forces.",
+   "category": "diplomacy",
+   "actors": [
+    "Russia",
+    "China",
+    "UN Security Council"
+   ],
+   "place": "New York",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Security Council: Russia and China veto Hormuz resolution",
+     "url": "https://news.un.org/en/story/2026/04/1167261",
+     "date": "2026-04-07",
+     "opened": true,
+     "quote": "failed to capture the root causes and the full picture of the conflict."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e07",
+   "date": "2026-05-01",
+   "title": "United Arab Emirates leaves OPEC",
+   "what": "The UAE left the oil producers’ group on 1 May, three days after announcing it.",
+   "why": "The war split the Gulf producers as well as cutting off their oil.",
+   "category": "economy",
+   "actors": [
+    "United Arab Emirates",
+    "OPEC"
+   ],
+   "place": "Abu Dhabi",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "United Arab Emirates to leave OPEC May 1, energy chief says still committed to oil price stability",
+     "url": "https://www.cnbc.com/2026/04/28/uae-opec-oil-iran.html",
+     "date": "2026-04-28",
+     "opened": true,
+     "quote": "The United Arab Emirates will exit OPEC on May 1."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e08",
+   "date": "2026-05-03",
+   "title": "China orders firms to ignore U.S. sanctions",
+   "what": "Beijing told companies not to comply with U.S. sanctions on five Chinese refineries accused of buying Iranian oil.",
+   "why": "It protected Chinese firms, but Iranian oil stopped arriving by autumn anyway.",
+   "category": "economy",
+   "actors": [
+    "China",
+    "United States"
+   ],
+   "place": "Beijing",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "China blocks US sanctions against five ‘teapot’ refineries",
+     "url": "https://www.aljazeera.com/economy/2026/5/3/china-blocks-us-sanctions-against-five-teapot-refineries",
+     "date": "2026-05-03",
+     "opened": true,
+     "quote": "shall not be recognized, enforced, or complied with."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e09",
+   "date": "2026-05-12",
+   "title": "Twenty-nine governments back a naval mission",
+   "what": "In a joint statement, 29 governments supported a British and French plan for a defensive force to clear mines and reassure shipping in Hormuz once conditions allow.",
+   "why": "It has still not started.",
+   "category": "maritime",
+   "actors": [
+    "United Kingdom",
+    "France"
+   ],
+   "place": "",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk",
+     "url": "https://thedefensepost.com/2026/12/23/strait-hormuz-guide/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "will start work only in a permissive environment"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e10",
+   "date": "2026-06-03",
+   "title": "House votes to end the war",
+   "what": "The House passed a war powers resolution by 215 to 208.",
+   "why": "It was the first of four such votes.",
+   "category": "leadership",
+   "actors": [
+    "U.S. House"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "HNGN",
+     "title": "Senate Rejects Iran War Powers Measure; Funding Fight Looms",
+     "url": "https://www.hngn.com/articles/273913/20261121/senate-rejects-iran-war-powers-measure-funding-fight-looms.htm",
+     "date": "2026-11-21",
+     "opened": true,
+     "quote": "doesn't go to the president, so it's just a statement from Congress."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e11",
+   "date": "2026-06-23",
+   "title": "Senate joins the House against the war",
+   "what": "The Senate passed the House resolution by 50 to 48. It directed the president to withdraw U.S. forces but did not have the force of law.",
+   "why": "No Congress had used this unvetoable kind of resolution against a war before. The fighting resumed on 7 July.",
+   "category": "leadership",
+   "actors": [
+    "U.S. Senate"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Senate approves Iran war powers resolution: What that means for Trump",
+     "url": "https://www.aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump",
+     "date": "2026-06-24",
+     "opened": true,
+     "quote": "There are no limits."
+    },
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Explainer-Congress backed an Iran war powers resolution. Now what?",
+     "url": "https://www.yahoo.com/news/articles/explainer-congress-backed-iran-war-212055504.html",
+     "date": "2026-06-25",
+     "opened": true,
+     "quote": "It is the first time such a resolution has passed both chambers of Congress."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e12",
+   "date": "2026-06-24",
+   "title": "White House asks for $87.6 billion",
+   "what": "The administration sent Congress its first request for war money, $67 billion of it for the Pentagon. It also held $11.1 billion for farmers and $1 billion for Penn Station in New York.",
+   "why": "Six months later Congress has approved none of it.",
+   "category": "economy",
+   "actors": [
+    "White House",
+    "Congress"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "White House seeks $87.6B from Congress for Iran war costs, U.S. farmers and Ebola response",
+     "url": "https://www.pbs.org/newshour/politics/white-house-seeks-87-6b-from-congress-for-iran-war-costs-u-s-farmers-and-ebola-response",
+     "date": "2026-06-24",
+     "opened": true,
+     "quote": "$87.6 billion mostly to replenish the Pentagon after the U.S. war against Iran."
+    },
+    {
+     "publisher": "The Center Square via Yahoo News",
+     "title": "Congress never funded the Iran war. The Pentagon is paying anyway",
+     "url": "https://www.yahoo.com/news/politics/articles/congress-never-funded-iran-war-224600283.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "did not respond to CBO's requests for information"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e13",
+   "date": "2026-07-23",
+   "title": "House and Senate split on the war",
+   "what": "Two weeks after fighting resumed, the House voted 214 to 208 to end U.S. involvement. The Senate stopped a separate resolution by 47 to 49.",
+   "why": "The Senate majority against the war had lasted one month.",
+   "category": "leadership",
+   "actors": [
+    "U.S. House",
+    "U.S. Senate"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Congress splits on war powers resolutions to force Trump to abandon Iran war",
+     "url": "https://www.cnbc.com/2026/07/23/congress-pushes-war-powers-resolutions-tells-trump-to-abandon-iran-war.html",
+     "date": "2026-07-23",
+     "opened": true,
+     "quote": "The Senate on Thursday voted 47-49 to kill a joint resolution under the War Powers Act"
+    },
+    {
+     "publisher": "Congress Vote Tracker",
+     "title": "Iran war powers votes, September 2026",
+     "url": "https://congressvotetracker.org/articles/iran-war-powers-september-2026.html",
+     "date": "2026-09",
+     "opened": true,
+     "quote": "On the Concurrent Resolution"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e14",
+   "date": "2026-08-07",
+   "title": "Pakistan and Turkey tie themselves to Riyadh",
+   "what": "Saudi Arabia, Turkey and Pakistan signed a mutual defence pact in Mecca.",
+   "why": "The war’s main mediator became the sworn ally of a country Iran and the Houthis attack.",
+   "category": "diplomacy",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan"
+   ],
+   "place": "Mecca",
+   "lat": 21.3891,
+   "lon": 39.8579,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What’s in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+     "date": "2026-08-07",
+     "opened": true,
+     "quote": "an armed attack against any of the three would be regarded as an attack on all."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e15",
+   "date": "2026-08-17",
+   "title": "Russia reported shipping explosives to Iran",
+   "what": "NBC News reported that more than two dozen Russian ships had carried ammunition, drone parts and TNT to the Iranian port of Amirabad.",
+   "why": "If right, it is the most direct help to Iran by any power, on a route the blockade cannot reach.",
+   "category": "maritime",
+   "actors": [
+    "Russia",
+    "Iran"
+   ],
+   "place": "Amirabad, Caspian coast",
+   "lat": 36.853,
+   "lon": 53.386,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Mediaite",
+     "title": "Russia Bolstering Iran Stockpiles with Shipments of Drone Components and Ammunition: Report",
+     "url": "https://www.mediaite.com/media/news/russia-bolstering-iran-stockpiles-with-shipments-of-drone-components-and-ammunition-report/",
+     "date": "2026-08-18",
+     "opened": true,
+     "quote": "We don't dignify fake news with an answer."
+    },
+    {
+     "publisher": "Yahoo News",
+     "title": "Russia supplying Iran with drone components, ammunition amid war with US, NBC reports",
+     "url": "https://www.yahoo.com/news/world/articles/russia-supplying-iran-drone-components-015752540.html",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "ammunition, drone components, and TNT via the Caspian Sea"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e16",
+   "date": "2026-09-15",
+   "title": "House votes a third time",
+   "what": "The House voted 220 to 204 to end the war, its widest margin. The same day the budget office put the cost at $38.1 billion to 1 August.",
+   "why": "Republican unity in the House was fraying before the election.",
+   "category": "leadership",
+   "actors": [
+    "U.S. House",
+    "Congressional Budget Office"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Congress Vote Tracker",
+     "title": "Iran war powers votes, September 2026",
+     "url": "https://congressvotetracker.org/articles/iran-war-powers-september-2026.html",
+     "date": "2026-09",
+     "opened": true,
+     "quote": "On the Concurrent Resolution"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Iran war has cost on average $246 million per day in its first five months, CBO finds",
+     "url": "https://www.cnbc.com/2026/09/15/cbo-iran-war-cost-pentagon-weapons.html",
+     "date": "2026-09-15",
+     "opened": true,
+     "quote": "$2 billion to $3 billion for each additional month of fighting"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e17",
+   "date": "2026-09-17",
+   "title": "Russia and China block sanctions monitors",
+   "what": "They vetoed an extension of the UN mandate to monitor sanctions on Iran, which 11 members supported.",
+   "why": "UN sanctions exist on paper with nobody to police them.",
+   "category": "diplomacy",
+   "actors": [
+    "Russia",
+    "China",
+    "UN Security Council"
+   ],
+   "place": "New York",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia, China veto UN mandate to monitor Iran sanctions",
+     "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
+     "date": "2026-09-17",
+     "opened": true,
+     "quote": "11 members voted to extend the Security Council's mandate for monitoring sanctions"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e18",
+   "date": "2026-09-21",
+   "title": "U.S. diesel peaks at $6.53 a gallon",
+   "what": "The national average reached its highest point of the war, against $3.81 the week before it began.",
+   "why": "Diesel moves freight and food, so its price reaches every shop.",
+   "category": "economy",
+   "actors": [
+    "United States"
+   ],
+   "place": "United States",
+   "lat": 39.8,
+   "lon": -98.6,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. No 2 Diesel Ultra Low Sulfur Retail Prices",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "12/07 5.286 12/14 5.015 12/21 4.786"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e19",
+   "date": "2026-09-24",
+   "title": "Senate refuses to end the war",
+   "what": "The Senate rejected the July House resolution by 49 to 50.",
+   "why": "One vote short, six weeks before the election.",
+   "category": "leadership",
+   "actors": [
+    "U.S. Senate"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Congress Vote Tracker",
+     "title": "Iran war powers votes, September 2026",
+     "url": "https://congressvotetracker.org/articles/iran-war-powers-september-2026.html",
+     "date": "2026-09",
+     "opened": true,
+     "quote": "On the Concurrent Resolution"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e20",
+   "date": "2026-10-05",
+   "title": "Mecca pact is activated",
+   "what": "Saudi Arabia, Turkey and Pakistan agreed to use the pact against Houthi attacks. Turkey promised equipment and specialists, not a large force.",
+   "why": "It drew two more armies to the edge of the Yemen war.",
+   "category": "regional",
+   "actors": [
+    "Saudi Arabia",
+    "Turkey",
+    "Pakistan"
+   ],
+   "place": "Riyadh",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Turkiye, Pakistan agree Saudi Arabia military deployment under Mecca pact",
+     "url": "https://www.aljazeera.com/news/2026/10/5/mecca-alliance-agrees-to-activate-collective-deterrence-measures",
+     "date": "2026-10-05",
+     "opened": true,
+     "quote": "activate collective deterrence measures, within the framework of the Alliance."
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Turkey to deploy troops and air defence systems to Saudi Arabia",
+     "url": "https://www.middleeasteye.net/news/turkey-to-deploy-troops-and-air-defence-systems-saudi-arabia",
+     "date": "2026-10-06",
+     "opened": true,
+     "quote": "We don't plan to send a large group of soldiers and have no plans to directly intervene in Yemen,"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e21",
+   "date": "2026-10-13",
+   "title": "IMF assumes strait stays shut to March",
+   "what": "The IMF forecast world growth of 3.1% for 2026 and assumed that Hormuz would begin to reopen only in March 2027.",
+   "why": "Official forecasts now treat the closure as something that lasts.",
+   "category": "economy",
+   "actors": [
+    "International Monetary Fund"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "International Monetary Fund",
+     "title": "World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices",
+     "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+     "date": "2026-10-13",
+     "opened": true,
+     "quote": "The reopening of the Strait of Hormuz is assumed to resume in March 2027, with a return to prewar conditions broadly by October 2027."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e22",
+   "date": "2026-10-15",
+   "title": "Last Iranian oil reaches China",
+   "what": "The last cargoes of Iranian crude are believed to have been unloaded in China in mid-October. The day is approximate.",
+   "why": "China had been the main buyer of Iran’s oil, which pays for much of the state.",
+   "category": "economy",
+   "actors": [
+    "Iran",
+    "China"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 104.0,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports",
+     "date": "2026-12-13",
+     "opened": true,
+     "quote": "The last cargoes are believed to have been discharged in China in mid-October."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e23",
+   "date": "2026-11-03",
+   "title": "Voters hand Democrats both chambers",
+   "what": "Democrats won 260 House seats and 56 in the Senate. About a third of voters called the war a crucial factor.",
+   "why": "It is the clearest public judgment on the war so far, though not on the war alone.",
+   "category": "leadership",
+   "actors": [
+    "Democratic Party",
+    "Republican Party"
+   ],
+   "place": "United States",
+   "lat": 39.8,
+   "lon": -98.6,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Republicans win Louisiana runoffs in final House races of 2026",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "the outcome leaves Republicans with 175 seats in the new Congress to 260 for Democrats."
+    },
+    {
+     "publisher": "Yahoo News",
+     "title": "Final 2026 midterm election results",
+     "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html",
+     "date": "2026-11-25",
+     "opened": true,
+     "quote": "the party will hold its largest Senate majority since 2011"
+    },
+    {
+     "publisher": "Outlook India, reporting the AP Voter Poll",
+     "title": "US Midterms 2026: 6 In 10 Voters Oppose Iran War",
+     "url": "https://www.outlookindia.com/international/donald-trump-us-midterms-2026-voters-oppose-iran-war-exit-poll",
+     "date": "2026-11-04",
+     "opened": true,
+     "quote": "roughly one-third of voters said the war with Iran was a crucial factor in their decision to vote for Congress"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e24",
+   "date": "2026-11-10",
+   "title": "Seoul backs a mission south of Oman",
+   "what": "South Korea’s cabinet approved moving its anti-piracy ship nearer to Hormuz with a patrol plane and mine team. Parliament’s defence committee agreed on 26 November.",
+   "why": "A big oil buyer chose to come closer but stay out of the strait and the war.",
+   "category": "maritime",
+   "actors": [
+    "South Korea"
+   ],
+   "place": "Seoul",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The Korea Herald",
+     "title": "Cabinet approves wider naval operations closer to Hormuz; Assembly vote next",
+     "url": "https://www.koreaherald.com/article/10932107",
+     "date": "2026-11-10",
+     "opened": true,
+     "quote": "will never become involved in or intervene in the war."
+    },
+    {
+     "publisher": "SBS News",
+     "title": "National Assembly Defense Committee Unanimously Approves Extension of Cheonghae Unit’s Deployment",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008865779",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "non-intervention in wars between specific nations"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e25",
+   "date": "2026-11-19",
+   "title": "Outgoing Senate refuses again",
+   "what": "Two weeks after the election the Senate voted 48 to 51 against ending the war. Three Republicans crossed over one way and one Democrat the other.",
+   "why": "Losing the election did not move enough Republicans.",
+   "category": "leadership",
+   "actors": [
+    "U.S. Senate"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Iran resolution blocked in first war powers vote since midterms",
+     "url": "https://www.rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms",
+     "date": "2026-11-19",
+     "opened": true,
+     "quote": "Nine months in, defunding the war is the only way to force Trump to end it."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e26",
+   "date": "2026-11-27",
+   "title": "Turkey reported to renew Iran gas deal",
+   "what": "Bloomberg reported that Turkey’s state gas company had extended its contract with Iran to 2032. Neither side has announced it.",
+   "why": "A NATO member would be keeping Iran’s pipeline income alive while Washington tries to end it.",
+   "category": "economy",
+   "actors": [
+    "Turkey",
+    "Iran"
+   ],
+   "place": "Ankara",
+   "lat": 39.9334,
+   "lon": 32.8597,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International, carrying Bloomberg",
+     "title": "Turkey extends Iran gas deal to 2032 despite US economic blockade - Bloomberg",
+     "url": "https://www.iranintl.com/en/202611270988",
+     "date": "2026-11-27",
+     "opened": true,
+     "quote": "The extension has yet to be officially announced."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e27",
+   "date": "2026-11-29",
+   "title": "Pakistan promises more troops to Saudi Arabia",
+   "what": "Islamabad said it would send troops under the Mecca pact and gave no number, task or date.",
+   "why": "About 8,000 were already there by May, according to Reuters.",
+   "category": "regional",
+   "actors": [
+    "Pakistan",
+    "Saudi Arabia"
+   ],
+   "place": "Islamabad",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+     "date": "2026-11-29",
+     "opened": true,
+     "quote": "Pakistan's statement didn't disclose the number of soldiers, specific assignments, duration of the deployment or when troops would arrive."
+    },
+    {
+     "publisher": "Foreign Policy",
+     "title": "Pakistan to Deploy Troops to Saudi Arabia",
+     "url": "https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/",
+     "date": "2026-12-02",
+     "opened": true,
+     "quote": "will be based only on Saudi soil and will be used for defensive purposes."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e28",
+   "date": "2026-12-04",
+   "title": "U.S. oil reserve falls to a record low",
+   "what": "The emergency reserve ended the week at 267 million barrels, below every weekly reading since records began in August 1982. It has fallen since.",
+   "why": "The next supply shock would meet a smaller cushion.",
+   "category": "economy",
+   "actors": [
+    "United States"
+   ],
+   "place": "U.S. Gulf Coast",
+   "lat": 29.5,
+   "lon": -94.5,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "Weekly U.S. Ending Stocks of Crude Oil in SPR",
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "12/04 267,072 12/11 263,108 12/18 259,447"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e29",
+   "date": "2026-12-08",
+   "title": "Chinese technicians traced to Iranian factory",
+   "what": "Reuters reported that five Chinese technicians had been sent to fit machinery at a sanctioned Iranian aerospace plant, in work planned for January.",
+   "why": "It is documented Chinese help to a military supplier, but from before the war.",
+   "category": "economy",
+   "actors": [
+    "China",
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Algemeiner, carrying Reuters",
+     "title": "Chinese Experts Installed Machinery at Iranian Factory Run by Aerospace Firm Subject to US Sanctions",
+     "url": "https://www.algemeiner.com/2026/12/08/chinese-experts-installed-machinery-iranian-factory-run-aerospace-firm-subject-us-sanctions/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "unaware of the situation you describe."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e30",
+   "date": "2026-12-09",
+   "title": "Fed raises interest rates",
+   "what": "The Federal Reserve raised its rate to a range of 4% to 4.25%, the second increase of the year.",
+   "why": "Higher borrowing costs spread the oil shock to mortgages, cards and business loans.",
+   "category": "economy",
+   "actors": [
+    "Federal Reserve"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+     "date": "2026-12-09",
+     "opened": true,
+     "quote": "Inflation has surged since the outbreak of the Iran war in late February set off a global oil supply shortage."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e31",
+   "date": "2026-12-10",
+   "title": "House votes a fourth time",
+   "what": "The House voted 213 to 208 to end U.S. involvement. Four Republicans joined the Democrats.",
+   "why": "It binds nobody, and the Senate has not taken it up.",
+   "category": "leadership",
+   "actors": [
+    "U.S. House"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "The Senate rejected the last House-passed war powers resolution in November."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e32",
+   "date": "2026-12-11",
+   "title": "Republicans block vote on war money",
+   "what": "Senator Tammy Duckworth asked for a vote on ending money for offensive operations in Iran. Republicans objected, and the Senate passed the budget 82 to 14 without it.",
+   "why": "It was the year’s last practical chance to use the power that could end the war.",
+   "category": "leadership",
+   "actors": [
+    "Tammy Duckworth",
+    "U.S. Senate"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Responsible Statecraft",
+     "title": "Defying voters, Congress fails to block Iran war funding",
+     "url": "https://responsiblestatecraft.org/senate-iran-war-funding/",
+     "date": "2026-12-11",
+     "opened": true,
+     "quote": "We cannot afford to wait another month, another week, even another day to take action."
+    },
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e33",
+   "date": "2026-12-12",
+   "title": "Trump signs budget with no war limits",
+   "what": "The stopgap law pays for the government, including the Pentagon, until 19 March 2027.",
+   "why": "The new Congress will find the Pentagon already paid into spring.",
+   "category": "leadership",
+   "actors": [
+    "Donald Trump",
+    "Congress"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "date": "2026-12-12",
+     "opened": true,
+     "quote": "President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e34",
+   "date": "2026-12-14",
+   "title": "EU punishes Iranian hackers",
+   "what": "The EU froze the assets of a Revolutionary Guards cyber unit and named officers over attacks that raised the temperature of refrigerators at hundreds of French supermarkets.",
+   "why": "Europe’s action against Iran is by sanctions, not ships.",
+   "category": "diplomacy",
+   "actors": [
+    "European Union",
+    "Iran"
+   ],
+   "place": "Brussels",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "Al Jazeera / AFP",
+     "title": "EU imposes new sanctions on Iran, citing supermarket hacks",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "strong and sustained response to persistent malicious cyber activities targeting the EU."
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e35",
+   "date": "2026-12-16",
+   "title": "Defense bill fails in the House",
+   "what": "The House voted 205 to 216 against the yearly defense policy bill. Most Democrats objected to its size and to the lack of limits on the war.",
+   "why": "Congress had passed this bill every year for 65 years.",
+   "category": "leadership",
+   "actors": [
+    "U.S. House"
+   ],
+   "place": "Washington, D.C.",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "NDAA is knocked down again in the House",
+     "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "Failing to pass the NDAA will not end the war,"
+    },
+    {
+     "publisher": "Washington Times",
+     "title": "Defense policy bill stalled after 65-year streak",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/defense-policy-bill-stalled-65-year-streak/",
+     "date": "2026-12-20",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e36",
+   "date": "2026-12-18",
+   "title": "Eight foreign ministers ask for safe seas",
+   "what": "Ministers of Germany, France, Italy, Britain, Saudi Arabia, Turkey, Egypt and Pakistan called for an end to attacks on ships. They agreed to meet again in early 2027.",
+   "why": "The meeting produced a statement and another meeting. No new ships were reported.",
+   "category": "diplomacy",
+   "actors": [
+    "Germany",
+    "France",
+    "Italy",
+    "United Kingdom",
+    "Saudi Arabia",
+    "Turkey",
+    "Egypt",
+    "Pakistan"
+   ],
+   "place": "",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 1,
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab",
+     "url": "https://thedefensepost.com/2026/12/19/eight-nations-urge-end-to-attacks-on-ships-in-hormuz-bab-al-mandab/",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "free and safe navigation through the Strait of Hormuz and Bab al-Mandab"
+    }
+   ]
+  },
+  {
+   "id": "world-and-washington-e37",
+   "date": "2026-12-22",
+   "title": "Trump says no strike is planned yet",
+   "what": "After meeting Israel’s new prime minister, Gadi Eisenkot, Trump said he had no immediate plan for new strikes. He also said Iran must “virtually surrender”.",
+   "why": "Neither remark is a policy, and he can act on either in January.",
+   "category": "leadership",
+   "actors": [
+    "Donald Trump",
+    "Gadi Eisenkot"
+   ],
+   "place": "Palm Beach, Florida",
+   "lat": 26.677,
+   "lon": -80.037,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Trump says no immediate plan for new military action against Iran",
+     "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "There's no immediate plan [on Iran]. Not looking for anything immediate."
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "warning the US would make a decision if Tehran does not \"virtually surrender\""
+    },
+    {
+     "publisher": "Axios",
+     "title": "After “great meeting” with Eisenkot, Trump tells Axios Iran strikes “not urgent”",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "date": "2026-12-23",
+     "opened": false,
+     "quote": ""
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "world-and-washington-s01",
+   "label": "U.S. regular gasoline, national average",
+   "unit": "dollars a gallon",
+   "points": [
+    [
+     "2026-01-05",
+     2.796
+    ],
+    [
+     "2026-01-12",
+     2.779
+    ],
+    [
+     "2026-01-19",
+     2.806
+    ],
+    [
+     "2026-01-26",
+     2.853
+    ],
+    [
+     "2026-02-02",
+     2.867
+    ],
+    [
+     "2026-02-09",
+     2.902
+    ],
+    [
+     "2026-02-16",
+     2.924
+    ],
+    [
+     "2026-02-23",
+     2.937
+    ],
+    [
+     "2026-03-02",
+     3.015
+    ],
+    [
+     "2026-03-09",
+     3.502
+    ],
+    [
+     "2026-03-16",
+     3.72
+    ],
+    [
+     "2026-03-23",
+     3.961
+    ],
+    [
+     "2026-03-30",
+     3.99
+    ],
+    [
+     "2026-04-06",
+     4.12
+    ],
+    [
+     "2026-04-13",
+     4.123
+    ],
+    [
+     "2026-04-20",
+     4.044
+    ],
+    [
+     "2026-04-27",
+     4.123
+    ],
+    [
+     "2026-05-04",
+     4.452
+    ],
+    [
+     "2026-05-11",
+     4.5
+    ],
+    [
+     "2026-05-18",
+     4.49
+    ],
+    [
+     "2026-05-25",
+     4.475
+    ],
+    [
+     "2026-06-01",
+     4.305
+    ],
+    [
+     "2026-06-08",
+     4.146
+    ],
+    [
+     "2026-06-15",
+     4.052
+    ],
+    [
+     "2026-06-22",
+     3.914
+    ],
+    [
+     "2026-06-29",
+     3.831
+    ],
+    [
+     "2026-07-06",
+     3.777
+    ],
+    [
+     "2026-07-13",
+     3.855
+    ],
+    [
+     "2026-07-20",
+     4.001
+    ],
+    [
+     "2026-07-27",
+     4.096
+    ],
+    [
+     "2026-08-03",
+     4.079
+    ],
+    [
+     "2026-08-10",
+     4.006
+    ],
+    [
+     "2026-08-17",
+     4.049
+    ],
+    [
+     "2026-08-24",
+     4.085
+    ],
+    [
+     "2026-08-31",
+     4.071
+    ],
+    [
+     "2026-09-07",
+     4.157
+    ],
+    [
+     "2026-09-14",
+     4.319
+    ],
+    [
+     "2026-09-21",
+     4.478
+    ],
+    [
+     "2026-09-28",
+     4.465
+    ],
+    [
+     "2026-10-05",
+     4.354
+    ],
+    [
+     "2026-10-12",
+     4.331
+    ],
+    [
+     "2026-10-19",
+     4.284
+    ],
+    [
+     "2026-10-26",
+     4.269
+    ],
+    [
+     "2026-11-02",
+     4.153
+    ],
+    [
+     "2026-11-09",
+     3.995
+    ],
+    [
+     "2026-11-16",
+     3.805
+    ],
+    [
+     "2026-11-23",
+     3.642
+    ],
+    [
+     "2026-11-30",
+     3.505
+    ],
+    [
+     "2026-12-07",
+     3.464
+    ],
+    [
+     "2026-12-14",
+     3.393
+    ],
+    [
+     "2026-12-21",
+     3.324
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
+    "date": "2026-12-22"
+   },
+   "note": "Weekly, on Mondays. Every point is from the U.S. Energy Information Administration."
+  },
+  {
+   "id": "world-and-washington-s02",
+   "label": "U.S. diesel, national average",
+   "unit": "dollars a gallon",
+   "points": [
+    [
+     "2026-01-05",
+     3.477
+    ],
+    [
+     "2026-01-12",
+     3.459
+    ],
+    [
+     "2026-01-19",
+     3.53
+    ],
+    [
+     "2026-01-26",
+     3.624
+    ],
+    [
+     "2026-02-02",
+     3.681
+    ],
+    [
+     "2026-02-09",
+     3.688
+    ],
+    [
+     "2026-02-16",
+     3.711
+    ],
+    [
+     "2026-02-23",
+     3.809
+    ],
+    [
+     "2026-03-02",
+     3.897
+    ],
+    [
+     "2026-03-09",
+     4.859
+    ],
+    [
+     "2026-03-16",
+     5.071
+    ],
+    [
+     "2026-03-23",
+     5.375
+    ],
+    [
+     "2026-03-30",
+     5.401
+    ],
+    [
+     "2026-04-06",
+     5.643
+    ],
+    [
+     "2026-04-13",
+     5.608
+    ],
+    [
+     "2026-04-20",
+     5.403
+    ],
+    [
+     "2026-04-27",
+     5.351
+    ],
+    [
+     "2026-05-04",
+     5.64
+    ],
+    [
+     "2026-05-11",
+     5.639
+    ],
+    [
+     "2026-05-18",
+     5.596
+    ],
+    [
+     "2026-05-25",
+     5.523
+    ],
+    [
+     "2026-06-01",
+     5.35
+    ],
+    [
+     "2026-06-08",
+     5.21
+    ],
+    [
+     "2026-06-15",
+     5.059
+    ],
+    [
+     "2026-06-22",
+     4.832
+    ],
+    [
+     "2026-06-29",
+     4.668
+    ],
+    [
+     "2026-07-06",
+     4.578
+    ],
+    [
+     "2026-07-13",
+     4.796
+    ],
+    [
+     "2026-07-20",
+     5.134
+    ],
+    [
+     "2026-07-27",
+     5.313
+    ],
+    [
+     "2026-08-03",
+     5.348
+    ],
+    [
+     "2026-08-10",
+     5.257
+    ],
+    [
+     "2026-08-17",
+     5.454
+    ],
+    [
+     "2026-08-24",
+     5.652
+    ],
+    [
+     "2026-08-31",
+     5.599
+    ],
+    [
+     "2026-09-07",
+     5.967
+    ],
+    [
+     "2026-09-14",
+     6.285
+    ],
+    [
+     "2026-09-21",
+     6.529
+    ],
+    [
+     "2026-09-28",
+     6.382
+    ],
+    [
+     "2026-10-05",
+     6.199
+    ],
+    [
+     "2026-10-12",
+     6.179
+    ],
+    [
+     "2026-10-19",
+     6.276
+    ],
+    [
+     "2026-10-26",
+     6.352
+    ],
+    [
+     "2026-11-02",
+     6.292
+    ],
+    [
+     "2026-11-09",
+     6.127
+    ],
+    [
+     "2026-11-16",
+     5.937
+    ],
+    [
+     "2026-11-23",
+     5.695
+    ],
+    [
+     "2026-11-30",
+     5.474
+    ],
+    [
+     "2026-12-07",
+     5.286
+    ],
+    [
+     "2026-12-14",
+     5.015
+    ],
+    [
+     "2026-12-21",
+     4.786
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+    "date": "2026-12-22"
+   },
+   "note": "Weekly, on Mondays."
+  },
+  {
+   "id": "world-and-washington-s03",
+   "label": "U.S. Strategic Petroleum Reserve",
+   "unit": "million barrels",
+   "points": [
+    [
+     "2026-01-02",
+     413.5
+    ],
+    [
+     "2026-01-09",
+     413.7
+    ],
+    [
+     "2026-01-16",
+     414.5
+    ],
+    [
+     "2026-01-23",
+     415.0
+    ],
+    [
+     "2026-01-30",
+     415.2
+    ],
+    [
+     "2026-02-06",
+     415.2
+    ],
+    [
+     "2026-02-13",
+     415.4
+    ],
+    [
+     "2026-02-20",
+     415.4
+    ],
+    [
+     "2026-02-27",
+     415.4
+    ],
+    [
+     "2026-03-06",
+     415.4
+    ],
+    [
+     "2026-03-13",
+     415.4
+    ],
+    [
+     "2026-03-20",
+     415.4
+    ],
+    [
+     "2026-03-27",
+     415.1
+    ],
+    [
+     "2026-04-03",
+     413.3
+    ],
+    [
+     "2026-04-10",
+     409.2
+    ],
+    [
+     "2026-04-17",
+     405.0
+    ],
+    [
+     "2026-04-24",
+     397.9
+    ],
+    [
+     "2026-05-01",
+     392.7
+    ],
+    [
+     "2026-05-08",
+     384.1
+    ],
+    [
+     "2026-05-15",
+     374.2
+    ],
+    [
+     "2026-05-22",
+     365.1
+    ],
+    [
+     "2026-05-29",
+     357.1
+    ],
+    [
+     "2026-06-05",
+     349.2
+    ],
+    [
+     "2026-06-12",
+     340.3
+    ],
+    [
+     "2026-06-19",
+     331.2
+    ],
+    [
+     "2026-06-26",
+     325.7
+    ],
+    [
+     "2026-07-03",
+     319.5
+    ],
+    [
+     "2026-07-10",
+     316.5
+    ],
+    [
+     "2026-07-17",
+     311.4
+    ],
+    [
+     "2026-07-24",
+     307.6
+    ],
+    [
+     "2026-07-31",
+     304.8
+    ],
+    [
+     "2026-08-07",
+     298.7
+    ],
+    [
+     "2026-08-14",
+     293.4
+    ],
+    [
+     "2026-08-21",
+     289.7
+    ],
+    [
+     "2026-08-28",
+     286.6
+    ],
+    [
+     "2026-09-04",
+     285.4
+    ],
+    [
+     "2026-09-11",
+     285.0
+    ],
+    [
+     "2026-09-18",
+     284.6
+    ],
+    [
+     "2026-09-25",
+     283.8
+    ],
+    [
+     "2026-10-02",
+     283.0
+    ],
+    [
+     "2026-10-09",
+     283.0
+    ],
+    [
+     "2026-10-16",
+     282.7
+    ],
+    [
+     "2026-10-23",
+     282.6
+    ],
+    [
+     "2026-10-30",
+     282.2
+    ],
+    [
+     "2026-11-06",
+     279.5
+    ],
+    [
+     "2026-11-13",
+     276.4
+    ],
+    [
+     "2026-11-20",
+     273.5
+    ],
+    [
+     "2026-11-27",
+     270.5
+    ],
+    [
+     "2026-12-04",
+     267.1
+    ],
+    [
+     "2026-12-11",
+     263.1
+    ],
+    [
+     "2026-12-18",
+     259.4
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "date": "2026-12-23"
+   },
+   "note": "Weekly, week ending Friday. The lowest reading before this war’s drawdown in the series, which starts in August 1982, was its first, 270.5."
+  },
+  {
+   "id": "world-and-washington-s04",
+   "label": "Brent crude oil, monthly average spot price",
+   "unit": "dollars a barrel",
+   "points": [
+    [
+     "2026-01",
+     66.6
+    ],
+    [
+     "2026-02",
+     70.89
+    ],
+    [
+     "2026-03",
+     103.13
+    ],
+    [
+     "2026-04",
+     117.29
+    ],
+    [
+     "2026-05",
+     107.14
+    ],
+    [
+     "2026-06",
+     85.4
+    ],
+    [
+     "2026-07",
+     83.76
+    ],
+    [
+     "2026-08",
+     91.08
+    ],
+    [
+     "2026-09",
+     114.16
+    ],
+    [
+     "2026-10",
+     123.93
+    ],
+    [
+     "2026-11",
+     95.66
+    ]
+   ],
+   "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+    "date": "2026-12-23"
+   },
+   "note": "Spot price for physical cargoes, higher than the futures price at the peaks."
+  },
+  {
+   "id": "world-and-washington-s05",
+   "label": "Urea fertiliser",
+   "unit": "dollars a tonne",
+   "points": [
+    [
+     "2026-01",
+     415.4
+    ],
+    [
+     "2026-02",
+     472.0
+    ],
+    [
+     "2026-03",
+     725.6
+    ],
+    [
+     "2026-04",
+     856.9
+    ],
+    [
+     "2026-05",
+     770.5
+    ],
+    [
+     "2026-06",
+     453.1
+    ],
+    [
+     "2026-07",
+     400.0
+    ],
+    [
+     "2026-08",
+     390.0
+    ],
+    [
+     "2026-09",
+     407.5
+    ],
+    [
+     "2026-10",
+     420.0
+    ],
+    [
+     "2026-11",
+     414.4
+    ]
+   ],
+   "source": {
+    "publisher": "World Bank",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+    "date": "2026-12-02"
+   },
+   "note": "Monthly average, World Bank. The price fell back; the Gulf’s own exports have not."
+  },
+  {
+   "id": "world-and-washington-s06",
+   "label": "European gas price",
+   "unit": "dollars per million British thermal units",
+   "points": [
+    [
+     "2026-01",
+     11.99
+    ],
+    [
+     "2026-02",
+     11.19
+    ],
+    [
+     "2026-03",
+     17.67
+    ],
+    [
+     "2026-04",
+     15.39
+    ],
+    [
+     "2026-05",
+     16.15
+    ],
+    [
+     "2026-06",
+     15.09
+    ],
+    [
+     "2026-07",
+     17.93
+    ],
+    [
+     "2026-08",
+     20.92
+    ],
+    [
+     "2026-09",
+     25.49
+    ],
+    [
+     "2026-10",
+     28.63
+    ],
+    [
+     "2026-11",
+     28.43
+    ]
+   ],
+   "source": {
+    "publisher": "World Bank",
+    "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+    "date": "2026-12-02"
+   },
+   "note": "Monthly average, World Bank. November was still two and a half times February."
+  },
+  {
+   "id": "world-and-washington-s07",
+   "label": "Approve of Trump’s handling of Iran",
+   "unit": "percent of U.S. adults",
+   "points": [
+    [
+     "2026-03-23",
+     35
+    ],
+    [
+     "2026-04-20",
+     32
+    ],
+    [
+     "2026-05-18",
+     34
+    ],
+    [
+     "2026-06-17",
+     34
+    ],
+    [
+     "2026-07-27",
+     28
+    ],
+    [
+     "2026-09-28",
+     28
+    ]
+   ],
+   "source": {
+    "publisher": "AP-NORC Center",
+    "url": "https://apnorc.org/wp-content/uploads/2026/10/September-2026-Topline-.pdf",
+    "date": "2026-10-02"
+   },
+   "note": "AP-NORC. Dates are the last day of each poll. We found none after September."
+  },
+  {
+   "id": "world-and-washington-s08",
+   "label": "War was the right decision",
+   "unit": "percent of U.S. adult citizens",
+   "points": [
+    [
+     "2026-04",
+     30
+    ],
+    [
+     "2026-12-21",
+     23
+    ]
+   ],
+   "source": {
+    "publisher": "YouGov",
+    "url": "https://yougov.com/en-us/articles/56227-americans-now-more-likely-to-side-with-palestinians-than-with-israelis-december-18-21-2026-economist-yougov-poll",
+    "date": "2026-12-22"
+   },
+   "note": "Economist/YouGov. Two readings of the same question."
+  },
+  {
+   "id": "world-and-washington-s09",
+   "label": "War was the wrong decision",
+   "unit": "percent of U.S. adult citizens",
+   "points": [
+    [
+     "2026-04",
+     51
+    ],
+    [
+     "2026-12-21",
+     57
+    ]
+   ],
+   "source": {
+    "publisher": "YouGov",
+    "url": "https://yougov.com/en-us/articles/56227-americans-now-more-likely-to-side-with-palestinians-than-with-israelis-december-18-21-2026-economist-yougov-poll",
+    "date": "2026-12-22"
+   },
+   "note": "Economist/YouGov. Two readings of the same question."
+  },
+  {
+   "id": "world-and-washington-s10",
+   "label": "OPEC’s forecast of growth in world oil demand in 2026, by month of the report",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-02",
+     1.38
+    ],
+    [
+     "2026-03",
+     1.38
+    ],
+    [
+     "2026-04",
+     1.38
+    ],
+    [
+     "2026-05",
+     1.17
+    ],
+    [
+     "2026-06",
+     1.0
+    ],
+    [
+     "2026-07",
+     0.78
+    ],
+    [
+     "2026-08",
+     0.58
+    ],
+    [
+     "2026-09",
+     0.38
+    ],
+    [
+     "2026-10",
+     0.18
+    ],
+    [
+     "2026-11",
+     0.18
+    ],
+    [
+     "2026-12",
+     0.12
+    ]
+   ],
+   "source": {
+    "publisher": "OPEC, read through an industry summary and the International Energy Forum",
+    "url": "https://www.opec.org/assets/assetdb/momr-december-2026.pdf",
+    "date": "2026-12-14"
+   },
+   "note": "OPEC cut its forecast seven times. The International Energy Agency’s December figure is a fall of 2.7."
+  },
+  {
+   "id": "world-and-washington-s11",
+   "label": "IMF forecast for economic growth in 2026",
+   "unit": "percent",
+   "points": [
+    [
+     "India",
+     7.0
+    ],
+    [
+     "China",
+     4.5
+    ],
+    [
+     "World",
+     3.1
+    ],
+    [
+     "United States",
+     2.3
+    ],
+    [
+     "Euro area",
+     1.1
+    ],
+    [
+     "Russia",
+     0.9
+    ],
+    [
+     "Japan",
+     0.7
+    ],
+    [
+     "Saudi Arabia",
+     -3.3
+    ],
+    [
+     "United Arab Emirates",
+     -3.9
+    ],
+    [
+     "Iran",
+     -7.6
+    ],
+    [
+     "Bahrain",
+     -11.3
+    ],
+    [
+     "Qatar",
+     -15.6
+    ],
+    [
+     "Iraq",
+     -16.0
+    ],
+    [
+     "Kuwait",
+     -16.7
+    ]
+   ],
+   "source": {
+    "publisher": "International Monetary Fund",
+    "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+    "date": "2026-10-13"
+   },
+   "note": "Forecasts made on 13 October 2026, not results. The first item of each point is a country, not a date."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "Did the war cost Republicans the midterms?",
+   "positions": [
+    {
+     "who": "Vice President JD Vance",
+     "says": "The war is the reason Republicans lost.",
+     "url": "https://www.nbcnews.com/politics/2026-election/vance-says-ranger-iran-war-caused-gop-midterm-losses-rcna607446"
+    },
+    {
+     "who": "President Trump",
+     "says": "Iran was “a piece of it”.",
+     "url": "https://www.nbcnews.com/politics/2026-election/vance-says-ranger-iran-war-caused-gop-midterm-losses-rcna607446"
+    },
+    {
+     "who": "AP Voter Poll",
+     "says": "About a third of voters called it a crucial factor, fewer than named the cost of living or corruption.",
+     "url": "https://www.outlookindia.com/international/donald-trump-us-midterms-2026-voters-oppose-iran-war-exit-poll"
+    },
+    {
+     "who": "YouGov",
+     "says": "62% of voters called the war wrong, and three quarters of those voted Democratic.",
+     "url": "https://yougov.com/en-us/articles/55935-how-voters-divided-over-the-iran-war-transgender-athletes-and-other-issues"
+    }
+   ],
+   "whyTheyDiffer": "Voters who opposed the war also tended to oppose Trump on everything else, and the war raised the prices they were angry about. The polls can show what went together, not what caused what."
+  },
+  {
+   "question": "Do the votes in Congress bind the president?",
+   "positions": [
+    {
+     "who": "Congress, in the text of the resolutions",
+     "says": "They direct the president to remove U.S. forces.",
+     "url": "https://www.aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump"
+    },
+    {
+     "who": "The Trump administration",
+     "says": "The War Powers Resolution of 1973 is unconstitutional.",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    },
+    {
+     "who": "Senator Thom Tillis, Republican",
+     "says": "A resolution that does not go to the president is only a statement from Congress.",
+     "url": "https://www.hngn.com/articles/273913/20261121/senate-rejects-iran-war-powers-measure-funding-fight-looms.htm"
+    },
+    {
+     "who": "Legal experts cited by Reuters",
+     "says": "The question is not settled law.",
+     "url": "https://www.yahoo.com/news/articles/explainer-congress-backed-iran-war-212055504.html"
+    }
+   ],
+   "whyTheyDiffer": "The 1973 law says Congress can order a withdrawal by this kind of resolution. In 1983 the Supreme Court struck down a similar congressional veto in another law, and no court has ruled on this one. In practice the war went on."
+  },
+  {
+   "question": "How much has the war cost the United States?",
+   "positions": [
+    {
+     "who": "Pentagon",
+     "says": "$48.3 billion to 13 November, without damage to bases.",
+     "url": "https://www.rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms"
+    },
+    {
+     "who": "Congressional Budget Office",
+     "says": "$38.1 billion to 1 August, plus $2 billion to $3 billion a month.",
+     "url": "https://www.cnbc.com/2026/09/15/cbo-iran-war-cost-pentagon-weapons.html"
+    },
+    {
+     "who": "White House request to Congress",
+     "says": "$87.6 billion, $67.1 billion of it for the Pentagon.",
+     "url": "https://www.pbs.org/newshour/politics/white-house-seeks-87-6b-from-congress-for-iran-war-costs-u-s-farmers-and-ebola-response"
+    },
+    {
+     "who": "CSIS",
+     "says": "About a third of that request is driven by the war.",
+     "url": "https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request"
+    }
+   ],
+   "whyTheyDiffer": "They cover different periods and different things. The budget office could tie only $42.3 billion of the Pentagon’s request directly to the war, and says the Pentagon did not answer its questions."
+  },
+  {
+   "question": "Has the war cut the world’s demand for oil?",
+   "positions": [
+    {
+     "who": "International Energy Agency",
+     "says": "Yes. Demand falls by 2.7 million barrels a day in 2026.",
+     "url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/december-2026/ief-comparative-analysis-12-2026.pdf"
+    },
+    {
+     "who": "U.S. Energy Information Administration",
+     "says": "Yes. Demand falls by 2.3 million.",
+     "url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/december-2026/ief-comparative-analysis-12-2026.pdf"
+    },
+    {
+     "who": "OPEC",
+     "says": "No. Demand still rises, by about 0.1 million.",
+     "url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/december-2026/ief-comparative-analysis-12-2026.pdf"
+    }
+   ],
+   "whyTheyDiffer": "The three start from different estimates for 2025, and OPEC’s members have reason to play down lost demand. OPEC has cut its own figure seven times, always toward the others."
+  },
+  {
+   "question": "Has the war made Russia richer?",
+   "positions": [
+    {
+     "who": "Centre for Research on Energy and Clean Air",
+     "says": "Higher prices added $47.3 billion to Russia’s seaborne fuel sales from March to November.",
+     "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/"
+    },
+    {
+     "who": "Russian finance ministry figures, reported by Reuters",
+     "says": "Oil and gas taxes for January to November were 10.2% lower than a year before.",
+     "url": "https://english.aawsat.com/business/5348570-russias-oil-and-gas-revenue-jumps-45-november-iran-war-lifts-prices"
+    }
+   ],
+   "whyTheyDiffer": "One counts what buyers paid because of higher prices. The other counts what the Russian state collected over a longer period. Both can be true."
+  },
+  {
+   "question": "How many people has the war pushed into hunger?",
+   "positions": [
+    {
+     "who": "World Food Programme, April",
+     "says": "Up to 45 million more, if the war lasted past the middle of the year.",
+     "url": "https://www.wfp.org/stories/how-mideast-crisis-deepening-hunger-far-beyond-front-lines"
+    },
+    {
+     "who": "World Food Programme, November",
+     "says": "266 million people face acute hunger in crisis countries. It does not say how many because of this war.",
+     "url": "https://www.wfp.org/stories/4-things-know-about-wfps-2027-global-outlook"
+    },
+    {
+     "who": "FAO food price index, November",
+     "says": "World food prices are 5.4% higher than a year ago and well below their 2022 peak.",
+     "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en"
+    }
+   ],
+   "whyTheyDiffer": "The first is a forecast that rested on conditions, the second a count made another way, the third a price index. None measures hunger caused by the war."
+  },
+  {
+   "question": "How far has China helped Iran’s military?",
+   "positions": [
+    {
+     "who": "Reuters",
+     "says": "Chinese technicians were sent to fit machinery at a sanctioned Iranian aerospace plant before the war.",
+     "url": "https://www.algemeiner.com/2026/12/08/chinese-experts-installed-machinery-iranian-factory-run-aerospace-firm-subject-us-sanctions/"
+    },
+    {
+     "who": "Chinese foreign ministry",
+     "says": "It is unaware of the case and strictly controls military and dual-use exports.",
+     "url": "https://www.algemeiner.com/2026/12/08/chinese-experts-installed-machinery-iranian-factory-run-aerospace-firm-subject-us-sanctions/"
+    },
+    {
+     "who": "Atlantic Council",
+     "says": "China offers involvement without commitment: deniable help, no escorts.",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war/"
+    }
+   ],
+   "whyTheyDiffer": "Documents show Chinese firms, not orders from Beijing. Nobody outside can say how much the government knew."
+  }
+ ],
+ "gaps": [
+  "Whether South Korea’s full parliament has approved the wider naval mission. A vote was expected before 31 December; we found no result.",
+  "Whether Spain’s ban on U.S. war flights is still in force. Our sources date from March.",
+  "Whether the U.S. waiver for Russian oil was renewed after 17 June.",
+  "How many troops Pakistan and Turkey have in Saudi Arabia today. The figure of 8,000 Pakistanis dates from May; Turkey gives none.",
+  "What China and Russia have secretly supplied. Each report rests on one set of documents.",
+  "Any count, rather than forecast, of people made hungry by the war.",
+  "The full cost to the United States. The Pentagon’s figure leaves out damaged bases, estimated by the Wall Street Journal’s sources at $5 billion to $15 billion, and later care for veterans.",
+  "What Democratic leaders will do with the budget in March. They have promised to end the war and have not said they will cut off the money.",
+  "Public opinion on Iran since September in the AP-NORC series; the latest comparable reading is YouGov’s in December."
+ ]
+}

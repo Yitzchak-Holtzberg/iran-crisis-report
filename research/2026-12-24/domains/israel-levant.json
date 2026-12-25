@@ -1,7 +1,7 @@
 {
  "slug": "israel-levant",
  "asOf": "2026-12-24",
- "stateOfPlay": "",
+ "stateOfPlay": "The war with Iran has settled into the region without swallowing it. None of the countries on this page is in all-out war tonight. Several are being struck, squeezed or pulled apart.\n\nIsrael has changed its leader and its stated aim. Gadi Eisenkot, a former army chief, took office on 10 December with 58 votes, three short of a majority, and depends on an Arab party outside his cabinet. He has dropped regime change in Tehran as a war goal, saying air power cannot deliver it. An adviser says the priority is now Iran's enriched uranium. That is a narrower aim, but it is not peace: the day after Eisenkot met President Trump, Israel's chief of staff told new pilots they might soon fly decisive missions. How many interceptors Israel has left is not public. The alarming figures still quoted are estimates from March.\n\nIn Lebanon the killing has mostly stopped and little has been settled. Israel occupies part of the south and carried out 531 waves of air strikes in six months, though December has been the quietest month since the truce. By an Israeli count, Hezbollah has not attacked Israeli troops since 26 September. Weakened but still armed, it is now in open confrontation with its own government. Its supporters have blocked Beirut's roads over a court case about smuggled explosives, and the prime minister says more than 150 members of the security forces have been hurt. The plan to trade Israeli withdrawal for Hezbollah's weapons has stalled in its first village. The UN peacekeepers' mandate ends on 31 December.\n\nIraq is the most unstable front. American-led troops left on 30 September. On 15 December the prime minister ordered three brigades of Kataib Hezbollah, a powerful Iran-backed militia, dissolved. Officials call it disarmament. So far it looks more like a change of uniform. The men move to other units of the same state-paid force, their weapons go to that force and not the army, and part of the group's base is still closed to government troops. Since the order, at least seven ships have probably been hit in Iraqi waters. A drone, American according to unnamed U.S. officials, has killed three Iranian officers on an Iraqi highway. Baghdad is sending a delegation to Tehran to protest, led by an old ally of Iran.\n\nSyria has stayed out, though Israeli troops still hold land in its south.\n\nThe Gulf states share a war but not a policy. Kuwait and Bahrain have drawn more and more of Iran's fire since the summer. Kuwait has lost oil income and had its power and water plants set on fire, but it has the savings to wait. Bahrain does not. The U.S. Navy's headquarters there is out of use, and its courts have given 64 people, mostly Shia clerics, life in prison. Qatar carries messages between Washington and Tehran while its gas ships are hit. The Emirates cut off trade with Iran in August and went months with little fire on land. Then the attacks reached ships anchored off Fujairah. Oman, the one Gulf economy clearly growing, has learned that neutrality does not cover its waters. Two sailors are missing from a tanker hit off Sohar on 24 December.\n\nThree things will show where this goes: whether Baghdad's order holds, whether Iran acts on its threats against Fujairah and Khasab, and whether southern Lebanon stays quiet once the UN mandate ends. Nobody can know that yet.",
  "facts": [
   {
    "id": "israel-levant-f01",
@@ -101,7 +101,7 @@
    "trueFor": "2026-12-22",
    "status": "established",
    "attribution": "",
-   "caveat": "This changes the stated goal, not the option to strike. The same government lists Iran's enriched uranium and missiles as targets.",
+   "caveat": "This changes the stated goal, not the option to strike.",
    "pages": [
     "now",
     "diplomatic",
@@ -180,7 +180,7 @@
   },
   {
    "id": "israel-levant-f07",
-   "claim": "A day later Israel's chief of staff told graduating pilots that in the very near future they may find themselves on important and decisive missions.",
+   "claim": "The day after Eisenkot met Trump, Israel's chief of staff told graduating pilots that in the very near future they may find themselves on important and decisive missions.",
    "value": "",
    "unit": "",
    "trueFor": "2026-12-23",
@@ -205,30 +205,6 @@
   },
   {
    "id": "israel-levant-f08",
-   "claim": "Israelis are split on striking Iran without American consent. In a December poll 65 percent backed another strike in some form, but only 29 percent would go ahead against U.S. opposition.",
-   "value": "65 / 29",
-   "unit": "percent of respondents",
-   "trueFor": "December 2026",
-   "status": "attributed",
-   "attribution": "INSS National Security Survey",
-   "caveat": "Another 14 percent wanted U.S. consent and 22 percent a joint operation. We took the figures from our own reading of the institute's publications; the page text we fetched again did not carry them.",
-   "pages": [
-    "reactions",
-    "diplomatic"
-   ],
-   "sources": [
-    {
-     "publisher": "INSS",
-     "title": "Findings of the National Security Survey: December 2026",
-     "url": "https://www.inss.org.il/publication/inss-survey-december-2026/",
-     "date": "2026-12-21",
-     "opened": false,
-     "quote": ""
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f09",
    "claim": "A London think tank estimated in late March that 81.33 percent of Israel's pre-war stock of Arrow interceptors had already been used.",
    "value": "81.33",
    "unit": "percent of pre-war Arrow stock",
@@ -253,8 +229,8 @@
    ]
   },
   {
-   "id": "israel-levant-f10",
-   "claim": "The Israeli military denied in March that it was short of interceptors, with the qualifier \"as of now\". It has never published stock figures.",
+   "id": "israel-levant-f09",
+   "claim": "The Israeli military denied in March that it was short of interceptors, with the qualifier \"as of now\". We found no published stock figures, then or since.",
    "value": "",
    "unit": "",
    "trueFor": "March 2026",
@@ -276,7 +252,7 @@
    ]
   },
   {
-   "id": "israel-levant-f11",
+   "id": "israel-levant-f10",
    "claim": "Iran still holds more than 1,700 ballistic missiles able to reach Israel, by an Israeli estimate, against about 2,500 on the eve of the war.",
    "value": "1700",
    "unit": "missiles (more than)",
@@ -301,7 +277,7 @@
    ]
   },
   {
-   "id": "israel-levant-f12",
+   "id": "israel-levant-f11",
    "claim": "Iran and Israel exchanged direct fire on 7 and 8 June, for the first time since the April ceasefire. We found no confirmed exchange since.",
    "value": "",
    "unit": "",
@@ -326,38 +302,14 @@
    ]
   },
   {
-   "id": "israel-levant-f13",
-   "claim": "Iran says any ship that calls at an Israeli port from 1 January 2027 will be barred from Hormuz for up to 24 months.",
-   "value": "24",
-   "unit": "months (up to)",
-   "trueFor": "from 2027-01-01",
-   "status": "established",
-   "attribution": "Iran's Gulf Strait Authority",
-   "caveat": "The announcement is real. Whether Iran can track and enforce it on ships already sailing dark is untested.",
-   "pages": [
-    "hormuz",
-    "scenarios"
-   ],
-   "sources": [
-    {
-     "publisher": "Al Jazeera",
-     "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-     "date": "2026-12-11",
-     "opened": true,
-     "quote": "from January 1, 2027 will not be allowed to pass through the Strait of Hormuz for up to 24 months"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f14",
-   "claim": "Israel carried out 531 waves of air strikes on Lebanon in the first six months of the ceasefire, about 2.9 a day.",
+   "id": "israel-levant-f12",
+   "claim": "Israel carried out 531 waves of air strikes on Lebanon in the first six months of the ceasefire, about 2.9 a day. They peaked at 173 in September and fell to 26 in the first three weeks of December.",
    "value": "531",
    "unit": "strike waves",
    "trueFor": "2026-06-21 to 2026-12-21",
    "status": "attributed",
    "attribution": "Alma Center, an Israeli research group",
-   "caveat": "A wave can contain many bombs and targets, so this undercounts munitions. Alma sits close to the Israeli military's view.",
+   "caveat": "A wave can contain many bombs and targets, so this undercounts munitions. Alma sits close to the Israeli military's view. December is a part month.",
    "pages": [
     "timeline",
     "forces",
@@ -375,32 +327,8 @@
    ]
   },
   {
-   "id": "israel-levant-f15",
-   "claim": "The strikes have fallen off sharply, from 173 waves in September to 26 in the first three weeks of December.",
-   "value": "173 to 26",
-   "unit": "strike waves a month",
-   "trueFor": "September to 21 December 2026",
-   "status": "attributed",
-   "attribution": "Alma Center",
-   "caveat": "December is a part month. At the same rate it would end near 38, still the lowest since the ceasefire.",
-   "pages": [
-    "timeline",
-    "scenarios"
-   ],
-   "sources": [
-    {
-     "publisher": "Alma Research and Education Center",
-     "title": "Analysis of IDF Airstrike Patterns: Six Months into the Ceasefire in Lebanon (June 21 to December 21, 2026)",
-     "url": "https://israel-alma.org/analysis-of-idf-airstrike-patterns-six-months-into-the-ceasefire-in-lebanon-june-21-to-december-21-2026/",
-     "date": "2026-12-22",
-     "opened": true,
-     "quote": "Approximately 92% of all strike waves were concentrated within the security zone"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f16",
-   "claim": "Beirut has not been bombed since 14 June. Nine in ten strikes since then fell in or next to the zone Israel occupies in the south.",
+   "id": "israel-levant-f13",
+   "claim": "Beirut has not been bombed since 14 June. Nine in ten strikes since the truce fell in or beside the zone Israel occupies in the south.",
    "value": "92",
    "unit": "percent of strike waves in or beside the occupied zone",
    "trueFor": "2026-06-21 to 2026-12-21",
@@ -423,7 +351,7 @@
    ]
   },
   {
-   "id": "israel-levant-f17",
+   "id": "israel-levant-f14",
    "claim": "Hezbollah has attacked Israeli troops 13 times since the ceasefire, all inside occupied Lebanese territory, and not once since 26 September.",
    "value": "13",
    "unit": "attacks",
@@ -447,7 +375,7 @@
    ]
   },
   {
-   "id": "israel-levant-f18",
+   "id": "israel-levant-f15",
    "claim": "Hezbollah is thought to have between 10,000 and 15,000 rockets left. That is enough to fire in scattered bursts, not enough to sustain the mass salvos it once planned.",
    "value": "10000-15000",
    "unit": "rockets",
@@ -471,31 +399,7 @@
    ]
   },
   {
-   "id": "israel-levant-f19",
-   "claim": "Israel says it has killed about 10,000 Hezbollah fighters, regular and reserve. The movement is still put at just under 40,000 regulars.",
-   "value": "10000",
-   "unit": "fighters killed, claimed",
-   "trueFor": "to late August 2026",
-   "status": "attributed",
-   "attribution": "Alma Center, drawing on Israeli assessments",
-   "caveat": "The source gives no start date, so it may reach back before this war. Israel's own count for this war was about 2,500 in May.",
-   "pages": [
-    "human-cost",
-    "forces"
-   ],
-   "sources": [
-    {
-     "publisher": "Alma Research and Education Center",
-     "title": "Hezbollah – Situation Assessment: From a Large-Scale Terrorist Army to a Persistent Dispersed Threat",
-     "url": "https://israel-alma.org/hezbollah-situation-assessment-from-a-large-scale-terrorist-army-to-a-persistent-dispersed-threat/",
-     "date": "2026-08-30",
-     "opened": true,
-     "quote": "To date, the IDF has eliminated approximately ten thousand operatives (regular and reserve)."
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f20",
+   "id": "israel-levant-f16",
    "claim": "The December unrest began over a court case. On 1 December Lebanon's cabinet sent a Hezbollah explosives case to the country's highest security court.",
    "value": "",
    "unit": "",
@@ -528,7 +432,7 @@
    ]
   },
   {
-   "id": "israel-levant-f21",
+   "id": "israel-levant-f17",
    "claim": "Hezbollah is on the streets without its main Shia ally. The Amal party of speaker Nabih Berri told the press it was not taking part.",
    "value": "",
    "unit": "",
@@ -552,7 +456,7 @@
    ]
   },
   {
-   "id": "israel-levant-f22",
+   "id": "israel-levant-f18",
    "claim": "More than 150 members of Lebanon's security forces have been hurt in the protests, the prime minister says.",
    "value": "150",
    "unit": "security personnel injured (more than)",
@@ -576,7 +480,7 @@
    ]
   },
   {
-   "id": "israel-levant-f23",
+   "id": "israel-levant-f19",
    "claim": "Hezbollah filled central Beirut on 20 December, and one supporter was shot dead as the crowd went home. It was the first death among its supporters in the protests.",
    "value": "1",
    "unit": "killed",
@@ -608,8 +512,8 @@
    ]
   },
   {
-   "id": "israel-levant-f24",
-   "claim": "Hezbollah can turn the protests off. It blocked Beirut's airport road and most main routes on 23 December, then suspended everything for Christmas, and its supporters obeyed.",
+   "id": "israel-levant-f20",
+   "claim": "Hezbollah can turn the protests off. It blocked Beirut's airport road and most main routes on 23 December, then suspended the campaign for Christmas, and its supporters appear to have obeyed.",
    "value": "",
    "unit": "",
    "trueFor": "2026-12-23 to 2026-12-24",
@@ -640,7 +544,7 @@
    ]
   },
   {
-   "id": "israel-levant-f25",
+   "id": "israel-levant-f21",
    "claim": "The handover plan has failed its first test. Hezbollah has moved back into Zawtar al-Gharbiyeh, the first village Israel gave to the Lebanese army.",
    "value": "",
    "unit": "",
@@ -664,8 +568,8 @@
    ]
   },
   {
-   "id": "israel-levant-f26",
-   "claim": "Israel's army wants fewer troops deep inside southern Lebanon and no permanent outposts, because it is running short of willing reservists.",
+   "id": "israel-levant-f22",
+   "claim": "Israel's army wants fewer troops deep inside southern Lebanon and no permanent outposts there, citing the strain on its reservists.",
    "value": "",
    "unit": "",
    "trueFor": "2026-12-22",
@@ -688,7 +592,7 @@
    ]
   },
   {
-   "id": "israel-levant-f27",
+   "id": "israel-levant-f23",
    "claim": "A Lebanese newspaper's report that Eisenkot has agreed to leave Lebanon as Hezbollah disarms has no second source.",
    "value": "",
    "unit": "",
@@ -720,7 +624,7 @@
    ]
   },
   {
-   "id": "israel-levant-f28",
+   "id": "israel-levant-f24",
    "claim": "The UN force that has patrolled southern Lebanon since 1978 loses its mandate on 31 December and must be gone by the end of 2027.",
    "value": "2026-12-31",
    "unit": "end of mandate",
@@ -753,37 +657,14 @@
    ]
   },
   {
-   "id": "israel-levant-f29",
-   "claim": "Lebanon's Health Ministry had counted 4,387 people killed and 12,424 wounded between 2 March and 11 October.",
-   "value": "4387",
-   "unit": "killed",
-   "trueFor": "2026-03-02 to 2026-10-11",
-   "status": "attributed",
-   "attribution": "Lebanon's Health Ministry, reported by LBCI",
-   "caveat": "It does not separate civilians from fighters. We saw this in a search extract, not on the page, and found no December total.",
-   "pages": [
-    "human-cost"
-   ],
-   "sources": [
-    {
-     "publisher": "LBCI",
-     "title": "Lebanon's Health Ministry says 4,387 killed, 12,424 wounded since March 2",
-     "url": "https://www.lbcgroup.tv/news/lebanon-news/962291/lebanons-health-ministry-says-4387-killed-12424-wounded-since",
-     "date": "2026-10-11",
-     "opened": false,
-     "quote": "4,387 killed, 12,424 wounded since March 2"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f30",
+   "id": "israel-levant-f25",
    "claim": "Some 290,000 people in Lebanon were still displaced at the end of November, five months into the ceasefire.",
    "value": "290104",
    "unit": "people",
    "trueFor": "2026-11-30",
    "status": "established",
    "attribution": "",
-   "caveat": "An estimate by aid agencies. Many cannot go back because their villages are occupied or levelled.",
+   "caveat": "An estimate by aid agencies. The Health Ministry's last death toll we found was 4,387, in October.",
    "pages": [
     "human-cost"
    ],
@@ -799,7 +680,7 @@
    ]
   },
   {
-   "id": "israel-levant-f31",
+   "id": "israel-levant-f26",
    "claim": "The U.S.-led coalition left Iraq on 30 September, when the last troops and equipment pulled out of Erbil and the headquarters moved to Jordan.",
    "value": "1500",
    "unit": "coalition personnel based mostly at Erbil before the exit (about)",
@@ -824,7 +705,7 @@
    ]
   },
   {
-   "id": "israel-levant-f32",
+   "id": "israel-levant-f27",
    "claim": "On 15 December Prime Minister Ali al-Zaidi ordered the dissolution of Kataib Hezbollah's three brigades in the state payroll militia, the 45th, 46th and 47th.",
    "value": "3",
    "unit": "brigades",
@@ -858,7 +739,7 @@
    ]
   },
   {
-   "id": "israel-levant-f33",
+   "id": "israel-levant-f28",
    "claim": "Kataib Hezbollah has been reorganised, not disarmed. Its weapons go to the militia authority rather than the army, and men who left earlier kept theirs.",
    "value": "",
    "unit": "",
@@ -883,13 +764,13 @@
    ]
   },
   {
-   "id": "israel-levant-f34",
+   "id": "israel-levant-f29",
    "claim": "Kataib Hezbollah still holds part of Jurf al-Sakhar, its base southwest of Baghdad. State forces hold the entrances and told reporters there were areas they could not enter.",
    "value": "10",
    "unit": "km from the town centre to the security command post (at least)",
    "trueFor": "late December 2026",
-   "status": "established",
-   "attribution": "",
+   "status": "attributed",
+   "attribution": "Iraqi security personnel, speaking to Alhurra / MBN at the site",
    "caveat": "Reporters were taken as far as the command post, not inside. Most fighters do seem to have gone: the group's own sources said more than 80 percent.",
    "pages": [
     "now",
@@ -908,7 +789,7 @@
    ]
   },
   {
-   "id": "israel-levant-f35",
+   "id": "israel-levant-f30",
    "claim": "Iraq's counter-terrorism service says it found 181 drones, with missiles and warheads, in three warehouses on the edge of Baghdad.",
    "value": "181",
    "unit": "drones",
@@ -932,14 +813,14 @@
    ]
   },
   {
-   "id": "israel-levant-f36",
+   "id": "israel-levant-f31",
    "claim": "A drone killed three Iranian officers and an Iraqi militia commander on the Basra to Baghdad highway on 21 December. U.S. officials told Axios it was American, and Central Command would not comment.",
    "value": "4",
    "unit": "killed",
    "trueFor": "2026-12-21",
    "status": "attributed",
    "attribution": "Unnamed U.S. officials, through Axios",
-   "caveat": "No government has claimed it on the record. It would be the first known U.S. strike on these groups since July.",
+   "caveat": "No government has claimed it on the record, and one U.S. research group counts all four dead as Iranian officials. It would be the first known U.S. strike on these groups since July.",
    "pages": [
     "now",
     "timeline",
@@ -965,7 +846,7 @@
    ]
   },
   {
-   "id": "israel-levant-f37",
+   "id": "israel-levant-f32",
    "claim": "At least seven ships have probably been struck in Iraqi waters since 15 December, the day Baghdad moved against Kataib Hezbollah.",
    "value": "7",
    "unit": "vessels (at least)",
@@ -991,7 +872,7 @@
    ]
   },
   {
-   "id": "israel-levant-f38",
+   "id": "israel-levant-f33",
    "claim": "Iraq puts its losses from the tanker attacks at 700 million dollars and is sending a delegation to Tehran to protest, led by one of Iran's oldest Iraqi allies.",
    "value": "700",
    "unit": "million U.S. dollars",
@@ -1016,7 +897,7 @@
    ]
   },
   {
-   "id": "israel-levant-f39",
+   "id": "israel-levant-f34",
    "claim": "Iraq had almost recovered its sea trade before the December attacks. It shipped about 3.18 million barrels a day in November, 2.5 percent less than a year earlier.",
    "value": "3.18",
    "unit": "million barrels a day",
@@ -1040,39 +921,7 @@
    ]
   },
   {
-   "id": "israel-levant-f40",
-   "claim": "Whether Basra stopped exporting on 23 December is disputed. A security source said three tankers were hit within six hours and nothing could be shipped that day, and the oil ministry says exports never stopped.",
-   "value": "",
-   "unit": "",
-   "trueFor": "2026-12-23",
-   "status": "disputed",
-   "attribution": "An unnamed Iraqi security source, against the oil ministry",
-   "caveat": "Both can be partly true: pipelines may keep loading while ship-to-ship transfers stop.",
-   "pages": [
-    "hormuz",
-    "now"
-   ],
-   "sources": [
-    {
-     "publisher": "Iraqi News",
-     "title": "Iraq halts oil exports after three tankers targeted in six hours off Basra - Iraqi News",
-     "url": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/",
-     "date": "2026-12-23",
-     "opened": true,
-     "quote": "rendering Iraq completely unable to carry out oil exports for the day"
-    },
-    {
-     "publisher": "Middle East Eye",
-     "title": "Iraq's oil exports continue despite tanker attacks, oil ministry says",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says",
-     "date": "2026-12-23",
-     "opened": true,
-     "quote": "there is no halt to the export of crude oil and petroleum products; exports are ongoing"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f41",
+   "id": "israel-levant-f35",
    "claim": "Iraq admits its soil was used to hit Saudi Arabia. After drones shut the East-West pipeline in September it sacked the commander in Maysan province.",
    "value": "",
    "unit": "",
@@ -1097,31 +946,7 @@
    ]
   },
   {
-   "id": "israel-levant-f42",
-   "claim": "Iraqi Kurdistan was hit by nearly 1,000 missiles and drones from Iran and its Iraqi allies in the first five months of the war.",
-   "value": "1000",
-   "unit": "missiles and drones (nearly)",
-   "trueFor": "2026-02-28 to 2026-08-02",
-   "status": "attributed",
-   "attribution": "A tally by the Kurdish broadcaster Rudaw",
-   "caveat": "A media count. It does not say how many were intercepted, and we found no update to December.",
-   "pages": [
-    "timeline",
-    "human-cost"
-   ],
-   "sources": [
-    {
-     "publisher": "Rudaw",
-     "title": "Kurdistan attacked with nearly 1,000 missiles, drones during Iran war: Rudaw data",
-     "url": "https://www.rudaw.net/english/categories/kurdistan/1078636",
-     "date": "2026-08-02",
-     "opened": true,
-     "quote": "have launched nearly 1,000 drones and missiles at the Kurdistan Region since February 28"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f43",
+   "id": "israel-levant-f36",
    "claim": "Syria has kept out of the war but not out of need. More than 15.6 million Syrians still require aid, although nearly 4 million people have gone home since December 2024.",
    "value": "15.6",
    "unit": "million people",
@@ -1145,8 +970,8 @@
    ]
   },
   {
-   "id": "israel-levant-f44",
-   "claim": "Syria's president wants Israel out of the land it took after December 2024. Eisenkot says he claims none of it and will not leave without security arrangements.",
+   "id": "israel-levant-f37",
+   "claim": "Syria's president wants Israel out of the land it took when the Assad government fell in December 2024. Eisenkot says he claims none of it and will not leave without security arrangements.",
    "value": "",
    "unit": "",
    "trueFor": "December 2026",
@@ -1176,32 +1001,8 @@
    ]
   },
   {
-   "id": "israel-levant-f45",
-   "claim": "Israel says it shot down an Iranian drone over southern Syria on 10 December. An outlet linked to the Guards denied the drone was Iranian.",
-   "value": "1",
-   "unit": "drone",
-   "trueFor": "2026-12-10",
-   "status": "disputed",
-   "attribution": "Israeli security officials",
-   "caveat": "The claim surfaced three days later, with no wreckage shown and no word on whether the drone was armed.",
-   "pages": [
-    "forces",
-    "timeline"
-   ],
-   "sources": [
-    {
-     "publisher": "Critical Threats Project / ISW",
-     "title": "Iran Update: December 14, 2026",
-     "url": "https://www.criticalthreats.org/analysis/iran-update-december-14-2026",
-     "date": "2026-12-14",
-     "opened": true,
-     "quote": "An IRGC-affiliated outlet rejected reports that the drone came from Iran on December 10."
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f46",
-   "claim": "The Gulf monarchies are losing more income than almost anyone. The IMF expects output to fall in 2026 by 16.7 percent in Kuwait, 15.6 in Qatar and 11.3 in Bahrain, with Iraq down 16.",
+   "id": "israel-levant-f38",
+   "claim": "Economies behind the strait are shrinking fast. The IMF expects output to fall in 2026 by 16.7 percent in Kuwait, 15.6 in Qatar and 11.3 in Bahrain, with Iraq down 16.",
    "value": "16.7 / 15.6 / 11.3 / 16.0",
    "unit": "percent fall in real GDP",
    "trueFor": "2026, forecast made in October",
@@ -1225,7 +1026,7 @@
    ]
   },
   {
-   "id": "israel-levant-f47",
+   "id": "israel-levant-f39",
    "claim": "Iran turned its fire on Kuwait and Bahrain in the second half of the year, while the United Arab Emirates, hit hardest early on, was largely left alone on land.",
    "value": "",
    "unit": "",
@@ -1250,8 +1051,8 @@
    ]
   },
   {
-   "id": "israel-levant-f48",
-   "claim": "Reuters documented at least 135 attacks on 84 critical infrastructure sites, a tally that ended the idea of U.S. bases in the Gulf as safe ground.",
+   "id": "israel-levant-f40",
+   "claim": "Reuters documented at least 135 attacks on 84 critical infrastructure sites, and analysts say the war has ended the idea of U.S. bases in the Gulf as safe ground.",
    "value": "135",
    "unit": "attacks (at least)",
    "trueFor": "2026, to early November",
@@ -1275,14 +1076,14 @@
    ]
   },
   {
-   "id": "israel-levant-f49",
+   "id": "israel-levant-f41",
    "claim": "What Gulf governments distrust in Washington is its consistency more than its strength. A survey of specialists found a shortage of consultation and predictability, not of capability.",
    "value": "",
    "unit": "",
    "trueFor": "November 2026",
    "status": "attributed",
    "attribution": "Gulf Research Center, Jeddah",
-   "caveat": "A survey of experts, not of officials or the public. No Gulf state has asked U.S. forces to leave.",
+   "caveat": "A survey of experts, not of officials or the public. The Atlantic Council says some Gulf governments were asking by August whether hosting large American bases still made sense.",
    "pages": [
     "reactions",
     "diplomatic",
@@ -1300,7 +1101,7 @@
    ]
   },
   {
-   "id": "israel-levant-f50",
+   "id": "israel-levant-f42",
    "claim": "Bahrain and Kuwait secretly bombed Iranian drone and missile sites in July, The Wall Street Journal reported, with intelligence and air cover from the UAE.",
    "value": "",
    "unit": "",
@@ -1325,7 +1126,7 @@
    ]
   },
   {
-   "id": "israel-levant-f51",
+   "id": "israel-levant-f43",
    "claim": "Kuwait's oil output fell from 2.58 million barrels a day to an average of 989,000 between March and May. By the end of October it was back to 1.9 million.",
    "value": "989,000 to 1.9 million",
    "unit": "barrels a day",
@@ -1348,8 +1149,8 @@
    ]
   },
   {
-   "id": "israel-levant-f52",
-   "claim": "Kuwait can afford the war longer than its neighbours. Its sovereign fund holds more than six times a year's output, against a deficit of 25.5 percent of GDP.",
+   "id": "israel-levant-f44",
+   "claim": "Kuwait has the savings to wait. Its sovereign fund holds more than six times a year's output, against a budget deficit of 25.5 percent of GDP.",
    "value": "600",
    "unit": "percent of GDP in liquid assets (more than)",
    "trueFor": "2026",
@@ -1372,7 +1173,7 @@
    ]
   },
   {
-   "id": "israel-levant-f53",
+   "id": "israel-levant-f45",
    "claim": "Iran has hit what keeps Kuwait habitable. On 20 July strikes set fire to several plants that make its electricity and drinking water, and generators were shut down.",
    "value": "",
    "unit": "",
@@ -1396,8 +1197,8 @@
    ]
   },
   {
-   "id": "israel-levant-f54",
-   "claim": "Kuwait now cites its right to self-defence. It did so after Iran fired missiles and drones at the Ali Al Salem air base on 22 December, the second attack there in nine days.",
+   "id": "israel-levant-f46",
+   "claim": "Kuwait now cites its right to self-defence. It did so after Iran fired missiles and drones at the Ali Al Salem air base on 22 December, the second attack there in little over a week.",
    "value": "2",
    "unit": "attacks on the base",
    "trueFor": "2026-12-14 and 2026-12-22",
@@ -1429,7 +1230,7 @@
    ]
   },
   {
-   "id": "israel-levant-f55",
+   "id": "israel-levant-f47",
    "claim": "Two Italian technicians were killed at a Kuwaiti air-defence site on 26 November. Italy and Kuwait blame Iran, which calls it a false-flag operation.",
    "value": "2",
    "unit": "killed",
@@ -1453,7 +1254,7 @@
    ]
   },
   {
-   "id": "israel-levant-f56",
+   "id": "israel-levant-f48",
    "claim": "The U.S. Navy's Gulf headquarters in Bahrain is out of use. The service's top admiral told sailors in August not to expect to return soon, and a task force is weighing whether to rebuild.",
    "value": "400",
    "unit": "million U.S. dollars in repairs (about)",
@@ -1486,7 +1287,7 @@
    ]
   },
   {
-   "id": "israel-levant-f57",
+   "id": "israel-levant-f49",
    "claim": "Bahrain has the least room to hold out. In a scenario where oil and gas income halves, its central bank reserves would cover its deficit for four months.",
    "value": "4",
    "unit": "months",
@@ -1511,8 +1312,8 @@
    ]
   },
   {
-   "id": "israel-levant-f58",
-   "claim": "Bahrain has used the war against its own Shia citizens. A court gave 64 people, most of them clerics, life in prison in November, and 69 people lost their nationality in April.",
+   "id": "israel-levant-f50",
+   "claim": "Bahrain has cracked down on its Shia majority during the war. A court gave 64 people, most of them clerics, life in prison in November, and 69 people lost their nationality in April.",
    "value": "64 / 69",
    "unit": "life sentences / citizenships revoked",
    "trueFor": "April to November 2026",
@@ -1543,7 +1344,7 @@
    ]
   },
   {
-   "id": "israel-levant-f59",
+   "id": "israel-levant-f51",
    "claim": "Not every blast in Bahrain was Iranian. An explosion that injured dozens and wrecked homes on 9 March was probably a U.S.-operated Patriot interceptor.",
    "value": "32",
    "unit": "injured, by Bahrain's count",
@@ -1567,7 +1368,7 @@
    ]
   },
   {
-   "id": "israel-levant-f60",
+   "id": "israel-levant-f52",
    "claim": "Qatar will be missing about 17 percent of its gas export capacity until about mid-2029. Two damaged units at Ras Laffan need roughly three years.",
    "value": "17",
    "unit": "percent of LNG export capacity",
@@ -1599,14 +1400,14 @@
    ]
   },
   {
-   "id": "israel-levant-f61",
-   "claim": "Qatar can make the gas faster than it can ship it. At least 11 of its 12 working units ran in mid-December, while about two cargoes a day left, against three before the war.",
+   "id": "israel-levant-f53",
+   "claim": "Most of Qatar's gas plant is running again, but less is leaving port. At least 11 of its 12 usable units were active in mid-December, while about two cargoes a day sailed, against three before the war.",
    "value": "2",
    "unit": "LNG cargoes a day (about)",
    "trueFor": "1 to 14 December 2026",
    "status": "attributed",
    "attribution": "Kpler ship tracking, reported by Bloomberg",
-   "caveat": "Cargoes leaving the port, not cargoes safely out of the strait.",
+   "caveat": "Heat seen by satellite shows a unit is on, not how much it makes. The count is cargoes leaving port, not cargoes safely out of the strait.",
    "pages": [
     "hormuz",
     "now"
@@ -1623,7 +1424,7 @@
    ]
   },
   {
-   "id": "israel-levant-f62",
+   "id": "israel-levant-f54",
    "claim": "Qatar is still talking to Tehran while its ships are being hit. It called the December attack on the gas carrier Al Shamal a hostile act and reserved the right to respond.",
    "value": "",
    "unit": "",
@@ -1656,14 +1457,14 @@
    ]
   },
   {
-   "id": "israel-levant-f63",
+   "id": "israel-levant-f55",
    "claim": "The UAE halted all trade and finance with Iran on 19 August, after reporting two Iranian ballistic missiles that fell at sea. Iran denied firing them.",
    "value": "25",
    "unit": "billion U.S. dollars of Iranian imports from the UAE in 2025 (estimate)",
    "trueFor": "from 2026-08-19",
    "status": "established",
    "attribution": "",
-   "caveat": "The ban is official. How far it holds is another matter: smuggling has carried on, particularly through the northern emirates.",
+   "caveat": "The ban is official. How far it holds is another matter: smuggling has carried on through the northern emirates, and small boats now run goods from Khasab in Oman.",
    "pages": [
     "diplomatic",
     "hormuz",
@@ -1689,7 +1490,7 @@
    ]
   },
   {
-   "id": "israel-levant-f64",
+   "id": "israel-levant-f56",
    "claim": "An adviser to Iran's parliament speaker has named Fujairah in the UAE and Khasab in Oman as possible targets and said a decision on the UAE could come within weeks.",
    "value": "2-3",
    "unit": "weeks",
@@ -1714,7 +1515,7 @@
    ]
   },
   {
-   "id": "israel-levant-f65",
+   "id": "israel-levant-f57",
    "claim": "Iran has moved from ships in the strait to ships at anchor. An analyst counted 13 such attacks in December up to the 24th, six of them off Fujairah.",
    "value": "13",
    "unit": "attacks on anchored ships",
@@ -1738,7 +1539,7 @@
    ]
   },
   {
-   "id": "israel-levant-f66",
+   "id": "israel-levant-f58",
    "claim": "Some hits the UAE called interceptions were direct hits. Video and satellite images show a drone striking Fujairah port on 3 March and three storage tanks destroyed by 7 March.",
    "value": "3",
    "unit": "storage tanks destroyed (at least)",
@@ -1763,31 +1564,7 @@
    ]
   },
   {
-   "id": "israel-levant-f67",
-   "claim": "The UAE wants relations with Iran but not illusions. The president's adviser says the two must find new channels and that trust will take years to rebuild.",
-   "value": "",
-   "unit": "",
-   "trueFor": "2026-09-17",
-   "status": "attributed",
-   "attribution": "Anwar Gargash, reported by Euronews",
-   "caveat": "Said three months before the December attacks off Fujairah.",
-   "pages": [
-    "diplomatic",
-    "reactions"
-   ],
-   "sources": [
-    {
-     "publisher": "Euronews",
-     "title": "UAE's Gargash says trust with Iran will take years to rebuild",
-     "url": "https://www.euronews.com/2026/09/17/uae-presidential-adviser-gargash-says-trust-with-iran-will-take-years-to-rebuild",
-     "date": "2026-09-17",
-     "opened": true,
-     "quote": "Trust between the United Arab Emirates and Iran will take years to rebuild"
-    }
-   ]
-  },
-  {
-   "id": "israel-levant-f68",
+   "id": "israel-levant-f59",
    "claim": "Oman is the only Gulf state clearly growing, at around 4.5 percent this year, because its main ports lie outside the strait and it kept its lines to Tehran open.",
    "value": "4.5",
    "unit": "percent growth forecast",
@@ -1812,7 +1589,7 @@
    ]
   },
   {
-   "id": "israel-levant-f69",
+   "id": "israel-levant-f60",
    "claim": "Neutrality no longer protects Omani waters. A tanker at anchor 22 nautical miles north of Sohar was hit on 24 December, with two Indian sailors missing and three injured.",
    "value": "2",
    "unit": "crew missing",
@@ -1846,32 +1623,1447 @@
    ]
   },
   {
-   "id": "israel-levant-f70",
-   "claim": "The Omani port of Khasab has become the back door for goods going into Iran since the UAE closed its own.",
+   "id": "israel-levant-f61",
+   "claim": "Oman can discuss shipping lanes with Iran but has not signed up to its terms. The two have talked about a joint route since August and announced nothing.",
    "value": "",
    "unit": "",
-   "trueFor": "autumn 2026",
-   "status": "attributed",
-   "attribution": "A feature reported from Khasab, read in a republished copy",
-   "caveat": "We could not find the original publisher. The trade is small boats of phones, crisps and cigarettes, not a replacement for lost imports.",
+   "trueFor": "August to December 2026",
+   "status": "established",
+   "attribution": "",
+   "caveat": "Oman will not back compulsory fees, according to U.S. analysts. Its agreement alone would not reopen the strait.",
    "pages": [
+    "diplomatic",
     "hormuz",
-    "inside-iran"
+    "scenarios"
    ],
    "sources": [
     {
-     "publisher": "News Beep (republished feature)",
-     "title": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole - NewsBeep",
-     "url": "https://www.newsbeep.com/850471/",
-     "date": "2026-12-17",
+     "publisher": "Cyprus Mail / Reuters",
+     "title": "Oman, Iran discuss safeguarding maritime corridors, as attacks in Hormuz increase",
+     "url": "https://cyprus-mail.com/2026/11/17/oman-iran-discuss-safeguarding-maritime-corridors-as-attacks-in-hormuz-increase",
+     "date": "2026-11-17",
      "opened": true,
-     "quote": "Khasab became a hub for triangular trade and allows Iran to bypass the sanctions"
+     "quote": "discussed safeguarding maritime corridors and ensuring the smooth flow of global shipping and trade"
     }
    ]
   }
  ],
- "events": [],
- "series": [],
- "disputes": [],
- "gaps": []
+ "events": [
+  {
+   "id": "israel-levant-e01",
+   "date": "2026-03-01",
+   "title": "Iranian drone kills six U.S. soldiers in Kuwait",
+   "what": "A drone hit an American operations centre at Port Shuaiba on the second day of the war. All six dead were Army reservists.",
+   "why": "It remains the deadliest attack on U.S. troops in the war and showed the Gulf bases could be reached.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United States",
+    "Kuwait"
+   ],
+   "place": "Port Shuaiba, Kuwait",
+   "lat": 29.04,
+   "lon": 48.16,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Army review of Iran conflict's deadliest attack on U.S. soldiers to be shared with families",
+     "url": "https://www.cbsnews.com/news/iran-strike-us-troops-kuwait-investigation-findings-families/",
+     "date": "2026-07-09",
+     "opened": true,
+     "quote": "The strike was the deadliest attack on U.S. troops in the Iran War to-date."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e02",
+   "date": "2026-03-03",
+   "title": "Drone hits Fujairah oil port",
+   "what": "Video shows a drone striking the port intact. Officials blamed falling debris from an interception, but satellite images show at least three storage tanks destroyed by 7 March.",
+   "why": "Fujairah is the Emirates' way around Hormuz, and the official account did not match the pictures.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "United Arab Emirates"
+   ],
+   "place": "Fujairah oil port, UAE",
+   "lat": 25.1846,
+   "lon": 56.3454,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Bellingcat",
+     "title": "The War You’re Not Allowed to See: How the UAE Rewrites the Story of Iranian Strikes - bellingcat",
+     "url": "https://www.bellingcat.com/news/2026/04/02/war-uae-iran-infuencer-dubai-conflict-drone-successful-strike-intercept-fire/",
+     "date": "2026-04-02",
+     "opened": true,
+     "quote": "On March 3, a video filmed from a vessel appears to show a drone striking the port of Fujairah"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e03",
+   "date": "2026-03-09",
+   "title": "Interceptor blast wrecks homes in Bahrain",
+   "what": "An explosion before dawn injured 32 people, by Bahrain's count. Researchers whose work Reuters examined concluded that a U.S.-operated Patriot missile was probably involved.",
+   "why": "Bahrain and Washington had both blamed an Iranian drone.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Bahrain",
+    "Iran"
+   ],
+   "place": "Mahazza, Sitra, Bahrain",
+   "lat": 26.15,
+   "lon": 50.62,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Military Times / Reuters",
+     "title": "Patriot missile involved in Bahrain blast likely US-operated, analysis finds",
+     "url": "https://www.militarytimes.com/flashpoints/2026/03/23/patriot-missile-involved-in-bahrain-blast-likely-us-operated-analysis-finds/",
+     "date": "2026-03-23",
+     "opened": true,
+     "quote": "Patriot missile involved in Bahrain blast likely US-operated, analysis finds"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e04",
+   "date": "2026-03-18",
+   "title": "Iranian missiles cripple part of Ras Laffan",
+   "what": "Strikes on 18 and 19 March damaged two of Qatar's 14 gas liquefaction units and a gas-to-liquids plant.",
+   "why": "It took out about 17 percent of Qatar's gas export capacity for years.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Qatar"
+   ],
+   "place": "Ras Laffan, Qatar",
+   "lat": 25.9,
+   "lon": 51.53,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "QatarEnergy declares force majeure on some LNG contracts due to Iran war",
+     "url": "https://www.aljazeera.com/news/2026/3/24/qatarenergy-declares-force-majeure-on-some-lng-contracts",
+     "date": "2026-03-24",
+     "opened": true,
+     "quote": "two of Qatar’s 14 LNG trains, the equipment used to liquefy natural gas"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e05",
+   "date": "2026-04-08",
+   "title": "Israel kills at least 357 in Lebanon",
+   "what": "Israel struck across Lebanon hours after the U.S.-Iran truce, which it said did not cover Hezbollah. It claimed to have killed 250 operatives.",
+   "why": "It was Lebanon's deadliest day of the war, and the split between civilians and fighters is still unknown.",
+   "category": "strike",
+   "actors": [
+    "Israel",
+    "Hezbollah",
+    "Lebanon"
+   ],
+   "place": "Beirut and across Lebanon",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Civilians or Hezbollah: Who did Israel hit on Lebanon’s ‘Black Wednesday’?",
+     "url": "https://www.aljazeera.com/news/2026/4/30/civilians-or-hezbollah-who-did-israel-hit-on-lebanons-black-wednesday",
+     "date": "2026-04-30",
+     "opened": true,
+     "quote": "Israel’s attacks on that day killed at least 357 people across the country."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e06",
+   "date": "2026-04-27",
+   "title": "Bahrain strips 69 people of nationality",
+   "what": "The government revoked the citizenship of 69 people, infants included. Rights groups say all were Shia of Iranian descent and at least 46 were left stateless.",
+   "why": "It was an early step in a wider crackdown that rights groups date to the start of the war.",
+   "category": "internal",
+   "actors": [
+    "Bahrain"
+   ],
+   "place": "Manama, Bahrain",
+   "lat": 26.2235,
+   "lon": 50.5876,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Human Rights Watch",
+     "title": "Authorities Strip Citizenship from Dozens of Bahrainis",
+     "url": "https://www.hrw.org/news/2026/06/11/authorities-strip-citizenship-from-dozens-of-bahrainis",
+     "date": "2026-06-11",
+     "opened": true,
+     "quote": "revoked the nationality of 69 citizens, including infants"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e07",
+   "date": "2026-05-17",
+   "title": "Drone starts fire at Emirati nuclear plant",
+   "what": "A drone hit an electrical generator at the edge of the Barakah plant, and one reactor ran on emergency diesel power. No release of radiation was reported.",
+   "why": "Nobody claimed it. It was an attack beside a working reactor.",
+   "category": "nuclear",
+   "actors": [
+    "United Arab Emirates"
+   ],
+   "place": "Barakah, UAE",
+   "lat": 23.96,
+   "lon": 52.257,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Drone attack starts fire at UAE nuclear power plant",
+     "url": "https://pbs.org/newshour/world/drone-attack-starts-fire-at-uae-nuclear-power-plant",
+     "date": "2026-05-17",
+     "opened": true,
+     "quote": "one reactor was being powered by emergency diesel generators"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e08",
+   "date": "2026-06-07",
+   "title": "Iran and Israel trade fire overnight",
+   "what": "Iran fired at Israel after an Israeli strike on Beirut's southern suburbs, and Israel hit back. Both stopped on 8 June.",
+   "why": "It is the last direct exchange between the two that we could find.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Israel",
+    "Hezbollah"
+   ],
+   "place": "Israel and Iran",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran and Israel halt attacks but sabre-rattling continues",
+     "url": "https://www.aljazeera.com/news/2026/6/8/israel-and-iran-exchange-attacks-as-ceasefire-falters",
+     "date": "2026-06-08",
+     "opened": true,
+     "quote": "Iran and Israel have halted mutual missile and drone attacks which were launched overnight"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e09",
+   "date": "2026-06-21",
+   "title": "Ceasefire takes hold in Lebanon",
+   "what": "A renewed truce between Israel and Hezbollah took effect. Israel kept troops in the south and went on striking.",
+   "why": "Beirut has not been bombed since, although 531 waves of strikes hit elsewhere.",
+   "category": "diplomacy",
+   "actors": [
+    "Israel",
+    "Hezbollah",
+    "Lebanon"
+   ],
+   "place": "Southern Lebanon",
+   "lat": 33.3,
+   "lon": 35.45,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Alma Research and Education Center",
+     "title": "Analysis of IDF Airstrike Patterns: Six Months into the Ceasefire in Lebanon (June 21 to December 21, 2026)",
+     "url": "https://israel-alma.org/analysis-of-idf-airstrike-patterns-six-months-into-the-ceasefire-in-lebanon-june-21-to-december-21-2026/",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "six months since the ceasefire came into effect on June 21, 2026"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e10",
+   "date": "2026-06-26",
+   "title": "Israel and Lebanon sign withdrawal framework",
+   "what": "A U.S.-brokered deal has Israel leaving the south in stages as Lebanon's army disarms Hezbollah. Hezbollah rejected it.",
+   "why": "It is the only agreed route to an Israeli withdrawal, and it leaves out the group it is meant to disarm.",
+   "category": "diplomacy",
+   "actors": [
+    "Israel",
+    "Lebanon",
+    "United States",
+    "Hezbollah"
+   ],
+   "place": "",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Lebanon’s military starts ‘pilot zone’ takeover in south",
+     "url": "https://www.aljazeera.com/news/2026/7/20/lebanons-military-starts-pilot-zone-takeover-in-south",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "Lebanon, Israel and the US agreed to the framework on June 26, after six rounds of face-to-face negotiations."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e11",
+   "date": "2026-07-20",
+   "title": "Strikes set Kuwaiti water plants on fire",
+   "what": "Several power and desalination plants were hit in one evening and some generators were shut down.",
+   "why": "Kuwait depends on these plants for its drinking water.",
+   "category": "humanitarian",
+   "actors": [
+    "Iran",
+    "Kuwait"
+   ],
+   "place": "Kuwait",
+   "lat": 29.3759,
+   "lon": 47.9774,
+   "locationPrecision": "country",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Xinhua",
+     "title": "Kuwait says Iranian attacks hit desalination plants; Jordan intercepts drones, missiles",
+     "url": "https://english.news.cn/20260721/a5def787423f4d1799e30d8c08080ee2/c.html",
+     "date": "2026-07-21",
+     "opened": true,
+     "quote": "several power generation and water desalination plants in Kuwait were attacked on Monday evening"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e12",
+   "date": "2026-07-21",
+   "title": "Lebanese army enters first pilot village",
+   "what": "Troops moved into Zawtar al-Gharbiyeh after Israeli forces left. Froun and Srifa were to follow.",
+   "why": "It was the first test of the handover plan, and by December Hezbollah was back.",
+   "category": "diplomacy",
+   "actors": [
+    "Lebanon",
+    "Israel",
+    "Hezbollah"
+   ],
+   "place": "Zawtar al-Gharbiyeh, Lebanon",
+   "lat": 33.32,
+   "lon": 35.47,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Lebanon’s military starts ‘pilot zone’ takeover in south",
+     "url": "https://www.aljazeera.com/news/2026/7/20/lebanons-military-starts-pilot-zone-takeover-in-south",
+     "date": "2026-07-20",
+     "opened": true,
+     "quote": "The Lebanese army on Tuesday deployed troops to the southern village of Zawtar al-Gharbiyeh"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e13",
+   "date": "2026-07-24",
+   "title": "Kuwait and Bahrain reported to have bombed Iran",
+   "what": "The Wall Street Journal said both states had secretly sent jets against drone and missile sites earlier in July, with Emirati intelligence and air cover.",
+   "why": "If true, two more Gulf states have crossed from target to combatant.",
+   "category": "strike",
+   "actors": [
+    "Kuwait",
+    "Bahrain",
+    "United Arab Emirates",
+    "Iran"
+   ],
+   "place": "Iran",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Jerusalem Post, citing The Wall Street Journal",
+     "title": "Bahrain, Kuwait secretly sent fighter jets to strike Iran this month",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-903577",
+     "date": "2026-07-24",
+     "opened": true,
+     "quote": "marking their first direct retaliation against Tehran"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e14",
+   "date": "2026-07-29",
+   "title": "U.S. and Saudi strikes hit Iraqi militias",
+   "what": "Joint strikes killed at least 20 fighters, by the militias' own count, including several Iranians.",
+   "why": "It was the last known American strike on these groups until 21 December.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Saudi Arabia",
+    "Popular Mobilisation Forces",
+    "Iran"
+   ],
+   "place": "Diyala, Iraq",
+   "lat": 33.75,
+   "lon": 44.64,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al-Monitor / AFP",
+     "title": "US-Saudi strikes in Iraq kill 20, including Iranians",
+     "url": "https://www.al-monitor.com/originals/2026/07/us-saudi-strikes-iraq-kill-20-including-iranians",
+     "date": "2026-07-29",
+     "opened": true,
+     "quote": "US-Saudi strikes on Iraq killed at least 20 militants, including several Iranians, on Wednesday"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e15",
+   "date": "2026-08-19",
+   "title": "UAE halts all trade with Iran",
+   "what": "The Emirates cut trade and finance a day after reporting two Iranian ballistic missiles that fell at sea. Iran denied firing them.",
+   "why": "Iran had bought an estimated 25 billion dollars of goods through the Emirates in 2025.",
+   "category": "economy",
+   "actors": [
+    "United Arab Emirates",
+    "Iran"
+   ],
+   "place": "Abu Dhabi, UAE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UAE imposes indefinite trade embargo on Iran over alleged missile attacks",
+     "url": "https://www.aljazeera.com/news/2026/8/19/uae-imposes-indefinite-trade-embargo-on-iran-over-alleged-missile-attacks",
+     "date": "2026-08-19",
+     "opened": true,
+     "quote": "The United Arab Emirates has imposed an indefinite trade embargo on Iran"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e16",
+   "date": "2026-09-03",
+   "title": "Israel clears Hezbollah complex near Nabatieh",
+   "what": "The army said it had taken an underground site beneath the Ali al-Taher ridge after a siege of months.",
+   "why": "Iran had threatened a large attack over this site, and we found no sign that one came.",
+   "category": "strike",
+   "actors": [
+    "Israel",
+    "Hezbollah",
+    "Iran"
+   ],
+   "place": "Ali al-Taher ridge, Lebanon",
+   "lat": 33.36,
+   "lon": 35.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Critical Threats Project / ISW",
+     "title": "Iran Update, September 3, 2026",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-september-3-2026",
+     "date": "2026-09-03",
+     "opened": true,
+     "quote": "it cleared a major Hezbollah underground facility beneath the Ali al Taher Ridge in Nabatieh District"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e17",
+   "date": "2026-09-10",
+   "title": "Drones from Iraq shut Saudi bypass pipeline",
+   "what": "Drones launched from Maysan province hit the East-West line and the kingdom stopped it. Iraq sacked its local commander.",
+   "why": "The pipeline is the main Saudi route around Hormuz, and it was closed from Iraqi soil.",
+   "category": "strike",
+   "actors": [
+    "Iraqi militias",
+    "Saudi Arabia",
+    "Iraq"
+   ],
+   "place": "East-West pipeline, Medina region",
+   "lat": 24.4672,
+   "lon": 39.6111,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Saudi Arabia says East-West pipeline hit by drones launched from Iraq",
+     "url": "https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq",
+     "date": "2026-09-11",
+     "opened": true,
+     "quote": "a military commander who led operations in Maysan province was dismissed"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e18",
+   "date": "2026-09-30",
+   "title": "Last U.S.-led troops leave Iraq",
+   "what": "The final personnel and equipment left Erbil and the coalition moved its headquarters to Jordan.",
+   "why": "It ended a 12-year mission and left Baghdad to face the militias without coalition troops.",
+   "category": "regional",
+   "actors": [
+    "United States",
+    "Iraq"
+   ],
+   "place": "Erbil air base, Iraq",
+   "lat": 36.24,
+   "lon": 43.96,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "title": "US military completes withdrawal of troops from Iraq after 12-year mission",
+     "url": "https://www.foxnews.com/world/us-ends-operation-inherent-resolve-mission-iraq-final-forces-leave-erbil",
+     "date": "2026-09-30",
+     "opened": true,
+     "quote": "The U.S. military has completed the withdrawal of American forces and equipment from Erbil Air Base in Iraq"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e19",
+   "date": "2026-10-05",
+   "title": "Lebanon stops a truck full of explosives",
+   "what": "Security forces halted it at Dahr al-Baidar on the road from the Beqaa to Beirut. Hezbollah admitted the cargo was its own.",
+   "why": "The court case that followed set off the December unrest.",
+   "category": "internal",
+   "actors": [
+    "Lebanon",
+    "Hezbollah"
+   ],
+   "place": "Dahr al-Baidar, Lebanon",
+   "lat": 33.81,
+   "lon": 35.77,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Carnegie Endowment",
+     "title": "Hezbollah’s Position is Eroding",
+     "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "a truck filled with explosives was stopped by the security forces at a checkpoint in Dahr al-Baidar"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e20",
+   "date": "2026-10-27",
+   "title": "Israel votes and nobody wins",
+   "what": "Netanyahu's bloc took 53 seats, Eisenkot's 48 and Arab-led lists 19.",
+   "why": "It ended Netanyahu's majority and led to six weeks of bargaining.",
+   "category": "leadership",
+   "actors": [
+    "Israel"
+   ],
+   "place": "Israel",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "locationPrecision": "country",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel election result shows no overall majority as vote count complete",
+     "url": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete",
+     "date": "2026-10-29",
+     "opened": true,
+     "quote": "The Arab list parties, meanwhile, held a combined 19 seats"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e21",
+   "date": "2026-11-16",
+   "title": "Bahrain jails 64 Shia for life",
+   "what": "A court convicted dozens of clerics and followers of forming a group tied to Iran's Guards. Rights groups say confessions were tortured out of them.",
+   "why": "The state has treated religious leaders as part of the enemy front.",
+   "category": "internal",
+   "actors": [
+    "Bahrain"
+   ],
+   "place": "Manama, Bahrain",
+   "lat": 26.2235,
+   "lon": 50.5876,
+   "locationPrecision": "town",
+   "status": "attributed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Star (Kenya) / BBC",
+     "title": "Bahrain court sentences dozens of Shia Muslims to life in prison, activists say",
+     "url": "https://www.the-star.co.ke/news/world/2026-11-16-bahrain-court-sentences-dozens-of-shia-muslims-to-life-in-prison",
+     "date": "2026-11-16",
+     "opened": true,
+     "quote": "another five people were handed 15-year prison sentences by the High Criminal Court in Manama"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e22",
+   "date": "2026-11-20",
+   "title": "Iraqi forces enter Jurf al-Sakhar",
+   "what": "State troops went into Kataib Hezbollah's base under a negotiated deal. Fighters who withdrew kept their weapons.",
+   "why": "It was the opening move of the campaign that led to the December order.",
+   "category": "internal",
+   "actors": [
+    "Iraq",
+    "Kataib Hezbollah"
+   ],
+   "place": "Jurf al-Sakhar, Iraq",
+   "lat": 32.86,
+   "lon": 44.22,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Alma Research and Education Center",
+     "title": "Iraq and Lebanon Confront the Militias and Hezbollah: Genuine Disarmament or Merely Crisis Management?",
+     "url": "https://israel-alma.org/iraq-and-lebanon-confront-the-militias-and-hezbollah-genuine-disarmament-or-merely-crisis-management/",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "On November 20, state forces entered Jurf al-Sakhar"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e23",
+   "date": "2026-11-21",
+   "title": "Fire at industrial site in Bahrain",
+   "what": "Bahrain said an Iranian strike burned a civilian plant on Sitra and injured two people. Iranian state media blamed a stray American interceptor.",
+   "why": "Iran had stepped up its attacks on Bahrain over the previous week.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Bahrain",
+    "United States"
+   ],
+   "place": "Sitra, Bahrain",
+   "lat": 26.15,
+   "lon": 50.62,
+   "locationPrecision": "town",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Arab News / Reuters",
+     "title": "Bahrain says two injured in Iranian attack on industrial site, as tankers hit in Hormuz",
+     "url": "https://www.arabnews.com/middle-east/bahrain-says-iran-struck-industrial-site-as-tankers-hit-in-hormuz-3013503",
+     "date": "2026-11-22",
+     "opened": true,
+     "quote": "two people were injured following Iranian strikes on a civilian industrial facility"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e24",
+   "date": "2026-11-26",
+   "title": "Drones kill two Italian technicians in Kuwait",
+   "what": "They worked for Rheinmetall Italia at an air-defence site. Italy and Kuwait blamed Iran, which denied any operation.",
+   "why": "The dead were European contractors, not combatants.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Kuwait",
+    "Italy"
+   ],
+   "place": "Kuwait",
+   "lat": 29.35,
+   "lon": 47.7,
+   "locationPrecision": "country",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "CNN",
+     "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
+     "url": "https://edition.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl",
+     "date": "2026-11-26",
+     "opened": true,
+     "quote": "two Italian technicians from (Rome-based defense company) Rheinmetall Italia were working"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e25",
+   "date": "2026-12-01",
+   "title": "Explosives case sets off protests in Lebanon",
+   "what": "The cabinet sent the case to the Judicial Council, the top security court. Hezbollah supporters blocked roads the same day.",
+   "why": "The state took Hezbollah to court, and Hezbollah answered in the streets.",
+   "category": "internal",
+   "actors": [
+    "Lebanon",
+    "Hezbollah"
+   ],
+   "place": "Beirut, Lebanon",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Carnegie Endowment",
+     "title": "Hezbollah’s Position is Eroding",
+     "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable",
+     "date": "2026-12-03",
+     "opened": true,
+     "quote": "On December 1, the government finally agreed to transfer the case to the Judicial Council"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e26",
+   "date": "2026-12-06",
+   "title": "Five ships hit at Emirati anchorages",
+   "what": "Five vessels were struck between 4 and 6 December while anchored or transferring oil off the east coast.",
+   "why": "Oil that had already got through Hormuz was no longer safe.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "United Arab Emirates"
+   ],
+   "place": "Off Fujairah, UAE",
+   "lat": 25.25,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Windward",
+     "title": "Tanker Attacks Spread Beyond the Strait of Hormuz",
+     "url": "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+     "date": "2026-12-08",
+     "opened": true,
+     "quote": "five of them between December 4 and 6"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e27",
+   "date": "2026-12-10",
+   "title": "Eisenkot replaces Netanyahu",
+   "what": "The Knesset approved a minority government by 58 votes to 50.",
+   "why": "Israel's war aims narrowed within two weeks.",
+   "category": "leadership",
+   "actors": [
+    "Israel"
+   ],
+   "place": "Knesset, Jerusalem",
+   "lat": 31.7767,
+   "lon": 35.2054,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "date": "2026-12-10",
+     "opened": true,
+     "quote": "58 lawmakers backed the former military chief while 50 voted against his government."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e28",
+   "date": "2026-12-14",
+   "title": "Iran attacks Ali Al Salem air base",
+   "what": "The Guards said they had destroyed a control centre for American drones that help oil through Hormuz. Kuwait reported hostile drones and no detail of damage.",
+   "why": "It tied attacks on Kuwait directly to the fight over tanker traffic.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Kuwait",
+    "United States"
+   ],
+   "place": "Ali Al Salem air base, Kuwait",
+   "lat": 29.35,
+   "lon": 47.52,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "ABC News / AP",
+     "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+     "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+     "date": "2026-12-14",
+     "opened": true,
+     "quote": "The Kuwaiti military said it was responding to a hostile drone attack, but did not offer further details."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e29",
+   "date": "2026-12-15",
+   "title": "Iraq orders Kataib Hezbollah brigades dissolved",
+   "what": "The prime minister gave brigades 45, 46 and 47 three days to report to camps and hand over their weapons to the militia authority.",
+   "why": "It is Baghdad's boldest move against an Iran-backed group in this war.",
+   "category": "internal",
+   "actors": [
+    "Iraq",
+    "Kataib Hezbollah"
+   ],
+   "place": "Baghdad, Iraq",
+   "lat": 33.31,
+   "lon": 44.37,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Long War Journal (FDD)",
+     "title": "Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia",
+     "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+     "date": "2026-12-16",
+     "opened": true,
+     "quote": "ordered that three brigades of the Kataib Hezbollah militia be dissolved"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e30",
+   "date": "2026-12-16",
+   "title": "Eight tankers hit in one day",
+   "what": "Maritime security sources told Reuters that Iran hit at least eight tankers in 24 hours. Six were carrying crude oil.",
+   "why": "It is the highest daily count of the war.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Iraq",
+    "United Arab Emirates"
+   ],
+   "place": "Gulf and Gulf of Oman",
+   "lat": 25.25,
+   "lon": 56.5,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran attacks most tankers in single day since start of war",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "date": "2026-12-17",
+     "opened": true,
+     "quote": "oil tankers over a 24-hour period in a record number of single-day strikes"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e31",
+   "date": "2026-12-18",
+   "title": "UN settles its exit from southern Lebanon",
+   "what": "The Security Council gave the peacekeepers extra tasks for the year of their withdrawal. The mandate still ends on 31 December.",
+   "why": "It removes the international force that has stood in the south since 1978.",
+   "category": "diplomacy",
+   "actors": [
+    "United Nations",
+    "Lebanon",
+    "Israel"
+   ],
+   "place": "New York",
+   "lat": 40.7489,
+   "lon": -73.968,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+     "date": "2026-12-19",
+     "opened": true,
+     "quote": "to retain some responsibilities during its withdrawal in 2027"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e32",
+   "date": "2026-12-20",
+   "title": "Hezbollah fills central Beirut",
+   "what": "Thousands rallied against the explosives case. One supporter was shot dead as the crowd dispersed.",
+   "why": "It was the first death among Hezbollah's supporters in the protests.",
+   "category": "internal",
+   "actors": [
+    "Hezbollah",
+    "Lebanon"
+   ],
+   "place": "Central Beirut, Lebanon",
+   "lat": 33.8959,
+   "lon": 35.5067,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "One killed, several injured in Beirut clashes following Hezbollah rally",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-gathers-for-show-of-force-in-major-beirut-rally-3017126",
+     "date": "2026-12-20",
+     "opened": true,
+     "quote": "left one person dead and several others injured"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e33",
+   "date": "2026-12-21",
+   "title": "Drone kills Iranian officers on Iraqi highway",
+   "what": "A strike on a car in Dhi Qar killed three Iranian officers and a militia commander. U.S. officials told Axios it was American.",
+   "why": "It would be the first known U.S. strike on these groups since July.",
+   "category": "strike",
+   "actors": [
+    "United States",
+    "Iran",
+    "Kataib Hezbollah",
+    "Iraq"
+   ],
+   "place": "Dhi Qar, Iraq",
+   "lat": 31.05,
+   "lon": 46.26,
+   "locationPrecision": "area",
+   "status": "attributed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "PBS NewsHour / AP",
+     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Monday's strike was the first to target Iran-backed militias or Iranian personnel in Iraq in months."
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e34",
+   "date": "2026-12-22",
+   "title": "Trump and Eisenkot meet in Florida",
+   "what": "Trump said there was no immediate plan to strike Iran. Eisenkot said bombing could not topple its government.",
+   "why": "It took a big joint attack off the table for now and left every other dispute open.",
+   "category": "diplomacy",
+   "actors": [
+    "United States",
+    "Israel"
+   ],
+   "place": "Mar-a-Lago, Palm Beach",
+   "lat": 26.677,
+   "lon": -80.037,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Are the US and Israel shifting strategy in the war on Iran?",
+     "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "after he held his first face-to-face meeting with Israel’s new prime minister, Gadi Eisenkot"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e35",
+   "date": "2026-12-22",
+   "title": "Iran fires at Patriot site in Kuwait",
+   "what": "The Guards said they had used missiles against an American battery at Ali Al Salem. Kuwait invoked its right to self-defence.",
+   "why": "The Guards said it answered U.S. action near Jask on Iran's coast. Kuwait took the reply.",
+   "category": "strike",
+   "actors": [
+    "Iran",
+    "Kuwait",
+    "United States"
+   ],
+   "place": "Ali Al Salem air base, Kuwait",
+   "lat": 29.35,
+   "lon": 47.52,
+   "locationPrecision": "exact",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "The Korea Times / Reuters",
+     "title": "Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase - The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase",
+     "date": "2026-12-22",
+     "opened": true,
+     "quote": "Sirens sounded across Kuwait as the army responded to the reported threats"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e36",
+   "date": "2026-12-22",
+   "title": "Qatari gas carrier Al Shamal is hit",
+   "what": "The ship was struck while sailing in the Gulf. Qatar called it a hostile act and reserved the right to respond.",
+   "why": "Qatar is the main channel between Washington and Tehran, and its ships are still targets.",
+   "category": "maritime",
+   "actors": [
+    "Iran",
+    "Qatar"
+   ],
+   "place": "Persian Gulf",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "none",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Qatar Tribune",
+     "title": "Qatar strongly condemns Iran's targeting of Qatari LNG carrier Al Shamal",
+     "url": "https://www.qatar-tribune.com/article/271149/latest-news/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "considering it a hostile act, a flagrant violation of international law"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e37",
+   "date": "2026-12-23",
+   "title": "Hezbollah supporters shut Beirut's roads",
+   "what": "Coordinated blockades closed bridges, highways and the airport road for hours before the army reopened them.",
+   "why": "They were the widest roadblocks in three weeks of protest.",
+   "category": "internal",
+   "actors": [
+    "Hezbollah",
+    "Lebanon"
+   ],
+   "place": "Beirut, Lebanon",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "locationPrecision": "town",
+   "status": "established",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "Hezbollah supporters block Beirut roads as protests ramp up",
+     "url": "https://arabnews.com/middle-east/hezbollah-supporters-block-beirut-roads-as-protests-ramp-up-3017490",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "The roadblocks were the most extensive since the protests began three weeks ago"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e38",
+   "date": "2026-12-23",
+   "title": "Three tankers hit off Basra in hours",
+   "what": "A security source said the attacks stopped Iraq's exports for the day. The oil ministry denied any halt.",
+   "why": "Iraq's oil income is now the lever used against its crackdown on the militias.",
+   "category": "maritime",
+   "actors": [
+    "Iraq",
+    "Iran",
+    "Iraqi militias"
+   ],
+   "place": "Off Basra Oil Terminal, Iraq",
+   "lat": 29.68,
+   "lon": 48.81,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "Iraqi News",
+     "title": "Iraq halts oil exports after three tankers targeted in six hours off Basra - Iraqi News",
+     "url": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/",
+     "date": "2026-12-23",
+     "opened": true,
+     "quote": "STELLA marks the third vessel targeted within a six-hour window"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e39",
+   "date": "2026-12-24",
+   "title": "Tanker struck at anchor off Oman",
+   "what": "The tanker Al Tarf was hit north of Sohar. Two Indian crew were missing and three were injured.",
+   "why": "Attacks have reached the waters of the Gulf's one neutral state.",
+   "category": "maritime",
+   "actors": [
+    "Oman",
+    "India"
+   ],
+   "place": "22 nautical miles north of Sohar, Oman",
+   "lat": 24.73,
+   "lon": 56.75,
+   "locationPrecision": "area",
+   "status": "established",
+   "weight": 3,
+   "sources": [
+    {
+     "publisher": "gCaptain / Reuters",
+     "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "reported a tanker struck by an unknown projectile while at anchor 22 nautical miles north of Oman’s Sohar"
+    }
+   ]
+  },
+  {
+   "id": "israel-levant-e40",
+   "date": "2026-12-24",
+   "title": "Blast kills five in Jurf al-Sakhar",
+   "what": "Two Kataib Hezbollah vehicles were destroyed. An outlet tied to the Guards blamed a U.S. drone, a U.S. official denied it, and other sources blamed a pipeline.",
+   "why": "An unexplained blast could restart a fight that Baghdad is trying to contain.",
+   "category": "strike",
+   "actors": [
+    "Kataib Hezbollah",
+    "Iraq",
+    "United States"
+   ],
+   "place": "Jurf al-Sakhar, Iraq",
+   "lat": 32.86,
+   "lon": 44.22,
+   "locationPrecision": "area",
+   "status": "disputed",
+   "weight": 2,
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Why disarming Iraq’s militias just got more complicated",
+     "url": "https://iranintl.com/en/202612240127",
+     "date": "2026-12-24",
+     "opened": true,
+     "quote": "The cause remains unclear."
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "il-strike-waves-lebanon",
+   "label": "Israeli air strike waves on Lebanon, by month",
+   "unit": "strike waves",
+   "points": [
+    [
+     "2026-07",
+     52
+    ],
+    [
+     "2026-08",
+     95
+    ],
+    [
+     "2026-09",
+     173
+    ],
+    [
+     "2026-10",
+     92
+    ],
+    [
+     "2026-11",
+     83
+    ],
+    [
+     "2026-12",
+     26
+    ]
+   ],
+   "source": {
+    "publisher": "Alma Research and Education Center",
+    "url": "https://israel-alma.org/analysis-of-idf-airstrike-patterns-six-months-into-the-ceasefire-in-lebanon-june-21-to-december-21-2026/",
+    "date": "2026-12-22"
+   },
+   "note": "Counts separate waves of air strikes, not bombs or targets. December runs to the 21st only. The period also includes ten strikes on 21-30 June that the source does not list by month. An Israeli research group's count."
+  },
+  {
+   "id": "kuwait-crude-output",
+   "label": "Kuwaiti crude oil production",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2026-02",
+     2.582
+    ],
+    [
+     "2026-04",
+     0.989
+    ],
+    [
+     "2026-10",
+     1.9
+    ]
+   ],
+   "source": {
+    "publisher": "S&P Global Ratings, via Central Bank of Kuwait",
+    "url": "https://www.cbk.gov.kw/ar/images/sp-nov-2026-173066_v20_tcm11-173066.pdf",
+    "date": "2026-11-20"
+   },
+   "note": "Three readings, not a monthly record. The April point is the average for March to May. The October point is the end of the month. Production, not exports."
+  },
+  {
+   "id": "iraq-seaborne-crude",
+   "label": "Iraqi crude oil exports by sea",
+   "unit": "million barrels a day",
+   "points": [
+    [
+     "2025-11",
+     3.27
+    ],
+    [
+     "2026-10",
+     2.96
+    ],
+    [
+     "2026-11",
+     3.18
+    ]
+   ],
+   "source": {
+    "publisher": "Iraqi News",
+    "url": "https://www.iraqinews.com/iraq/iraqs-seaborne-oil-exports-surpass-three-million-bpd/",
+    "date": "2026-12-04"
+   },
+   "note": "Shows the recovery before the December tanker attacks. Exports were below 1 million barrels a day from March to June 2026; the source gives no monthly figure for that period."
+  },
+  {
+   "id": "imf-gdp-2026-region",
+   "label": "IMF forecast of 2026 growth, by country",
+   "unit": "percent change in real GDP",
+   "points": [
+    [
+     "Kuwait",
+     -16.7
+    ],
+    [
+     "Iraq",
+     -16.0
+    ],
+    [
+     "Qatar",
+     -15.6
+    ],
+    [
+     "Bahrain",
+     -11.3
+    ]
+   ],
+   "source": {
+    "publisher": "International Monetary Fund, October 2026 World Economic Outlook, via EconoTimes",
+    "url": "https://econotimes.com/IMF-Forecasts-Double-Digit-2026-GDP-Contractions-in-Four-Oil-Exporters-1762046",
+    "date": "2026-10-24"
+   },
+   "note": "Countries, not dates. Forecasts for the full year, made in October, which assume Hormuz begins to reopen in March 2027."
+  }
+ ],
+ "disputes": [
+  {
+   "question": "Has Iraq disarmed Kataib Hezbollah?",
+   "positions": [
+    {
+     "who": "Prime Minister Ali al-Zaidi",
+     "says": "There are no more factions; everyone is under the state's militia umbrella.",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"
+    },
+    {
+     "who": "Alma Center",
+     "says": "The measures do not amount to disarmament. Weapons go to the militia authority and early leavers kept theirs.",
+     "url": "https://israel-alma.org/iraq-and-lebanon-confront-the-militias-and-hezbollah-genuine-disarmament-or-merely-crisis-management/"
+    },
+    {
+     "who": "Alhurra / MBN, reporting from the edge of the base",
+     "says": "Security forces could not enter parts of the area, where the group remained.",
+     "url": "https://alhurra.com/en/64156"
+    }
+   ],
+   "whyTheyDiffer": "The prime minister counts who the men formally answer to. The others count who holds the weapons and the ground. No inventory has been published that would settle it."
+  },
+  {
+   "question": "Did Iraq's southern oil exports stop on 23 December?",
+   "positions": [
+    {
+     "who": "An Iraqi security source, via Iraqi News",
+     "says": "Three tankers were hit within six hours and Iraq could not export at all that day.",
+     "url": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/"
+    },
+    {
+     "who": "Iraq's oil ministry",
+     "says": "There is no halt and exports are continuing.",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says"
+    }
+   ],
+   "whyTheyDiffer": "One may mean ship-to-ship loading at sea, the other pumping from the terminal. The ministry also has buyers to reassure. Tanker loadings for the week would decide it."
+  },
+  {
+   "question": "How badly depleted are Israel's interceptors?",
+   "positions": [
+    {
+     "who": "RUSI, March 2026",
+     "says": "More than 81 percent of the pre-war Arrow stock had been used and the rest could go by the end of March.",
+     "url": "https://www.france24.com/en/live-news/20260328-questions-over-israel-s-interceptor-stockpiles-as-mideast-war-drags-on"
+    },
+    {
+     "who": "An Israeli military source, March 2026",
+     "says": "There was no shortage as of then, and the military was ready for prolonged combat.",
+     "url": "https://www.france24.com/en/live-news/20260328-questions-over-israel-s-interceptor-stockpiles-as-mideast-war-drags-on"
+    }
+   ],
+   "whyTheyDiffer": "RUSI's figure is an estimate made from outside. Israel does not publish the real number and gains nothing by admitting a gap. Neither statement describes December."
+  },
+  {
+   "question": "What burned the factory at Sitra on 21 November?",
+   "positions": [
+    {
+     "who": "Bahrain",
+     "says": "An Iranian strike on a civilian industrial site, which injured two people.",
+     "url": "https://www.arabnews.com/middle-east/bahrain-says-iran-struck-industrial-site-as-tankers-hit-in-hormuz-3013503"
+    },
+    {
+     "who": "Iranian state media and the Revolutionary Guards",
+     "says": "A stray U.S. interceptor fell on Sitra. Iran had aimed at American radars at Riffa and Awali.",
+     "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf"
+    }
+   ],
+   "whyTheyDiffer": "Each side blames the other's weapon and no wreckage has been shown. An interceptor did probably cause the 9 March blast in Bahrain, which makes the claim possible, not proven."
+  },
+  {
+   "question": "Who killed the two Italian technicians in Kuwait?",
+   "positions": [
+    {
+     "who": "Italy and Kuwait",
+     "says": "Drones of Iranian origin hit an air-defence site in an act of Iranian aggression.",
+     "url": "https://edition.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl"
+    },
+    {
+     "who": "Iran's armed forces",
+     "says": "Iran conducted no operation in the region, and the attack was a false flag.",
+     "url": "https://edition.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl"
+    }
+   ],
+   "whyTheyDiffer": "Iranian-made drones are also flown by Iraqi militias, so origin does not prove who launched them. No launch point has been made public."
+  },
+  {
+   "question": "Did Netanyahu order a strike on Iran the day before he left office?",
+   "positions": [
+    {
+     "who": "Walla News, via JINSA",
+     "says": "He ordered one. The army chief opposed it and the new defence minister cancelled it.",
+     "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    },
+    {
+     "who": "Defence Minister Avigdor Lieberman",
+     "says": "The allegation is completely false.",
+     "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    },
+    {
+     "who": "A White House official",
+     "says": "Trump was not consulted or involved.",
+     "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.23.2026-1.pdf"
+    }
+   ],
+   "whyTheyDiffer": "The story helps Netanyahu paint his successor as weak, and the denial protects the new government. Parliament has promised a hearing."
+  },
+  {
+   "question": "How deep is the Gulf recession?",
+   "positions": [
+    {
+     "who": "IMF, October",
+     "says": "Kuwait down 16.7 percent, Qatar 15.6, Bahrain 11.3.",
+     "url": "https://econotimes.com/IMF-Forecasts-Double-Digit-2026-GDP-Contractions-in-Four-Oil-Exporters-1762046"
+    },
+    {
+     "who": "S&P, November",
+     "says": "Kuwait down 14.2 percent.",
+     "url": "https://www.arabnews.com/finance/kuwaits-aa-rating-holds-firm-despite-oil-export-disruptions-sp-says-3013489"
+    },
+    {
+     "who": "Arab Gulf States Institute, December",
+     "says": "Kuwait down 13 percent, Qatar 15.6, Bahrain 10.7. The UAE grows slightly.",
+     "url": "https://agsi.org/analysis/gulf-countries-will-not-be-sad-to-see-the-back-of-2026/"
+    }
+   ],
+   "whyTheyDiffer": "Later forecasts include the autumn recovery in oil output. All three are forecasts for a year that has not been counted."
+  },
+  {
+   "question": "What destroyed two vehicles in Jurf al-Sakhar on 24 December?",
+   "positions": [
+    {
+     "who": "Two security sources, via Reuters, and Sabereen News",
+     "says": "An attack, which the outlet linked to the Guards blames on a U.S. drone.",
+     "url": "https://iranintl.com/en/202612240127"
+    },
+    {
+     "who": "A U.S. official",
+     "says": "American forces were not involved.",
+     "url": "https://iranintl.com/en/202612240127"
+    },
+    {
+     "who": "Sources cited by Al Arabiya",
+     "says": "No air strike. A nearby oil pipeline blew up.",
+     "url": "https://iranintl.com/en/202612240127"
+    }
+   ],
+   "whyTheyDiffer": "It happened hours before this report closed, in an area the state does not fully control."
+  }
+ ],
+ "gaps": [
+  "Israel's interceptor stock in late 2026. No official or independent figure is public, and the numbers in circulation date from March.",
+  "What Kataib Hezbollah still holds. Baghdad has published no inventory, and reporters have not been let into the centre of Jurf al-Sakhar.",
+  "Whether Kuwait's damaged power and water plants are fully repaired. We found no public account after July.",
+  "Hezbollah's real rocket and manpower totals. Every figure here is an Israeli estimate, the latest from August.",
+  "Lebanon's death toll after October, and any split between civilians and fighters.",
+  "Whether Bahrain and Kuwait did bomb Iran in July. Only one newspaper has reported it, and neither government has confirmed it.",
+  "Several outlets refused our automated reader, including The Times of Israel, The Washington Post, CSIS and Al Arabiya, so their reporting is not reflected here."
+ ]
 }

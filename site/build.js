@@ -59,7 +59,10 @@ const month = m => new Date(m + '-15T12:00:00Z').toLocaleDateString('en-US', { t
 const straitCtx = () => {
   const p = json('site/content/strait.json'), B = json('research/2026-12-24/own-analysis/berth-watch.json').ports;
   const docks = p.docks.ports.map(([id, name, what]) => ({ name, what, chart: charts.cols({ cls: 'mini', digits: 1, max: 7.8, show: (v => [v.indexOf(Math.max(...v)), v.length - 1])(Object.values(B[id].monthlyMean).map(x => x[0])), points: Object.entries(B[id].monthlyMean).map(([m, [v, n]]) => [month(m), v, `${longMonth(m)}: ${v.toFixed(1)} ships, from ${n} ${n === 1 ? 'picture' : 'pictures'}`]) }) }));
-  return { p, docks, attacks: charts.cols({ cls: 'hits', max: 40, points: p.attacks.points.map(([m, v]) => [m, v, `${m}: ${v} incidents`]) }) };
+  const usd = v => `$${v.toFixed(2)}`, top = a => a.reduce((m, x, i) => x[1] > a[m][1] ? i : m, 0), eve = a => a.findIndex(x => x[0] >= '2026-02-20');
+  const pay = [['gas', 7.4, usd], ['diesel', 7.4, usd], ['reserve', 470, v => v.toFixed(0)]].map(([k, max, f]) => { const [name, what, points, url] = p.pay[k], peak = k === 'reserve' ? [] : [[top(points), f(points[top(points)][1]), 't']];
+    return { name, what, url, chart: charts.line({ points, max, from: '2026-01-01', to: '2026-12-31', fmt: f, marks: [[eve(points), f(points[eve(points)][1]), 'b'], ...peak, [points.length - 1, f(points[points.length - 1][1]), 'e']], ticks: [['2026-02-28', 'War'], ['2026-07-01', 'Jul'], ['2026-12-18', 'Dec']] }) }; });
+  return { p, docks, pay, attacks: charts.cols({ cls: 'hits', max: 40, points: p.attacks.points.map(([m, v]) => [m, v, `${m}: ${v} incidents`]) }) };
 };
 
 // Pages go to preview/ until SITE_LIVE=1 puts them at the root. Both share the same assets folder.
