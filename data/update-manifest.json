@@ -1,57 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-27T16:28:10.165Z",
-      "requestedType": "auto",
-      "effectiveType": "routine",
-      "protectedArchitecture": true,
-      "protectedEvidenceDesks": true,
-      "phases": {
-        "search": {
-          "status": "ok",
-          "provider": "openai-web-search",
-          "model": "gpt-5.6-luna",
-          "calls": 2,
-          "uniqueUrls": 67,
-          "usage": {
-            "input_tokens": 22462,
-            "input_tokens_details": {
-              "cache_write_tokens": 5496,
-              "cached_tokens": 0
-            },
-            "output_tokens": 1446,
-            "output_tokens_details": {
-              "reasoning_tokens": 301
-            },
-            "total_tokens": 23908
-          }
-        },
-        "latest": {
-          "status": "ok",
-          "accepted": 2,
-          "rejected": []
-        },
-        "structuralReview": {
-          "status": "skipped",
-          "reason": "routine runs never rewrite standing synthesis"
-        }
-      },
-      "changelog": [
-        {
-          "file": "data.json",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": -6
-        },
-        {
-          "file": "sections/last-24h.html",
-          "linesAdded": 0,
-          "linesRemoved": 0,
-          "sizeChange": -96
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-28T17:07:39.852Z",
       "requestedType": "auto",
       "effectiveType": "routine",
@@ -2780,6 +2729,62 @@
           "linesAdded": 0,
           "linesRemoved": 0,
           "sizeChange": -23
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T16:49:29.833Z",
+      "requestedType": "auto",
+      "effectiveType": "routine",
+      "protectedArchitecture": true,
+      "protectedEvidenceDesks": true,
+      "phases": {
+        "search": {
+          "status": "ok",
+          "provider": "openai-web-search",
+          "model": "gpt-5.6-luna",
+          "calls": 2,
+          "uniqueUrls": 52,
+          "usage": {
+            "input_tokens": 22196,
+            "input_tokens_details": {
+              "cache_write_tokens": 5589,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 5589
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1864,
+            "output_tokens_details": {
+              "reasoning_tokens": 302
+            },
+            "total_tokens": 24060
+          }
+        },
+        "latest": {
+          "status": "ok",
+          "accepted": 3,
+          "rejected": [],
+          "skipReason": null
+        },
+        "structuralReview": {
+          "status": "skipped",
+          "reason": "routine runs never rewrite standing synthesis"
+        }
+      },
+      "changelog": [
+        {
+          "file": "data.json",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -11
+        },
+        {
+          "file": "sections/last-24h.html",
+          "linesAdded": 0,
+          "linesRemoved": 0,
+          "sizeChange": -233
         }
       ]
     }
